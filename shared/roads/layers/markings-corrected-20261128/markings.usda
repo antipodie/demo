@@ -1,0 +1,40 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-001/elements/markings-9031264624.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-002/elements/markings-9031264624.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-005/elements/markings-9031264624.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-003/elements/markings-9031264624.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-002/elements/markings-9031264624.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowaniePoprawione20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowaniePoprawione20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowaniePoprawione20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+    }
+}
+

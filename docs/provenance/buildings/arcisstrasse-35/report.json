@@ -1,0 +1,163 @@
+{
+  "building": "Arcisstraße 35",
+  "citygml_id": "DEBY_LOD2_8573847",
+  "mesh_prims": 0,
+  "area_m2": 536.2239497114912,
+  "scan_points_inside": 279895,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 0.23409399799478073,
+      "near_wall_returns": 288,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 1.2478781990928973,
+      "near_wall_returns": 5600,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 0.6809862676989404,
+      "near_wall_returns": 2571,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 8.092500479128146,
+      "near_wall_returns": 146,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 6.350002834296167,
+      "near_wall_returns": 1074,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 6.002665389710185,
+      "near_wall_returns": 4668,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 0.6652257447631856,
+      "near_wall_returns": 306,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 0.10630145767874111,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_08": {
+      "edge_m": 26.931960566724474,
+      "near_wall_returns": 17,
+      "source": "street_panorama_and_survey"
+    },
+    "Side_09": {
+      "edge_m": 0.4080441158304373,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_10": {
+      "edge_m": 11.711362004322428,
+      "near_wall_returns": 50,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_11": {
+      "edge_m": 3.9108183283943814,
+      "near_wall_returns": 1104,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_12": {
+      "edge_m": 0.3231098884047807,
+      "near_wall_returns": 41,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_13": {
+      "edge_m": 3.695416079830607,
+      "near_wall_returns": 1409,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_14": {
+      "edge_m": 7.104984166085302,
+      "near_wall_returns": 152,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_15": {
+      "edge_m": 19.635867691764133,
+      "near_wall_returns": 2826,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_16": {
+      "edge_m": 9.049867402514076,
+      "near_wall_returns": 534,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_17": {
+      "edge_m": 6.079802628202114,
+      "near_wall_returns": 27698,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 1927,
+      "median_m": 0.019573404915745662
+    },
+    {
+      "inliers": 53687,
+      "median_m": 0.025139688352751932
+    },
+    {
+      "inliers": 3539,
+      "median_m": 0.018469232587047912
+    },
+    {
+      "inliers": 22516,
+      "median_m": 0.0488625229509978
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "inliers": 1222,
+      "median_m": 0.022507620415675333
+    },
+    {
+      "inliers": 24901,
+      "median_m": 0.044902227117795235
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    }
+  ],
+  "roof_cells_using_nearest_plane": 706,
+  "semantic_counts": {
+    "building": 1,
+    "former_hospital": 1,
+    "wall": 18,
+    "door": 2,
+    "window": 39,
+    "address_plate": 1,
+    "roof": 1,
+    "flat_roof": 6,
+    "roof_pitch": 3,
+    "dormer": 7
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html",
+    "street_panorama": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry.",
+    "Model divided at street and roof break with Arcisstraße 33; western portions use the CityGML envelope and partial scan."
+  ],
+  "limits_of_evidence": "Front facade bays were reconstructed from the January 2022 panorama. The visible front has 32 windows on the wall and seven dormer windows."
+}

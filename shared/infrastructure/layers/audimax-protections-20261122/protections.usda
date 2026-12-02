@@ -1,0 +1,953 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def Xform "World"
+{
+    def Xform "AudimaxZabezpieczenia20261122"
+    {
+        def Xform "SzlabanWschodPoludnie" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["barrier"]
+            custom string source:evidence = "OSM node 4534884747 lift_gate, OSM service road 286179745. Position, actual dimensions and direction estimated from boundaries; point cloud inconclusive."
+
+            def Cube "Naped" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.86, 0.4, 0.08)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Housing dimensions and side approximate, OSM position constrains longitudinal location."
+                matrix4d xformOp:transform = ( (0, 0, 0.98, 0), (0.34, 0, 0, 0), (0, 0.32, 0, 0), (154.112660592407, 61.42765784974514, 1.519, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Czapa" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Approximation"
+                matrix4d xformOp:transform = ( (0, 0, 0.040000000000000036, 0), (0.38, 0, 0, 0), (0, 0.36, 0, 0), (154.112660592407, 61.42765784974514, 2.029, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (153.94734171113575, 60.9924433706617, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412078, -0.5338907929567753, 0, 0), (0.08413454130252625, -0.03195902000708885, 0, 0), (0, 0, 0.085, 0), (153.74454002862163, 60.45855257770492, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (153.5417383461075, 59.92466178474815, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (153.3389366635934, 59.390770991791385, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412078, -0.5338907929567824, 0, 0), (0.08413454130252639, -0.03195902000708847, 0, 0), (0, 0, 0.085, 0), (153.13613498107927, 58.85688019883461, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (152.93333329856515, 58.322989405877834, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (152.73053161605102, 57.789098612921066, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251412076, -0.5338907929567682, 0, 0), (0.08413454130252611, -0.031959020007089216, 0, 0), (0, 0, 0.085, 0), (152.5277299335369, 57.2552078199643, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (-0.20280168251409236, -0.5338907929567682, 0, 0), (0.0841345413025276, -0.0319590200070853, 0, 0), (0, 0, 0.085, 0), (152.3249282510228, 56.72131702700753, 1.9089999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def Xform "SzlabanWschodPolnoc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["barrier"]
+            custom string source:evidence = "OSM node 4372509161 lift_gate, OSM service road 286179744. Position, actual dimensions and direction estimated from boundaries; point cloud inconclusive."
+
+            def Cube "Naped" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.86, 0.4, 0.08)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Housing dimensions and side approximate, OSM position constrains longitudinal location."
+                matrix4d xformOp:transform = ( (0, 0, 0.98, 0), (0.34, 0, 0, 0), (0, 0.32, 0, 0), (186.8385558465701, 144.2439702816178, 1.503, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Czapa" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Approximation"
+                matrix4d xformOp:transform = ( (0, 0, 0.040000000000000036, 0), (0.38, 0, 0, 0), (0, 0.36, 0, 0), (186.8385558465701, 144.2439702816178, 2.013, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878866045, 0, 0), (-0.08413454130252734, 0.03195902000708598, 0, 0), (0, -0, 0.085, 0), (187.00740600227422, 144.68848110816614, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878865761, 0, 0), (-0.08413454130252679, 0.03195902000708742, 0, 0), (0, -0, 0.085, 0), (187.2172702336541, 145.24096459605272, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137992463, 0.5524834878865761, 0, 0), (-0.08413454130252392, 0.03195902000709498, 0, 0), (0, -0, 0.085, 0), (187.427134465034, 145.79344808393932, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878866045, 0, 0), (-0.08413454130252734, 0.03195902000708598, 0, 0), (0, -0, 0.085, 0), (187.63699869641388, 146.3459315718259, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878866045, 0, 0), (-0.08413454130252734, 0.03195902000708598, 0, 0), (0, -0, 0.085, 0), (187.84686292779375, 146.8984150597125, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137992463, 0.5524834878865761, 0, 0), (-0.08413454130252392, 0.03195902000709498, 0, 0), (0, -0, 0.085, 0), (188.05672715917365, 147.45089854759908, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878865761, 0, 0), (-0.08413454130252679, 0.03195902000708742, 0, 0), (0, -0, 0.085, 0), (188.26659139055354, 148.00338203548569, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878866045, 0, 0), (-0.08413454130252734, 0.03195902000708598, 0, 0), (0, -0, 0.085, 0), (188.4764556219334, 148.55586552337226, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.88, 0.88, 0.84)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.20986423137986776, 0.5524834878865761, 0, 0), (-0.08413454130252679, 0.03195902000708742, 0, 0), (0, -0, 0.085, 0), (188.68631985331328, 149.10834901125884, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Ramie_09" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.76, 0.06, 0.035)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["barrier"]
+                double size = 1
+                custom string source:evidence = "Closed arm estimated perpendicular to OSM service road."
+                matrix4d xformOp:transform = ( (0.2098642313799246, 0.5524834878866045, 0, 0), (-0.08413454130252446, 0.031959020007093546, 0, 0), (0, -0, 0.085, 0), (188.89618408469318, 149.66083249914544, 1.8929999999999998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def Xform "PoreczSchodyZ1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["railing"]
+
+            def Cube "Slupek_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1.0000000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (106.65453814305218, 123.14208577046756, 1.5826923076923087, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (107.34631103820627, 122.87931160596484, 1.8625641025640962, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (108.03808393336038, 122.6165374414621, 2.1424358974358944, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (108.90747419348651, 122.28629423472219, 2.15, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_4" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (109.77686445361257, 121.95605102798228, 2.15, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PochwytBieg" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (1.4022423550421195, -0.5326503334514712, 0.5673076923076916, 0), (0.0195305122265538, 0.05141555301821068, -0, 0), (-0.01818826937991098, 0.006908925347518664, 0.05144369356399487, 0), (107.35565932057324, 122.87576060374182, 2.346346153846154, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PochwytSpocznik" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (1.7200839555182768, -0.653384409033805, 0, 0), (0.01953051222655437, 0.05141555301821046, -0, 0), (0, 0, 0.055, 0), (108.91682247585344, 122.28274323249919, 2.63, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def Xform "PoreczSchodyZ1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["railing"]
+
+            def Cube "Slupek_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1.0000000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (109.78652210374688, 131.38727081811513, 1.5826923076923087, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (110.47829499890096, 131.12449665361243, 1.8625641025640962, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (111.17006789405508, 130.86172248910967, 2.1424358974358944, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (112.0394581541812, 130.53147928236976, 2.15, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_4" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (112.90884841430727, 130.20123607562985, 2.15, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PochwytBieg" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (1.4022423550421195, -0.5326503334514712, 0.5673076923076916, 0), (0.0195305122265538, 0.05141555301821068, -0, 0), (-0.01818826937991098, 0.006908925347518664, 0.05144369356399487, 0), (110.48764328126794, 131.12094565138938, 2.346346153846154, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PochwytSpocznik" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "OSM way 338046830 handrail=yes; four steps and approach in current terrain; placement and height interpreted. Replaces old submerged posts and handrail."
+                matrix4d xformOp:transform = ( (1.7200839555182768, -0.653384409033805, 0, 0), (0.01953051222655437, 0.05141555301821046, -0, 0), (0, 0, 0.055, 0), (112.04880643654813, 130.52792828014674, 2.63, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "DolneLicoStopnia" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(106.54874, 123.03252, 1.0765), (109.74464, 131.44597, 1.1005)]
+            custom rel material:binding = </World/AudimaxWschodNowy/Materialy/Beton>
+            point3f[] points = [(106.54874, 123.03252, 1.0765), (109.74464, 131.44597, 1.08775), (106.54874, 123.03252, 1.1005), (109.74464, 131.44597, 1.1005)]
+            texCoord2f[] primvars:st = [(56, 0.53825), (60.5, 0.543875), (56, 0.55025), (60.5, 0.55025)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["stairs"]
+            custom string source:evidence = "Exact shared x=154.30; existing road z=1.0775–1.08875, existing riser bottom z=1.10. Adds only missing lower face."
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Xform "PoreczZjazdPolnoc" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["railing"]
+
+            def Cube "Slupek_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (117.74238790135288, 200.39980997159424, 1.5429263214099995, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (118.2236859003784, 201.3187926679134, 1.4844280597459991, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (118.70498389940386, 202.2377753642326, 1.4259297980819992, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (119.18628189842937, 203.15675806055177, 1.367431536417999, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (119.66757989745483, 204.07574075687094, 1.308933274753999, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (120.14887789648031, 204.9947234531901, 1.2504350130900006, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (120.63017589550583, 205.91370614950927, 1.1919367514260006, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (121.11147389453129, 206.83268884582844, 1.1334384897620005, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (121.59277189355677, 207.75167154214762, 1.0749402280980003, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_09" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.0350000000000001, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (122.07406989258226, 208.6706542384668, 1.0164419664340003, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Slupek_10" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (0, 0, 1.035, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (122.55536789160774, 209.589636934786, 0.9579437047700002, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Pochwyt_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (4.81297999025486, 9.189826963191763, -0.5849826166399992, 0), (-0.03543443239400275, 0.018558044102621598, 0, 0), (0.0010448258889193642, 0.001994973830199435, 0.039936554912494183, 0), (120.14887789648031, 204.99472345319012, 1.2679350130899998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Pochwyt_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                custom string source:evidence = "Inferred safety railing on unprotected western retaining-wall edge; PCD does not establish whether or which physical railing exists. Coordinates follow existing straight ramp edge."
+                matrix4d xformOp:transform = ( (4.81297999025486, 9.189826963191763, -0.5849826166399994, 0), (-0.03543443239400275, 0.018558044102621598, 0, 0), (0.0010448258889193649, 0.001994973830199436, 0.039936554912494183, 0), (120.14887789648031, 204.99472345319012, 1.7679350130899998, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "StykWjazduArcis_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(194.36005, 140.81615, 0.3580383), (198.26236, 147.12683, 0.55)]
+            custom rel material:binding = </World/AudimaxWschodNowy/Materialy/Beton>
+            point3f[] points = [(194.36005, 141.02318, 0.55), (194.90509, 140.81615, 0.39849326), (194.55325, 141.53181, 0.55), (195.15265, 141.30414, 0.394382), (194.74646, 142.04047, 0.55), (195.42073, 141.78433, 0.3903963), (194.93967, 142.5491, 0.55), (195.71184, 142.25578, 0.3865388), (195.13287, 143.05772, 0.55), (196.02472, 142.71896, 0.3828123), (195.32608, 143.56636, 0.55), (196.35298, 143.1763, 0.37921944), (195.5193, 144.075, 0.55), (196.68558, 143.63199, 0.375763), (195.71251, 144.58365, 0.55), (197.00945, 144.09099, 0.3724456), (195.90572, 145.09229, 0.55), (197.31279, 144.5578, 0.36926997), (196.09892, 145.60092, 0.55), (197.5867, 145.03577, 0.36623877), (196.29213, 146.10956, 0.55), (197.82843, 145.52599, 0.36335465), (196.48534, 146.6182, 0.55), (198.04639, 146.02522, 0.3606203), (196.67854, 147.12683, 0.55), (198.26236, 146.5252, 0.3580383)]
+            texCoord2f[] primvars:st = [(115, 80), (115.29153, 80), (115, 80.27205), (115.320595, 80.27205), (115, 80.5441), (115.360634, 80.5441), (115, 80.81615), (115.412994, 80.81615), (115, 81.088196), (115.477005, 81.088196), (115, 81.36024), (115.54924, 81.36024), (115, 81.632286), (115.623795, 81.632286), (115, 81.904335), (115.69368, 81.904335), (115, 82.176384), (115.75259, 82.176384), (115, 82.44843), (115.79575, 82.44843), (115, 82.72048), (115.8217, 82.72048), (115, 82.99253), (115.83494, 82.99253), (115, 83.26458), (115.847115, 83.26458)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["ground"]
+            custom string source:evidence = "Joins the pre-existing northern driveway east edge x=230,z=.55 to the measured control curve of the pre-existing Arcis sidewalk. Existing sidewalk is unchanged."
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "StykWjazduArcis_0_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.616065327295692, -0.234016181890397, -0.16315176568343842, 0), (0.21307977636961706, 0.5562273576482837, 0.006771974944782903, 0), (0.011023920749252625, -0.004813909531051121, 0.04853142740885593, 0), (194.76780893287813, 141.18603180890716, 0.4477724112187507, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.7095561824394621, -0.2695292549251225, -0.16924462386914813, 0), (0.21333103717719695, 0.5561842024624816, 0.008640999111424609, 0), (0.009907472611109115, -0.004558236110542126, 0.04879615220507322, 0), (195.02598847578582, 141.7229586419623, 0.44550133822731985, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.8236602790795856, -0.31287239379480764, -0.17435182509888447, 0), (0.21332874154482484, 0.5562179866057636, 0.009665272241790309, 0), (0.008778572196344743, -0.004219079385890607, 0.049042186322890584, 0), (195.29436124439604, 142.25598339279435, 0.4433108942135409, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.9525105988778981, -0.3618169757061473, -0.17842386994747877, 0), (0.2131447666121684, 0.5562909972745552, 0.009791980453761557, 0), (0.007764923599756015, -0.0038419577489086846, 0.049243733836352756, 0), (195.56996983307312, 142.78623362820164, 0.441215524490774, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.0877550325957233, -0.41319040089064113, -0.1815959424531765, 0), (0.21287018771029326, 0.5563726091349863, 0.009156573301958968, 0), (0.006930419757706198, -0.003464545067571763, 0.04939601410495345, 0), (195.84865047100624, 143.3152960837958, 0.4392189305113893, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.2197204964841637, -0.4633182893341058, -0.18406652361739104, 0), (0.2125716901524696, 0.5564486020030415, 0.007960345205899019, 0), (0.006289139766302703, -0.003110749057098988, 0.049505251855774535, 0), (196.1255889764859, 143.84500332030316, 0.437319168409961, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.3387888273024173, -0.5085471229132555, -0.18602732513071535, 0), (0.21228542676967924, 0.5565167236616902, 0.006398946425057862, 0), (0.005828259664655951, -0.002793299237489921, 0.049580529128390546, 0), (196.39599663057774, 144.37717729831664, 0.4355128692745297, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.4369265650926493, -0.5458253427375042, -0.18764925533018956, 0), (0.21202715181878495, 0.5565797844517967, 0.004647475731474074, 0), (0.0055243918532834144, -0.0025189115669487137, 0.049629992737953, 0), (196.65587307500337, 144.9133407104175, 0.43379720504745106, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_08" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.5093655833421333, -0.5733417467933023, -0.18910493251876662, 0), (0.2118043550517246, 0.5566402018507213, 0.002882728891947444, 0), (0.005350713613024649, -0.0022931520829809985, 0.049659956880324735, 0), (196.90284944173837, 145.45439835804552, 0.43217033864813503, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_09" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.556451481245466, -0.5912276130480835, -0.19061354195574878, 0), (0.21162680618150725, 0.5566953768973145, 0.0013282218668930368, 0), (0.00527661082256866, -0.002124415402700693, 0.04967538864894686, 0), (197.1371181552383, 146.00028629335765, 0.43063115116208733, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_0_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.5856354764820146, -0.60231333210249, -0.1924984022301719, 0), (0.2115163711955775, 0.5567330842120947, 0.0003122258692381166, 0), (0.005261454609472568, -0.0020268159639064815, 0.04968107398638755, 0), (197.36243698933518, 146.5495930231799, 0.4291786160816269, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "StykWjazduArcis_1_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.591463267428212, -0.604527054131085, -0.19289330969075308, 0), (0.054272997669614964, 0.14287908469714863, -0.00000409534423540579, 0), (0.005262882393100769, -0.001997695737975262, 0.04968210221654138, 0), (197.49750156925538, 146.896420597852, 0.42882285863466074, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "StykWjazduArcis_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(196.67854, 146.5252, 0.35732782), (198.32172, 147.26784, 0.55)]
+            custom rel material:binding = </World/AudimaxWschodNowy/Materialy/Beton>
+            point3f[] points = [(196.67854, 147.12683, 0.55), (198.26236, 146.5252, 0.3580383), (196.68301, 147.13858, 0.55), (198.2673, 146.53677, 0.35797864), (196.68747, 147.15033, 0.55), (198.27226, 146.54834, 0.35791907), (196.69194, 147.16208, 0.55), (198.2772, 146.5599, 0.35785958), (196.6964, 147.17383, 0.55), (198.28215, 146.57147, 0.35780016), (196.70087, 147.18558, 0.55), (198.28711, 146.58304, 0.35774082), (196.70534, 147.19733, 0.55), (198.29205, 146.5946, 0.35768157), (196.7098, 147.20908, 0.55), (198.297, 146.60617, 0.3576224), (196.71426, 147.22084, 0.55), (198.30194, 146.61774, 0.35756335), (196.71872, 147.23259, 0.55), (198.30688, 146.62932, 0.35750434), (196.72319, 147.24434, 0.55), (198.31183, 146.64088, 0.35744542), (196.72765, 147.25609, 0.55), (198.31677, 146.65245, 0.3573866), (196.73212, 147.26784, 0.55), (198.32172, 146.66402, 0.35732782)]
+            texCoord2f[] primvars:st = [(115, 83.26458), (115.847115, 83.26458), (115, 83.27087), (115.847374, 83.27087), (115, 83.27715), (115.84763, 83.27715), (115, 83.28343), (115.84789, 83.28343), (115, 83.28972), (115.84815, 83.28972), (115, 83.296005), (115.84841, 83.296005), (115, 83.30229), (115.84867, 83.30229), (115, 83.30858), (115.84892, 83.30858), (115, 83.31486), (115.84918, 83.31486), (115, 83.321144), (115.84944, 83.321144), (115, 83.32743), (115.8497, 83.32743), (115, 83.33372), (115.84995, 83.33372), (115, 83.34), (115.85021, 83.34)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["ground"]
+            custom string source:evidence = "Joins the pre-existing northern driveway east edge x=230,z=.55 to the measured control curve of the pre-existing Arcis sidewalk. Existing sidewalk is unchanged."
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "LicoNaroznikZjazdu" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.50205, 198.5661, -1.2223883), (123.552284, 198.66356, 0.34)]
+            custom rel material:binding = </World/KwartalAudimaxPolnoc/Materialy/Beton>
+            point3f[] points = [(123.50205, 198.5661, -1.2223883), (123.552284, 198.66356, -1.2064694), (123.50205, 198.5661, 0.34), (123.552284, 198.66356, 0.3136)]
+            texCoord2f[] primvars:st = [(94.31552, -0.61119413), (94.37, -0.6032347), (94.31552, 0.17), (94.37, 0.1568)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            custom string source:evidence = "Closes measured 10.9 cm between end closure and eastern retaining wall, using their shared endpoints; no duplicated wall."
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+}
+

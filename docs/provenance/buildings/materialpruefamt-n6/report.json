@@ -1,0 +1,194 @@
+{
+  "building": "Materialprüfamt N6",
+  "address": "Theresienstraße 90, München",
+  "osm": "way/22744227",
+  "citygml": "DEBY_LOD2_4959326",
+  "survey_origin": [
+    691067.6416326369,
+    5336154.86771835,
+    560.55
+  ],
+  "crs": "EPSG:32632+5773",
+  "survey_points_in_6m_crop": 4839496,
+  "dimensions_m": {
+    "width": 25.94,
+    "length": 70.83500000000001,
+    "height_to_coping": 16.12
+  },
+  "openings": {
+    "Theresienstrasse": 17,
+    "Arcisstrasse": 36,
+    "Courtyard": 74
+  },
+  "roof_planes": [
+    {
+      "start_m": 8.184,
+      "end_m": 11.461,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.36,
+      "segments": 12
+    },
+    {
+      "start_m": 11.461,
+      "end_m": 15.199,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.14,
+      "segments": 12
+    },
+    {
+      "start_m": 15.199,
+      "end_m": 18.727,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.12,
+      "segments": 12
+    },
+    {
+      "start_m": 18.727,
+      "end_m": 22.255,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.106,
+      "segments": 12
+    },
+    {
+      "start_m": 22.255,
+      "end_m": 26.035,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.081,
+      "segments": 12
+    },
+    {
+      "start_m": 26.035,
+      "end_m": 29.815,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.142,
+      "segments": 12
+    },
+    {
+      "start_m": 29.815,
+      "end_m": 33.301,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.116,
+      "segments": 12
+    },
+    {
+      "start_m": 33.301,
+      "end_m": 36.871,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.074,
+      "segments": 12
+    },
+    {
+      "start_m": 36.871,
+      "end_m": 40.609,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.148,
+      "segments": 12
+    },
+    {
+      "start_m": 40.609,
+      "end_m": 44.179,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.066,
+      "segments": 12
+    },
+    {
+      "start_m": 44.179,
+      "end_m": 48.799,
+      "lower_z_m": 12.638,
+      "upper_z_m": 14.035,
+      "segments": 12
+    },
+    {
+      "start_m": 48.799,
+      "end_m": 52.411,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.193,
+      "segments": 12
+    },
+    {
+      "start_m": 52.411,
+      "end_m": 56.023,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.284,
+      "segments": 12
+    },
+    {
+      "start_m": 56.023,
+      "end_m": 59.383,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.179,
+      "segments": 12
+    },
+    {
+      "start_m": 59.383,
+      "end_m": 63.121,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.024,
+      "segments": 12
+    },
+    {
+      "start_m": 63.121,
+      "end_m": 66.649,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.275,
+      "segments": 12
+    },
+    {
+      "start_m": 66.649,
+      "end_m": 70.87,
+      "lower_z_m": 12.16,
+      "upper_z_m": 14.36,
+      "segments": 12
+    }
+  ],
+  "roof_validation": {
+    "protocol": "held-out spatial cells within 0.15 m of training-cloud roof modes on 17 sawtooth profiles; excludes vertical back faces, edges, equipment and flat perimeter",
+    "samples": 97848,
+    "median_m": 0.03510236538720246,
+    "p95_m": 0.30263925353352966
+  },
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "window": 124,
+    "glass_pane": 274,
+    "blind": 13,
+    "door": 3,
+    "facade_grid": 1,
+    "vent": 13,
+    "sign": 1,
+    "canopy": 2,
+    "downpipe": 6,
+    "entrance": 1,
+    "stair_tread": 4,
+    "ramp": 1,
+    "railing": 3,
+    "roof": 1,
+    "roof_wall": 2,
+    "roof_slope": 17,
+    "skylight": 17,
+    "roof_plant": 1,
+    "roof_hatch": 3
+  },
+  "prim_types": {
+    "Xform": 219,
+    "Scope": 2,
+    "Cube": 6079,
+    "Material": 18,
+    "Shader": 24
+  },
+  "mesh_prims": 0,
+  "sources": [
+    "https://nav.tum.de/building/n6",
+    "https://frauenbauen.com/projekt/nordgelaende-der-th-muenchen",
+    "https://commons.wikimedia.org/wiki/File:TUM-N6_Muenchen-01.jpg",
+    "https://zenodo.org/records/15282970",
+    "https://www.openstreetmap.org/way/22744227",
+    "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2"
+  ],
+  "limitations": [
+    "The Arcisstraße window axis spacing and size are based on archival and street photos, with partial scan support.",
+    "The north facade is a simplified closed envelope; reliable opening data was unavailable.",
+    "Entrance furniture, reflective glazing and hardware are represented by simplified native geometry."
+  ]
+}

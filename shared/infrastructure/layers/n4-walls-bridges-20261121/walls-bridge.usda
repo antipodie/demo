@@ -1,0 +1,239 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "N4MurkiMostek"
+    {
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "MostekSpod_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.698011279081797, -1.7126612764790252, -0.009999999999999953, 0), (1.5484400820458717, 4.076385821857997, -2.7755575615628914e-17, 0), (0, 0, 0.08, 0), (181.6102020789603, 325.7065073903421, 0.345, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "MostekSpod_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.698011279081811, -1.7126612764790536, -0.010000000000000009, 0), (1.500699890829651, 3.9507061518061732, 0, 0), (0, 0, 0.08, 0), (186.3082133580421, 323.99384611386307, 0.335, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "MostekSpod_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (5.421505016060394, -1.9764111130567699, -0.017310000000000048, 0), (1.4492837048897513, 3.8153491471603047, 0, 0), (0, 0, 0.08, 0), (191.3679715056132, 322.1493099190952, 0.321345, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def Cube "Murek_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (3.271898828431574, -1.24285077805348, -0.01750000000000007, 0), (0.06391804001418677, 0.16826908260503615, 0, 0), (0, 0, 0.34, 0), (137.36956405912372, 339.4845961168511, 0.63875, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.8696564733894832, -0.7102004446019237, -0.010000000000000009, 0), (0.06391804001418677, 0.168269082605093, 0, 0), (0, 0, 0.34, 0), (139.94034171003426, 338.5080705055234, 0.625, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (9.348282366947359, -3.5510022230099025, -0.03999999999999998, 0), (0.06391804001418677, 0.16826908260503615, 0, 0), (0, 0, 0.34, 0), (145.54931113020268, 336.3774691717175, 0.6, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (4.674141183473694, -1.7755011115049228, 0.014999999999999958, 0), (0.06391804001418677, 0.168269082605093, 0, 0), (0, 0, 0.34, 0), (152.5605229054132, 333.71421750446007, 0.5875, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.8027198336972674, -0.2804696450469919, 0.0025499999999999967, 0), (0.06391804001418677, 0.168269082605093, 0, 0), (0, 0, 0.34, 0), (159.21811495499128, 331.31688032977803, 0.608725, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (9.4437627493798, -3.2996428829061983, 0, 0), (0.06391804001418677, 0.16826908260503615, 0, 0), (0, 0, 0.34, 0), (164.3413562465298, 329.5268240658014, 0.61, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Murek_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "Interpretacja: prosta korona nad istniejąca sciana wneki, 30 cm ponad profilem chodnika; lokalne punkty PCD nie rozstrzygaja wysokosci murka."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (9.4437627493798, -3.2996428829061415, -0.010000000000000009, 0), (0.06391804001418677, 0.16826908260503615, 0, 0), (0, 0, 0.34, 0), (173.7851189959096, 326.22718118289527, 0.605, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "MostekSpod_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(178.47504, 322.8434, 0.3), (184.7215, 328.63245, 0.31)]
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(178.47504, 324.49323, 0.31), (183.19693, 322.8434, 0.3), (180.04735, 328.63245, 0.31), (184.7215, 326.85696, 0.3)]
+            texCoord2f[] primvars:st = [(150, 325.8722), (155, 326.00665), (150, 330.3), (155, 330.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: 16 cm grubosci ponizej istniejacej gory pomostu; strop i dno pod nim zasloniete w PCD."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "MostekSpod_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(183.19693, 321.19357, 0.29), (189.39563, 326.85696, 0.3)]
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(183.19693, 322.8434, 0.3), (187.91881, 321.19357, 0.29), (184.7215, 326.85696, 0.3), (189.39563, 325.08145, 0.29)]
+            texCoord2f[] primvars:st = [(155, 326.00665), (160, 326.14108), (155, 330.3), (160, 330.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: 16 cm grubosci ponizej istniejacej gory pomostu; strop i dno pod nim zasloniete w PCD."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "MostekSpod_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(187.91881, 319.2897, 0.27269), (194.7896, 325.08145, 0.29)]
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(187.91881, 321.19357, 0.29), (193.36786, 319.2897, 0.27269), (189.39563, 325.08145, 0.29), (194.7896, 323.03253, 0.27269)]
+            texCoord2f[] primvars:st = [(160, 326.14108), (165.77, 326.29623), (160, 330.3), (165.77, 330.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: 16 cm grubosci ponizej istniejacej gory pomostu; strop i dno pod nim zasloniete w PCD."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "MostekCzolo_Zachod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(178.47504, 324.49323, 0.31), (180.04735, 328.63245, 0.47)]
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(178.47504, 324.49323, 0.31), (180.04735, 328.63245, 0.31), (178.47504, 324.49323, 0.47), (180.04735, 328.63245, 0.47)]
+            texCoord2f[] primvars:st = [(325.8722, 0.31), (330.3, 0.31), (325.8722, 0.47), (330.3, 0.47)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja grubosci pomostu 16 cm; nie zmienia przeglebienia pod pomostem."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "MostekCzolo_Wschod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.36786, 319.2897, 0.27269), (194.7896, 323.03253, 0.43269)]
+            rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.36786, 319.2897, 0.27269), (194.7896, 323.03253, 0.27269), (193.36786, 319.2897, 0.43269), (194.7896, 323.03253, 0.43269)]
+            texCoord2f[] primvars:st = [(326.29623, 0.27269), (330.3, 0.27269), (326.29623, 0.43269), (330.3, 0.43269)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja grubosci pomostu 16 cm; nie zmienia przeglebienia pod pomostem."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+}
+

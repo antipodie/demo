@@ -1,0 +1,32 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "ParkingiUliczne20261128"
+    {
+        over "Luisen_10"
+        {
+            custom string parking:auditNote = "Approximate center shifted toward observed vehicle row in 2024 photomesh; legal parking and painted outlines not verified"
+            custom matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (75.68897826682361, 366.3481296952675, -0.08622118782941707, 1) )
+        }
+
+        over "Hess_01"
+        {
+            custom string parking:auditNote = "Approximate center shifted toward observed vehicle row in 2024 photomesh; legal parking and painted outlines not verified"
+            custom matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (125.66657714712166, 400.9030802835701, 0.04021978320458032, 1) )
+        }
+
+        over "Hess_03"
+        {
+            custom string parking:auditNote = "Approximate center shifted toward observed vehicle row in 2024 photomesh; legal parking and painted outlines not verified"
+            custom matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (164.69565602912692, 386.0776460025039, 0.07855060274588087, 1) )
+        }
+
+        over "Gabelsberger_02" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

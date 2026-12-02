@@ -1,0 +1,812 @@
+{
+  "name": "Wirtschaftswissenschaften (Z5)",
+  "citygml_id": "DEBY_LOD2_60042",
+  "osm": "way/50299584",
+  "building_code": "0505",
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "wall": 14,
+    "pedestrian_passage": 4,
+    "passage": 3,
+    "window": 359,
+    "vent": 17,
+    "stairwell_glazing": 5,
+    "facade_pier": 63,
+    "covered_portico": 1,
+    "recessed_lobby": 1,
+    "entrance": 1,
+    "courtyard_facade": 3,
+    "courtyard_projection": 3,
+    "party_wall": 2,
+    "roof": 1,
+    "roof_pitch": 6,
+    "flat_roof": 15,
+    "roof_vent": 15,
+    "roof_flashing": 3
+  },
+  "mesh_prims": 0,
+  "point_count_in_crop": 39168251,
+  "footprint_m2": 2580.3435779999995,
+  "joined_wall_length_m": 26.82387651384228,
+  "join_local_xy": [
+    [
+      93.524,
+      233.635
+    ],
+    [
+      93.696,
+      220.605
+    ],
+    [
+      97.297,
+      220.568
+    ],
+    [
+      97.191,
+      210.377
+    ]
+  ],
+  "roof_fits": [
+    {
+      "area_m2": 9.14,
+      "inliers": 6912,
+      "median_m": 0.016455569929249236
+    },
+    {
+      "area_m2": 176.17,
+      "inliers": 78161,
+      "median_m": 0.021100942395765543
+    },
+    {
+      "area_m2": 6.49,
+      "inliers": 2524,
+      "median_m": 0.016610338767621968
+    },
+    {
+      "area_m2": 131.41,
+      "inliers": 88093,
+      "median_m": 0.016816652932874376
+    },
+    {
+      "area_m2": 1.45,
+      "inliers": 470,
+      "median_m": 0.024938733807033486
+    },
+    {
+      "area_m2": 36.28,
+      "inliers": 24646,
+      "median_m": 0.015954976657841513
+    },
+    {
+      "area_m2": 26.99,
+      "inliers": 24829,
+      "median_m": 0.016785490409830572
+    },
+    {
+      "area_m2": 55.52,
+      "inliers": 31713,
+      "median_m": 0.02047794404630565
+    },
+    {
+      "area_m2": 76.05,
+      "inliers": 49899,
+      "median_m": 0.014985442465455634
+    },
+    {
+      "area_m2": 5.81,
+      "inliers": 1256,
+      "median_m": 0.04215887024232856
+    },
+    {
+      "area_m2": 124.81,
+      "inliers": 84146,
+      "median_m": 0.018581554243079168
+    },
+    {
+      "area_m2": 100.03,
+      "inliers": 43297,
+      "median_m": 0.013945086344982371
+    },
+    {
+      "area_m2": 76.05,
+      "inliers": 51174,
+      "median_m": 0.01543917448777421
+    },
+    {
+      "area_m2": 1.35,
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "area_m2": 1.49,
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "area_m2": 27.25,
+      "inliers": 24215,
+      "median_m": 0.023701992381610637
+    },
+    {
+      "area_m2": 149.61,
+      "inliers": 88892,
+      "median_m": 0.016221131395319333
+    },
+    {
+      "area_m2": 55.51,
+      "inliers": 38887,
+      "median_m": 0.017236490254912695
+    },
+    {
+      "area_m2": 1334.03,
+      "inliers": 989395,
+      "median_m": 0.02324163664607326
+    },
+    {
+      "area_m2": 99.86,
+      "inliers": 39425,
+      "median_m": 0.012304563432635973
+    },
+    {
+      "area_m2": 8.95,
+      "inliers": 5484,
+      "median_m": 0.015467513294948887
+    }
+  ],
+  "roof_cells_using_nearest_observed_plane": 15656,
+  "corner_portico": {
+    "west_local_y": [
+      219.17,
+      232.63
+    ],
+    "north_local_x": [
+      [
+        44.16,
+        46.33
+      ],
+      [
+        47.77,
+        49.86
+      ]
+    ],
+    "portal_head_z": [
+      6.55,
+      6.76,
+      6.72
+    ],
+    "north_middle_pier_width_m": 1.44,
+    "west_overall_recess_depth_m": 7.56,
+    "reference_panoramas": [
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+    ],
+    "clinker_base_color_srgb": [
+      63,
+      66,
+      69
+    ],
+    "window_frame_srgb": [
+      146,
+      144,
+      138
+    ]
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/50299584",
+    "operator": "https://nav.tum.de/en/building/z5",
+    "facade": "https://www.byak.de/planen-und-bauen/projekt/umbau-und-sanierung-gebaeude-0505-tum-bauteil-1-muenchen.html",
+    "entrance": "https://www.byak.de/planen-und-bauen/projekt/gebaeude-0505-tum-verlegung-des-haupteingangs-muenchen.html",
+    "panoramas": [
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+    ]
+  },
+  "limitations": [
+    "The connection is adapted to the existing Z6 party wall planes. Z5 and Z6 retain their roof height changes.",
+    "Street opening spacing and heights are measured from facade projections. Distinctive curved clinker piers are approximated with stacked analytic solids.",
+    "The corner street portals are open and share a recessed portico. The back lobby, beams and glazing are simplified. Courtyard openings and isolated roof equipment are approximate.",
+    "Materials use procedural base color textures matched to source references."
+  ],
+  "courtyard_finish": {
+    "material": "Looks/Brick",
+    "panels": 159,
+    "texture": "textures/titanium-grey-clinker.png",
+    "base_color_srgb": [
+      63,
+      66,
+      69
+    ],
+    "exception": "Rear_10 uses the scan-derived warm light masonry",
+    "left_wing": "Rear_01, Rear_04 to Rear_06 and Rear_09 use the scan-derived grey clinker",
+    "projection": "Rear_04 to Rear_06 use the measured cool-grey finish"
+  },
+  "right_courtyard_wing": {
+    "cut_local_x": [
+      62.66,
+      66.13,
+      69.62,
+      73.13,
+      76.64,
+      80.16,
+      83.67,
+      87.17,
+      90.68,
+      94.16
+    ],
+    "window_sill_and_head_z": [
+      [
+        1.59,
+        3.42
+      ],
+      [
+        5.11,
+        7.08
+      ],
+      [
+        9.66,
+        11.49
+      ],
+      [
+        13.24,
+        15.17
+      ],
+      [
+        16.55,
+        18.4
+      ]
+    ],
+    "facade_offset_m": 0.265,
+    "window_count": 50,
+    "scan_samples_srgb": {
+      "warm_wall": [
+        185,
+        184,
+        168
+      ],
+      "warm_ribs": [
+        185,
+        183,
+        167
+      ],
+      "fascia": [
+        178,
+        187,
+        190
+      ],
+      "plinth_in_shadow": [
+        29,
+        30,
+        33
+      ]
+    },
+    "authored_masonry_srgb": [
+      150,
+      148,
+      133
+    ],
+    "authored_fascia_srgb": [
+      145,
+      155,
+      161
+    ],
+    "note": "Albedo interpreted from lit returns. Tree shadow and bright specular returns are excluded; partially occluded windows follow the surveyed bay grid."
+  },
+  "left_courtyard_wing": {
+    "bays_local_y": {
+      "1": [
+        139.4,
+        142.91,
+        146.38,
+        149.9,
+        153.4,
+        156.87,
+        160.4,
+        163.9,
+        167.39
+      ],
+      "9": [
+        174.98,
+        178.53,
+        182.04,
+        185.53,
+        189.04,
+        192.55,
+        196.05,
+        199.55,
+        203.04,
+        206.55
+      ]
+    },
+    "window_sill_and_head_z": {
+      "1": [
+        [
+          1.18,
+          3.08
+        ],
+        [
+          4.94,
+          7.02
+        ],
+        [
+          9.7,
+          11.5
+        ],
+        [
+          13.28,
+          15.14
+        ],
+        [
+          16.57,
+          18.58
+        ]
+      ],
+      "9": [
+        [
+          1.34,
+          3.16
+        ],
+        [
+          5.03,
+          7.05
+        ],
+        [
+          9.6,
+          11.51
+        ],
+        [
+          13.25,
+          15.16
+        ],
+        [
+          16.54,
+          18.53
+        ]
+      ]
+    },
+    "face_offsets_m": {
+      "1": 0.315,
+      "9": 0.055
+    },
+    "inferred_rows_by_bay": {
+      "1": {
+        "1": [
+          1,
+          2
+        ],
+        "2": [
+          1
+        ],
+        "4": [
+          1,
+          2
+        ],
+        "5": [
+          2
+        ],
+        "6": [
+          2
+        ],
+        "8": [
+          2,
+          3
+        ],
+        "9": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "9": {
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "2": [
+          1,
+          2,
+          5
+        ],
+        "3": [
+          1,
+          2,
+          3
+        ],
+        "4": [
+          1,
+          2,
+          3
+        ],
+        "5": [
+          1
+        ],
+        "9": [
+          2
+        ],
+        "10": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "window_count": 109,
+    "scan_samples_srgb": {
+      "lit_clinker_upper_median": [
+        114,
+        115,
+        114
+      ],
+      "lit_clinker_between_floors_median": [
+        128,
+        128,
+        125
+      ],
+      "lit_frame_band_median": [
+        183,
+        181,
+        174
+      ]
+    },
+    "authored_clinker_srgb": [
+      98,
+      98,
+      95
+    ],
+    "note": "Sunlit clinker and frame samples were normalized to estimate albedo. Deep shadows and window reflections are excluded. Glazing and bays behind vegetation are partially inferred."
+  },
+  "courtyard_projection": {
+    "openings_per_face": {
+      "4": 4,
+      "5": 0,
+      "6": 10
+    },
+    "openings_local_x_width_bottom_top": {
+      "4": [
+        [
+          69.07,
+          1.82,
+          3.08,
+          5.31
+        ],
+        [
+          69.12,
+          1.84,
+          7.94,
+          10.02
+        ],
+        [
+          69.1,
+          1.83,
+          11.18,
+          13.37
+        ],
+        [
+          69.13,
+          1.8,
+          18.2,
+          20.25
+        ]
+      ],
+      "5": [],
+      "6": [
+        [
+          63.77,
+          1.79,
+          1.16,
+          3.2
+        ],
+        [
+          63.77,
+          1.81,
+          4.82,
+          6.98
+        ],
+        [
+          63.77,
+          1.84,
+          9.42,
+          11.61
+        ],
+        [
+          63.78,
+          1.81,
+          12.88,
+          15.02
+        ],
+        [
+          63.78,
+          1.82,
+          18.23,
+          20.45
+        ],
+        [
+          69.4,
+          1.82,
+          -0.58,
+          1.49
+        ],
+        [
+          69.39,
+          1.83,
+          3.2,
+          5.28
+        ],
+        [
+          69.38,
+          1.85,
+          6.62,
+          8.85
+        ],
+        [
+          69.39,
+          1.83,
+          11.14,
+          13.42
+        ],
+        [
+          69.39,
+          1.84,
+          18.23,
+          20.44
+        ]
+      ]
+    },
+    "face_offsets_m": {
+      "4": 0.118,
+      "5": 0.073,
+      "6": 0.064
+    },
+    "material": "CoreFinish",
+    "authored_srgb": [
+      144,
+      151,
+      155
+    ],
+    "scan_samples_srgb": {
+      "north": [
+        176,
+        184,
+        190
+      ],
+      "south": [
+        156,
+        171,
+        181
+      ],
+      "east": [
+        169,
+        176,
+        183
+      ]
+    },
+    "notes": "Two columns on the north face and one on the south. The lowest north opening sits above the sunken courtyard and was modeled as a window. No doorway was confirmed; point occlusion prevents distinguishing front apertures. Cool grey finish normalized from wall returns."
+  },
+  "z5_courtyard_refit": {
+    "profile_parameters": [
+      -3.3836940627941074,
+      0.1770809762359485,
+      74.96899167811789,
+      96.24502922146104,
+      1.590415142577388,
+      0.295565042260439,
+      0.00043778485298674025
+    ],
+    "held_out_sections": 80,
+    "old_p95_m": 0.0466,
+    "new_p95_m": 0.0382,
+    "measured_steep_run_pct": 17.71,
+    "lower_facades": {
+      "z5_west": {
+        "stations": 33,
+        "median_profile_residual_m": 0.043
+      },
+      "z5_north": {
+        "stations": 35,
+        "median_profile_residual_m": 0.069
+      },
+      "survey_supported_lower_windows": 9,
+      "z6_local_return": {
+        "face": "SouthCourt",
+        "local_panel_corrections": [
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Masonry/Block_01_00",
+            "delta_m": -0.045,
+            "returns_near_plane": 58
+          },
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Masonry/Block_01_01",
+            "delta_m": -0.093,
+            "returns_near_plane": 155
+          },
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Window_01/StoneJamb_1",
+            "delta_m": -0.03,
+            "returns_near_plane": 34
+          }
+        ]
+      },
+      "z5_west_xy": [
+        [
+          59.66407154991936,
+          175.1
+        ],
+        [
+          60.12452849341186,
+          210.36
+        ]
+      ],
+      "z5_north_xy": [
+        [
+          59.75,
+          210.23420081441546
+        ],
+        [
+          97.04,
+          210.0507270903577
+        ]
+      ]
+    },
+    "drive_width_m": 4.72,
+    "drop_m": 3.76,
+    "running_profile_bounds": [
+      74.64,
+      199.79,
+      97.03,
+      204.51
+    ],
+    "authored_ramp_check": {
+      "ramp_panels": 118,
+      "max_vertical_joint_m": 0.00094,
+      "exported_profile_sections": 40,
+      "exported_profile_p95_m": 0.015
+    }
+  },
+  "z5_finishing": {
+    "z5_facades": {
+      "shared_courtyard_material": "LeftClinker",
+      "remapped_existing_cubes": {
+        "WingMasonry": 171,
+        "LeftFrame": 475,
+        "LeftGlassDark": 38,
+        "LeftGlassBlue": 63,
+        "LeftSill": 95,
+        "LeftGlassGrey": 64
+      },
+      "lower_window_bays_west": 9,
+      "lower_window_bays_north": 8,
+      "west_opening_extents": [
+        [
+          177.59,
+          179.47,
+          -2.24,
+          -0.47
+        ],
+        [
+          181.1,
+          182.98,
+          -2.28,
+          -0.47
+        ],
+        [
+          184.59,
+          186.47,
+          -2.43,
+          -0.39
+        ],
+        [
+          188.1,
+          189.98,
+          -2.38,
+          -0.42
+        ],
+        [
+          191.61,
+          193.49,
+          -2.4,
+          -0.29
+        ],
+        [
+          195.11,
+          196.99,
+          -2.39,
+          -0.39
+        ],
+        [
+          198.61,
+          200.49,
+          -2.4,
+          -0.34
+        ],
+        [
+          202.1,
+          203.98,
+          -2.32,
+          -0.31
+        ],
+        [
+          205.61,
+          207.49,
+          -2.3,
+          -0.43
+        ]
+      ],
+      "north_opening_extents": [
+        [
+          61.83,
+          63.55,
+          -1.98,
+          -0.55
+        ],
+        [
+          65.89,
+          67.64,
+          -1.92,
+          -0.54
+        ],
+        [
+          69.39,
+          71.17,
+          -1.91,
+          -0.55
+        ],
+        [
+          72.74,
+          74.56,
+          -1.81,
+          -0.49
+        ],
+        [
+          75.77,
+          77.5,
+          -1.83,
+          -0.49
+        ],
+        [
+          86.54,
+          88.2,
+          -1.83,
+          -0.35
+        ],
+        [
+          90.04,
+          91.76,
+          -2.29,
+          -0.42
+        ],
+        [
+          93.42,
+          95.12,
+          -1.86,
+          -0.53
+        ]
+      ]
+    },
+    "garden": {
+      "bed_count": 2,
+      "planted_footprint_m2": 55.84,
+      "survey_foliage_clusters": 3,
+      "survey_bed_outline": [
+        [
+          66.08,
+          186.09,
+          84.6,
+          188.92
+        ],
+        [
+          74.3,
+          183.32,
+          75.73,
+          185.72
+        ]
+      ]
+    }
+  }
+}

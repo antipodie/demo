@@ -1,0 +1,50 @@
+{
+  "name": "EIKON-Turm (Z9)",
+  "code": "0509",
+  "citygml": "DEBY_LOD2_4906969",
+  "osm": "way/31095012",
+  "scan_points_sampled": 3205696,
+  "curved_facade_fit": {
+    "radius_m": 10.23,
+    "inner_radius_m": 7.27,
+    "center_local_xy": [
+      118.3905,
+      73.015
+    ],
+    "arc_span_degrees": 180,
+    "sample_points": 7799,
+    "residual_median_m": 0.031843135707022796,
+    "residual_p95_m": 0.09662590315050677,
+    "roof_heights_local": [
+      9.53,
+      12.63,
+      16.285
+    ]
+  },
+  "separation_from_other_building_m": 3.0726131554584732,
+  "limitations": [
+    "The curve and tier heights are measured from point sections. Window subdivision, particularly along the shaded rear chord, is inferred from the cloud and courtyard overview.",
+    "The exterior assets preserve the measured separation. An enclosed connector could not be verified in lower scan sections. Materials use procedural textures adjusted with scan colors and available photographs."
+  ],
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/31095012",
+    "courtyard_photo": "https://www.arc.ed.tum.de/en/arc/about-us/",
+    "photos": "https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/ideen-fuer-das-heizkraftwerk",
+    "architecture": "https://www.arc.ed.tum.de/ud/archiv/thesis-ba-interventionsklasse/kepos-garten-aus-beton/",
+    "laboratory": "https://www.cee.ed.tum.de/en/wb/labore/dieter-thoma-labor/geschichte/",
+    "context": "https://mediatum.ub.tum.de/doc/1429667/976129001221.pdf"
+  },
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "curved_facade": 2,
+    "window": 174,
+    "wall": 6,
+    "flat_roof": 3,
+    "exhaust_stack": 3,
+    "service_platform": 1
+  },
+  "mesh_prims": 0
+}

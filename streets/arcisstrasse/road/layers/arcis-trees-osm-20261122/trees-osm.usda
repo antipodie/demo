@@ -1,0 +1,1931 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def "World"
+{
+    def Xform "DrzewaArcisOSM"
+    {
+        def Xform "Tree_2880086177" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyStyk_0_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "2880086177"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 46
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (67.75210598262498, 53.174985045567155, 0.7078)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_2880086183" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikKrawedz_9_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "2880086183"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 353
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (86.57826796628072, 103.00314103718847, 1.3702)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_6888696558" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/PlacGlowny_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "6888696558"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 343
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (69.94482062547473, 149.5998412212357, 2.4122)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_6888696559" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/PlacGlowny_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "6888696559"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 312
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (71.59090780280533, 153.37091799825433, 2.4158)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_9828814300" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ChodnikPrzyZ1_3"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "9828814300"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.65
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 206
+            float3 xformOp:scale = (0.45, 0.45, 0.60833335)
+            double3 xformOp:translate = (103.0539757064544, 108.61579677741975, 1.0591)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724244" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyStyk_1_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724244"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 28
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (69.29304958542349, 57.866009813733385, 0.7121)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724245" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724245"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 257
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (71.20584222569599, 62.34693241212517, 0.7255)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724246" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724246"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 323
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (72.74455295025837, 67.10464026313275, 0.7472)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724247" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724247"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 205
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (74.21439857711087, 70.80307372100651, 0.7627)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724248" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724248"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 305
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (75.95836516306736, 75.43412503041327, 0.7924)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724249" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_3"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724249"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 8
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (77.95633822423409, 80.48532426543534, 0.8486)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724250" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikPoludniowyPas_3"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12067724250"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.53
+            custom float vegetation:heightM = 6.21
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.158125
+            float xformOp:rotateZ = 98
+            float3 xformOp:scale = (0.6325, 0.6325, 1.035)
+            double3 xformOp:translate = (78.8612574678846, 83.26368187647313, 0.8788)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724251" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikWschodni_3_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724251"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 107
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (81.84145570150582, 90.56177201215178, 1.2063)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724252" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikWschodni_3_2"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724252"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 186
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (83.61812732659749, 95.10491040442139, 1.2842)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067724253" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikWschodni_3_2"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12067724253"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 33
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (84.85443218762524, 98.88455615006389, 1.3608)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732171" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ChodnikPrzyZ1_6"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12067732171"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.98
+            custom float vegetation:heightM = 4.4
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.12375
+            float xformOp:rotateZ = 146
+            float3 xformOp:scale = (0.495, 0.495, 0.73333335)
+            double3 xformOp:translate = (116.63226342306007, 144.12757238559428, 1.0788)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732172" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_16"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732172"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.4
+            custom float vegetation:heightM = 5.5
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.15
+            float xformOp:rotateZ = 110
+            float3 xformOp:scale = (0.6, 0.6, 0.9166667)
+            double3 xformOp:translate = (120.052011939697, 180.8354254346341, 0.8388)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732173" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_15"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732173"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2
+            custom float vegetation:heightM = 3.7
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.125
+            float xformOp:rotateZ = 166
+            float3 xformOp:scale = (0.5, 0.5, 0.6166667)
+            double3 xformOp:translate = (117.52009042422287, 175.05430152546617, 1.067)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732174" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_15"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732174"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.4
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 253
+            float3 xformOp:scale = (0.45, 0.45, 0.56666666)
+            double3 xformOp:translate = (115.86550142522904, 171.53882461413747, 1.2065)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732175" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_14"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732175"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.7
+            custom float vegetation:heightM = 3.1
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.10625
+            float xformOp:rotateZ = 192
+            float3 xformOp:scale = (0.425, 0.425, 0.51666665)
+            double3 xformOp:translate = (114.11308860173452, 167.60841630119836, 1.2628)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732176" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/KorektaKoncaSchodow/Nawierzchnia_1_3"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732176"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.6
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 315
+            float3 xformOp:scale = (0.45, 0.45, 0.6)
+            double3 xformOp:translate = (108.39691774488895, 155.06754567101598, 1.2706)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732177" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_13"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732177"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2
+            custom float vegetation:heightM = 4
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.125
+            float xformOp:rotateZ = 56
+            float3 xformOp:scale = (0.5, 0.5, 0.6666667)
+            double3 xformOp:translate = (110.49594224093019, 159.54358076024806, 1.313)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732178" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_14"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732178"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.4
+            custom float vegetation:heightM = 2.7
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.0875
+            float xformOp:rotateZ = 49
+            float3 xformOp:scale = (0.35, 0.35, 0.45)
+            double3 xformOp:translate = (112.4056552575203, 163.4458639379591, 1.3033)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12067732179" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenAudimax_15"
+            custom string source:heightMethod = "pcd_previous_local_inventory"
+            custom string source:osmNode = "12067732179"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.1
+            custom float vegetation:heightM = 4.1
+            custom string vegetation:method = "OSM position; dimensions from previous local PCD inventory"
+            custom float vegetation:trunkDiameterM = 0.13125
+            float xformOp:rotateZ = 213
+            float3 xformOp:scale = (0.525, 0.525, 0.68333334)
+            double3 xformOp:translate = (118.78085425833711, 178.10045454930514, 0.9484)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100320" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ChodnikPrzyZ1_0"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100320"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.57
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 25
+            float3 xformOp:scale = (0.45, 0.45, 0.595)
+            double3 xformOp:translate = (78.55344059132042, 43.21073186118155, 0.663)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100321" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/KwartalAudimaxParkingPoludnie/Zielen_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100321"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 332
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (84.76233648089695, 52.59708997234702, 0.7216)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100322" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikKrawedz_1_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100322"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 65
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (59.39137394633147, 114.2448351448402, 2.2824)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100323" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikKrawedz_2_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100323"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 149
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (64.2063745404594, 110.52263928949833, 2.1525)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100324" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "terrain"
+            custom string source:groundPrim = "/World/AudimaxNowyPlac/TrawnikWschodni_1_2"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100324"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 198
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (75.35130094736817, 102.08300363365561, 1.8278)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100325" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_07"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100325"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 202
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (17.629053264972768, 114.25223525986077, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100326" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_09"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100326"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 105
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (18.995523176970906, 117.7024289816618, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100327" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_09"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100327"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 210
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (19.35015485226178, 121.12996621523054, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100328" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_09"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100328"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 41
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (23.10326570854525, 125.12714009080084, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100329" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_07"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100329"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 220
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (7.564347241539522, 120.66972176358105, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100330" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_09"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100330"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 355
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (12.029480505734696, 133.44685902353376, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100331" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_12"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100331"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.03
+            custom float vegetation:heightM = 7.73
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.126875
+            float xformOp:rotateZ = 229
+            float3 xformOp:scale = (0.5075, 0.5075, 1.2883333)
+            double3 xformOp:translate = (18.61945582134652, 147.02926388010385, 0.6221)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100332" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_09"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100332"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 269
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (24.317289634956992, 128.90602706745267, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100333" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_10"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100333"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 92
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (25.70948153105566, 133.36955228075385, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100334" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_10"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100334"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 175
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (27.23813851480375, 137.75975210871547, 0.61)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100335" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_12"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100335"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 351
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (28.766652208636543, 140.14725869800895, 0.6114)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100336" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_12"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100336"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 107
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (29.951492955791778, 146.8068200480193, 0.6364)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100337" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_13"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100337"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 186
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (32.062378044705866, 149.81457980163395, 0.6498)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100338" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_13"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100338"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.88
+            custom float vegetation:heightM = 4.17
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1175
+            float xformOp:rotateZ = 49
+            float3 xformOp:scale = (0.47, 0.47, 0.695)
+            double3 xformOp:translate = (33.40543491602877, 153.7424166528508, 0.6654)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100339" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_14"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100339"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 310
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (35.534265674185036, 158.21941598225388, 0.684)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100340" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_15"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100340"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 236
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (36.88399746571669, 161.94720792211595, 0.6989)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100341" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_16"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100341"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 345
+            float3 xformOp:scale = (0.45, 0.45, 0.5)
+            double3 xformOp:translate = (38.23646151204596, 167.59989852551374, 0.7205)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100342" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_17"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100342"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 268
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (39.93236617976801, 170.99434310477227, 0.7347)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100343" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_17"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100343"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.8
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 222
+            float3 xformOp:scale = (0.45, 0.45, 0.6333333)
+            double3 xformOp:translate = (40.54358429391871, 174.76423241011798, 0.7488)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100344" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_17"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100344"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.99
+            custom float vegetation:heightM = 6.65
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.186875
+            float xformOp:rotateZ = 165
+            float3 xformOp:scale = (0.7475, 0.7475, 1.1083333)
+            double3 xformOp:translate = (28.455142115708455, 173.5595133425668, 0.7284)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100345" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/GornaNawierzchnia_16"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100345"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 137
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (25.396419078228078, 170.842762183398, 0.7148)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100362" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100362"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 211
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (121.90058181749197, 217.10138562042272, 0.1551)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100363" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100363"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 88
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (118.91017470648512, 218.13634548895064, 0.1577)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100364" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727100364"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.8
+            custom float vegetation:heightM = 3.54
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.1125
+            float xformOp:rotateZ = 272
+            float3 xformOp:scale = (0.45, 0.45, 0.59)
+            double3 xformOp:translate = (114.75923062069344, 219.5887071285397, 0.1611)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100365" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100365"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 227
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (111.96441887610129, 220.56344804167753, 0.1635)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100366" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100366"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 35
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (107.91908316256018, 221.97483802214268, 0.1669)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100367" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100367"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 286
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (104.24299428821544, 223.25392610020938, 0.17)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100368" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100368"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 148
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (100.20547098177488, 224.65445620659742, 0.1734)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727100369" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/KwartalAudimaxPolnoc/ChodnikPrzyTheresianum"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727100369"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 212
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (97.1470246065874, 225.72053244803104, 0.176)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121944" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/DolnyDziedziniecZachod_6"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121944"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 213
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (54.13399390538689, 222.40365514997396, -3.5051)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121945" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/DolnyDziedziniecZachod_6"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121945"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 37
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (58.48347910342275, 220.80211625061932, -3.5468)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121946" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/PasZachodni_12"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121946"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 316
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (128.07302854175217, 203.055102233775, 0.283)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121947" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenPolnocWschod_7"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121947"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 340
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (148.02646165899938, 210.41962310019883, 0.62)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121948" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenPolnocWschod_6"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121948"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 294
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (146.69045627256858, 204.2779020443559, 0.62)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121949" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/ZielenPolnocWschod_3"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121949"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 126
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (144.166327231098, 197.37329166848215, 0.62)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121950" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPolnocBezNakladek_Wyspa_3_0_Zielen_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121950"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 154
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (133.331153708743, 168.23929623421282, 2.0286)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121951" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPolnocBezNakladek_Droga_4_koniec"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121951"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 50
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (137.33695206884298, 170.90986608248207, 2.0622)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121952" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPolnocBezNakladek_Wyspa_1_0_Zielen_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121952"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 11
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (128.26091227587315, 155.0857968777418, 2.0278)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121953" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPoludnieBezNakladek_Droga_4_koniec"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121953"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 265
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (101.94616104080345, 95.1941458247602, 2.0863)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121954" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPoludnieBezNakladek_Droga_0_koniec"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727121954"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.92
+            custom float vegetation:heightM = 4.27
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.12
+            float xformOp:rotateZ = 160
+            float3 xformOp:scale = (0.48, 0.48, 0.71166664)
+            double3 xformOp:translate = (94.36129793827425, 77.07235567364843, 2.0791)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121955" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPoludnieBezNakladek_Wschod_0"
+            custom string source:heightMethod = "pcd_green_percentile_approximate"
+            custom string source:osmNode = "12727121955"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 1.95
+            custom float vegetation:heightM = 4.34
+            custom string vegetation:method = "OSM position; dimensions approximated from nearby green PCD percentile"
+            custom float vegetation:trunkDiameterM = 0.121875
+            float xformOp:rotateZ = 263
+            float3 xformOp:scale = (0.4875, 0.4875, 0.72333336)
+            double3 xformOp:translate = (103.05122954642871, 74.14717791602014, 2.1799)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121956" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/OgrodPoludnieBezNakladek_Wyspa_3_1_Zielen_6"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121956"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 11
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (107.54739624448123, 86.21336788497865, 2.179)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121957" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/DziedziniecParking_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121957"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 235
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (144.9630800817395, 83.04622820857912, 1.0483)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121958" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/DziedziniecParking_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121958"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 189
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (143.51739425165584, 78.18034420907497, 1.0432)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121959" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/ArcisWjazdPoludnie20261122/Zielen_1"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121959"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 354
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (159.93543953890915, 75.04614933487028, 1.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121960" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/ArcisWjazdPoludnie20261122/Zielen_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121960"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 204
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (163.94526271719957, 67.34737647976728, 1.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121961" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/DziedziniecPolnocOgrodek_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121961"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 288
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (184.6834919590038, 127.66492275334895, 1.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121962" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "vegetation"
+            custom string source:groundPrim = "/World/AudimaxWschodNowy/DziedziniecPolnocOgrodek_0"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121962"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 141
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (185.91900931939023, 140.823844332248, 1.35)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121970" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/Siec/Sidewalk/E_GT_east_021_walk"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121970"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 104
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (228.92829774878925, 168.7746803481132, 0.5032)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12727121974" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "sidewalk"
+            custom string source:groundPrim = "/World/Siec/Sidewalk/E_GT_east_019_walk"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12727121974"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 353
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (222.72845380019868, 152.66829661279917, 0.5743)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Xform "Tree_12745305351" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            instanceable = true
+            prepend references = @prototype.usda@</World/DrzewaAudimax/Tree_Prototyp>
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:groundClass = "ground"
+            custom string source:groundPrim = "/World/KwartalAudimaxZachod/DolnyDziedziniecZachod_6"
+            custom string source:heightMethod = "approximate_unmeasured"
+            custom string source:osmNode = "12745305351"
+            custom string source:osmSnapshot = "2026-11-15"
+            custom float vegetation:crownDiameterM = 2.5
+            custom float vegetation:heightM = 5
+            custom string vegetation:method = "OSM position; height and crown visually approximate, not measured"
+            custom float vegetation:trunkDiameterM = 0.15625
+            float xformOp:rotateZ = 283
+            float3 xformOp:scale = (0.625, 0.625, 0.8333333)
+            double3 xformOp:translate = (60.751122896326706, 227.80937859974804, -3.5435)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+    }
+}
+

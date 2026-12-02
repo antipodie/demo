@@ -1,0 +1,61 @@
+{
+  "id": "building-alte-pinakothek",
+  "original_asset_name": "alte-pinakothek",
+  "usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+  "address": {
+    "street": "Barer Straße",
+    "house_number": "27",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "osm_named_feature_address_matched",
+  "osm_candidates": [
+    {
+      "osm_id": "way/4647135",
+      "name": "Alte Pinakothek"
+    }
+  ],
+  "address_group": "barer-strasse-27",
+  "notes": "The named OSM feature has this address; the scene asset corresponds to the same named building in the original project inventory.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "way/4647135",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Barer Straße",
+        "live_house_number": "27",
+        "live_name": "Alte Pinakothek"
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "way/4647135",
+        "status": "address_matches",
+        "street": "Barer Straße",
+        "house_number": "27",
+        "name": "Alte Pinakothek"
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "way/4647135",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Barer Straße",
+        "live_house_number": "27",
+        "live_name": "Alte Pinakothek"
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

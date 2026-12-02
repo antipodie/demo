@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @correction.usda@,
+        @../../../../shared/roads/layers/parking-sources-20261128/scene-empty.usda@
+    ]
+    upAxis = "Z"
+)
+

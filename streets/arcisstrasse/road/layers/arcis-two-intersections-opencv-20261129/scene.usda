@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @correction-ther.usda@,
+        @markings.usda@,
+        @../../../../../shared/roads/layers/markings-pcd-opencv-20261129/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

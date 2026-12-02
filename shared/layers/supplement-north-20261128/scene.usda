@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @../../../intersections/arcisstrasse-theresienstrasse/layers/ther-arcis-audit-20261128/scene-after.usda@
+    ]
+    upAxis = "Z"
+)
+

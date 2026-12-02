@@ -1,0 +1,1337 @@
+{
+  "address": "Heßstraße 36",
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "citygml_id": "DEBY_LOD2_4906998",
+    "osm": "way/40526203",
+    "address_node": "node/1332535427",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm"
+  },
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "source_crs": "EPSG:32632+5773",
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "mixed_use": 1,
+    "wall": 4,
+    "window": 151,
+    "glass_pane": 350,
+    "storefront": 6,
+    "door": 3,
+    "main_entrance": 1,
+    "address_sign": 1,
+    "downpipe": 3,
+    "street_entrance": 2,
+    "chamfered_facade": 1,
+    "corner_facade": 1,
+    "party_wall": 2,
+    "roof": 1,
+    "dormer": 11,
+    "balcony_door": 11,
+    "roof_terrace": 4,
+    "roof_pitch": 4,
+    "gutter": 4,
+    "roof_flashing": 1,
+    "skylight": 4,
+    "attic_daylighting": 4
+  },
+  "roof_fit": [
+    {
+      "surface": "CourtEast",
+      "scan_plane": [
+        0.6261991558689346,
+        -0.017114107927536898,
+        15.450510709977966
+      ],
+      "exported_plane": [
+        0.6683939789716392,
+        0.011804192538652678,
+        3.1532488015586098
+      ],
+      "inliers": 2934,
+      "median_export_residual_m": 0.0585765685871511,
+      "p90_export_residual_m": 0.1215760294483726
+    },
+    {
+      "surface": "Hess",
+      "scan_plane": [
+        -0.020687204444805485,
+        0.6931292585858221,
+        -246.90276645173375
+      ],
+      "exported_plane": [
+        0.01002940482456953,
+        0.6281941444466664,
+        -222.18715815076462
+      ],
+      "inliers": 4326,
+      "median_export_residual_m": 0.12205979777972686,
+      "p90_export_residual_m": 0.2651548482167527
+    },
+    {
+      "surface": "CourtNorth",
+      "scan_plane": [
+        0.007925944762160034,
+        -0.6777747385150886,
+        285.6642901136899
+      ],
+      "exported_plane": [
+        0.005299707216014137,
+        -0.6898149224703785,
+        290.3311359173019
+      ],
+      "inliers": 2477,
+      "median_export_residual_m": 0.06833110094919448,
+      "p90_export_residual_m": 0.1506612686028234
+    },
+    {
+      "surface": "Luisen",
+      "scan_plane": [
+        -0.662108953072855,
+        0.009493627219907031,
+        32.86476870319577
+      ],
+      "exported_plane": [
+        -0.6811910547341552,
+        -0.013769339538459676,
+        42.40871353458821
+      ],
+      "inliers": 12348,
+      "median_export_residual_m": 0.06960924354185316,
+      "p90_export_residual_m": 0.17069891750522997
+    }
+  ],
+  "roof_geometry": {
+    "junction": [
+      21.72,
+      388.78
+    ],
+    "main_ridge": [
+      [
+        5.0,
+        388.84
+      ],
+      [
+        21.72,
+        388.78
+      ],
+      [
+        21.5,
+        400.39
+      ]
+    ],
+    "hip_edge": [
+      26.945962205137484,
+      383.15305689936196
+    ],
+    "expected_street_dormers": 7
+  },
+  "street_openings": {
+    "Hess": [
+      {
+        "left": 1.1350074229270417,
+        "right": 2.3650074229270417,
+        "bottom": 4.35,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.6050134036854002,
+        "right": 3.7150134036854006,
+        "bottom": 4.367999999999999,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.565026255953365,
+        "right": 6.815026255953365,
+        "bottom": 4.35,
+        "top": 5.8260000000000005,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.975032109461546,
+        "right": 8.165032109461546,
+        "bottom": 4.367999999999999,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.850044495145521,
+        "right": 11.130044495145523,
+        "bottom": 4.35,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.225050136570076,
+        "right": 12.415050136570077,
+        "bottom": 4.367999999999999,
+        "top": 5.8260000000000005,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.095058195748006,
+        "right": 14.345058195748006,
+        "bottom": 4.35,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.500063879589282,
+        "right": 15.620063879589283,
+        "bottom": 4.367999999999999,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.355076307689984,
+        "right": 18.625076307689987,
+        "bottom": 4.35,
+        "top": 5.8260000000000005,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.750081906697815,
+        "right": 19.870081906697813,
+        "bottom": 4.367999999999999,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.1350074229270417,
+        "right": 2.3650074229270417,
+        "bottom": 7.15,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.6050134036854002,
+        "right": 3.7150134036854006,
+        "bottom": 7.168,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.565026255953365,
+        "right": 6.815026255953365,
+        "bottom": 7.15,
+        "top": 8.526,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.975032109461546,
+        "right": 8.165032109461546,
+        "bottom": 7.168,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.850044495145521,
+        "right": 11.130044495145523,
+        "bottom": 7.15,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.225050136570076,
+        "right": 12.415050136570077,
+        "bottom": 7.168,
+        "top": 8.526,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.095058195748006,
+        "right": 14.345058195748006,
+        "bottom": 7.15,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.500063879589282,
+        "right": 15.620063879589283,
+        "bottom": 7.168,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.355076307689984,
+        "right": 18.625076307689987,
+        "bottom": 7.15,
+        "top": 8.526,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.750081906697815,
+        "right": 19.870081906697813,
+        "bottom": 7.168,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.1350074229270417,
+        "right": 2.3650074229270417,
+        "bottom": 9.93,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.6050134036854002,
+        "right": 3.7150134036854006,
+        "bottom": 9.948,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.565026255953365,
+        "right": 6.815026255953365,
+        "bottom": 9.93,
+        "top": 11.325999999999999,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.975032109461546,
+        "right": 8.165032109461546,
+        "bottom": 9.948,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.850044495145521,
+        "right": 11.130044495145523,
+        "bottom": 9.93,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.225050136570076,
+        "right": 12.415050136570077,
+        "bottom": 9.948,
+        "top": 11.325999999999999,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.095058195748006,
+        "right": 14.345058195748006,
+        "bottom": 9.93,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.500063879589282,
+        "right": 15.620063879589283,
+        "bottom": 9.948,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.355076307689984,
+        "right": 18.625076307689987,
+        "bottom": 9.93,
+        "top": 11.325999999999999,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.750081906697815,
+        "right": 19.870081906697813,
+        "bottom": 9.948,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.1350074229270417,
+        "right": 2.3650074229270417,
+        "bottom": 12.66,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.6050134036854002,
+        "right": 3.7150134036854006,
+        "bottom": 12.678,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.565026255953365,
+        "right": 6.815026255953365,
+        "bottom": 12.66,
+        "top": 14.036,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.975032109461546,
+        "right": 8.165032109461546,
+        "bottom": 12.678,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.850044495145521,
+        "right": 11.130044495145523,
+        "bottom": 12.66,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.225050136570076,
+        "right": 12.415050136570077,
+        "bottom": 12.678,
+        "top": 14.036,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.095058195748006,
+        "right": 14.345058195748006,
+        "bottom": 12.66,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.500063879589282,
+        "right": 15.620063879589283,
+        "bottom": 12.678,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.355076307689984,
+        "right": 18.625076307689987,
+        "bottom": 12.66,
+        "top": 14.036,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.750081906697815,
+        "right": 19.870081906697813,
+        "bottom": 12.678,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.1350074229270417,
+        "right": 2.3650074229270417,
+        "bottom": 15.42,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.6050134036854002,
+        "right": 3.7150134036854006,
+        "bottom": 15.438,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.565026255953365,
+        "right": 6.815026255953365,
+        "bottom": 15.42,
+        "top": 16.726000000000003,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.975032109461546,
+        "right": 8.165032109461546,
+        "bottom": 15.438,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.850044495145521,
+        "right": 11.130044495145523,
+        "bottom": 15.42,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.225050136570076,
+        "right": 12.415050136570077,
+        "bottom": 15.438,
+        "top": 16.726000000000003,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.095058195748006,
+        "right": 14.345058195748006,
+        "bottom": 15.42,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.500063879589282,
+        "right": 15.620063879589283,
+        "bottom": 15.438,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.355076307689984,
+        "right": 18.625076307689987,
+        "bottom": 15.42,
+        "top": 16.726000000000003,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.750081906697815,
+        "right": 19.870081906697813,
+        "bottom": 15.438,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.0100092892629842,
+        "right": 3.370009289262984,
+        "bottom": 0.71,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.450028376789662,
+        "right": 7.930028376789663,
+        "bottom": 0.53,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.86004055039001,
+        "right": 10.26004055039001,
+        "bottom": 0.12,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "door",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.545046743232,
+        "right": 11.495046743231999,
+        "bottom": 0.8,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "window",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.10506078316829,
+        "right": 15.555060783168289,
+        "bottom": 0.63,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.24007787710885,
+        "right": 19.48007787710885,
+        "bottom": 0.64,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "Luisen": [
+      {
+        "left": 0.9000011811630787,
+        "right": 2.1200011811630786,
+        "bottom": 4.35,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.500002417081996,
+        "right": 3.6800024170819956,
+        "bottom": 4.367999999999999,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.140003731223653,
+        "right": 5.400003731223653,
+        "bottom": 4.35,
+        "top": 5.8260000000000005,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005162699364,
+        "right": 7.225005162699364,
+        "bottom": 4.367999999999999,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.450006304751015,
+        "right": 8.670006304751015,
+        "bottom": 4.35,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.735008103873524,
+        "right": 10.985008103873524,
+        "bottom": 4.367999999999999,
+        "top": 5.8260000000000005,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.395009386726073,
+        "right": 12.605009386726074,
+        "bottom": 4.35,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.015010653934098,
+        "right": 14.225010653934099,
+        "bottom": 4.367999999999999,
+        "top": 5.843,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9000011811630787,
+        "right": 2.1200011811630786,
+        "bottom": 7.15,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.500002417081996,
+        "right": 3.6800024170819956,
+        "bottom": 7.168,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.140003731223653,
+        "right": 5.400003731223653,
+        "bottom": 7.15,
+        "top": 8.526,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005162699364,
+        "right": 7.225005162699364,
+        "bottom": 7.168,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.450006304751015,
+        "right": 8.670006304751015,
+        "bottom": 7.15,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.735008103873524,
+        "right": 10.985008103873524,
+        "bottom": 7.168,
+        "top": 8.526,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.395009386726073,
+        "right": 12.605009386726074,
+        "bottom": 7.15,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.015010653934098,
+        "right": 14.225010653934099,
+        "bottom": 7.168,
+        "top": 8.543000000000001,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9000011811630787,
+        "right": 2.1200011811630786,
+        "bottom": 9.93,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.500002417081996,
+        "right": 3.6800024170819956,
+        "bottom": 9.948,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.140003731223653,
+        "right": 5.400003731223653,
+        "bottom": 9.93,
+        "top": 11.325999999999999,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005162699364,
+        "right": 7.225005162699364,
+        "bottom": 9.948,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.450006304751015,
+        "right": 8.670006304751015,
+        "bottom": 9.93,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.735008103873524,
+        "right": 10.985008103873524,
+        "bottom": 9.948,
+        "top": 11.325999999999999,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.395009386726073,
+        "right": 12.605009386726074,
+        "bottom": 9.93,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.015010653934098,
+        "right": 14.225010653934099,
+        "bottom": 9.948,
+        "top": 11.343,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9000011811630787,
+        "right": 2.1200011811630786,
+        "bottom": 12.66,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.500002417081996,
+        "right": 3.6800024170819956,
+        "bottom": 12.678,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.140003731223653,
+        "right": 5.400003731223653,
+        "bottom": 12.66,
+        "top": 14.036,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005162699364,
+        "right": 7.225005162699364,
+        "bottom": 12.678,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.450006304751015,
+        "right": 8.670006304751015,
+        "bottom": 12.66,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.735008103873524,
+        "right": 10.985008103873524,
+        "bottom": 12.678,
+        "top": 14.036,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.395009386726073,
+        "right": 12.605009386726074,
+        "bottom": 12.66,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.015010653934098,
+        "right": 14.225010653934099,
+        "bottom": 12.678,
+        "top": 14.053,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9000011811630787,
+        "right": 2.1200011811630786,
+        "bottom": 15.42,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.500002417081996,
+        "right": 3.6800024170819956,
+        "bottom": 15.438,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.140003731223653,
+        "right": 5.400003731223653,
+        "bottom": 15.42,
+        "top": 16.726000000000003,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005162699364,
+        "right": 7.225005162699364,
+        "bottom": 15.438,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.450006304751015,
+        "right": 8.670006304751015,
+        "bottom": 15.42,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.735008103873524,
+        "right": 10.985008103873524,
+        "bottom": 15.438,
+        "top": 16.726000000000003,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.395009386726073,
+        "right": 12.605009386726074,
+        "bottom": 15.42,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.015010653934098,
+        "right": 14.225010653934099,
+        "bottom": 15.438,
+        "top": 16.743000000000002,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.5800012437412367,
+        "right": 2.6000012437412368,
+        "bottom": 0.74,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.9350030897973785,
+        "right": 4.965003089797378,
+        "bottom": 0.74,
+        "top": 3.11,
+        "depth": 0.238,
+        "kind": "storefront",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.975005209632997,
+        "right": 7.345005209632996,
+        "bottom": 0.12,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "door",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.450007923961257,
+        "right": 10.810007923961257,
+        "bottom": 0.94,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "window",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.815010544422307,
+        "right": 14.145010544422309,
+        "bottom": 0.94,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "window",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "Corner": [
+      {
+        "left": 0.7308371384612274,
+        "right": 1.8708371384612272,
+        "bottom": 4.35,
+        "top": 5.86,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.7308371384612274,
+        "right": 1.8708371384612272,
+        "bottom": 7.15,
+        "top": 8.56,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.7308371384612274,
+        "right": 1.8708371384612272,
+        "bottom": 9.93,
+        "top": 11.36,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.7308371384612274,
+        "right": 1.8708371384612272,
+        "bottom": 12.66,
+        "top": 14.07,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.7308371384612274,
+        "right": 1.8708371384612272,
+        "bottom": 15.42,
+        "top": 16.76,
+        "depth": 0.171,
+        "kind": "window",
+        "source": "tum2twin_facade_depth_and_color",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.5453515142334916,
+        "right": 2.0153515142334917,
+        "bottom": 0.12,
+        "top": 2.97,
+        "depth": 0.238,
+        "kind": "door",
+        "source": "estimated_from_scan_and_repeating_facade_bays",
+        "profile": null,
+        "mullions": []
+      }
+    ]
+  },
+  "coverage": {
+    "grid_proximity_m": 0.45,
+    "roof_pct": 66.3,
+    "luisen_pct": 96.6,
+    "hess_pct": 88.3,
+    "points_in_footprint": 255090
+  },
+  "alignment": {
+    "neighbor": "Luisenstraße 67b/67c",
+    "separation": "Heßstraße",
+    "minimum_footprint_gap_m": 14.23777261773879,
+    "footprint_overlap_m2": 0.0
+  },
+  "limitations": [
+    "The upper street window axes derive from scan sections; local widths and subdivisions are approximate.",
+    "The storefront subdivisions and courtyard windows are estimates. The poor coverage on the west roof is completed using DOP20 and CityGML.",
+    "Rear roof structures and roof terrace guard details are approximate. The albedo textures use representative scan colors."
+  ]
+}

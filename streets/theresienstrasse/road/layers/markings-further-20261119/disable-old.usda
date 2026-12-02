@@ -1,0 +1,38 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "Oznakowanie"
+    {
+        over "Mark_0847_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0848_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0849_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0850_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0851_00" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

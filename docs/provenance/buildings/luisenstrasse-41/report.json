@@ -1,0 +1,536 @@
+{
+  "building": "Luisenstraße 41",
+  "citygml_id": "DEBY_LOD2_4907204",
+  "source_crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "roof_fit": [
+    {
+      "inliers": 195444,
+      "median_m": 0.04204579162032118,
+      "p90_m": 0.11693515979834146,
+      "plane": [
+        0.7005753533272745,
+        -0.004875460798960709,
+        9.733973075777461
+      ]
+    },
+    {
+      "inliers": 113582,
+      "median_m": 0.03254627672926347,
+      "p90_m": 0.11824900279444679,
+      "plane": [
+        -0.7179606558315893,
+        0.005691698501819491,
+        34.55984777569482
+      ]
+    }
+  ],
+  "front_openings": [
+    {
+      "left": 0.9631205448358702,
+      "right": 2.11312054483587,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 6.113524189767435,
+      "right": 7.263524189767435,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.703728755451198,
+      "right": 9.8937287554512,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 11.283929402252134,
+      "right": 12.433929402252133,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.104385560213633,
+      "right": 18.25438556021363,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 0.9631205448358702,
+      "right": 2.11312054483587,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 6.113524189767435,
+      "right": 7.263524189767435,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.703728755451198,
+      "right": 9.8937287554512,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 11.283929402252134,
+      "right": 12.433929402252133,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.104385560213633,
+      "right": 18.25438556021363,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 0.9631205448358702,
+      "right": 2.11312054483587,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 6.113524189767435,
+      "right": 7.263524189767435,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.703728755451198,
+      "right": 9.8937287554512,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 11.283929402252134,
+      "right": 12.433929402252133,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.104385560213633,
+      "right": 18.25438556021363,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 0.9631205448358702,
+      "right": 2.11312054483587,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 6.113524189767435,
+      "right": 7.263524189767435,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.703728755451198,
+      "right": 9.8937287554512,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 11.283929402252134,
+      "right": 12.433929402252133,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.104385560213633,
+      "right": 18.25438556021363,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 0.9931205448358702,
+      "right": 2.08312054483587,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.5433258942962054,
+      "right": 4.773325894296206,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 6.143524189767435,
+      "right": 7.233524189767435,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.7337287554512,
+      "right": 9.863728755451199,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 11.313929402252134,
+      "right": 12.403929402252134,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.414177859423605,
+      "right": 15.644177859423605,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.13438556021363,
+      "right": 18.224385560213634,
+      "bottom": 16.33,
+      "top": 17.76,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.5133258942962056,
+      "right": 4.803325894296206,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.5133258942962056,
+      "right": 4.803325894296206,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.5133258942962056,
+      "right": 4.803325894296206,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.5133258942962056,
+      "right": 4.803325894296206,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "user_street_level_reference_2023_and_tum2twin",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.384177859423605,
+      "right": 15.674177859423605,
+      "bottom": 5.14,
+      "top": 6.75,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.384177859423605,
+      "right": 15.674177859423605,
+      "bottom": 7.91,
+      "top": 9.52,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.384177859423605,
+      "right": 15.674177859423605,
+      "bottom": 10.68,
+      "top": 12.28,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.384177859423605,
+      "right": 15.674177859423605,
+      "bottom": 13.45,
+      "top": 15.02,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 0.4781205448358701,
+      "right": 2.5981205448358704,
+      "bottom": 1.51,
+      "top": 3.66,
+      "depth": 0.16,
+      "kind": "storefront",
+      "source": "street_photo_partly_occluded",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.3783321645087327,
+      "right": 5.098332164508733,
+      "bottom": 1.45,
+      "top": 3.61,
+      "depth": 0.18,
+      "kind": "storefront",
+      "source": "street_photo_partly_occluded",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.568521838437742,
+      "right": 7.748521838437742,
+      "bottom": 1.36,
+      "top": 3.7,
+      "depth": 0.18,
+      "kind": "storefront",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 8.603733458110597,
+      "right": 10.113733458110598,
+      "bottom": 0.82,
+      "top": 3.32,
+      "depth": 0.3,
+      "kind": "door",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 10.483922348263043,
+      "right": 13.053922348263043,
+      "bottom": 1.32,
+      "top": 3.62,
+      "depth": 0.16,
+      "kind": "storefront",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 14.01916296766885,
+      "right": 15.65916296766885,
+      "bottom": 0.82,
+      "top": 3.48,
+      "depth": 0.24,
+      "kind": "door",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 16.30937066845888,
+      "right": 18.66937066845888,
+      "bottom": 1.37,
+      "top": 3.63,
+      "depth": 0.24,
+      "kind": "storefront",
+      "source": "tum2twin_and_interpolated_window_layout",
+      "profile": null,
+      "mullions": []
+    }
+  ],
+  "semantic_counts": {
+    "building": 1,
+    "mixed_use_building": 1,
+    "wall": 6,
+    "window": 76,
+    "glass_pane": 163,
+    "projecting_bay": 2,
+    "storefront": 5,
+    "door": 2,
+    "awning": 1,
+    "cornice": 1,
+    "party_wall": 2,
+    "roof": 1,
+    "roof_pitch": 2,
+    "dormer": 4,
+    "skylight": 4,
+    "chimney": 3
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5336.gml",
+    "street": "User-provided 2023 street-level at Luisenstraße 39",
+    "ground_floor": "https://www.cafehenri.de/tageskarte"
+  },
+  "joint": {
+    "neighbor": "Luisenstraße 39",
+    "south_wall_xy": [
+      [
+        11.49,
+        38.90426860170468
+      ],
+      [
+        23.202,
+        38.862
+      ]
+    ],
+    "evidence": "Built in the same survey frame and anchored to the north wall of the installed asset."
+  },
+  "limits": "The 2023 reference shows the south end of the front. The far window axes, some ground-floor divisions and most courtyard openings are interpolated from partial scans. Textures are procedural and match visible material types. Raised roof structures are simplified from scan extents."
+}

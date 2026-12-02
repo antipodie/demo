@@ -1,0 +1,1490 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltDnoPodPodestem20261123"
+    {
+        def "Dno"
+        {
+            def NurbsPatch "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.020386, 304.85095, -1.94), (101.19451, 302.58667, -1.9759455), (102.36837, 301.55136, -1.9623742), (102.36837, 301.55136, -1.9623742)]
+                texCoord2f[] primvars:st = [(57.002, 186.90733), (57.023335, 185.30066), (57.999996, 184.93333), (57.999996, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.020386, 304.85095, -1.94), (102.36837, 301.55136, -1.9623742), (102.835785, 301.3738, -1.9406157), (102.835785, 301.3738, -1.9406157)]
+                texCoord2f[] primvars:st = [(57.002, 186.90733), (57.999996, 184.93333), (58.333332, 184.93333), (58.333332, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.020386, 304.85095, -1.94), (102.835785, 301.3738, -1.9406157), (103.3032, 301.19626, -1.9301866), (103.3032, 301.19626, -1.9301866)]
+                texCoord2f[] primvars:st = [(57.002, 186.90733), (58.333332, 184.93333), (58.666664, 184.93333), (58.666664, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.020386, 304.85095, -1.94), (103.3032, 301.19626, -1.9301866), (103.770615, 301.0187, -1.9280357), (103.770615, 301.0187, -1.9280357)]
+                texCoord2f[] primvars:st = [(57.002, 186.90733), (58.666664, 184.93333), (59, 184.93333), (59, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.020386, 304.85095, -1.94), (103.770615, 301.0187, -1.9280357), (107.551765, 302.74985, -1.94), (107.551765, 302.74985, -1.94)]
+                texCoord2f[] primvars:st = [(57.002, 186.90733), (59, 184.93333), (60.946667, 186.90733), (60.946667, 186.90733)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(107.551765, 302.74985, -1.94), (103.770615, 301.0187, -1.9280357), (104.23803, 300.84116, -1.929016), (104.23803, 300.84116, -1.929016)]
+                texCoord2f[] primvars:st = [(60.946667, 186.90733), (59, 184.93333), (59.333332, 184.93333), (59.333332, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(107.551765, 302.74985, -1.94), (104.23803, 300.84116, -1.929016), (104.705444, 300.6636, -1.9314281), (104.705444, 300.6636, -1.9314281)]
+                texCoord2f[] primvars:st = [(60.946667, 186.90733), (59.333332, 184.93333), (59.666668, 184.93333), (59.666668, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(107.551765, 302.74985, -1.94), (104.705444, 300.6636, -1.9314281), (105.17286, 300.48605, -1.9342659), (105.17286, 300.48605, -1.9342659)]
+                texCoord2f[] primvars:st = [(60.946667, 186.90733), (59.666668, 184.93333), (60, 184.93333), (60, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(107.551765, 302.74985, -1.94), (105.17286, 300.48605, -1.9342659), (105.45147, 300.38022, -1.9356937), (105.45147, 300.38022, -1.9356937)]
+                texCoord2f[] primvars:st = [(60.946667, 186.90733), (60, 184.93333), (60.198692, 184.93333), (60.198692, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_09" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(107.551765, 302.74985, -1.94), (105.45147, 300.38022, -1.9356937), (106.50031, 299.9818, -1.9356937), (106.50031, 299.9818, -1.9356937)]
+                texCoord2f[] primvars:st = [(60.946667, 186.90733), (60.198692, 184.93333), (60.946667, 184.93333), (60.946667, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_10" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+                point3f[] points = [(102.36837, 301.55136, -1.9623742), (101.19451, 302.58667, -1.9759455), (101.97202, 301.7019, -1.9841636), (101.97202, 301.7019, -1.9841636)]
+                texCoord2f[] primvars:st = [(57.999996, 184.93333), (57.023335, 185.30066), (57.717346, 184.93333), (57.717346, 184.93333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Interpolowane dno zwiru pod podestem; poludniowa krawedz zgodna z istniejacym dnem, granica przy scianach wedlug geometrii budynku. Wnetrze zasloniete w chmurze."
+                token[] semantics:labels:class = ["ground"]
+                custom token terrain:surface = "gravel"
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def "StykFasady"
+        {
+            def NurbsPatch "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+                point3f[] points = [(101.972, 301.7019, -1.9841636), (101.972, 301.7019, -1.93), (101.19451, 302.58667, -1.9759455), (101.19451, 302.58667, -1.93)]
+                texCoord2f[] primvars:st = [(57.717335, 184.93333), (57.717335, 184.93333), (57.023335, 185.30066), (57.023335, 185.30066)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie niskiej szczeliny do modelowanej sciany fundamentowej; przebieg z geometrii budynku."
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+                point3f[] points = [(101.19451, 302.58667, -1.9759455), (101.19451, 302.58667, -1.93), (102.020386, 304.85095, -1.94), (102.020386, 304.85095, -1.93)]
+                texCoord2f[] primvars:st = [(57.023335, 185.30066), (57.023335, 185.30066), (57.002, 186.90733), (57.002, 186.90733)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie niskiej szczeliny do modelowanej sciany fundamentowej; przebieg z geometrii budynku."
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def "MurWschod"
+        {
+            def NurbsPatch "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+                point3f[] points = [(106.50031, 299.9818, -1.9356937), (106.50031, 299.9818, 0.1247), (106.71337, 300.5427, -1.9365664), (106.71337, 300.5427, 0.1)]
+                texCoord2f[] primvars:st = [(60.946667, 184.93333), (60.946667, 184.93333), (60.946667, 185.33333), (60.946667, 185.33333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Kontynuacja sciany wzdluz krawedzi drogi; w poziomie jest kontynuacja istniejacego muru, pion jest interpolacja pod zakryciem."
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+                point3f[] points = [(106.71337, 300.5427, -1.9365664), (106.71337, 300.5427, 0.1), (107.551765, 302.74985, -1.94), (107.551765, 302.74985, 0.1)]
+                texCoord2f[] primvars:st = [(60.946667, 185.33333), (60.946667, 185.33333), (60.946667, 186.90733), (60.946667, 186.90733)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Kontynuacja sciany wzdluz krawedzi drogi; w poziomie jest kontynuacja istniejacego muru, pion jest interpolacja pod zakryciem."
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def "Kolizje"
+        {
+            def Cube "P_000" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (101.68863639718217, 302.7188103754408, -1.996485798079513, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (101.81292147498752, 303.0460002582839, -1.9912655094353484, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_002" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (101.93720655279287, 303.3731901411271, -1.9860452207911847, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_003" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.06149163059823, 303.7003800239703, -1.9808249321470202, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_004" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.18577670840358, 304.0275699068135, -1.975604643502856, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_005" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.31006178620893, 304.35475978965667, -1.970384354858692, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_006" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (101.89154120221997, 302.2673354147922, -2.001706086723677, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_007" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.01582628002532, 302.5945252976354, -1.996485798079513, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_008" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.14011135783068, 302.9217151804786, -1.9912655094353484, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_009" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.26439643563603, 303.2489050633218, -1.9860452207911847, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_010" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.38868151344138, 303.576094946165, -1.9808249321470202, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_011" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.51296659124674, 303.90328482900816, -1.975604643502856, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_012" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.63725166905209, 304.23047471185134, -1.970384354858692, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_013" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.21873108506313, 302.1430503369869, -1.9985460964357387, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_014" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.34301616286848, 302.4702402198301, -1.9937752172189531, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_015" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.46730124067383, 302.7974301026733, -1.9890043380021671, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_016" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.59158631847919, 303.12461998551646, -1.9842334587853818, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_017" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.71587139628454, 303.45180986835965, -1.979462579568596, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_018" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.8401564740899, 303.77899975120283, -1.9746917003518103, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_019" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.96444155189525, 304.106189634046, -1.9699208211350245, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_020" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.54592096790628, 302.0187652591816, -1.9835959045603588, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_021" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.67020604571164, 302.34595514202476, -1.9809512208561226, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_022" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.79449112351699, 302.67314502486795, -1.978306537151886, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_023" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.91877620132234, 303.00033490771114, -1.9756618534476493, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_024" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.0430612791277, 303.3275247905543, -1.9730171697434127, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_025" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.16734635693305, 303.6547146733975, -1.9703724860391763, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_026" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.2916314347384, 303.98190455624064, -1.9677278023349394, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_027" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.87311085074944, 301.89448018137625, -1.9709368763529063, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_028" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (102.9973959285548, 302.22167006421944, -1.9700925420483482, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_029" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.12168100636015, 302.5488599470626, -1.96924820774379, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_030" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.2459660841655, 302.8760498299058, -1.968403873439232, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_031" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.37025116197086, 303.20323971274894, -1.9675595391346739, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_032" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.49453623977621, 303.5304295955921, -1.966715204830116, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_033" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.61882131758156, 303.8576194784353, -1.9658708705255576, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_034" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.20030073359257, 301.7701951035709, -1.9620444620115478, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_035" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.32458581139792, 302.09738498641406, -1.9624647945170166, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_036" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.44887088920328, 302.42457486925724, -1.962885127022485, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_037" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.57315596700863, 302.7517647521004, -1.9633054595279538, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_038" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.69744104481398, 303.0789546349436, -1.9637257920334223, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_039" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.82172612261934, 303.40614451778674, -1.9641461245388911, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_040" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.94601120042469, 303.73333440062993, -1.9645664570443595, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_041" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.52749061643573, 301.64591002576555, -1.9566649574631465, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_042" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.65177569424108, 301.97309990860873, -1.9578503556297047, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_043" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.77606077204643, 302.3002897914519, -1.9590357537962624, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_044" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.90034584985179, 302.62747967429505, -1.9602211519628203, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_045" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.02463092765714, 302.95466955713823, -1.961406550129378, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_046" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.1489160054625, 303.2818594399814, -1.962591948295936, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_047" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.27320108326785, 303.6090493228246, -1.9637773464624937, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_048" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.85468049927889, 301.52162494796016, -1.955413577666807, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_049" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (103.97896557708424, 301.84881483080335, -1.9567769453289843, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_050" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.10325065488959, 302.17600471364653, -1.9581403129911612, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_051" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.22753573269495, 302.5031945964897, -1.9595036806533384, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_052" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.3518208105003, 302.8303844793329, -1.9608670483155153, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_053" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.47610588830565, 303.1575743621761, -1.9622304159776924, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_054" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.60039096611101, 303.4847642450193, -1.9635937836398694, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_055" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.18187038212204, 301.39733987015484, -1.955463409663306, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_056" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.3061554599274, 301.724529752998, -1.9568196902881916, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_057" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.43044053773275, 302.0517196358412, -1.9581759709130768, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_058" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.5547256155381, 302.3789095186844, -1.9595322515379625, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_059" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.67901069334346, 302.7060994015276, -1.9608885321628478, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_060" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.80329577114881, 303.03328928437077, -1.9622448127877334, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_061" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.92758084895416, 303.36047916721395, -1.9636010934126187, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_062" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.5090602649652, 301.2730547923495, -1.956271726941604, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_063" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.63334534277055, 301.6002446751927, -1.9575130498064717, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_064" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.75763042057591, 301.9274345580359, -1.958754372671339, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_065" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.88191549838126, 302.25462444087907, -1.9599956955362066, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_066" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.00620057618661, 302.58181432372226, -1.9612370184010737, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_067" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.13048565399197, 302.90900420656544, -1.9624783412659412, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_068" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.25477073179732, 303.2361940894086, -1.9637196641308086, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_069" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.83625014780836, 301.1487697145442, -1.95767506445749, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_070" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (104.96053522561371, 301.4759595973874, -1.958716806611037, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_071" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.08482030341906, 301.80314948023056, -1.9597585487645834, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_072" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.20910538122442, 302.13033936307374, -1.9608002909181306, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_073" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.33339045902977, 302.4575292459169, -1.9618420330716773, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_074" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.45767553683513, 302.78471912876006, -1.9628837752252242, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_075" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.58196061464048, 303.11190901160325, -1.9639255173787706, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_076" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.16344003065149, 301.02448463673886, -1.9592906881312038, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_077" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.28772510845684, 301.35167451958205, -1.9601026585310735, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_078" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.4120101862622, 301.6788644024252, -1.9609146289309427, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_079" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.53629526406755, 302.00605428526836, -1.9617265993308124, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_080" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.6605803418729, 302.33324416811155, -1.9625385697306816, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_081" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.78486541967825, 302.66043405095473, -1.9633505401305513, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_082" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.90915049748361, 302.98762393379786, -1.9641625105304206, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_083" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.49062991349464, 300.9001995589335, -1.960831420970857, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_084" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.6149149913, 301.22738944177667, -1.9614242704873952, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_085" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.73920006910535, 301.55457932461985, -1.962017120003933, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_086" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.8634851469107, 301.881769207463, -1.9626099695204713, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_087" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.98777022471606, 302.20895909030617, -1.9632028190370092, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_088" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.11205530252141, 302.53614897314935, -1.9637956685535474, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_089" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.23634038032677, 302.86333885599254, -1.964388518070085, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_090" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.8178197963378, 300.77591448112815, -1.9614209038226518, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_091" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (105.94210487414315, 301.1031043639713, -1.9619299179071996, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_092" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.06638995194851, 301.43029424681447, -1.962438931991747, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_093" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.19067502975386, 301.75748412965766, -1.962947946076295, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_094" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.31496010755922, 302.08467401250084, -1.9634569601608427, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_095" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.43924518536457, 302.411863895344, -1.9639659742453905, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_096" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.56353026316992, 302.7390537781872, -1.964474988329938, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_097" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.14500967918096, 300.6516294033228, -1.9614209038226518, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_098" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.26929475698631, 300.97881928616596, -1.9619299179071996, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_099" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.39357983479167, 301.30600916900914, -1.962438931991747, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_100" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.51786491259702, 301.63319905185233, -1.962947946076295, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_101" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.64214999040237, 301.9603889346955, -1.9634569601608427, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_102" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.76643506820773, 302.2875788175387, -1.9639659742453905, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_103" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.89072014601308, 302.6147687003819, -1.964474988329938, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_104" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.47219956202412, 300.52734432551745, -1.9614209038226518, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_105" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.59648463982947, 300.85453420836063, -1.9619299179071996, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_106" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.72076971763482, 301.1817240912038, -1.962438931991747, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_107" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.84505479544018, 301.508913974047, -1.962947946076295, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_108" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (106.96933987324553, 301.8361038568902, -1.9634569601608427, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_109" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (107.09362495105088, 302.1632937397334, -1.9639659742453905, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_110" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.308493318109263, -0.11718307335932562, 0, 0), (0.11718307335932562, 0.308493318109263, 0, 0), (0, 0, 0.05, 0), (107.21791002885624, 302.49048362257656, -1.964474988329938, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+
+    def "HochvoltTeren"
+    {
+        def "Materialy"
+        {
+            def Material "Zwir"
+            {
+            }
+
+            def Material "Beton"
+            {
+            }
+        }
+    }
+}
+

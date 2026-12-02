@@ -1,0 +1,107 @@
+#usda 1.0
+
+def "World"
+{
+    def Xform "MaterialyDrog"
+    {
+        def Material "road"
+        {
+            token outputs:surface.connect = </World/MaterialyDrog/road/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </World/MaterialyDrog/road/Texture.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.93
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                float2 inputs:fallback = (0, 0)
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Texture"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @../../../../textures/asphalt-bbf5b2a67896.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/MaterialyDrog/road/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "sidewalk"
+        {
+            token outputs:surface.connect = </World/MaterialyDrog/sidewalk/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </World/MaterialyDrog/sidewalk/Texture.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.88
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                float2 inputs:fallback = (0, 0)
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Texture"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @../../../../textures/concrete-971e54d69eae.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/MaterialyDrog/sidewalk/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+        }
+
+        def Material "curb"
+        {
+            token outputs:surface.connect = </World/MaterialyDrog/curb/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </World/MaterialyDrog/curb/Texture.outputs:rgb>
+                float inputs:metallic = 0
+                float inputs:roughness = 0.82
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                float2 inputs:fallback = (0, 0)
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "Texture"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @../../../../textures/granite-21789fdc6747.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/MaterialyDrog/curb/UV.outputs:result>
+                token inputs:wrapS = "repeat"
+                token inputs:wrapT = "repeat"
+                float3 outputs:rgb
+            }
+        }
+    }
+}
+

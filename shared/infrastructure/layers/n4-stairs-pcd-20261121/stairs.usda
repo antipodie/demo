@@ -1,0 +1,48 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "N4PrzedSchodami"
+    {
+        def NurbsPatch "Podest" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(154.82272, 330.69595, 0.46566), (158.42221, 332.38004, 0.55)]
+            rel material:binding = </World/MaterialyDrog/sidewalk>
+            point3f[] points = [(154.82272, 332.00983, 0.46566), (158.28159, 330.69595, 0.47676), (154.96335, 332.38004, 0.55), (158.42221, 331.06616, 0.55)]
+            texCoord2f[] primvars:st = [(125.22, 324.5), (128.92, 324.5), (125.22, 324.896), (128.92, 324.896)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Krotka plaska powierzchnia pomiedzy brzegiem drogi i przesunietym pierwszym stopniem. Koniec przy z=0,55 wg przekroju PCD; rzedna brzegu drogi pozostaje bez zmian."
+            token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaPodestu" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (3.4588623046875, -1.313873291015625, 0.005549997091293335, 0), (0.140625, 0.370208740234375, 0.07879000902175903, 0), (-0.005653323824505503, -0.014551330377447078, 0.07846208456306564, 0), (156.62529370292788, 331.54527004995435, 0.4713739651285166, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "MaterialyDrog"
+    {
+        over "sidewalk"
+        {
+        }
+    }
+}
+

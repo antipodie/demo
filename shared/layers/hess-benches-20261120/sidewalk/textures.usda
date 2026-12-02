@@ -1,0 +1,113 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-005/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-006/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-007/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-008/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-009/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-010/elements/textures-98c04e54ab.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-011/elements/textures-98c04e54ab.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HessChodnikKorekta"
+    {
+        def Scope "Materialy"
+        {
+            def Material "PlytyChodnik"
+            {
+                token outputs:surface.connect = </World/HessChodnikKorekta/Materialy/PlytyChodnik/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </World/HessChodnikKorekta/Materialy/PlytyChodnik/Texture.outputs:rgb>
+                    float inputs:roughness = 0.94
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @slabs.png@
+                    float4 inputs:scale = (1, 1, 1, 1)
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </World/HessChodnikKorekta/Materialy/PlytyChodnik/UV.outputs:result>
+                    token inputs:wrapS = "repeat"
+                    token inputs:wrapT = "repeat"
+                    float3 outputs:rgb
+                }
+            }
+
+            def Material "PlytyPrzyLawce"
+            {
+                token outputs:surface.connect = </World/HessChodnikKorekta/Materialy/PlytyPrzyLawce/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor.connect = </World/HessChodnikKorekta/Materialy/PlytyPrzyLawce/Texture.outputs:rgb>
+                    float inputs:roughness = 0.94
+                    token outputs:surface
+                }
+
+                def Shader "UV"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    token inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "Texture"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @slabs.png@
+                    float4 inputs:scale = (0.8, 0.8, 0.8, 1)
+                    token inputs:sourceColorSpace = "sRGB"
+                    float2 inputs:st.connect = </World/HessChodnikKorekta/Materialy/PlytyPrzyLawce/UV.outputs:result>
+                    token inputs:wrapS = "repeat"
+                    token inputs:wrapT = "repeat"
+                    float3 outputs:rgb
+                }
+            }
+        }
+    }
+
+    over "Siec"
+    {
+        over "Sidewalk"
+        {
+        }
+    }
+
+    over "HessWnekaReference"
+    {
+        over "PlytyPrzyLawce" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/HessChodnikKorekta/Materialy/PlytyPrzyLawce>
+            texCoord2f[] primvars:st = [(86.99949, 306.25), (87.083336, 305.97412), (87.083336, 306.25), (87.08333, 306.5), (86.923515, 306.5), (87.37938, 305), (87.5, 304.6031), (87.50001, 305), (87.5, 305.41666), (87.25275, 305.41666), (87.49999, 305.83334), (87.12613, 305.83334), (87.49999, 306.25), (87.5, 306.5), (87.809906, 303.58334), (87.916664, 303.75), (87.759254, 303.75), (87.91667, 303.58334), (87.916664, 304.16666), (87.63262, 304.16666), (87.916664, 304.58334), (87.506004, 304.58334), (87.91667, 305), (87.916664, 305.4167), (87.916664, 305.83334), (87.916664, 306.11124), (87.87449, 306.25), (87.798515, 306.5), (88.333336, 303.75), (88.33333, 303.5833), (88.333336, 304.16666), (88.33334, 304.58334), (88.333336, 304.7402), (88.25438, 305), (88.12775, 305.41666), (88.00112, 305.83334), (88.634254, 303.75), (88.68491, 303.58334), (88.50764, 304.16666), (88.381004, 304.5833)] (
+                interpolation = "vertex"
+            )
+        }
+    }
+
+    over "KolizjeHessWnekaReference"
+    {
+    }
+}
+

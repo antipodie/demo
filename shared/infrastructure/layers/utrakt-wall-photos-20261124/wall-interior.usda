@@ -1,0 +1,21 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "UTraktScianaZaRowerami20261124"
+    {
+        def Cube "Sciana" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "SemanticsLabelsAPI:class"]
+        )
+        {
+            rel material:binding = </World/Buildings/Building_U_Trakt/Looks/Concrete>
+            bool physics:collisionEnabled = 1
+            custom string reconstruction:evidence = "street-level imagery supplied by user shows concrete wall behind bicycle racks. Western return and stair corner from PCD qX ~98.53 and ~105.81, qY ~270.7. The wall face is occluded in the PCD; position and thickness of the interpolated span are approximate. No source photomesh or street-level imagery texture used."
+            token[] semantics:labels:class = ["wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.8055495631376814, -2.5851296183511834, 0, 0), (0.11008106891330668, 0.2897967533753704, 0, 0), (0, 0, 5.42, 0), (114.21138024356299, 290.0086368298934, 2.87, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

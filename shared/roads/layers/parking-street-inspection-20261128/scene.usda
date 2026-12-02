@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @areas.usda@,
+        @../SCENE_BEFORE_PARKING.usda@
+    ]
+    upAxis = "Z"
+)
+

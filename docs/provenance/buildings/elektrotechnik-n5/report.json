@@ -1,0 +1,206 @@
+{
+  "name": "Institut für Elektrotechnik (TUM N5)",
+  "address": "Theresienstraße 90, München",
+  "tum": "0105",
+  "cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+  "sample_stride": 2,
+  "survey_points": 1470907,
+  "footprint_m2": 825.0548500096663,
+  "walls": [
+    {
+      "facade": "East",
+      "length_m": 28.73633414320484,
+      "near_wall_points": 81405,
+      "median_abs_offset_m": 0.038690904186292646
+    },
+    {
+      "facade": "HessstrasseNorth",
+      "length_m": 28.721295235739458,
+      "near_wall_points": 75538,
+      "median_abs_offset_m": 0.026244472096210544
+    },
+    {
+      "facade": "West",
+      "length_m": 28.738451594118327,
+      "near_wall_points": 83775,
+      "median_abs_offset_m": 0.01930970915505814
+    },
+    {
+      "facade": "CourtyardSouth",
+      "length_m": 28.699033084806487,
+      "near_wall_points": 64589,
+      "median_abs_offset_m": 0.035870068404851345
+    }
+  ],
+  "roof_fit": [
+    {
+      "surface": 0,
+      "area_m2": 40.21,
+      "inliers": 25342,
+      "median_m": 0.028377653406842285
+    },
+    {
+      "surface": 1,
+      "area_m2": 825.01,
+      "inliers": 190277,
+      "median_m": 0.03146195711425648
+    },
+    {
+      "surface": 2,
+      "area_m2": 15.33,
+      "inliers": 3885,
+      "median_m": 0.032121023812322846
+    },
+    {
+      "surface": 3,
+      "area_m2": 7.21,
+      "inliers": 3496,
+      "median_m": 0.03201992365372064
+    },
+    {
+      "surface": 4,
+      "area_m2": 282.99,
+      "inliers": 130684,
+      "median_m": 0.017218663871398476
+    },
+    {
+      "surface": 5,
+      "area_m2": 18.95,
+      "inliers": 5272,
+      "median_m": 0.033028099904443664
+    },
+    {
+      "surface": 6,
+      "area_m2": 34.94,
+      "inliers": 21761,
+      "median_m": 0.02522817644066322
+    },
+    {
+      "surface": 7,
+      "area_m2": 4.89,
+      "inliers": 988,
+      "median_m": 0.0429614309863382
+    },
+    {
+      "surface": 8,
+      "area_m2": 42.58,
+      "inliers": 18772,
+      "median_m": 0.017778430711317128
+    },
+    {
+      "surface": 9,
+      "area_m2": 13.06,
+      "inliers": 4517,
+      "median_m": 0.04430330704298058
+    },
+    {
+      "surface": 10,
+      "area_m2": 42.83,
+      "inliers": 25037,
+      "median_m": 0.02381229451518152
+    }
+  ],
+  "roof_nearest_plane_edge_cells": 711,
+  "semantics": {
+    "building": 1,
+    "university_building": 1,
+    "wall": 5,
+    "window": 144,
+    "blind": 27,
+    "door": 8,
+    "entrance_approach": 1,
+    "lightwell": 2,
+    "roof": 1,
+    "roof_pitch": 8,
+    "roof_covering": 9,
+    "flat_roof": 3,
+    "lower_terrace": 1,
+    "upper_terrace": 1,
+    "roof_wall": 3,
+    "roof_equipment": 1,
+    "roof_fixture": 4,
+    "roof_vent": 8,
+    "skylight": 1,
+    "external_stair": 1,
+    "stair_flights": 1,
+    "landing": 8,
+    "stair_flight": 12
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "campus": "https://nav.tum.de/building/n5",
+    "photo": "https://nav.tum.de/cdn/lg/0105_0.webp",
+    "photo_credit": "David Bonello, CC0 1.0",
+    "osm": "https://www.openstreetmap.org/way/22744228",
+    "citygml": "690_5336.gml"
+  },
+  "limitations": [
+    "Exterior reconstruction. Concealed stair connections and lower courtyard apertures are approximate.",
+    "Procedural albedos follow image and point colour references. Shutters are representative.",
+    "Mechanical housings and materials are approximated. The North stair footprint was measured separately."
+  ],
+  "placement_checks": {
+    "usd_solid_separation": {
+      "N4": {
+        "nearest_exported_solid_m": 15.194,
+        "overlap_m2": 0.0
+      },
+      "N8": {
+        "nearest_exported_solid_m": 6.517,
+        "overlap_m2": 0.0
+      },
+      "U-Trakt": {
+        "nearest_exported_solid_m": 12.048,
+        "overlap_m2": 0.0
+      }
+    },
+    "n4_citygml_footprint_spacing_m": 15.484,
+    "osm_overlap_fraction_of_main_citygml_footprint": 0.93217
+  },
+  "stair_revision": {
+    "base_z_m": 0.825,
+    "rim_z_m": 21.57,
+    "curve_length_m": 15.158,
+    "points_within_19cm_of_profile": 45991,
+    "median_lateral_scan_offset_m": 0.0136,
+    "horizontal_joints_z_m": [
+      1.12,
+      4.26,
+      7.52,
+      10.78,
+      14.04,
+      17.29,
+      20.48
+    ],
+    "reference": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "limitation": "Concealed flight layout, landings and connecting doors are approximate."
+  },
+  "south_lightwell_revision": {
+    "5": {
+      "prior_audit_median_m": 3.396,
+      "corrected_median_m": 0.021,
+      "corrected_p95_m": 0.049,
+      "samples": 279,
+      "floor_coverage_pct": 100.0,
+      "cut_bounds_m": [
+        165.77,
+        326.11,
+        177.88,
+        330.3
+      ]
+    },
+    "6": {
+      "prior_audit_median_m": 3.614,
+      "corrected_median_m": 0.025,
+      "corrected_p95_m": 0.122,
+      "samples": 140,
+      "floor_coverage_pct": 100.0,
+      "cut_bounds_m": [
+        182.67,
+        326.15,
+        190.56,
+        330.3
+      ]
+    }
+  }
+}

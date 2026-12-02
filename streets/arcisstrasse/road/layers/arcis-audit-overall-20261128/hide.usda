@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../segments/base-e-gt-road-023/elements/hide-5d474b6ba9.usdc@,
+        @../../segments/base-e-gt-road-024/elements/hide-5d474b6ba9.usdc@
+    ]
+)
+
+over "World"
+{
+    over "KolejneOznakowanie"
+    {
+        over "Mark_0070_02"
+        {
+            token visibility = "invisible"
+        }
+    }
+}
+

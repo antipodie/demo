@@ -1,0 +1,69 @@
+{
+  "id": "jct-0006",
+  "label": "Luisenstraße – Theresienstraße",
+  "kind": "at_grade",
+  "center_xy_m": [
+    41.093,
+    288.513
+  ],
+  "bounds_xy_m": [
+    30.259,
+    276.828,
+    51.099,
+    297.726
+  ],
+  "source": {
+    "osm_node_ids": [
+      345553442
+    ],
+    "center_lon_lat": [
+      11.5667976,
+      48.1504102
+    ],
+    "osm_extract": "Official OpenStreetMap API map extract; retrieved UTC 2026-11-29T10:28:33.998508+00:00"
+  },
+  "junction_segment_ids": [
+    "base-wt-center",
+    "base-wt-ne-road",
+    "base-wt-nw-road",
+    "base-wt-se-road",
+    "base-wt-sw-road"
+  ],
+  "approaches": [
+    {
+      "street_id": "str-0005",
+      "segment_ids": [
+        "base-w-gt-road-028",
+        "base-w-th-road-000"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 40317921,
+          "adjacent_node_id": 12715535138
+        },
+        {
+          "way_id": 943542797,
+          "adjacent_node_id": 8748885630
+        }
+      ]
+    },
+    {
+      "street_id": "str-0006",
+      "segment_ids": [
+        "base-t-main-road-000",
+        "base-t-west-road-002"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 58561799,
+          "adjacent_node_id": 8748896840
+        },
+        {
+          "way_id": 147557400,
+          "adjacent_node_id": 2155840700
+        }
+      ]
+    }
+  ],
+  "approach_scope": "Segment IDs identify the mapped road surfaces nearest the junction on each represented approach. OSM approaches identify adjacent source nodes independently of scene coverage. Turn restrictions are not encoded."
+}

@@ -1,0 +1,1376 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "Siec"
+    {
+        def Xform "Road"
+        {
+            def NurbsPatch "E_GT_road_000" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-000/surface.usdc@</World/Network/Road/E_GT_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_001" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-001/surface.usdc@</World/Network/Road/E_GT_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_002" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-002/surface.usdc@</World/Network/Road/E_GT_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_003" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-003/surface.usdc@</World/Network/Road/E_GT_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_004" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-004/surface.usdc@</World/Network/Road/E_GT_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_005" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-005/surface.usdc@</World/Network/Road/E_GT_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_006" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-006/surface.usdc@</World/Network/Road/E_GT_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_007" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-007/surface.usdc@</World/Network/Road/E_GT_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_008" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-008/surface.usdc@</World/Network/Road/E_GT_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_009" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-009/surface.usdc@</World/Network/Road/E_GT_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_010" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-010/surface.usdc@</World/Network/Road/E_GT_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_011" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-011/surface.usdc@</World/Network/Road/E_GT_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_012" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-012/surface.usdc@</World/Network/Road/E_GT_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_013" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-013/surface.usdc@</World/Network/Road/E_GT_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_014" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-014/surface.usdc@</World/Network/Road/E_GT_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_015" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-015/surface.usdc@</World/Network/Road/E_GT_road_015>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_016" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-016/surface.usdc@</World/Network/Road/E_GT_road_016>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_017" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-017/surface.usdc@</World/Network/Road/E_GT_road_017>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_018" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-018/surface.usdc@</World/Network/Road/E_GT_road_018>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_019" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-019/surface.usdc@</World/Network/Road/E_GT_road_019>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_020" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-020/surface.usdc@</World/Network/Road/E_GT_road_020>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_021" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-021/surface.usdc@</World/Network/Road/E_GT_road_021>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_022" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-022/surface.usdc@</World/Network/Road/E_GT_road_022>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_023" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-023/surface.usdc@</World/Network/Road/E_GT_road_023>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_024" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-024/surface.usdc@</World/Network/Road/E_GT_road_024>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_GT_road_025" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-gt-road-025/surface.usdc@</World/Network/Road/E_GT_road_025>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_south_road_000" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-south-road-000/surface.usdc@</World/Network/Road/E_south_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_south_road_001" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-south-road-001/surface.usdc@</World/Network/Road/E_south_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_south_road_002" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-south-road-002/surface.usdc@</World/Network/Road/E_south_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_south_road_003" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-south-road-003/surface.usdc@</World/Network/Road/E_south_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_000" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-000/surface.usdc@</World/Network/Road/E_TH_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_001" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-001/surface.usdc@</World/Network/Road/E_TH_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_002" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-002/surface.usdc@</World/Network/Road/E_TH_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_003" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-003/surface.usdc@</World/Network/Road/E_TH_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_004" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-004/surface.usdc@</World/Network/Road/E_TH_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_005" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-005/surface.usdc@</World/Network/Road/E_TH_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_006" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-006/surface.usdc@</World/Network/Road/E_TH_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_007" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-007/surface.usdc@</World/Network/Road/E_TH_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_008" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-008/surface.usdc@</World/Network/Road/E_TH_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_009" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-009/surface.usdc@</World/Network/Road/E_TH_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_010" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-010/surface.usdc@</World/Network/Road/E_TH_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "E_TH_road_011" (
+                prepend references = @../streets/arcisstrasse/road/segments/base-e-th-road-011/surface.usdc@</World/Network/Road/E_TH_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_east_road_000" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-east-road-000/surface.usdc@</World/Network/Road/G_east_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_east_road_001" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/surface.usdc@</World/Network/Road/G_east_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_east_road_002" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-east-road-002/surface.usdc@</World/Network/Road/G_east_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_000" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-000/surface.usdc@</World/Network/Road/G_main_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_001" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-001/surface.usdc@</World/Network/Road/G_main_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_002" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-002/surface.usdc@</World/Network/Road/G_main_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_003" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-003/surface.usdc@</World/Network/Road/G_main_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_004" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-004/surface.usdc@</World/Network/Road/G_main_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_005" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-005/surface.usdc@</World/Network/Road/G_main_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_006" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-006/surface.usdc@</World/Network/Road/G_main_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_007" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-007/surface.usdc@</World/Network/Road/G_main_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_008" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-008/surface.usdc@</World/Network/Road/G_main_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_009" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-009/surface.usdc@</World/Network/Road/G_main_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_010" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-010/surface.usdc@</World/Network/Road/G_main_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_011" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-011/surface.usdc@</World/Network/Road/G_main_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_012" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-012/surface.usdc@</World/Network/Road/G_main_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_013" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-013/surface.usdc@</World/Network/Road/G_main_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_014" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-014/surface.usdc@</World/Network/Road/G_main_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_015" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-015/surface.usdc@</World/Network/Road/G_main_road_015>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_016" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-016/surface.usdc@</World/Network/Road/G_main_road_016>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_017" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-017/surface.usdc@</World/Network/Road/G_main_road_017>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_018" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-018/surface.usdc@</World/Network/Road/G_main_road_018>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_019" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-019/surface.usdc@</World/Network/Road/G_main_road_019>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_020" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-020/surface.usdc@</World/Network/Road/G_main_road_020>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_main_road_021" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-main-road-021/surface.usdc@</World/Network/Road/G_main_road_021>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_west_road_000" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-west-road-000/surface.usdc@</World/Network/Road/G_west_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_west_road_001" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-west-road-001/surface.usdc@</World/Network/Road/G_west_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_west_road_002" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-west-road-002/surface.usdc@</World/Network/Road/G_west_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_west_road_003" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-west-road-003/surface.usdc@</World/Network/Road/G_west_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "G_west_road_004" (
+                prepend references = @../streets/gabelsbergerstrasse/road/segments/base-g-west-road-004/surface.usdc@</World/Network/Road/G_west_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_000" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-000/surface.usdc@</World/Network/Road/H_main_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_001" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-001/surface.usdc@</World/Network/Road/H_main_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_002" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-002/surface.usdc@</World/Network/Road/H_main_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_003" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-003/surface.usdc@</World/Network/Road/H_main_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_004" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-004/surface.usdc@</World/Network/Road/H_main_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_005" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-005/surface.usdc@</World/Network/Road/H_main_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_006" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-006/surface.usdc@</World/Network/Road/H_main_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_007" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-007/surface.usdc@</World/Network/Road/H_main_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_008" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-008/surface.usdc@</World/Network/Road/H_main_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_009" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-009/surface.usdc@</World/Network/Road/H_main_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_010" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-010/surface.usdc@</World/Network/Road/H_main_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_011" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-011/surface.usdc@</World/Network/Road/H_main_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_012" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-012/surface.usdc@</World/Network/Road/H_main_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_013" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-013/surface.usdc@</World/Network/Road/H_main_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_014" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-014/surface.usdc@</World/Network/Road/H_main_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_main_road_018" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-main-road-018/surface.usdc@</World/Network/Road/H_main_road_018>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_west_road_000" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-west-road-000/surface.usdc@</World/Network/Road/H_west_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_west_road_001" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-west-road-001/surface.usdc@</World/Network/Road/H_west_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "H_west_road_002" (
+                prepend references = @../streets/hessstrasse/road/segments/base-h-west-road-002/surface.usdc@</World/Network/Road/H_west_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "EG_center" (
+                prepend references = @../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/surface.usdc@</World/Network/Road/EG_center>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "EG_ne_road" (
+                prepend references = @../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-ne-road/surface.usdc@</World/Network/Road/EG_ne_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "EG_nw_road" (
+                prepend references = @../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-nw-road/surface.usdc@</World/Network/Road/EG_nw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "EG_se_road" (
+                prepend references = @../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-se-road/surface.usdc@</World/Network/Road/EG_se_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "EG_sw_road" (
+                prepend references = @../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-sw-road/surface.usdc@</World/Network/Road/EG_sw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "ET_center" (
+                prepend references = @../intersections/arcisstrasse-theresienstrasse/segments/base-et-center/surface.usdc@</World/Network/Road/ET_center>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "ET_ne_road" (
+                prepend references = @../intersections/arcisstrasse-theresienstrasse/segments/base-et-ne-road/surface.usdc@</World/Network/Road/ET_ne_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "ET_nw_road" (
+                prepend references = @../intersections/arcisstrasse-theresienstrasse/segments/base-et-nw-road/surface.usdc@</World/Network/Road/ET_nw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "ET_se_road" (
+                prepend references = @../intersections/arcisstrasse-theresienstrasse/segments/base-et-se-road/surface.usdc@</World/Network/Road/ET_se_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "ET_sw_road" (
+                prepend references = @../intersections/arcisstrasse-theresienstrasse/segments/base-et-sw-road/surface.usdc@</World/Network/Road/ET_sw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WG_center" (
+                prepend references = @../intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-center/surface.usdc@</World/Network/Road/WG_center>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WG_ne_road" (
+                prepend references = @../intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-ne-road/surface.usdc@</World/Network/Road/WG_ne_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WG_nw_road" (
+                prepend references = @../intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-nw-road/surface.usdc@</World/Network/Road/WG_nw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WG_se_road" (
+                prepend references = @../intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-se-road/surface.usdc@</World/Network/Road/WG_se_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WG_sw_road" (
+                prepend references = @../intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-sw-road/surface.usdc@</World/Network/Road/WG_sw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WH_center" (
+                prepend references = @../intersections/luisenstrasse-hessstrasse/segments/base-wh-center/surface.usdc@</World/Network/Road/WH_center>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WH_ne_road" (
+                prepend references = @../intersections/luisenstrasse-hessstrasse/segments/base-wh-ne-road/surface.usdc@</World/Network/Road/WH_ne_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WH_nw_road" (
+                prepend references = @../intersections/luisenstrasse-hessstrasse/segments/base-wh-nw-road/surface.usdc@</World/Network/Road/WH_nw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WH_se_road" (
+                prepend references = @../intersections/luisenstrasse-hessstrasse/segments/base-wh-se-road/surface.usdc@</World/Network/Road/WH_se_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WH_sw_road" (
+                prepend references = @../intersections/luisenstrasse-hessstrasse/segments/base-wh-sw-road/surface.usdc@</World/Network/Road/WH_sw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WT_center" (
+                prepend references = @../intersections/luisenstrasse-theresienstrasse/segments/base-wt-center/surface.usdc@</World/Network/Road/WT_center>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WT_ne_road" (
+                prepend references = @../intersections/luisenstrasse-theresienstrasse/segments/base-wt-ne-road/surface.usdc@</World/Network/Road/WT_ne_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WT_nw_road" (
+                prepend references = @../intersections/luisenstrasse-theresienstrasse/segments/base-wt-nw-road/surface.usdc@</World/Network/Road/WT_nw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WT_se_road" (
+                prepend references = @../intersections/luisenstrasse-theresienstrasse/segments/base-wt-se-road/surface.usdc@</World/Network/Road/WT_se_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "WT_sw_road" (
+                prepend references = @../intersections/luisenstrasse-theresienstrasse/segments/base-wt-sw-road/surface.usdc@</World/Network/Road/WT_sw_road>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_000" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-000/surface.usdc@</World/Network/Road/W_GT_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_001" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-001/surface.usdc@</World/Network/Road/W_GT_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_002" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-002/surface.usdc@</World/Network/Road/W_GT_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_003" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-003/surface.usdc@</World/Network/Road/W_GT_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_004" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-004/surface.usdc@</World/Network/Road/W_GT_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_005" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-005/surface.usdc@</World/Network/Road/W_GT_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_006" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-006/surface.usdc@</World/Network/Road/W_GT_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_007" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-007/surface.usdc@</World/Network/Road/W_GT_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_008" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-008/surface.usdc@</World/Network/Road/W_GT_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_009" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-009/surface.usdc@</World/Network/Road/W_GT_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_010" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-010/surface.usdc@</World/Network/Road/W_GT_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_011" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-011/surface.usdc@</World/Network/Road/W_GT_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_012" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-012/surface.usdc@</World/Network/Road/W_GT_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_013" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-013/surface.usdc@</World/Network/Road/W_GT_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_014" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-014/surface.usdc@</World/Network/Road/W_GT_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_015" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-015/surface.usdc@</World/Network/Road/W_GT_road_015>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_016" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-016/surface.usdc@</World/Network/Road/W_GT_road_016>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_017" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-017/surface.usdc@</World/Network/Road/W_GT_road_017>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_018" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-018/surface.usdc@</World/Network/Road/W_GT_road_018>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_019" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-019/surface.usdc@</World/Network/Road/W_GT_road_019>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_020" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-020/surface.usdc@</World/Network/Road/W_GT_road_020>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_021" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-021/surface.usdc@</World/Network/Road/W_GT_road_021>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_022" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-022/surface.usdc@</World/Network/Road/W_GT_road_022>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_023" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-023/surface.usdc@</World/Network/Road/W_GT_road_023>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_024" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-024/surface.usdc@</World/Network/Road/W_GT_road_024>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_025" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-025/surface.usdc@</World/Network/Road/W_GT_road_025>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_026" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-026/surface.usdc@</World/Network/Road/W_GT_road_026>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_027" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-027/surface.usdc@</World/Network/Road/W_GT_road_027>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_GT_road_028" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-gt-road-028/surface.usdc@</World/Network/Road/W_GT_road_028>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_north_road_000" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-north-road-000/surface.usdc@</World/Network/Road/W_north_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_north_road_001" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-north-road-001/surface.usdc@</World/Network/Road/W_north_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_north_road_002" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-north-road-002/surface.usdc@</World/Network/Road/W_north_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_south_road_000" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-south-road-000/surface.usdc@</World/Network/Road/W_south_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_south_road_001" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-south-road-001/surface.usdc@</World/Network/Road/W_south_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_south_road_002" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-south-road-002/surface.usdc@</World/Network/Road/W_south_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_south_road_003" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-south-road-003/surface.usdc@</World/Network/Road/W_south_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_000" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-000/surface.usdc@</World/Network/Road/W_TH_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_001" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-001/surface.usdc@</World/Network/Road/W_TH_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_002" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-002/surface.usdc@</World/Network/Road/W_TH_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_003" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-003/surface.usdc@</World/Network/Road/W_TH_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_004" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-004/surface.usdc@</World/Network/Road/W_TH_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_005" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-005/surface.usdc@</World/Network/Road/W_TH_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_006" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-006/surface.usdc@</World/Network/Road/W_TH_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_007" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-007/surface.usdc@</World/Network/Road/W_TH_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_008" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-008/surface.usdc@</World/Network/Road/W_TH_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_009" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-009/surface.usdc@</World/Network/Road/W_TH_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_010" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-010/surface.usdc@</World/Network/Road/W_TH_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_011" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-011/surface.usdc@</World/Network/Road/W_TH_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_012" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-012/surface.usdc@</World/Network/Road/W_TH_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_013" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-013/surface.usdc@</World/Network/Road/W_TH_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "W_TH_road_014" (
+                prepend references = @../streets/luisenstrasse/road/segments/base-w-th-road-014/surface.usdc@</World/Network/Road/W_TH_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_east_road_000" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-east-road-000/surface.usdc@</World/Network/Road/T_east_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_east_road_001" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-east-road-001/surface.usdc@</World/Network/Road/T_east_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_east_road_002" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-east-road-002/surface.usdc@</World/Network/Road/T_east_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_000" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-000/surface.usdc@</World/Network/Road/T_main_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_001" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-001/surface.usdc@</World/Network/Road/T_main_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_002" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-002/surface.usdc@</World/Network/Road/T_main_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_003" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-003/surface.usdc@</World/Network/Road/T_main_road_003>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_004" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-004/surface.usdc@</World/Network/Road/T_main_road_004>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_005" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-005/surface.usdc@</World/Network/Road/T_main_road_005>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_006" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-006/surface.usdc@</World/Network/Road/T_main_road_006>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_007" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-007/surface.usdc@</World/Network/Road/T_main_road_007>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_008" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-008/surface.usdc@</World/Network/Road/T_main_road_008>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_009" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-009/surface.usdc@</World/Network/Road/T_main_road_009>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_010" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-010/surface.usdc@</World/Network/Road/T_main_road_010>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_011" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-011/surface.usdc@</World/Network/Road/T_main_road_011>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_012" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-012/surface.usdc@</World/Network/Road/T_main_road_012>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_013" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-013/surface.usdc@</World/Network/Road/T_main_road_013>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_014" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-014/surface.usdc@</World/Network/Road/T_main_road_014>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_015" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-015/surface.usdc@</World/Network/Road/T_main_road_015>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_016" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-016/surface.usdc@</World/Network/Road/T_main_road_016>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_017" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-017/surface.usdc@</World/Network/Road/T_main_road_017>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_018" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-018/surface.usdc@</World/Network/Road/T_main_road_018>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_019" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-019/surface.usdc@</World/Network/Road/T_main_road_019>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_020" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-020/surface.usdc@</World/Network/Road/T_main_road_020>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_main_road_021" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-main-road-021/surface.usdc@</World/Network/Road/T_main_road_021>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_west_road_000" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-west-road-000/surface.usdc@</World/Network/Road/T_west_road_000>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_west_road_001" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-west-road-001/surface.usdc@</World/Network/Road/T_west_road_001>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+
+            def NurbsPatch "T_west_road_002" (
+                prepend references = @../streets/theresienstrasse/road/segments/base-t-west-road-002/surface.usdc@</World/Network/Road/T_west_road_002>
+            )
+            {
+                rel material:binding = </World/MaterialyDrog/road>
+            }
+        }
+    }
+}
+

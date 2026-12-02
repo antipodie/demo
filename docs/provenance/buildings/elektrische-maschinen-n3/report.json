@@ -1,0 +1,124 @@
+{
+  "name": "Institut für Elektrische Maschinen (TUM N3)",
+  "address": "Theresienstraße 90, München",
+  "site_code": "0103",
+  "citygml_ids": [
+    "DEBY_LOD2_4906983",
+    "DEBY_LOD2_4906984",
+    "DEBY_LOD2_4906985"
+  ],
+  "point_count_in_crop_subsample": 2328318,
+  "sample_stride": 3,
+  "footprint_m2": 2055.0174709363637,
+  "parts": [
+    {
+      "id": "DEBY_LOD2_4906983",
+      "name": "MachineHall",
+      "area_m2": 932.7406000049194
+    },
+    {
+      "id": "DEBY_LOD2_4906984",
+      "name": "ConnectingWing",
+      "area_m2": 246.42720000418814
+    },
+    {
+      "id": "DEBY_LOD2_4906985",
+      "name": "Institute",
+      "area_m2": 875.8067999971348
+    }
+  ],
+  "hall_roof_fit": {
+    "roof_z_m": 9.66409969329834,
+    "points": 286788,
+    "median_abs_residual_m": 0.04159975051879883
+  },
+  "link_roof_fit": [
+    {
+      "area_m2": 84.62,
+      "inliers": 19984,
+      "median_m": 0.016188498592926592
+    },
+    {
+      "area_m2": 84.62,
+      "inliers": 21136,
+      "median_m": 0.015292830525988066
+    },
+    {
+      "area_m2": 42.61,
+      "inliers": 7927,
+      "median_m": 0.015153118423523182
+    },
+    {
+      "area_m2": 34.58,
+      "inliers": 7339,
+      "median_m": 0.017617639229860593
+    }
+  ],
+  "institute_roof_fit": [
+    {
+      "area_m2": 137.86,
+      "inliers": 46586,
+      "median_m": 0.041127606530858785
+    },
+    {
+      "area_m2": 137.85,
+      "inliers": 42616,
+      "median_m": 0.04463324329635476
+    },
+    {
+      "area_m2": 137.85,
+      "inliers": 43809,
+      "median_m": 0.042165117462047874
+    },
+    {
+      "area_m2": 137.85,
+      "inliers": 48643,
+      "median_m": 0.03429850803399859
+    },
+    {
+      "area_m2": 875.8,
+      "inliers": 102509,
+      "median_m": 0.03493172506129483
+    }
+  ],
+  "institute_roof_nearest_plane_cells": 766,
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "building_volume": 3,
+    "machine_hall": 1,
+    "wall": 15,
+    "door": 8,
+    "cladding_bay": 43,
+    "opaque_infill": 43,
+    "service_access": 1,
+    "vent": 23,
+    "green_roof": 1,
+    "connecting_wing": 1,
+    "window": 464,
+    "roof": 2,
+    "flat_roof": 9,
+    "institute": 1,
+    "entrance": 1,
+    "roof_penthouse": 1,
+    "roof_equipment": 1,
+    "roof_vent": 3
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/22744230",
+    "architectural_description": "https://www.geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_162000.pdf",
+    "university_archive": "https://webarchiv.typo3.tum.de/static/AR/fak-ar/fileadmin/w00bfl/www/02_Aktuell/04_Publikationen/01_Buecher/TUM_Bauten_Kunst_Beispielseiten.compressed.pdf",
+    "panoramas": [
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+    ]
+  },
+  "limitations": [
+    "Exterior reconstruction. Courtyard and low link openings include a measured-grid interpretation where trees or adjoining volumes occlude the scan.",
+    "The roof equipment layout follows the visible outlines and point heights; construction of individual units is approximate.",
+    "Materials are procedural albedos matched to the scan and street imagery."
+  ]
+}

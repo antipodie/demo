@@ -1,0 +1,69 @@
+{
+  "id": "jct-0004",
+  "label": "Luisenstraße – Gabelsbergerstraße",
+  "kind": "at_grade",
+  "center_xy_m": [
+    -51.645,
+    53.584
+  ],
+  "bounds_xy_m": [
+    -61.569,
+    43.39,
+    -40.533,
+    63.962
+  ],
+  "source": {
+    "osm_node_ids": [
+      345553456
+    ],
+    "center_lon_lat": [
+      11.5654467,
+      48.1483265
+    ],
+    "osm_extract": "Official OpenStreetMap API map extract; retrieved UTC 2026-11-29T10:28:33.998508+00:00"
+  },
+  "junction_segment_ids": [
+    "base-wg-center",
+    "base-wg-ne-road",
+    "base-wg-nw-road",
+    "base-wg-se-road",
+    "base-wg-sw-road"
+  ],
+  "approaches": [
+    {
+      "street_id": "str-0005",
+      "segment_ids": [
+        "base-w-gt-road-000",
+        "base-w-south-road-003"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 27222779,
+          "adjacent_node_id": 12715582570
+        },
+        {
+          "way_id": 40317922,
+          "adjacent_node_id": 8748885651
+        }
+      ]
+    },
+    {
+      "street_id": "str-0003",
+      "segment_ids": [
+        "base-g-main-road-000",
+        "base-g-west-road-004"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 40317927,
+          "adjacent_node_id": 8748885662
+        },
+        {
+          "way_id": 134941607,
+          "adjacent_node_id": 8748885661
+        }
+      ]
+    }
+  ],
+  "approach_scope": "Segment IDs identify the mapped road surfaces nearest the junction on each represented approach. OSM approaches identify adjacent source nodes independently of scene coverage. Turn restrictions are not encoded."
+}

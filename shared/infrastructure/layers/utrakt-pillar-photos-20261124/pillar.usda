@@ -1,0 +1,32 @@
+#usda 1.0
+
+def "World"
+{
+    def Xform "UTraktSzerokiFilar20261124"
+    {
+        def Cube "Filar" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:part", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/UTraktScianaZaRowerami20261124/BetonSzalowany>
+            bool physics:collisionEnabled = 1
+            texCoord2f[] primvars:st = [(3.715, 0.6272727), (0, 0.6272727), (0, 0), (3.715, 0), (0, 0), (0, 0.6272727), (3.715, 0.6272727), (3.715, 0), (3.715, 4.5), (3.715, 0), (0, 0), (0, 4.5), (0, 0), (3.715, 0), (3.715, 4.5), (0, 4.5), (0.345, 4.5), (0, 4.5), (0, 0), (0.345, 0), (0, 0), (0, 4.5), (0.345, 4.5), (0.345, 0)] (
+                interpolation = "faceVarying"
+            )
+            custom string reconstruction:evidence = "User supplied street-level imagery image shows a single broad concrete pier. Point cloud supports the long face near qY=252.8..252.9 between the two former column locations; unseen thickness is approximate, based on the existing crossbeam. Existing crossbeam preserved. No photomesh used."
+            token[] semantics:labels:class = ["building"]
+            token[] semantics:labels:part = ["column"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.9457737986418975, -2.6383946516963337, 0, 0), (0.24501915338768002, 0.645031483319366, 0, 0), (0, 0, 4.95, 0), (107.79062346833626, 272.97878341204563, 2.5749999999999997, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "UTraktScianaZaRowerami20261124"
+    {
+        over "BetonSzalowany"
+        {
+        }
+    }
+}
+

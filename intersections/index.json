@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "junctions": {
+    "jct-0001": "arcisstrasse-gabelsbergerstrasse/junction.json",
+    "jct-0002": "arcisstrasse-hessstrasse/junction.json",
+    "jct-0003": "arcisstrasse-theresienstrasse/junction.json",
+    "jct-0004": "luisenstrasse-gabelsbergerstrasse/junction.json",
+    "jct-0005": "luisenstrasse-hessstrasse/junction.json",
+    "jct-0006": "luisenstrasse-theresienstrasse/junction.json"
+  }
+}

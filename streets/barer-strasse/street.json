@@ -1,0 +1,15 @@
+{
+  "id": "str-0002",
+  "name": "Barer Straße",
+  "road_segments": [],
+  "buildings": [
+    {
+      "id": "building-alte-pinakothek",
+      "house_number": "27",
+      "address_status": "osm_named_feature_address_matched",
+      "metadata": "buildings/27/alte-pinakothek/metadata.json"
+    }
+  ],
+  "intersections": [],
+  "junction_ids": []
+}

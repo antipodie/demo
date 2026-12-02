@@ -1,0 +1,116 @@
+{
+  "building": "Arcisstraße 37",
+  "citygml_id": "DEBY_LOD2_4959336",
+  "mesh_prims": 0,
+  "area_m2": 608.8359000164135,
+  "scan_points_inside": 579855,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 0.8115417425878001,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 20.975876620422362,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 3.964668965150406,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 7.369124778643011,
+      "near_wall_returns": 527,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 0.23259406699867155,
+      "near_wall_returns": 2,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 8.934304673454612,
+      "near_wall_returns": 1839,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 14.15097169825028,
+      "near_wall_returns": 14439,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 5.857132404177589,
+      "near_wall_returns": 2752,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_08": {
+      "edge_m": 0.10440306470689541,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_09": {
+      "edge_m": 31.39303266663628,
+      "near_wall_returns": 3070,
+      "source": "projected_tum2twin_facade"
+    },
+    "Side_10": {
+      "edge_m": 9.049867402514076,
+      "near_wall_returns": 635,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_11": {
+      "edge_m": 8.245144026014836,
+      "near_wall_returns": 135,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 7193,
+      "median_m": 0.039873574275361534
+    },
+    {
+      "inliers": 256123,
+      "median_m": 0.05086347023701876
+    },
+    {
+      "inliers": 8003,
+      "median_m": 0.056888898623114414
+    },
+    {
+      "inliers": 9870,
+      "median_m": 0.05738887656528391
+    },
+    {
+      "inliers": 81142,
+      "median_m": 0.01859702187019252
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    }
+  ],
+  "roof_cells_using_nearest_plane": 683,
+  "semantic_counts": {
+    "building": 1,
+    "former_hospital": 1,
+    "wall": 12,
+    "window": 90,
+    "roof": 1,
+    "roof_pitch": 4,
+    "flat_roof": 2,
+    "roof_vent": 6
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

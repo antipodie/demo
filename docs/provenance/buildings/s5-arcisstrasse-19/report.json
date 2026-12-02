@@ -1,0 +1,970 @@
+{
+  "building": "TUM S5 · Arcisstraße 19, München",
+  "citygml": "DEBY_LOD2_4907521",
+  "osm": "way/96114071",
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690974.47,
+    5335881.35,
+    561.0500000000001
+  ],
+  "crop_points": 2705280,
+  "export_evaluation": {
+    "plan_iou_citygml": 0.9997,
+    "wall_extents": {
+      "South": {
+        "length_m": 17.49,
+        "method": "CityGML outline and scan silhouette"
+      },
+      "East": {
+        "length_m": 17.2,
+        "method": "CityGML outline and scan silhouette"
+      },
+      "North": {
+        "length_m": 17.48,
+        "method": "CityGML outline and scan silhouette"
+      },
+      "West": {
+        "length_m": 17.2,
+        "method": "CityGML outline and scan silhouette"
+      }
+    },
+    "roof_fit": {
+      "samples": 234214,
+      "median_m": 0.022,
+      "p95_m": 0.105,
+      "protocol": "held-out scan points within 0.32 m of exported roof plane; excludes fixtures and isolated points"
+    },
+    "coverage_45cm": {
+      "roof_percent": 100.0,
+      "wall_percent": 56.7,
+      "south_percent": 8.8
+    }
+  },
+  "photo_review": {
+    "east_and_north": "NavigaTUM street image, Wikimedia photo from the northeast and December 2024 UAV image confirm five axes on both street elevations, relief, cornices and rustication.",
+    "south": "NavigaTUM shows the door and at least four vertical axes of glazed or blind openings. Vegetation obscures the far western section. Width and position are approximate estimates from one oblique image.",
+    "west": "Three upper columns are visible in scan sections. DJI_20241217103429_0024_D.JPG confirms the three top-floor windows, one full vertical stack and its basement opening. S2 occludes the remainder of the west ground floor.",
+    "roof": "DJI_20241217094652_0041_D.JPG and scan show dark standing-seam metal, four stacks and snow retention.",
+    "photos": [
+      "https://nav.tum.de/building/s5",
+      "https://commons.wikimedia.org/wiki/File:Arcisstra%C3%9Fe_19_-_M%C3%BCnchen.jpg",
+      "https://zenodo.org/records/14548134"
+    ]
+  },
+  "openings": {
+    "South": [
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          13.365,
+          1.94,
+          14.575,
+          4.0
+        ],
+        "depth_m": 0.085
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          9.67,
+          1.94,
+          10.77,
+          4.0
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          7.845,
+          1.94,
+          8.295,
+          4.0
+        ],
+        "depth_m": 0.15
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          13.365,
+          5.72,
+          14.575,
+          7.7
+        ],
+        "depth_m": 0.085
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          9.67,
+          5.72,
+          10.77,
+          7.7
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          7.845,
+          5.72,
+          8.295,
+          7.7
+        ],
+        "depth_m": 0.15
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          4.88,
+          6.06,
+          5.96,
+          8.21
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          13.365,
+          9.2,
+          14.575,
+          10.97
+        ],
+        "depth_m": 0.085
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          9.67,
+          9.2,
+          10.77,
+          10.97
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          7.845,
+          9.2,
+          8.295,
+          10.97
+        ],
+        "depth_m": 0.15
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          4.88,
+          9.54,
+          5.96,
+          11.48
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          13.365,
+          12.72,
+          14.575,
+          14.26
+        ],
+        "depth_m": 0.085
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          9.67,
+          12.72,
+          10.77,
+          14.26
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          7.845,
+          12.72,
+          8.295,
+          14.26
+        ],
+        "depth_m": 0.15
+      },
+      {
+        "kind": "window",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          4.88,
+          13.06,
+          5.96,
+          14.77
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "door",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          4.285,
+          0.14,
+          5.855,
+          4.0
+        ],
+        "depth_m": 0.34
+      },
+      {
+        "kind": "vent",
+        "source": "navigatum_oblique_photo_approximate_position",
+        "bounds_uz_m": [
+          9.215,
+          0.16,
+          10.125,
+          0.69
+        ],
+        "depth_m": 0.13
+      }
+    ],
+    "East": [
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.655,
+          1.9,
+          2.625,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.6,
+          5.25,
+          2.68,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.6,
+          8.74,
+          2.68,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.6,
+          12.19,
+          2.68,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.59,
+          0.18,
+          2.69,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          3.755,
+          1.9,
+          4.725,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          3.7,
+          5.25,
+          4.78,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          3.7,
+          8.74,
+          4.78,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          3.7,
+          12.19,
+          4.78,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          3.76,
+          0.18,
+          4.72,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.295,
+          1.9,
+          9.265,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.24,
+          5.25,
+          9.32,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.24,
+          8.74,
+          9.32,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.24,
+          12.19,
+          9.32,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.3,
+          0.18,
+          9.26,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          12.405,
+          1.9,
+          13.375,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          12.35,
+          5.25,
+          13.43,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          12.35,
+          8.74,
+          13.43,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          12.35,
+          12.19,
+          13.43,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.455,
+          1.9,
+          15.425,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.4,
+          5.25,
+          15.48,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.4,
+          8.74,
+          15.48,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.4,
+          12.19,
+          15.48,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.46,
+          0.18,
+          15.42,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "blind_window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          12.605,
+          0.23,
+          13.355,
+          0.7
+        ],
+        "depth_m": 0.077
+      }
+    ],
+    "North": [
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.775,
+          1.9,
+          2.745,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.72,
+          5.25,
+          2.8,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.72,
+          8.74,
+          2.8,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.72,
+          12.19,
+          2.8,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          1.71,
+          0.18,
+          2.81,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          6.085,
+          1.9,
+          7.055,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          6.03,
+          5.25,
+          7.11,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          6.03,
+          8.74,
+          7.11,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          6.03,
+          12.19,
+          7.11,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          6.09,
+          0.18,
+          7.05,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.205,
+          1.9,
+          9.175,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.15,
+          5.25,
+          9.23,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.15,
+          8.74,
+          9.23,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.15,
+          12.19,
+          9.23,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          8.21,
+          0.18,
+          9.17,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          10.345,
+          1.9,
+          11.315,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          10.29,
+          5.25,
+          11.37,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          10.29,
+          8.74,
+          11.37,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          10.29,
+          12.19,
+          11.37,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          10.35,
+          0.18,
+          11.31,
+          0.77
+        ],
+        "depth_m": 0.12
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.725,
+          1.9,
+          15.695,
+          3.84
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.67,
+          5.25,
+          15.75,
+          7.39
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.67,
+          8.74,
+          15.75,
+          10.87
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.67,
+          12.19,
+          15.75,
+          14.1
+        ],
+        "depth_m": 0.3
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          14.73,
+          0.18,
+          15.69,
+          0.77
+        ],
+        "depth_m": 0.12
+      }
+    ],
+    "West": [
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          2.82,
+          5.25,
+          3.88,
+          7.39
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          2.82,
+          8.74,
+          3.88,
+          10.87
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          2.82,
+          12.19,
+          3.88,
+          14.1
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.13,
+          5.25,
+          9.19,
+          7.39
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.13,
+          8.74,
+          9.19,
+          10.87
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.13,
+          12.19,
+          9.19,
+          14.1
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          13.34,
+          5.25,
+          14.4,
+          7.39
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          13.34,
+          8.74,
+          14.4,
+          10.87
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          13.34,
+          12.19,
+          14.4,
+          14.1
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          2.855,
+          1.87,
+          3.885,
+          3.81
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "vent",
+        "source": "point_cloud_and_photo",
+        "bounds_uz_m": [
+          2.98,
+          0.19,
+          3.78,
+          0.73
+        ],
+        "depth_m": 0.12
+      }
+    ]
+  },
+  "textures": {
+    "render.jpg": "procedural lime render from photo palette",
+    "stone.jpg": "procedural window surrounds",
+    "base.jpg": "procedural base coat",
+    "address.png": "recreated address plaque",
+    "metal-roof-survey.jpg": "973681 registered standing-seam roof RGB points with exposure normalization"
+  },
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "wall_section": 8,
+    "blind_window": 9,
+    "window": 57,
+    "glass_pane": 232,
+    "door": 1,
+    "vent": 11,
+    "entrance": 1,
+    "address_sign": 1,
+    "downspout": 3,
+    "roof": 1,
+    "roof_pitch": 4,
+    "snow_guard": 4,
+    "chimney": 4,
+    "skylight": 2
+  },
+  "prim_types": {
+    "Xform": 112,
+    "Scope": 2,
+    "": 28,
+    "Cube": 3284,
+    "Cylinder": 268,
+    "Material": 24,
+    "Shader": 34
+  },
+  "mesh_prims": 0,
+  "sources": [
+    "https://zenodo.org/records/14548134",
+    "https://nav.tum.de/building/s5",
+    "https://www.openstreetmap.org/way/96114071",
+    "https://commons.wikimedia.org/wiki/File:Arcisstra%C3%9Fe_19_-_M%C3%BCnchen.jpg",
+    "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2"
+  ],
+  "limitations": [
+    "South openings are estimated from a partially obstructed oblique photograph. The far west of this elevation and most of the west ground floor are unresolved.",
+    "Glazing uses an opaque preview material and does not depict interiors.",
+    "Fine plaster wear and door hardware are simplified."
+  ]
+}

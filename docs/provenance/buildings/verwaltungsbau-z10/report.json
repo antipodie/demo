@@ -1,0 +1,130 @@
+{
+  "name": "Verwaltungsbau (Z10)",
+  "citygml_id": "DEBY_LOD2_4959457",
+  "mesh_prims": 0,
+  "semantics": {
+    "building": 1,
+    "administrative_building": 1,
+    "wall": 13,
+    "window": 224,
+    "door": 1,
+    "roof": 1,
+    "flat_roof": 2,
+    "roof_detail": 1,
+    "roof_hatch": 2,
+    "courtyard": 1,
+    "main_entrance": 1
+  },
+  "footprint_m2": 1229.56,
+  "footprint_internal_courts": 1,
+  "window_and_door_counts_by_facade": [
+    {
+      "face": 0,
+      "length_m": 44.71,
+      "openings": 58
+    },
+    {
+      "face": 1,
+      "length_m": 18.96,
+      "openings": 9
+    },
+    {
+      "face": 2,
+      "length_m": 11.97,
+      "openings": 0
+    },
+    {
+      "face": 3,
+      "length_m": 30.65,
+      "openings": 69
+    },
+    {
+      "face": 4,
+      "length_m": 11.92,
+      "openings": 0
+    },
+    {
+      "face": 5,
+      "length_m": 12.0,
+      "openings": 0
+    },
+    {
+      "face": 6,
+      "length_m": 19.0,
+      "openings": 9
+    },
+    {
+      "face": 7,
+      "length_m": 11.92,
+      "openings": 0
+    },
+    {
+      "face": 9,
+      "length_m": 11.92,
+      "openings": 0
+    },
+    {
+      "face": 10,
+      "length_m": 11.95,
+      "openings": 0
+    },
+    {
+      "face": 11,
+      "length_m": 20.73,
+      "openings": 9
+    },
+    {
+      "face": 12,
+      "length_m": 30.62,
+      "openings": 71
+    },
+    {
+      "face": 13,
+      "length_m": 20.82,
+      "openings": 0
+    }
+  ],
+  "roof_fits": [
+    {
+      "inliers": 293746,
+      "area_m2": 979.331,
+      "median_abs_m": 0.0259,
+      "height_offset_at_center_m": -0.121
+    },
+    {
+      "inliers": 37648,
+      "area_m2": 250.228,
+      "median_abs_m": 0.0313,
+      "height_offset_at_center_m": -0.143
+    }
+  ],
+  "coverage": {
+    "grid_m": 0.07,
+    "covered_cells": 253054,
+    "edge_extrapolation_cells": 2109
+  },
+  "trimmed_footprint_at_z2_m2": 0,
+  "sources": {
+    "survey_laz": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "navigatum": "https://nav.tum.de/building/z10",
+    "department": "https://www.arc.ed.tum.de/arc/ueber-uns/geschichte/",
+    "entrance_architect": "https://www.sitzbergerarchitekten.de/project/tum-0501",
+    "reference_photo": "https://commons.wikimedia.org/wiki/File:TU_M%C3%BCnchen_GO-2.jpg",
+    "photo_credit": "Gras-Ober, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "limits": [
+    "Exterior reconstruction. Interiors are outside the reconstruction.",
+    "Window layouts in tree shadows and partly occluded elevations use measured bay spacing.",
+    "The courtyard-facing elevations below the Z10 terrace are only partly observed.",
+    "Fixtures, stone details and roof fittings use simplified prim geometry."
+  ],
+  "exported_roof": {
+    "uncovered_projected_area_m2": 0.0,
+    "panels": 61,
+    "protected_courtyard_holes": 1
+  }
+}

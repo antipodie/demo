@@ -1,0 +1,14 @@
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Generated output and Unreal caches
+out/
+tiles-next/
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/

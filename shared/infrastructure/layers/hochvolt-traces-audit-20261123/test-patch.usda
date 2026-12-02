@@ -1,0 +1,204 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "HochvoltNawierzchniaNaprawa20261123"
+    {
+        def NurbsPatch "P_000" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/road>
+            point3f[] points = [(106.16673, 298.87836, 0.1096275), (105.88613, 298.7175, 0.13896), (106.09454, 298.6883, 0.109065175), (106.09454, 298.6883, 0.109065175)]
+            texCoord2f[] primvars:st = [(61, 184.16667), (60.8632, 184), (61, 184.03113), (61, 184.03113)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "P_001" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/road>
+            point3f[] points = [(105.722855, 297.7098, 0.10617), (106.09454, 298.6883, 0.109065175), (105.88613, 298.7175, 0.13896), (105.88613, 298.7175, 0.13896)]
+            texCoord2f[] primvars:st = [(61, 183.33333), (61, 184.03113), (60.8632, 184), (60.8632, 184)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "P_002" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/road>
+            point3f[] points = [(105.722855, 297.7098, 0.10617), (105.88613, 298.7175, 0.13896), (105.32493, 298.3958, 0.12979), (105.32493, 298.3958, 0.12979)]
+            texCoord2f[] primvars:st = [(61, 183.33333), (60.8632, 184), (60.5896, 183.66667), (60.5896, 183.66667)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "P_003" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/road>
+            point3f[] points = [(105.722855, 297.7098, 0.10617), (105.32493, 298.3958, 0.12979), (105.15635, 297.92502, 0.12063), (105.15635, 297.92502, 0.12063)]
+            texCoord2f[] primvars:st = [(61, 183.33333), (60.5896, 183.66667), (60.596, 183.33333), (60.596, 183.33333)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "P_004" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/road>
+            point3f[] points = [(105.15635, 297.92502, 0.12063), (105.32493, 298.3958, 0.12979), (104.763725, 298.07416, 0.12063), (104.763725, 298.07416, 0.12063)]
+            texCoord2f[] primvars:st = [(60.596, 183.33333), (60.5896, 183.66667), (60.316, 183.33333), (60.316, 183.33333)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+
+    over "HochvoltSchodyPodloze20261123"
+    {
+        over "Lacznik"
+        {
+            over "P_00"
+            {
+                token visibility = "invisible"
+            }
+        }
+
+        over "Stok"
+        {
+            over "P_00_07"
+            {
+                point3f[] points = [(106.14803, 298.88544, 0.1271483), (106.16673, 298.87836, 0.10962752), (106.23681, 299.11917, 0.12341496), (106.25551, 299.11206, 0.11031902)]
+            }
+
+            over "P_01_07"
+            {
+                point3f[] points = [(106.23681, 299.11917, 0.12341496), (106.25551, 299.11206, 0.11031902), (106.41436, 299.58658, 0.11647343), (106.43306, 299.57947, 0.111702)]
+            }
+        }
+    }
+
+    over "HochvoltWschodSciany20261123"
+    {
+        over "TerenGorny"
+        {
+            over "P_109"
+            {
+                token visibility = "invisible"
+            }
+
+            over "P_110"
+            {
+                token visibility = "invisible"
+            }
+
+            over "P_114"
+            {
+                token visibility = "invisible"
+            }
+
+            over "P_115"
+            {
+                token visibility = "invisible"
+            }
+
+            over "P_116"
+            {
+                token visibility = "invisible"
+            }
+
+            over "P_117"
+            {
+                token visibility = "invisible"
+            }
+        }
+
+        over "Tyl"
+        {
+            over "P_062"
+            {
+                point3f[] points = [(105.88614, 298.7175, -1.9360902), (105.88614, 298.7175, 0.13895512), (106.16673, 298.87836, -1.9363773), (106.16673, 298.87836, 0.10862752)]
+            }
+
+            over "P_063"
+            {
+                point3f[] points = [(106.16673, 298.87836, -1.9363773), (106.16673, 298.87836, 0.10862752), (106.25551, 299.11206, -1.9366645), (106.25551, 299.11206, 0.10931902)]
+            }
+
+            over "P_064"
+            {
+                point3f[] points = [(106.25551, 299.11206, -1.9366645), (106.25551, 299.11206, 0.10931902), (106.43306, 299.57947, -1.9363364), (106.43306, 299.57947, 0.110702)]
+            }
+
+            over "P_065"
+            {
+                point3f[] points = [(106.43306, 299.57947, -1.9363364), (106.43306, 299.57947, 0.110702), (106.575096, 299.9534, -1.9356937), (106.575096, 299.9534, 0.1118084)]
+            }
+        }
+
+        over "Korona"
+        {
+            over "P_062"
+            {
+                point3f[] points = [(105.811356, 298.7459, 0.13895512), (105.88614, 298.7175, 0.13895512), (106.09195, 298.90677, 0.14353696), (106.16673, 298.87836, 0.10862752)]
+            }
+        }
+    }
+}
+

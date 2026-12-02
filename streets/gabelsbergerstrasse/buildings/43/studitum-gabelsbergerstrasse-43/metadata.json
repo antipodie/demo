@@ -1,0 +1,61 @@
+{
+  "id": "building-studitum-gabelsbergerstrasse-43",
+  "original_asset_name": "studitum-gabelsbergerstrasse-43",
+  "usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+  "address": {
+    "street": "Gabelsbergerstraße",
+    "house_number": "43",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "address_present_in_osm_geometry_match_unverified",
+  "osm_candidates": [
+    {
+      "osm_id": "way/96113963",
+      "name": "StudiTum"
+    }
+  ],
+  "address_group": "gabelsbergerstrasse-43",
+  "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "way/96113963",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Gabelsbergerstraße",
+        "live_house_number": "43",
+        "live_name": "StudiTum"
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "way/96113963",
+        "status": "address_matches",
+        "street": "Gabelsbergerstraße",
+        "house_number": "43",
+        "name": "StudiTum"
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "way/96113963",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Gabelsbergerstraße",
+        "live_house_number": "43",
+        "live_name": "StudiTum"
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

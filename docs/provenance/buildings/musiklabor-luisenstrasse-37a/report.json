@@ -1,0 +1,42 @@
+{
+  "name": "Musiklabor · Luisenstraße 37a",
+  "citygml_id": "DEBY_LOD2_60109",
+  "mesh_prims": 0,
+  "semantics": {
+    "building": 1,
+    "music_school": 1,
+    "wall": 4,
+    "door": 1,
+    "window": 53,
+    "stair": 1,
+    "roof": 1,
+    "flat_roof": 2
+  },
+  "footprint_m2": 1838.39,
+  "cloud_points": 312836,
+  "flat_roof_elevation_m": 14.387,
+  "measured_roof_samples": 69707,
+  "source": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "photographs": [
+      "https://commons.wikimedia.org/wiki/File:Luisenstra%C3%9Fe_37a_Muenchen-1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Luisenstra%C3%9Fe_37a_Muenchen-2.jpg"
+    ],
+    "panorama_lookup": "Historical lookup for which no panorama was retrieved.",
+    "panorama_result": "No panorama was available at the three tested positions."
+  },
+  "limitations": [
+    "East entrance and north ribbon glazing follow street-level photographs and visible scan samples.",
+    "Most of the roof is outside cloud coverage. CityGML fixes the outline and rooftop penthouse.",
+    "South elevation repeats the measured north rhythm as an approximation. West elevation is simplified.",
+    "Procedural textures use reference colours. Exterior reconstruction only."
+  ],
+  "exported_roof": {
+    "uncovered_projected_area_m2": 0.0,
+    "panels": 28
+  }
+}

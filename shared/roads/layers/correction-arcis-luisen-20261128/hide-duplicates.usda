@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-009/elements/hide-duplicates-5e819fef46.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-008/elements/hide-duplicates-5e819fef46.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+    }
+
+    over "DodaneOznakowania"
+    {
+    }
+}
+

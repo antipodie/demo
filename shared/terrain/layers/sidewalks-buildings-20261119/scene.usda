@@ -1,0 +1,15 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @supplements/supplements.usda@,
+        @east/surfaces.usda@,
+        @east/collisions.usdc@,
+        @west/surfaces.usda@,
+        @west/collisions.usdc@,
+        @../../../roads/layers/markings-outside-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

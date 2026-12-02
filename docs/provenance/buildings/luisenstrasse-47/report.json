@@ -1,0 +1,861 @@
+{
+  "building": "Luisenstraße 47",
+  "citygml_id": "DEBY_LOD2_4907184",
+  "source_crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "roof_fit": [
+    {
+      "plane": [
+        0.47884880928701595,
+        -0.0016683690766521912,
+        15.146927088677607
+      ],
+      "inliers": 336212,
+      "median_m": 0.012488382636416162,
+      "p90_m": 0.0341264393486604
+    },
+    {
+      "plane": [
+        0.014123480112906327,
+        0.9156505412388836,
+        -83.11871034096202
+      ],
+      "inliers": 227073,
+      "median_m": 0.028917519470255115,
+      "p90_m": 0.07963947189183786
+    },
+    {
+      "plane": [
+        -0.919254940998836,
+        0.00969215838296127,
+        39.04915462351677
+      ],
+      "inliers": 576368,
+      "median_m": 0.017122405486563963,
+      "p90_m": 0.04833847984151909
+    },
+    {
+      "plane": [
+        -0.015547320150095273,
+        -0.5624104441299015,
+        89.28095875239545
+      ],
+      "inliers": 45610,
+      "median_m": 0.017293620323435732,
+      "p90_m": 0.05038625448963499
+    }
+  ],
+  "facades": {
+    "Luisen": [
+      {
+        "left": 2.0202455748904313,
+        "right": 3.000245574890431,
+        "bottom": 6.07,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.425483322692709,
+        "right": 5.455483322692708,
+        "bottom": 6.096,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.955727919197117,
+        "right": 7.925727919197118,
+        "bottom": 6.122,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.325964688613386,
+        "right": 10.395964688613386,
+        "bottom": 6.07,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.521272880208947,
+        "right": 13.501272880208948,
+        "bottom": 6.096,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.606577158260428,
+        "right": 16.63657715826043,
+        "bottom": 6.122,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.836792403184297,
+        "right": 18.806792403184296,
+        "bottom": 6.07,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.67707515674341,
+        "right": 21.74707515674341,
+        "bottom": 6.096,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 22.982296271983387,
+        "right": 23.962296271983384,
+        "bottom": 6.122,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.0202455748904313,
+        "right": 3.000245574890431,
+        "bottom": 9.31,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.425483322692709,
+        "right": 5.455483322692708,
+        "bottom": 9.336,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.955727919197117,
+        "right": 7.925727919197118,
+        "bottom": 9.362,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.325964688613386,
+        "right": 10.395964688613386,
+        "bottom": 9.31,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.521272880208947,
+        "right": 13.501272880208948,
+        "bottom": 9.336,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.606577158260428,
+        "right": 16.63657715826043,
+        "bottom": 9.362,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.836792403184297,
+        "right": 18.806792403184296,
+        "bottom": 9.31,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.67707515674341,
+        "right": 21.74707515674341,
+        "bottom": 9.336,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 22.982296271983387,
+        "right": 23.962296271983384,
+        "bottom": 9.362,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.0202455748904313,
+        "right": 3.000245574890431,
+        "bottom": 12.63,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.425483322692709,
+        "right": 5.455483322692708,
+        "bottom": 12.656,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.955727919197117,
+        "right": 7.925727919197118,
+        "bottom": 12.682,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.325964688613386,
+        "right": 10.395964688613386,
+        "bottom": 12.63,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.521272880208947,
+        "right": 13.501272880208948,
+        "bottom": 12.656,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.606577158260428,
+        "right": 16.63657715826043,
+        "bottom": 12.682,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.836792403184297,
+        "right": 18.806792403184296,
+        "bottom": 12.63,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.67707515674341,
+        "right": 21.74707515674341,
+        "bottom": 12.656,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 22.982296271983387,
+        "right": 23.962296271983384,
+        "bottom": 12.682,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.0202455748904313,
+        "right": 3.000245574890431,
+        "bottom": 15.67,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.425483322692709,
+        "right": 5.455483322692708,
+        "bottom": 15.696,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.955727919197117,
+        "right": 7.925727919197118,
+        "bottom": 15.722,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.325964688613386,
+        "right": 10.395964688613386,
+        "bottom": 15.67,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.521272880208947,
+        "right": 13.501272880208948,
+        "bottom": 15.696,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.606577158260428,
+        "right": 16.63657715826043,
+        "bottom": 15.722,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.836792403184297,
+        "right": 18.806792403184296,
+        "bottom": 15.67,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.67707515674341,
+        "right": 21.74707515674341,
+        "bottom": 15.696,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 22.982296271983387,
+        "right": 23.962296271983384,
+        "bottom": 15.722,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.0901643688509695,
+        "right": 2.270164368850969,
+        "bottom": 0.86,
+        "top": 4.35,
+        "depth": 0.24,
+        "kind": "door",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.910400159881216,
+        "right": 5.270400159881215,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.455737703057302,
+        "right": 8.625737703057302,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.771064483987182,
+        "right": 11.99106448398718,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.341296361473365,
+        "right": 14.161296361473365,
+        "bottom": 0.86,
+        "top": 4.35,
+        "depth": 0.24,
+        "kind": "door",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.081585963734593,
+        "right": 17.34158596373459,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.34190589596234,
+        "right": 20.621905895962342,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.677214087557903,
+        "right": 23.5872140875579,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 23.6473637806186,
+        "right": 24.677363780618602,
+        "bottom": 0.86,
+        "top": 4.35,
+        "depth": 0.24,
+        "kind": "door",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "Steinheil": [
+      {
+        "left": 1.7000615384615514,
+        "right": 2.720061538461551,
+        "bottom": 6.07,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.010126975287182,
+        "right": 5.110126975287182,
+        "bottom": 6.096,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.620198816568086,
+        "right": 7.660198816568087,
+        "bottom": 6.122,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.260272885485609,
+        "right": 10.34027288548561,
+        "bottom": 6.07,
+        "top": 7.732,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.91034639749398,
+        "right": 12.970346397493978,
+        "bottom": 6.096,
+        "top": 7.71,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.7000615384615514,
+        "right": 2.720061538461551,
+        "bottom": 9.31,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.010126975287182,
+        "right": 5.110126975287182,
+        "bottom": 9.336,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.620198816568086,
+        "right": 7.660198816568087,
+        "bottom": 9.362,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.260272885485609,
+        "right": 10.34027288548561,
+        "bottom": 9.31,
+        "top": 11.012,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.91034639749398,
+        "right": 12.970346397493978,
+        "bottom": 9.336,
+        "top": 10.99,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.7000615384615514,
+        "right": 2.720061538461551,
+        "bottom": 12.63,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.010126975287182,
+        "right": 5.110126975287182,
+        "bottom": 12.656,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.620198816568086,
+        "right": 7.660198816568087,
+        "bottom": 12.682,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.260272885485609,
+        "right": 10.34027288548561,
+        "bottom": 12.63,
+        "top": 14.132,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.91034639749398,
+        "right": 12.970346397493978,
+        "bottom": 12.656,
+        "top": 14.11,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.7000615384615514,
+        "right": 2.720061538461551,
+        "bottom": 15.67,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.010126975287182,
+        "right": 5.110126975287182,
+        "bottom": 15.696,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.620198816568086,
+        "right": 7.660198816568087,
+        "bottom": 15.722,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.260272885485609,
+        "right": 10.34027288548561,
+        "bottom": 15.67,
+        "top": 17.221999999999998,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.91034639749398,
+        "right": 12.970346397493978,
+        "bottom": 15.696,
+        "top": 17.2,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_color_and_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.5950323007309499,
+        "right": 1.7250323007309498,
+        "bottom": 0.86,
+        "top": 4.35,
+        "depth": 0.24,
+        "kind": "door",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.21511249564917,
+        "right": 4.8651124956491705,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.200197981204354,
+        "right": 8.020197981204355,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.830272050121877,
+        "right": 10.710272050121876,
+        "bottom": 1.68,
+        "top": 4.37,
+        "depth": 0.24,
+        "kind": "storefront",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.355359763313682,
+        "right": 13.485359763313681,
+        "bottom": 0.86,
+        "top": 4.35,
+        "depth": 0.24,
+        "kind": "door",
+        "source": "tum2twin_and_2023_restaurant_photo",
+        "profile": null,
+        "mullions": []
+      }
+    ]
+  },
+  "semantic_counts": {
+    "building": 1,
+    "mixed_use_building": 1,
+    "wall": 5,
+    "window": 117,
+    "glass_pane": 252,
+    "door": 5,
+    "arched_opening": 14,
+    "glazed_panel": 14,
+    "storefront": 9,
+    "stringcourse": 2,
+    "storefront_sign": 1,
+    "address_sign": 1,
+    "party_wall": 1,
+    "roof": 1,
+    "roof_pitch": 4,
+    "dormer": 11,
+    "skylight": 4,
+    "chimney": 8
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5336.gml",
+    "arched_shopfront_photo": "https://isarblog.de/noona-breakfast-korean-eggdrop-sandwich-popup/",
+    "restaurant_address": "https://www.89anju.com/datenschutz"
+  },
+  "alignment": {
+    "neighbor": "Luisenstraße 45",
+    "street": "Steinheilstraße",
+    "minimum_footprint_gap_m": 12.581
+  },
+  "limitations": "Street window positions, stone surrounds, dormers and roof fixtures use point-cloud projections. The restaurant photo confirms arched glazing. Ground-floor subdivisions, frame details, the far courtyard windows and signage placement are reconstructed estimates. Albedo maps are procedural and use scan colors."
+}

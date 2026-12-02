@@ -1,0 +1,1695 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-011/elements/correction-f03041aab6.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-012/elements/correction-f03041aab6.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "KorektaBramy20261122"
+    {
+        custom string reconstruction:evidence = "PCD 2024 wlot i wylot; w glebi tunelu brak punktow, poziom interpolowany. Szlaban: polozenie orientacyjne OSM 2023, stan zamkniety i model uproszczone."
+
+        def "Materialy"
+        {
+            def Material "Plyty" (
+                prepend references = @../block-audimax-east-20261122/terrain.usda@</World/AudimaxWschodNowy/Materialy/Plyty>
+            )
+            {
+            }
+
+            def Material "Beton" (
+                prepend references = @../block-audimax-east-20261122/terrain.usda@</World/AudimaxWschodNowy/Materialy/Beton>
+            )
+            {
+            }
+
+            def Material "Bialy"
+            {
+                token outputs:surface.connect = </World/KorektaBramy20261122/Materialy/Bialy/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.82, 0.82, 0.8)
+                    float inputs:roughness = 0.65
+                    token outputs:surface
+                }
+            }
+
+            def Material "Czerwony"
+            {
+                token outputs:surface.connect = </World/KorektaBramy20261122/Materialy/Czerwony/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.68, 0.035, 0.025)
+                    float inputs:roughness = 0.65
+                    token outputs:surface
+                }
+            }
+
+            def Material "Szary"
+            {
+                token outputs:surface.connect = </World/KorektaBramy20261122/Materialy/Szary/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.32, 0.34, 0.34)
+                    float inputs:roughness = 0.65
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "K000" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.458332049243824, -0.5539563467895467, -0.0031500000000000217, 0), (0.12428507780534163, 0.3271898828431515, -3.516811077347356e-17, 0), (0.00004719075228183257, -0.000017925695831649243, 0.024999949033994617, 0), (56.165773107728164, 22.44291493124314, 0.6241250254830026, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.458391348654661, -0.5539788720333765, -0.0027205651659074205, 0), (0.26639184818369943, 0.7011180811250968, 0.03637589740058679, 0), (-0.00038934504595471034, -0.0011476098684949359, 0.02497061076595692, 0), (56.36129350712474, 22.95762532309132, 0.6425414620274785, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K002" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.206727065126318, -1.597951000354441, -0.007059999999999983, 0), (0.12428507780534272, 0.3271898828431509, -2.919716427999639e-17, 0), (0.00003666599571421023, -0.000013927802689225615, 0.02499996923240248, 0), (58.998307927291506, 21.366959258724584, 0.6190200153837988, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K003" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.206774902767414, -1.5979691717749442, -0.006097342063633215, 0), (0.26639017893843614, 0.7011482101698809, 0.037769638455754234, 0), (-0.00041484674795964145, -0.0011873867359896303, 0.024968340251504573, 0), (59.19383143807458, 21.88167845313016, 0.6383996105743704, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K004" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.0197614177873975, -1.5269309558942579, -0.0003800000000000487, 0), (0.12428507780534297, 0.32718988284315076, -1.6715956718867503e-18, 0), (0.000002065318189284444, -7.845237438806056e-7, 0.024999999902379666, 0), (63.11156946908711, 19.804511708960767, 0.6153000000488102, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K005" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.01976418476754, -1.5269320069485859, -0.00032818204408400267, 0), (0.2663288826592245, 0.7011226246285082, 0.038781956139448556, 0), (-0.00045665395670435084, -0.0012075421929987442, 0.024966643927767988, 0), (63.30710348021052, 20.319269367492243, 0.6347334271258661, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K006" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.4305534154063255, -0.9232605779825671, -0.00022999999999995412, 0), (0.12428507780534243, 0.327189882843151, -1.6217262512113316e-18, 0), (0.000002067408592293016, -7.853177962464895e-7, 0.024999999902181956, 0), (66.33672688463875, 18.579415942419388, 0.6149950000489091, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K007" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.4305561911278653, -0.9232616323573678, -0.0001986365904814603, 0), (0.26632851803915236, 0.7011216384173151, 0.038865083768761056, 0), (-0.0004576328158142137, -0.0012101245142370524, 0.024966500973623292, 0), (66.53226157146054, 19.09417538371331, 0.634459889333384, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K008" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.729757683186018, -1.0369151487704942, -0.0018869926157307098, 0), (0.7102924501012412, 1.869720244125696, 0.09805437209548118, 0), (-0.0004196126414983069, -0.001150102831489855, 0.02497000578109853, 0), (57.68155632119127, 23.92694260940498, 0.7094312656364142, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K009" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7296984511486397, -1.0368926491188846, 0, 0), (2.130601333805918, 5.608969420168413, 0, 0), (-0, 0, 0.025, 0), (59.10176265089599, 27.66572407296366, 0.7575000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K010" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7297041459813727, -1.036894812335923, -0.0011045477589032137, 0), (0.7101979078360272, 1.869666950532858, -0.016104614763252877, 0), (0.00008032189953618381, 0.00018482320779293661, 0.024999187762291722, 0), (60.52212180011678, 31.404940451175534, 0.7488958964708412, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K011" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7297312372439575, -1.036905103117682, -0.0023079140833951618, 0), (0.5716795379349969, 1.5050884586434443, -0.0443738427255971, 0), (0.0002630477389431622, 0.0006368699467357091, 0.0249905022470134, 0), (61.16298743442087, 33.09208228022018, 0.7191639454628074, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K012" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.066531300818946, -1.544696781967515, -0.0012972926158002608, 0), (0.7102523781019343, 1.869707421888291, 0.10212747638707874, 0), (-0.00044575317552597755, -0.0011944475950116098, 0.024967470818032002, 0), (61.80883993380539, 22.359209849412327, 0.7071011635071701, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K013" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.066502829622097, -1.544685967009287, 0, 0), (2.1306013338059144, 5.608969420168413, 0, 0), (-0, 0, 0.025, 0), (63.22902931590325, 26.0979565915048, 0.7575000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K014" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.066661100733382, -1.5447460872587566, -0.01779614715689116, 0), (0.7101728499368009, 1.8700606970299938, -0.04139328766040493, 0), (0.0002792491517800074, 0.0004471977208244716, 0.024994440063936613, 0), (64.64922524230823, 29.83687388772781, 0.7279156791948613, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K015" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.066875447585815, -1.5448275082214111, -0.03718602071865506, 0), (0.5713550863167813, 1.5052580674787, -0.04663304071776888, 0), (0.0004567032101044175, 0.000600797319200489, 0.0249886066990363, 0), (65.29014958156746, 31.52431257426412, 0.6920065910050575, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K016" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7857912580712725, -1.0581998448430252, -0.0000958140605467722, 0), (0.71020531437489, 1.8696599165525867, 0.10356116942309876, 0), (-0.00045831585826490017, -0.0012088117989736118, 0.024966552036849724, 0), (65.87068539742096, 20.816335270859017, 0.7057840461931416, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K017" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7857881453503297, -1.0581986624569404, 0, 0), (2.1306013338059078, 5.608969420168417, 0, 0), (-0, 0, 0.025, 0), (67.29085800434189, 24.555046125607014, 0.7575000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K018" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.785989729401799, -1.058275235391603, 0.023528018191022307, 0), (0.7105161334270204, 1.8698801923776924, -0.027318474260790353, 0), (-0.00006324966677820531, 0.00038923178147348166, 0.024996889768528072, 0), (68.71117395213206, 28.29438055255646, 0.7556031584490676, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K019" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.7863637676919053, -1.058417316123391, 0.05969075229631378, 0), (0.572372657785883, 1.5050801004241352, -0.030751745619717493, 0), (-0.00029830781743624563, 0.0006240482316471034, 0.024990429693197248, 0), (69.35217051274245, 29.9816144124132, 0.7211147903999868, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K020" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.3462060681176875, -0.5113646071942848, 0.004806506475305792, 0), (0.5717686039234581, 1.505063278695561, -0.017116766338023254, 0), (0.000016376028355451776, 0.0002780808624044993, 0.024998448009019673, 0), (71.41817575654156, 29.196819765425655, 0.7475559703662176, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K021" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.6826908260505395, -0.6391804001417853, 0, 0), (0.13848908669738372, 0.3645830123109421, -0.010724999999999988, 0), (0.00024403914297058032, 0.0006424515316532568, 0.02499055223331759, 0), (58.98471312263997, 34.989230600341195, 0.6928672238833411, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K022" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.6826908260505333, -0.639180400141783, 0, 0), (0.710200444601979, 1.869656473389476, -0.04999999999999992, 0), (0.00022186831591942187, 0.0005840851498357573, 0.02499219116020307, 0), (59.40906897370317, 36.106379526382305, 0.6625039044198985, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K023" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.804484710084217, -1.0653006669029663, 0, 0), (0.1384890866973833, 0.36458301231094226, -0.010724999999999988, 0), (0.00024403914297057964, 0.0006424515316532571, 0.024990552233317587, 0), (61.22830089070733, 34.136990066818825, 0.6928672238833412, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K024" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.8044847100842136, -1.0653006669029648, 0, 0), (0.7102004446019772, 1.8696564733894774, -0.04999999999999993, 0), (0.00022186831591942122, 0.0005840851498357575, 0.02499219116020307, 0), (61.65265674177054, 35.254138992859936, 0.6625039044198985, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K025" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (5.141649653851297, -1.9530870628510864, -0.04951340859761736, 0), (0.13839970371798616, 0.3646319441146298, -0.011211993953591732, 0), (0.00046540659886705005, 0.0005917216055836344, 0.024988662674085154, 0), (65.2012077284066, 32.62783294119865, 0.6678683699385619, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K026" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (5.141661530107707, -1.9530915741197086, -0.025000516518253756, 0), (0.7102051489114162, 1.8699889133089367, -0.025003388960117515, 0), (0.00021718009097062841, 0.0002517592574524356, 0.024997788903908545, 0), (65.6257345581337, 33.74527525525452, 0.66249915280886, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K027" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (3.552531583829446, -1.349450846296007, 0.0961049853599139, 0), (0.13870107695920522, 0.36458583765309577, -0.007796572024024006, 0), (-0.00041326798901106503, 0.0006915621955705732, 0.024987015654113567, 0), (69.54852256159795, 30.97664494723141, 0.6933532208010174, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K028" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (3.5529622115569057, -1.3496144228716256, 0.050008655011251506, 0), (0.7112592620226189, 1.8705903527880365, -0.050022564662002604, 0), (-0.0000855375212174473, 0.0007007973236137212, 0.02499002934059262, 0), (69.97317471073733, 32.09287135140317, 0.6375292501775822, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K029" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.121793884033685, -0.42612026676118364, 0, 0), (0.13848908669738272, 0.3645830123109424, -0.003900000000000015, 0), (0.00008877061715534798, 0.0002336953746970579, 0.02499875009374219, 0), (71.88542042329023, 30.08905191066605, 0.739450624953129, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K030" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.1217938840336847, -0.42612026676118353, 0, 0), (0.7102004446019741, 1.8696564733894785, -0.09999999999999998, 0), (0.0004433214719489391, 0.001167077359809896, 0.02496880847194612, 0), (72.30958791351252, 31.205704962523704, 0.6875155957640269, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K031" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.6826908260505502, -0.6391804001417895, 0, 0), (1.775501111504941, 4.674141183473672, 0.125, 0), (-0.00022186831591942307, -0.0005840851498357605, 0.02499219116020307, 0), (60.65214162007254, 39.37886243996372, 0.7000039044198985, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K032" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.682690826050539, -0.6391804001417851, 0, 0), (1.775501111504944, 4.67414118347368, 0, 0), (-0, 0, 0.025, 0), (62.42753179741951, 44.052711580862486, 0.7625000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "StykChodnika_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(65.05931, 17.954191, 0.62738), (67.61414, 19.204641, 0.62761)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(65.05931, 18.87745, 0.62761), (67.48986, 17.954191, 0.62738), (65.18359, 19.204641, 0.62761), (67.61414, 18.28138, 0.62738)]
+            texCoord2f[] primvars:st = [(76.25, -0.05), (77.55, -0.05), (76.25, 0.125), (77.55, 0.125)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "PodstawaFasady_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(65.18359, 18.28138, 0.62738), (67.88047, 19.905762, 0.66644365)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(65.18359, 19.204641, 0.62761), (67.61414, 18.28138, 0.62738), (65.44992, 19.905762, 0.66644365), (67.88047, 18.982502, 0.66627634)]
+            texCoord2f[] primvars:st = [(76.25, 0.125), (77.55, 0.125), (76.25, 0.5), (77.55, 0.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(55.96141, 22.473137, 0.67006314), (59.40131, 25.379686, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(55.96141, 23.510029, 0.67383707), (58.691113, 22.473137, 0.67006314), (56.67161, 25.379686, 0.77), (59.40131, 24.342793, 0.77)]
+            texCoord2f[] primvars:st = [(71.175, 0.5), (72.635, 0.5), (71.175, 1.5), (72.635, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(56.67161, 24.342793, 0.77), (61.531914, 30.988655, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(56.67161, 25.379686, 0.77), (59.40131, 24.342793, 0.77), (58.802216, 30.988655, 0.77), (61.531914, 29.951763, 0.77)]
+            texCoord2f[] primvars:st = [(71.175, 1.5), (72.635, 1.5), (71.175, 4.5), (72.635, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_0_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.802216, 29.951763, 0.7527909), (62.24211, 32.85831, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(58.802216, 30.988655, 0.77), (61.531914, 29.951763, 0.77), (59.512413, 32.85831, 0.755), (62.24211, 31.821419, 0.7527909)]
+            texCoord2f[] primvars:st = [(71.175, 4.5), (72.635, 4.5), (71.175, 5.5), (72.635, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_0_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.512413, 31.821419, 0.7083183), (62.813824, 34.363384, 0.755)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(59.512413, 32.85831, 0.755), (62.24211, 31.821419, 0.7527909), (60.084126, 34.363384, 0.710725), (62.813824, 33.326492, 0.7083183)]
+            texCoord2f[] primvars:st = [(71.175, 5.5), (72.635, 5.5), (71.175, 6.305), (72.635, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(60.130478, 22.52113, 0.77), (66.32758, 29.674784, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(60.130478, 24.065815, 0.77), (64.19698, 22.52113, 0.77), (62.261078, 29.674784, 0.77), (66.32758, 28.130098, 0.77)]
+            texCoord2f[] primvars:st = [(73.025, 1.5), (75.2, 1.5), (73.025, 4.5), (75.2, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_1_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.261078, 28.130098, 0.7108182), (67.03778, 31.544441, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(62.261078, 29.674784, 0.77), (66.32758, 28.130098, 0.77), (62.97128, 31.544441, 0.7464091), (67.03778, 29.999754, 0.7108182)]
+            texCoord2f[] primvars:st = [(73.025, 4.5), (75.2, 4.5), (73.025, 5.5), (75.2, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_1_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.97128, 29.999754, 0.66259134), (67.60949, 33.049515, 0.7464091)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(62.97128, 31.544441, 0.7464091), (67.03778, 29.999754, 0.7108182), (63.54299, 33.049515, 0.7013657), (67.60949, 31.504827, 0.66259134)]
+            texCoord2f[] primvars:st = [(73.025, 5.5), (75.2, 5.5), (73.025, 6.305), (75.2, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_2_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(64.832664, 21.221462, 0.77), (69.749054, 27.88863, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(64.832664, 22.279661, 0.77), (67.618454, 21.221462, 0.77), (66.963264, 27.88863, 0.77), (69.749054, 26.830431, 0.77)]
+            texCoord2f[] primvars:st = [(75.54, 1.5), (77.03, 1.5), (75.54, 4.5), (77.03, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_2_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(66.963264, 26.830431, 0.7191579), (70.45925, 29.758287, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(66.963264, 27.88863, 0.77), (69.749054, 26.830431, 0.77), (67.67346, 29.758287, 0.7191579), (70.45925, 28.700089, 0.76621056)]
+            texCoord2f[] primvars:st = [(75.54, 4.5), (77.03, 4.5), (75.54, 5.5), (77.03, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Przejazd_2_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.67346, 28.700089, 0.6757726), (71.03097, 31.263361, 0.76621056)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(67.67346, 29.758287, 0.7191579), (70.45925, 28.700089, 0.76621056), (68.24518, 31.263361, 0.6757726), (71.03097, 30.205162, 0.74807686)]
+            texCoord2f[] primvars:st = [(75.54, 5.5), (77.03, 5.5), (75.54, 6.305), (77.03, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "StykScianyWschod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(70.45925, 28.188744, 0.74807686), (72.37712, 30.205162, 0.77)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(70.45925, 28.700089, 0.76621056), (71.805405, 28.188744, 0.77), (71.03097, 30.205162, 0.74807686), (72.37712, 29.693817, 0.7539)]
+            texCoord2f[] primvars:st = [(77.03, 5.5), (77.75, 5.5), (77.03, 6.305), (77.75, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.074245, 34.48767, 0.7), (59.895424, 35.491432, 0.710725)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(58.074245, 35.12685, 0.710725), (59.756935, 34.48767, 0.710725), (58.212734, 35.491432, 0.7), (59.895424, 34.852253, 0.7)]
+            texCoord2f[] primvars:st = [(70.1, 6.305), (71, 6.305), (70.1, 6.5), (71, 6.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.212734, 34.852253, 0.65), (60.605625, 37.36109, 0.7)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(58.212734, 35.491432, 0.7), (59.895424, 34.852253, 0.7), (58.922935, 37.36109, 0.65), (60.605625, 36.72191, 0.65)]
+            texCoord2f[] primvars:st = [(70.1, 6.5), (71, 6.5), (70.1, 7.5), (71, 7.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.756935, 33.42237, 0.7), (62.69991, 34.852253, 0.710725)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(59.756935, 34.48767, 0.710725), (62.56142, 33.42237, 0.710725), (59.895424, 34.852253, 0.7), (62.69991, 33.786953, 0.7)]
+            texCoord2f[] primvars:st = [(71, 6.305), (72.5, 6.305), (71, 6.5), (72.5, 6.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.895424, 33.786953, 0.65), (63.41011, 36.72191, 0.7)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(59.895424, 34.852253, 0.7), (62.69991, 33.786953, 0.7), (60.605625, 36.72191, 0.65), (63.41011, 35.65661, 0.65)]
+            texCoord2f[] primvars:st = [(71, 6.5), (72.5, 6.5), (71, 7.5), (72.5, 7.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_2_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.56142, 31.469318, 0.65), (67.84147, 33.786953, 0.710725)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(62.56142, 33.42237, 0.710725), (67.70297, 31.469318, 0.6617), (62.69991, 33.786953, 0.7), (67.84147, 31.8339, 0.65)]
+            texCoord2f[] primvars:st = [(72.5, 6.305), (75.25, 6.305), (72.5, 6.5), (75.25, 6.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_2_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.69991, 31.8339, 0.65), (68.55167, 35.65661, 0.7)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(62.69991, 33.786953, 0.7), (67.84147, 31.8339, 0.65), (63.41011, 35.65661, 0.65), (68.55167, 33.703556, 0.65)]
+            texCoord2f[] primvars:st = [(72.5, 6.5), (75.25, 6.5), (72.5, 7.5), (75.25, 7.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_3_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.70297, 30.119938, 0.65), (71.393814, 31.8339, 0.7539)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(67.70297, 31.469318, 0.6617), (71.255325, 30.119938, 0.7539), (67.84147, 31.8339, 0.65), (71.393814, 30.48452, 0.75)]
+            texCoord2f[] primvars:st = [(75.25, 6.305), (77.15, 6.305), (75.25, 6.5), (77.15, 6.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_3_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.84147, 30.48452, 0.65), (72.10401, 33.703556, 0.75)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(67.84147, 31.8339, 0.65), (71.393814, 30.48452, 0.75), (68.55167, 33.703556, 0.65), (72.10401, 32.354176, 0.65)]
+            texCoord2f[] primvars:st = [(75.25, 6.5), (77.15, 6.5), (75.25, 7.5), (77.15, 7.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_4_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(71.255325, 29.693817, 0.75), (72.51561, 30.48452, 0.7539)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(71.255325, 30.119938, 0.7539), (72.37712, 29.693817, 0.7539), (71.393814, 30.48452, 0.75), (72.51561, 30.0584, 0.75)]
+            texCoord2f[] primvars:st = [(77.15, 6.305), (77.75, 6.305), (77.15, 6.5), (77.75, 6.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plac_4_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(71.393814, 30.0584, 0.65), (73.22581, 32.354176, 0.75)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(71.393814, 30.48452, 0.75), (72.51561, 30.0584, 0.75), (72.10401, 32.354176, 0.65), (73.22581, 31.928057, 0.65)]
+            texCoord2f[] primvars:st = [(77.15, 6.5), (77.75, 6.5), (77.15, 7.5), (77.75, 7.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "ZachodniStyk_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.922935, 36.72191, 0.65), (62.381126, 42.035233, 0.775)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(58.922935, 37.36109, 0.65), (60.605625, 36.72191, 0.65), (60.698437, 42.035233, 0.775), (62.381126, 41.39605, 0.775)]
+            texCoord2f[] primvars:st = [(70.1, 7.5), (71, 7.5), (70.1, 10), (71, 10)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "ZachodniStyk_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(60.698437, 41.39605, 0.775), (64.15663, 46.709373, 0.775)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Plyty>
+            point3f[] points = [(60.698437, 42.035233, 0.775), (62.381126, 41.39605, 0.775), (62.473938, 46.709373, 0.775), (64.15663, 46.07019, 0.775)]
+            texCoord2f[] primvars:st = [(70.1, 10), (71, 10), (70.1, 12.5), (71, 12.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["road"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(56.195118, 23.421255, 0.66946995), (56.90532, 25.29091, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(56.195118, 23.421255, 0.66946995), (56.90532, 25.29091, 0.766), (56.195118, 23.421255, 0.84), (56.90532, 25.29091, 0.84)]
+            texCoord2f[] primvars:st = [(71.3, 0.5), (71.3, 1.5), (71.3, 0.5), (71.3, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(56.90532, 25.29091, 0.766), (59.035923, 30.89988, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(56.90532, 25.29091, 0.766), (59.035923, 30.89988, 0.766), (56.90532, 25.29091, 0.84), (59.035923, 30.89988, 0.84)]
+            texCoord2f[] primvars:st = [(71.3, 1.5), (71.3, 4.5), (71.3, 1.5), (71.3, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_0_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.035923, 30.89988, 0.751), (59.74612, 32.769535, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(59.035923, 30.89988, 0.766), (59.74612, 32.769535, 0.751), (59.035923, 30.89988, 0.84), (59.74612, 32.769535, 0.84)]
+            texCoord2f[] primvars:st = [(71.3, 4.5), (71.3, 5.5), (71.3, 4.5), (71.3, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_0_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.74612, 32.769535, 0.706725), (60.317833, 34.27461, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(59.74612, 32.769535, 0.751), (60.317833, 34.27461, 0.706725), (59.74612, 32.769535, 0.84), (60.317833, 34.27461, 0.84)]
+            texCoord2f[] primvars:st = [(71.3, 5.5), (71.3, 6.305), (71.3, 5.5), (71.3, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.504147, 22.544157, 0.66629136), (59.214344, 24.413813, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(58.504147, 22.544157, 0.66629136), (59.214344, 24.413813, 0.766), (58.504147, 22.544157, 0.84), (59.214344, 24.413813, 0.84)]
+            texCoord2f[] primvars:st = [(72.535, 0.5), (72.535, 1.5), (72.535, 0.5), (72.535, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.214344, 24.413813, 0.766), (61.344948, 30.022783, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(59.214344, 24.413813, 0.766), (61.344948, 30.022783, 0.766), (59.214344, 24.413813, 0.84), (61.344948, 30.022783, 0.84)]
+            texCoord2f[] primvars:st = [(72.535, 1.5), (72.535, 4.5), (72.535, 1.5), (72.535, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_1_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(61.344948, 30.022783, 0.75042725), (62.05515, 31.892439, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(61.344948, 30.022783, 0.766), (62.05515, 31.892439, 0.75042725), (61.344948, 30.022783, 0.84), (62.05515, 31.892439, 0.84)]
+            texCoord2f[] primvars:st = [(72.535, 4.5), (72.535, 5.5), (72.535, 4.5), (72.535, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_1_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.05515, 31.892439, 0.70610106), (62.626858, 33.397514, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(62.05515, 31.892439, 0.75042725), (62.626858, 33.397514, 0.70610106), (62.05515, 31.892439, 0.84), (62.626858, 33.397514, 0.84)]
+            texCoord2f[] primvars:st = [(72.535, 5.5), (72.535, 6.305), (72.535, 5.5), (72.535, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_2_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(59.616592, 22.121588, 0.66493356), (60.32679, 23.991243, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(59.616592, 22.121588, 0.66493356), (60.32679, 23.991243, 0.766), (59.616592, 22.121588, 0.84), (60.32679, 23.991243, 0.84)]
+            texCoord2f[] primvars:st = [(73.13, 0.5), (73.13, 1.5), (73.13, 0.5), (73.13, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_2_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(60.32679, 23.991243, 0.766), (62.457394, 29.600214, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(60.32679, 23.991243, 0.766), (62.457394, 29.600214, 0.766), (60.32679, 23.991243, 0.84), (62.457394, 29.600214, 0.84)]
+            texCoord2f[] primvars:st = [(73.13, 1.5), (73.13, 4.5), (73.13, 1.5), (73.13, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_2_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.457394, 29.600214, 0.7406909), (63.16759, 31.46987, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(62.457394, 29.600214, 0.766), (63.16759, 31.46987, 0.7406909), (62.457394, 29.600214, 0.84), (63.16759, 31.46987, 0.84)]
+            texCoord2f[] primvars:st = [(73.13, 4.5), (73.13, 5.5), (73.13, 4.5), (73.13, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_2_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(63.16759, 31.46987, 0.6954938), (63.739304, 32.974945, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(63.16759, 31.46987, 0.7406909), (63.739304, 32.974945, 0.6954938), (63.16759, 31.46987, 0.84), (63.739304, 32.974945, 0.84)]
+            texCoord2f[] primvars:st = [(73.13, 5.5), (73.13, 6.305), (73.13, 5.5), (73.13, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_3_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(63.290466, 20.726044, 0.6625921), (64.00066, 22.5957, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(63.290466, 20.726044, 0.6625921), (64.00066, 22.5957, 0.766), (63.290466, 20.726044, 0.84), (64.00066, 22.5957, 0.84)]
+            texCoord2f[] primvars:st = [(75.095, 0.5), (75.095, 1.5), (75.095, 0.5), (75.095, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_3_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(64.00066, 22.5957, 0.766), (66.13126, 28.20467, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(64.00066, 22.5957, 0.766), (66.13126, 28.20467, 0.766), (64.00066, 22.5957, 0.84), (66.13126, 28.20467, 0.84)]
+            texCoord2f[] primvars:st = [(75.095, 1.5), (75.095, 4.5), (75.095, 1.5), (75.095, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_3_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(66.13126, 28.20467, 0.7085364), (66.84147, 30.074326, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(66.13126, 28.20467, 0.766), (66.84147, 30.074326, 0.7085364), (66.13126, 28.20467, 0.84), (66.84147, 30.074326, 0.84)]
+            texCoord2f[] primvars:st = [(75.095, 4.5), (75.095, 5.5), (75.095, 4.5), (75.095, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_3_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(66.84147, 30.074326, 0.6604632), (67.41318, 31.5794, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(66.84147, 30.074326, 0.7085364), (67.41318, 31.5794, 0.6604632), (66.84147, 30.074326, 0.84), (67.41318, 31.5794, 0.84)]
+            texCoord2f[] primvars:st = [(75.095, 5.5), (75.095, 6.305), (75.095, 5.5), (75.095, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_4_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(64.31878, 20.335434, 0.6625214), (65.02898, 22.20509, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(64.31878, 20.335434, 0.6625214), (65.02898, 22.20509, 0.766), (64.31878, 20.335434, 0.84), (65.02898, 22.20509, 0.84)]
+            texCoord2f[] primvars:st = [(75.645, 0.5), (75.645, 1.5), (75.645, 0.5), (75.645, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_4_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(65.02898, 22.20509, 0.766), (67.15958, 27.814058, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(65.02898, 22.20509, 0.766), (67.15958, 27.814058, 0.766), (65.02898, 22.20509, 0.84), (67.15958, 27.814058, 0.84)]
+            texCoord2f[] primvars:st = [(75.645, 1.5), (75.645, 4.5), (75.645, 1.5), (75.645, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_4_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.15958, 27.814058, 0.7184737), (67.86978, 29.683716, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(67.15958, 27.814058, 0.766), (67.86978, 29.683716, 0.7184737), (67.15958, 27.814058, 0.84), (67.86978, 29.683716, 0.84)]
+            texCoord2f[] primvars:st = [(75.645, 4.5), (75.645, 5.5), (75.645, 4.5), (75.645, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_4_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.86978, 29.683716, 0.6768679), (68.44149, 31.18879, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(67.86978, 29.683716, 0.7184737), (68.44149, 31.18879, 0.6768679), (67.86978, 29.683716, 0.84), (68.44149, 31.18879, 0.84)]
+            texCoord2f[] primvars:st = [(75.645, 5.5), (75.645, 6.305), (75.645, 5.5), (75.645, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_5_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(66.72128, 19.422825, 0.66235614), (67.43149, 21.292482, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(66.72128, 19.422825, 0.66235614), (67.43149, 21.292482, 0.766), (66.72128, 19.422825, 0.84), (67.43149, 21.292482, 0.84)]
+            texCoord2f[] primvars:st = [(76.93, 0.5), (76.93, 1.5), (76.93, 0.5), (76.93, 1.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_5_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.43149, 21.292482, 0.766), (69.56209, 26.901451, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(67.43149, 21.292482, 0.766), (69.56209, 26.901451, 0.766), (67.43149, 21.292482, 0.84), (69.56209, 26.901451, 0.84)]
+            texCoord2f[] primvars:st = [(76.93, 1.5), (76.93, 4.5), (76.93, 1.5), (76.93, 4.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_5_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(69.56209, 26.901451, 0.75905263), (70.272285, 28.771109, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(69.56209, 26.901451, 0.766), (70.272285, 28.771109, 0.75905263), (69.56209, 26.901451, 0.84), (70.272285, 28.771109, 0.84)]
+            texCoord2f[] primvars:st = [(76.93, 4.5), (76.93, 5.5), (76.93, 4.5), (76.93, 5.5)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolSciany_5_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(70.272285, 28.771109, 0.7392242), (70.844, 30.276182, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(70.272285, 28.771109, 0.75905263), (70.844, 30.276182, 0.7392242), (70.272285, 28.771109, 0.84), (70.844, 30.276182, 0.84)]
+            texCoord2f[] primvars:st = [(76.93, 5.5), (76.93, 6.305), (76.93, 5.5), (76.93, 6.305)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolFilar_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(58.206223, 21.404016, 0.62100226), (59.36541, 21.84434, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(58.206223, 21.84434, 0.62100226), (59.36541, 21.404016, 0.62100226), (58.206223, 21.84434, 0.84), (59.36541, 21.404016, 0.84)]
+            texCoord2f[] primvars:st = [(72.52, 0.12), (73.14, 0.12), (72.52, 0.12), (73.14, 0.12)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolFilar_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.602364, 32.97719, 0.6890347), (63.76155, 33.417515, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(62.602364, 33.417515, 0.6890347), (63.76155, 32.97719, 0.6890347), (62.602364, 33.417515, 0.84), (63.76155, 32.97719, 0.84)]
+            texCoord2f[] primvars:st = [(72.52, 6.31), (73.14, 6.31), (72.52, 6.31), (73.14, 6.31)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolFilar_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(63.001892, 19.614311, 0.6177143), (64.07694, 20.022676, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(63.001892, 20.022676, 0.6177143), (64.07694, 19.614311, 0.6177143), (63.001892, 20.022676, 0.84), (64.07694, 19.614311, 0.84)]
+            texCoord2f[] primvars:st = [(75.085, 0.12), (75.66, 0.12), (75.085, 0.12), (75.66, 0.12)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolFilar_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(67.39803, 31.187485, 0.654343), (68.47308, 31.59585, 0.84)]
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Beton>
+            point3f[] points = [(67.39803, 31.59585, 0.654343), (68.47308, 31.187485, 0.654343), (67.39803, 31.59585, 0.84), (68.47308, 31.187485, 0.84)]
+            texCoord2f[] primvars:st = [(75.085, 6.31), (75.66, 6.31), (75.085, 6.31), (75.66, 6.31)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "SzlabanPodstawa" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Szary>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.2804484710084209, -0.10653006669029601, 0, 0), (0.13493808447437494, 0.3552347299439998, 0, 0), (0, 0, 0.96, 0), (61.98089911227274, 27.641781709445738, 1.25, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Bialy>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868534, -0.17115830714907196, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (62.34548212458367, 27.50329262274836, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Czerwony>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868799, -0.17115830714908206, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (62.794199678197174, 27.332844516043878, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Bialy>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868534, -0.17115830714907196, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (63.24291723181065, 27.1623964093394, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Czerwony>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868534, -0.17115830714907196, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (63.6916347854241, 26.99194830263494, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Bialy>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868799, -0.17115830714908206, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (64.14035233903758, 26.82150019593046, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Czerwony>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868534, -0.17115830714907196, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (64.58906989265108, 26.651052089225978, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "SzlabanRamie_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+        )
+        {
+            rel material:binding = </World/KorektaBramy20261122/Materialy/Bialy>
+            token[] semantics:labels:class = ["barrier"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.4505872100868799, -0.17115830714908206, 0, 0), (0.033734521118593735, 0.08880868248599995, 0, 0), (0, 0, 0.115, 0), (65.03778744626453, 26.480603982521508, 1.6400000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "AudimaxWschodNowy"
+    {
+        over "PrzyBramiePlytka_0" (
+            active = false
+        )
+        {
+        }
+
+        over "PrzyBramiePlytka_1" (
+            active = false
+        )
+        {
+        }
+
+        over "PrzyBramiePlytka_2" (
+            active = false
+        )
+        {
+        }
+
+        over "PrzedBramaZachod" (
+            active = false
+        )
+        {
+        }
+
+        over "PrzedBramaWschod" (
+            active = false
+        )
+        {
+        }
+
+        over "Kolizje"
+        {
+            over "K0071" (
+                active = false
+            )
+            {
+            }
+
+            over "K0072" (
+                active = false
+            )
+            {
+            }
+
+            over "K0073" (
+                active = false
+            )
+            {
+            }
+
+            over "K0074" (
+                active = false
+            )
+            {
+            }
+
+            over "K0083" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+

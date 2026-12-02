@@ -1,0 +1,242 @@
+{
+  "name": "Institut für Elektrophysik (TUM N4)",
+  "site_code": "0104",
+  "citygml_id": "DEBY_LOD2_4959461",
+  "osm_id": "way/22744229",
+  "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+  "point_count": 1526906,
+  "sample_stride": 2,
+  "footprint_m2": 906.4021000020518,
+  "extent_xy_m": [
+    31.97856396854739,
+    29.032886567692458
+  ],
+  "measured_wall_faces": [
+    {
+      "ends_xy": [
+        [
+          149.543,
+          337.744
+        ],
+        [
+          149.495,
+          358.457
+        ]
+      ],
+      "length_m": 20.713,
+      "points_near_wall": 56413,
+      "median_abs_plane_offset_m": 0.03
+    },
+    {
+      "ends_xy": [
+        [
+          149.495,
+          358.457
+        ],
+        [
+          141.691,
+          358.499
+        ]
+      ],
+      "length_m": 7.803,
+      "points_near_wall": 24970,
+      "median_abs_plane_offset_m": 0.02
+    },
+    {
+      "ends_xy": [
+        [
+          141.696,
+          358.853
+        ],
+        [
+          117.898,
+          358.928
+        ]
+      ],
+      "length_m": 23.797,
+      "points_near_wall": 84995,
+      "median_abs_plane_offset_m": 0.02
+    },
+    {
+      "ends_xy": [
+        [
+          117.898,
+          358.928
+        ],
+        [
+          117.868,
+          351.91
+        ]
+      ],
+      "length_m": 7.018,
+      "points_near_wall": 9950,
+      "median_abs_plane_offset_m": 0.026
+    },
+    {
+      "ends_xy": [
+        [
+          117.571,
+          351.904
+        ],
+        [
+          117.564,
+          330.378
+        ]
+      ],
+      "length_m": 21.525,
+      "points_near_wall": 38424,
+      "median_abs_plane_offset_m": 0.03
+    },
+    {
+      "ends_xy": [
+        [
+          117.564,
+          330.378
+        ],
+        [
+          125.12,
+          330.371
+        ]
+      ],
+      "length_m": 7.555,
+      "points_near_wall": 13699,
+      "median_abs_plane_offset_m": 0.026
+    },
+    {
+      "ends_xy": [
+        [
+          125.117,
+          331.504
+        ],
+        [
+          129.853,
+          331.484
+        ]
+      ],
+      "length_m": 4.736,
+      "points_near_wall": 1609,
+      "median_abs_plane_offset_m": 0.238
+    },
+    {
+      "ends_xy": [
+        [
+          129.839,
+          329.971
+        ],
+        [
+          149.155,
+          329.895
+        ]
+      ],
+      "length_m": 19.316,
+      "points_near_wall": 36295,
+      "median_abs_plane_offset_m": 0.017
+    },
+    {
+      "ends_xy": [
+        [
+          149.155,
+          329.895
+        ],
+        [
+          149.198,
+          337.752
+        ]
+      ],
+      "length_m": 7.857,
+      "points_near_wall": 19758,
+      "median_abs_plane_offset_m": 0.028
+    }
+  ],
+  "roof_fit": [
+    {
+      "surface": 0,
+      "area_m2": 75.65,
+      "inliers": 29349,
+      "median_m": 0.014486243502215501
+    },
+    {
+      "surface": 1,
+      "area_m2": 213.67,
+      "inliers": 118084,
+      "median_m": 0.032549275881946116
+    },
+    {
+      "surface": 2,
+      "area_m2": 166.51,
+      "inliers": 106080,
+      "median_m": 0.02195406547590295
+    },
+    {
+      "surface": 3,
+      "area_m2": 21.89,
+      "inliers": 11468,
+      "median_m": 0.022867889681037923
+    },
+    {
+      "surface": 4,
+      "area_m2": 167.29,
+      "inliers": 96808,
+      "median_m": 0.02971871288260175
+    },
+    {
+      "surface": 5,
+      "area_m2": 117.72,
+      "inliers": 50447,
+      "median_m": 0.03489726947366023
+    },
+    {
+      "surface": 6,
+      "area_m2": 143.66,
+      "inliers": 90868,
+      "median_m": 0.017672211488610756
+    }
+  ],
+  "roof_nearest_plane_cells": 606,
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "wall": 14,
+    "window": 251,
+    "drainpipe": 4,
+    "door": 7,
+    "curtain_wall": 1,
+    "covered_frontage": 1,
+    "entrance_approach": 1,
+    "stairs": 1,
+    "canopy": 1,
+    "external_stair": 1,
+    "roof": 1,
+    "flat_roof": 2,
+    "lower_stair_roof": 1,
+    "technical_flat_roof": 1,
+    "roof_pitch": 5,
+    "east_pitch": 1,
+    "southwest_pitch": 1,
+    "north_pitch": 1,
+    "south_pitch": 1,
+    "west_pitch": 1,
+    "roof_equipment": 1
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "campus": "https://nav.tum.de/building/n4",
+    "courtyard_reference": "https://nav.tum.de/cdn/lg/0104_0.webp",
+    "courtyard_photo_credit": "David Bonello (CC0 1.0)",
+    "citygml": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/22744229",
+    "architectural_archive": "https://webarchiv.typo3.tum.de/static/AR/fak-ar/fileadmin/w00bfl/www/02_Aktuell/04_Publikationen/01_Buecher/TUM_Bauten_Kunst_Beispielseiten.compressed.pdf"
+  },
+  "limitations": [
+    "Exterior only. The lower south frontage behind the canopy is partly occluded.",
+    "The visible escape stair runs inform the geometry of screened runs and railings.",
+    "Roof equipment shapes and material albedos are approximations based on the scan and photo."
+  ],
+  "placement_checks": {
+    "osm_overlap_fraction_of_citygml": 0.96415,
+    "n3_cadastral_wall_gap_m": 14.8203,
+    "minimum_y_of_n4_south_approach_m": 324.51,
+    "maximum_y_of_u_trakt_solids_m": 315.3418,
+    "coordinate_frame_for_y": "survey axes and origin of N4"
+  }
+}

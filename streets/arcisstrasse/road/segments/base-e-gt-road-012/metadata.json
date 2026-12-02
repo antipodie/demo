@@ -1,0 +1,70 @@
+{
+  "segment_id": "base-e-gt-road-012",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-gt-road-012",
+  "source_prim": "/World/Siec/Road/E_GT_road_012",
+  "standalone_prim": "/World/Network/Road/E_GT_road_012",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      178.3345184326172,
+      84.3387222290039,
+      0.5875292420387268
+    ],
+    [
+      196.6742401123047,
+      99.27568054199219,
+      0.6949205994606018
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_GT_road_012",
+  "main_scene_prim": "/World/Network/Road/E_GT_road_012",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2,
+      "road_marking": 27
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/geometry-98cfb47894.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/assignments-side-937742bd79.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/correction-side-d2bc8623ec.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/assignments-arcis-0ce629c73b.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/correction-arcis-60da0db8ea.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/markings-11cf82c323.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/correction-older-v5-91fedaa926.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/hide-8b054269f4.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/added-fc934e6e80.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/markings-8cc6289a31.usdc",
+      "streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/markings-7b828b850f.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "sidewalk_collision": 212,
+      "curb_collision": 80,
+      "road_collision": 640
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/collisions-supplements-plan.usdc",
+      "shared/roads/layers/whole-network-flyover-20261119/collisions-corrections-side.usdc"
+    ]
+  }
+}

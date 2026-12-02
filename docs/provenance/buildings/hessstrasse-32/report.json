@@ -1,0 +1,391 @@
+{
+  "address": "Heßstraße 32",
+  "citygml_id": "DEBY_LOD2_4906988",
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "residential": 1,
+    "wall": 1,
+    "window": 19,
+    "glass_pane": 60,
+    "balcony_door": 8,
+    "balcony_access": 8,
+    "balcony": 8,
+    "door": 1,
+    "residential_entrance": 1,
+    "address_sign": 1,
+    "downpipe": 2,
+    "party_wall": 3,
+    "roof": 1,
+    "roof_pitch": 1,
+    "gutter": 1,
+    "roof_flashing": 1,
+    "roof_vent": 4,
+    "skylight": 1,
+    "attic_daylighting": 1
+  },
+  "roof_fit": {
+    "plane": [
+      -0.07111293192938521,
+      -0.0005676045829694787,
+      18.885497383833954
+    ],
+    "sampled": 104690,
+    "inliers": 97785,
+    "inlier_median_m": 0.021514805945887616,
+    "inlier_p90_m": 0.05576917219724288,
+    "all_p90_m": 0.0791449074152496
+  },
+  "roof_edge_heights_m": {
+    "corner_0": 12.762334731545636,
+    "corner_1": 12.23765271692098,
+    "corner_2": 12.208651317742746,
+    "corner_3": 12.735358874032089
+  },
+  "facade": {
+    "windows": [
+      {
+        "left": 3.947386564676868,
+        "right": 4.977386564676868,
+        "bottom": 2.02,
+        "top": 3.21,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.947386564676868,
+        "right": 4.977386564676868,
+        "bottom": 4.83,
+        "top": 6.04,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.947386564676868,
+        "right": 4.977386564676868,
+        "bottom": 7.51,
+        "top": 8.85,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.947386564676868,
+        "right": 4.977386564676868,
+        "bottom": 10.08,
+        "top": 11.25,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.9826150460541445,
+        "right": 7.242615046054144,
+        "bottom": 1.985,
+        "top": 3.21,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.9826150460541445,
+        "right": 7.242615046054144,
+        "bottom": 4.795,
+        "top": 6.04,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.9826150460541445,
+        "right": 7.242615046054144,
+        "bottom": 7.475,
+        "top": 8.85,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.9826150460541445,
+        "right": 7.242615046054144,
+        "bottom": 10.045,
+        "top": 11.25,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.46290728967627,
+        "right": 10.26290728967627,
+        "bottom": 4.83,
+        "top": 6.04,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.46290728967627,
+        "right": 10.26290728967627,
+        "bottom": 7.51,
+        "top": 8.85,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.46290728967627,
+        "right": 10.26290728967627,
+        "bottom": 10.08,
+        "top": 11.25,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.193159150543345,
+        "right": 12.273159150543343,
+        "bottom": 1.985,
+        "top": 3.21,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.193159150543345,
+        "right": 12.273159150543343,
+        "bottom": 4.795,
+        "top": 6.04,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.193159150543345,
+        "right": 12.273159150543343,
+        "bottom": 7.475,
+        "top": 8.85,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.193159150543345,
+        "right": 12.273159150543343,
+        "bottom": 10.045,
+        "top": 11.25,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.043358938910465,
+        "right": 14.183358938910466,
+        "bottom": 2.02,
+        "top": 3.21,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.043358938910465,
+        "right": 14.183358938910466,
+        "bottom": 4.83,
+        "top": 6.04,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.043358938910465,
+        "right": 14.183358938910466,
+        "bottom": 7.51,
+        "top": 8.85,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.043358938910465,
+        "right": 14.183358938910466,
+        "bottom": 10.08,
+        "top": 11.25,
+        "depth": 0.22,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "balcony_doors": [
+      {
+        "left": 0.9920975091669557,
+        "right": 2.492097509166956,
+        "bottom": 1.364,
+        "top": 3.26,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9920975091669557,
+        "right": 2.492097509166956,
+        "bottom": 4.014,
+        "top": 5.91,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9920975091669557,
+        "right": 2.492097509166956,
+        "bottom": 6.754,
+        "top": 8.65,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.9920975091669557,
+        "right": 2.492097509166956,
+        "bottom": 9.394,
+        "top": 11.29,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.203713882073373,
+        "right": 17.703713882073373,
+        "bottom": 1.364,
+        "top": 3.26,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.203713882073373,
+        "right": 17.703713882073373,
+        "bottom": 4.014,
+        "top": 5.91,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.203713882073373,
+        "right": 17.703713882073373,
+        "bottom": 6.754,
+        "top": 8.65,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.203713882073373,
+        "right": 17.703713882073373,
+        "bottom": 9.394,
+        "top": 11.29,
+        "depth": 0.235,
+        "kind": "balcony_door",
+        "source": "tum2twin_rgb_and_depth_projection",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "entrance": {
+      "left": 8.552903038859986,
+      "right": 10.092903038859985,
+      "bottom": 0.33,
+      "top": 2.89,
+      "depth": 0.25,
+      "kind": "door",
+      "source": "estimated_from_sparse_facade_scan",
+      "profile": null,
+      "mullions": []
+    }
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "osm_outline": "way/1451311713",
+    "osm_address": "node/2836367331"
+  },
+  "coverage": {
+    "grid_proximity_m": 0.45,
+    "roof_pct": 97.1,
+    "courtyard_east_pct": 87.4,
+    "west_pct": 1.9,
+    "points_in_footprint": 127450
+  },
+  "alignment": {
+    "neighbor": "Heßstraße 34 · dom z żyrafą",
+    "distance_to_mural_building_m": 23.46155110579038,
+    "overlap_with_mural_building_m2": 0.0,
+    "adjoining_citygml": "DEBY_LOD2_4906991",
+    "west_party_line_m": 18.541911983370287,
+    "adjoining_citygml_roof_at_join_m": 13.37010672428137,
+    "adjoining_scan_roof_at_join_m": 13.186297850607948,
+    "adjoining_scan_roof_inliers": 24567,
+    "roof32_plane_at_west_join_m": 12.748846802788862,
+    "roof_step_m": 0.4374510478190867
+  },
+  "limitations": [
+    "The CityGML and OSM address for 32 refer to the courtyard structure. The photographed mural house uses the separate Luisenstraße 60 geometry.",
+    "The east-facing openings and balcony locations follow the point cloud. Railing pattern and door/sash subdivisions are estimates.",
+    "The west and end walls are largely hidden by adjoining structures. Roof fitting positions are supported by the scan; their exact housings are approximate.",
+    "The textures use procedural albedo matched to representative scan colors."
+  ]
+}

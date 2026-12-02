@@ -1,0 +1,1629 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltSchodyPodloze20261123"
+    {
+        def "Stok"
+        {
+            def NurbsPatch "P_00_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.40921, 299.54596, 0.9271), (104.829895, 299.38614, 0.8026366), (104.48373, 299.78506, 0.9271), (104.907974, 299.62393, 0.8010396)]
+                texCoord2f[] primvars:st = [(-100.38005, -48.75), (-99.93004, -48.75), (-100.3953, -48.5), (-99.941475, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.829895, 299.38614, 0.8026366), (105.25058, 299.22635, 0.57744014), (104.907974, 299.62393, 0.8010396), (105.33223, 299.46277, 0.5732184)]
+                texCoord2f[] primvars:st = [(-99.93004, -48.75), (-99.48002, -48.75), (-99.941475, -48.5), (-99.48765, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.25058, 299.22635, 0.57744014), (105.671265, 299.06656, 0.33116576), (105.33223, 299.46277, 0.5732184), (105.75648, 299.3016, 0.32533318)]
+                texCoord2f[] primvars:st = [(-99.48002, -48.75), (-99.03001, -48.75), (-99.48765, -48.5), (-99.03382, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.671265, 299.06656, 0.33116576), (106.09195, 298.90677, 0.14346871), (105.75648, 299.3016, 0.32533318), (106.180725, 299.14047, 0.1390807)]
+                texCoord2f[] primvars:st = [(-99.03001, -48.75), (-98.58, -48.75), (-99.03382, -48.5), (-98.58, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.09195, 298.90677, 0.14346871), (106.11064, 298.89966, 0.1377462), (106.180725, 299.14047, 0.1390807), (106.19942, 299.13336, 0.1335711)]
+                texCoord2f[] primvars:st = [(-98.58, -48.75), (-98.56, -48.75), (-98.58, -48.5), (-98.56, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.11064, 298.89966, 0.1377462), (106.12934, 298.89255, 0.13230373), (106.19942, 299.13336, 0.1335711), (106.21812, 299.12625, 0.12834686)]
+                texCoord2f[] primvars:st = [(-98.56, -48.75), (-98.54, -48.75), (-98.56, -48.5), (-98.54, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.12934, 298.89255, 0.13230373), (106.14803, 298.88544, 0.1271483), (106.21812, 299.12625, 0.12834686), (106.23681, 299.11917, 0.12341496)]
+                texCoord2f[] primvars:st = [(-98.54, -48.75), (-98.52, -48.75), (-98.54, -48.5), (-98.52, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_00_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.14803, 298.88544, 0.1271483), (106.16673, 298.87836, 0.12228688), (106.23681, 299.11917, 0.12341496), (106.25551, 299.11206, 0.11878242)]
+                texCoord2f[] primvars:st = [(-98.52, -48.75), (-98.5, -48.75), (-98.52, -48.5), (-98.5, -48.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.48373, 299.78506, 0.9271), (104.907974, 299.62393, 0.8010396), (104.63277, 300.26334, 0.9271), (105.06414, 300.09946, 0.79782397)]
+                texCoord2f[] primvars:st = [(-100.3953, -48.5), (-99.941475, -48.5), (-100.425804, -48), (-99.96435, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.907974, 299.62393, 0.8010396), (105.33223, 299.46277, 0.5732184), (105.06414, 300.09946, 0.79782397), (105.49552, 299.9356, 0.56475836)]
+                texCoord2f[] primvars:st = [(-99.941475, -48.5), (-99.48765, -48.5), (-99.96435, -48), (-99.5029, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.33223, 299.46277, 0.5732184), (105.75648, 299.3016, 0.32533318), (105.49552, 299.9356, 0.56475836), (105.926895, 299.77173, 0.3137869)]
+                texCoord2f[] primvars:st = [(-99.48765, -48.5), (-99.03382, -48.5), (-99.5029, -48), (-99.04145, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.75648, 299.3016, 0.32533318), (106.180725, 299.14047, 0.1390807), (105.926895, 299.77173, 0.3137869), (106.35827, 299.60788, 0.13079332)]
+                texCoord2f[] primvars:st = [(-99.03382, -48.5), (-98.58, -48.5), (-99.04145, -48), (-98.58, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.180725, 299.14047, 0.1390807), (106.19942, 299.13336, 0.1335711), (106.35827, 299.60788, 0.13079332), (106.37697, 299.60077, 0.12572166)]
+                texCoord2f[] primvars:st = [(-98.58, -48.5), (-98.56, -48.5), (-98.58, -48), (-98.56, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.19942, 299.13336, 0.1335711), (106.21812, 299.12625, 0.12834686), (106.37697, 299.60077, 0.12572166), (106.39567, 299.59366, 0.12094604)]
+                texCoord2f[] primvars:st = [(-98.56, -48.5), (-98.54, -48.5), (-98.56, -48), (-98.54, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.21812, 299.12625, 0.12834686), (106.23681, 299.11917, 0.12341496), (106.39567, 299.59366, 0.12094604), (106.41436, 299.58658, 0.11647343)]
+                texCoord2f[] primvars:st = [(-98.54, -48.5), (-98.52, -48.5), (-98.54, -48), (-98.52, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.23681, 299.11917, 0.12341496), (106.25551, 299.11206, 0.11878242), (106.41436, 299.58658, 0.11647343), (106.43306, 299.57947, 0.11231082)]
+                texCoord2f[] primvars:st = [(-98.52, -48.5), (-98.5, -48.5), (-98.52, -48), (-98.5, -48)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.63277, 300.26334, 0.9271), (105.06414, 300.09946, 0.79782397), (104.752, 300.6459, 0.9271), (105.18907, 300.4799, 0.7952311)]
+                texCoord2f[] primvars:st = [(-100.425804, -48), (-99.96435, -48), (-100.4502, -47.6), (-99.98265, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.06414, 300.09946, 0.79782397), (105.49552, 299.9356, 0.56475836), (105.18907, 300.4799, 0.7952311), (105.62615, 300.31387, 0.5579762)]
+                texCoord2f[] primvars:st = [(-99.96435, -48), (-99.5029, -48), (-99.98265, -47.6), (-99.51511, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.49552, 299.9356, 0.56475836), (105.926895, 299.77173, 0.3137869), (105.62615, 300.31387, 0.5579762), (106.06323, 300.14783, 0.3046697)]
+                texCoord2f[] primvars:st = [(-99.5029, -48), (-99.04145, -48), (-99.51511, -47.6), (-99.047554, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.926895, 299.77173, 0.3137869), (106.35827, 299.60788, 0.13079332), (106.06323, 300.14783, 0.3046697), (106.50031, 299.9818, 0.12464613)]
+                texCoord2f[] primvars:st = [(-99.04145, -48), (-98.58, -48), (-99.047554, -47.6), (-98.58, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.35827, 299.60788, 0.13079332), (106.37697, 299.60077, 0.12572166), (106.50031, 299.9818, 0.12464613), (106.519005, 299.9747, 0.11993653)]
+                texCoord2f[] primvars:st = [(-98.58, -48), (-98.56, -48), (-98.58, -47.6), (-98.56, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.37697, 299.60077, 0.12572166), (106.39567, 299.59366, 0.12094604), (106.519005, 299.9747, 0.11993653), (106.537704, 299.9676, 0.11553149)]
+                texCoord2f[] primvars:st = [(-98.56, -48), (-98.54, -48), (-98.56, -47.6), (-98.54, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.39567, 299.59366, 0.12094604), (106.41436, 299.58658, 0.11647343), (106.537704, 299.9676, 0.11553149), (106.556404, 299.9605, 0.11143799)]
+                texCoord2f[] primvars:st = [(-98.54, -48), (-98.52, -48), (-98.54, -47.6), (-98.52, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.41436, 299.58658, 0.11647343), (106.43306, 299.57947, 0.11231082), (106.556404, 299.9605, 0.11143799), (106.575096, 299.9534, 0.10766302)]
+                texCoord2f[] primvars:st = [(-98.52, -48), (-98.5, -48), (-98.52, -47.6), (-98.5, -47.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.752, 300.6459, 0.9271), (105.18907, 300.4799, 0.7952311), (104.7818, 300.74158, 0.9271), (105.22031, 300.575, 0.7945801)]
+                texCoord2f[] primvars:st = [(-100.4502, -47.6), (-99.98265, -47.6), (-100.4563, -47.5), (-99.98723, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.18907, 300.4799, 0.7952311), (105.62615, 300.31387, 0.5579762), (105.22031, 300.575, 0.7945801), (105.65881, 300.40842, 0.5562789)]
+                texCoord2f[] primvars:st = [(-99.98265, -47.6), (-99.51511, -47.6), (-99.98723, -47.5), (-99.51815, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.62615, 300.31387, 0.5579762), (106.06323, 300.14783, 0.3046697), (105.65881, 300.40842, 0.5562789), (106.09731, 300.24185, 0.30240777)]
+                texCoord2f[] primvars:st = [(-99.51511, -47.6), (-99.047554, -47.6), (-99.51815, -47.5), (-99.04908, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.06323, 300.14783, 0.3046697), (106.50031, 299.9818, 0.12464613), (106.09731, 300.24185, 0.30240777), (106.53582, 300.0753, 0.12317802)]
+                texCoord2f[] primvars:st = [(-99.047554, -47.6), (-98.58, -47.6), (-99.04908, -47.5), (-98.58, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.50031, 299.9818, 0.12464613), (106.519005, 299.9747, 0.11993653), (106.53582, 300.0753, 0.12317802), (106.55452, 300.06818, 0.11856057)]
+                texCoord2f[] primvars:st = [(-98.58, -47.6), (-98.56, -47.6), (-98.58, -47.5), (-98.56, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.519005, 299.9747, 0.11993653), (106.537704, 299.9676, 0.11553149), (106.55452, 300.06818, 0.11856057), (106.57321, 300.0611, 0.114249796)]
+                texCoord2f[] primvars:st = [(-98.56, -47.6), (-98.54, -47.6), (-98.56, -47.5), (-98.54, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.537704, 299.9676, 0.11553149), (106.556404, 299.9605, 0.11143799), (106.57321, 300.0611, 0.114249796), (106.59191, 300.054, 0.1102527)]
+                texCoord2f[] primvars:st = [(-98.54, -47.6), (-98.52, -47.6), (-98.54, -47.5), (-98.52, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.556404, 299.9605, 0.11143799), (106.575096, 299.9534, 0.10766302), (106.59191, 300.054, 0.1102527), (106.61061, 300.04688, 0.106576264)]
+                texCoord2f[] primvars:st = [(-98.52, -47.6), (-98.5, -47.6), (-98.52, -47.5), (-98.5, -47.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.7818, 300.74158, 0.9271), (105.22031, 300.575, 0.7945801), (104.85632, 300.98068, 0.9271), (105.298386, 300.81277, 0.7929475)]
+                texCoord2f[] primvars:st = [(-100.4563, -47.5), (-99.98723, -47.5), (-100.47155, -47.25), (-99.998665, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.22031, 300.575, 0.7945801), (105.65881, 300.40842, 0.5562789), (105.298386, 300.81277, 0.7929475), (105.740456, 300.64484, 0.5520323)]
+                texCoord2f[] primvars:st = [(-99.98723, -47.5), (-99.51815, -47.5), (-99.998665, -47.25), (-99.52578, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.65881, 300.40842, 0.5562789), (106.09731, 300.24185, 0.30240777), (105.740456, 300.64484, 0.5520323), (106.182526, 300.47693, 0.29678342)]
+                texCoord2f[] primvars:st = [(-99.51815, -47.5), (-99.04908, -47.5), (-99.52578, -47.25), (-99.05289, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.09731, 300.24185, 0.30240777), (106.53582, 300.0753, 0.12317802), (106.182526, 300.47693, 0.29678342), (106.624596, 300.309, 0.11962971)]
+                texCoord2f[] primvars:st = [(-99.04908, -47.5), (-98.58, -47.5), (-99.05289, -47.25), (-98.58, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.53582, 300.0753, 0.12317802), (106.55452, 300.06818, 0.11856057), (106.624596, 300.309, 0.11962971), (106.643295, 300.3019, 0.11524547)]
+                texCoord2f[] primvars:st = [(-98.58, -47.5), (-98.56, -47.5), (-98.58, -47.25), (-98.56, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.55452, 300.06818, 0.11856057), (106.57321, 300.0611, 0.114249796), (106.643295, 300.3019, 0.11524547), (106.66199, 300.2948, 0.111173235)]
+                texCoord2f[] primvars:st = [(-98.56, -47.5), (-98.54, -47.5), (-98.56, -47.25), (-98.54, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.57321, 300.0611, 0.114249796), (106.59191, 300.054, 0.1102527), (106.66199, 300.2948, 0.111173235), (106.68069, 300.2877, 0.10742001)]
+                texCoord2f[] primvars:st = [(-98.54, -47.5), (-98.52, -47.5), (-98.54, -47.25), (-98.52, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.59191, 300.054, 0.1102527), (106.61061, 300.04688, 0.106576264), (106.68069, 300.2877, 0.10742001), (106.69939, 300.28058, 0.103992775)]
+                texCoord2f[] primvars:st = [(-98.52, -47.5), (-98.5, -47.5), (-98.52, -47.25), (-98.5, -47.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(104.85632, 300.98068, 0.9271), (105.298386, 300.81277, 0.7929475), (104.93084, 301.21982, 0.9271), (105.37647, 301.05054, 0.79130787)]
+                texCoord2f[] primvars:st = [(-100.47155, -47.25), (-99.998665, -47.25), (-100.4868, -47), (-100.0101, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.298386, 300.81277, 0.7929475), (105.740456, 300.64484, 0.5520323), (105.37647, 301.05054, 0.79130787), (105.822105, 300.88126, 0.54778194)]
+                texCoord2f[] primvars:st = [(-99.998665, -47.25), (-99.52578, -47.25), (-100.0101, -47), (-99.5334, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(105.740456, 300.64484, 0.5520323), (106.182526, 300.47693, 0.29678342), (105.822105, 300.88126, 0.54778194), (106.26774, 300.71198, 0.29120475)]
+                texCoord2f[] primvars:st = [(-99.52578, -47.25), (-99.05289, -47.25), (-99.5334, -47), (-99.0567, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.182526, 300.47693, 0.29678342), (106.624596, 300.309, 0.11962971), (106.26774, 300.71198, 0.29120475), (106.71337, 300.5427, 0.11625875)]
+                texCoord2f[] primvars:st = [(-99.05289, -47.25), (-98.58, -47.25), (-99.0567, -47), (-98.58, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.624596, 300.309, 0.11962971), (106.643295, 300.3019, 0.11524547), (106.71337, 300.5427, 0.11625875), (106.73207, 300.5356, 0.11211177)]
+                texCoord2f[] primvars:st = [(-98.58, -47.25), (-98.56, -47.25), (-98.58, -47), (-98.56, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.643295, 300.3019, 0.11524547), (106.66199, 300.2948, 0.111173235), (106.73207, 300.5356, 0.11211177), (106.75076, 300.5285, 0.10828215)]
+                texCoord2f[] primvars:st = [(-98.56, -47.25), (-98.54, -47.25), (-98.56, -47), (-98.54, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.66199, 300.2948, 0.111173235), (106.68069, 300.2877, 0.10742001), (106.75076, 300.5285, 0.10828215), (106.76946, 300.5214, 0.10477685)]
+                texCoord2f[] primvars:st = [(-98.54, -47.25), (-98.52, -47.25), (-98.54, -47), (-98.52, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.68069, 300.2877, 0.10742001), (106.69939, 300.28058, 0.103992775), (106.76946, 300.5214, 0.10477685), (106.788155, 300.51428, 0.1016029)]
+                texCoord2f[] primvars:st = [(-98.52, -47.25), (-98.5, -47.25), (-98.52, -47), (-98.5, -47)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Probkowany dawny profil stoku, proste platy i wspolna krawedz z nowym murem. Do qY=278 profil kontynuowany do schodow wg PCD."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def "Kolizje"
+        {
+            def Cube "S_00_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4224687570269481, -0.1604773408064375, -0.12526189367593105, 0), (0.07630047076851554, 0.23844560649615687, -0.0007985326109482549, 0), (0, 0, 0.08, 0), (104.65770199065723, 299.5852766017644, 0.8244690559276899, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4224672759478949, -0.16047677820932904, -0.2265088420397055, 0), (0.07986394682293962, 0.23709199832586592, -0.0029094072979312657, 0), (0, 0, 0.08, 0), (105.08017000714466, 299.42479954225655, 0.6485836880698718, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4224659479832127, -0.16047627377400886, -0.2470797982168591, 0), (0.08342801423098933, 0.2357381655261861, -0.005027153966227826, 0), (0, 0, 0.08, 0), (105.5026366191102, 299.2643230162649, 0.4117893679415895, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.42246477313304354, -0.16047582749993694, -0.18697476220739115, 0), (0.08699253976467958, 0.2343841587046711, -0.005110278718119449, 0), (0, 0, 0.08, 0), (105.92510197966834, 299.1038469656279, 0.19476208772946432, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696613910293536, -0.007102023125952428, -0.005616055066093653, 0), (0.08877488229614983, 0.23370712499482238, -0.004281551617896687, 0), (0, 0, 0.08, 0), (106.14568267319001, 299.02005804031495, 0.09846667909272194, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696611920248074, -0.007102022370048644, -0.00533335591833306, 0), (0.08877484633346455, 0.2337071386554328, -0.0040659928632961195, 0), (0, 0, 0.08, 0), (106.16437928610529, 299.0129560175669, 0.09299197360050857, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696609943503972, -0.0071020216191755026, -0.0050436641454517026, 0), (0.0887748108926587, 0.23370715211785864, -0.003845105690136817, 0), (0, 0, 0.08, 0), (106.18307589703716, 299.00585399557235, 0.08780346356861621, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_00_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696607980132285, -0.007102020873361425, -0.004746979747449524, 0), (0.08877477596180938, 0.2337071653865621, -0.003618890200883705, 0), (0, 0, 0.08, 0), (106.20177250599897, 298.99875197432607, 0.08290814162216559, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4278134415001489, -0.16250755188696075, -0.1276682228463613, 0), (0.15260090540436977, 0.47689122671761197, -0.001607796559482011, 0), (0, 0, 0.08, 0), (104.77215267874368, 299.9429450183713, 0.8232658913424749, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.42781297837015586, -0.16250737596411113, -0.2304433990756567, 0), (0.15972781624540744, 0.4741840260525976, -0.005837808078880458, 0), (0, 0, 0.08, 0), (105.19996588867883, 299.78043755444577, 0.6442100803814659, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.427812457980977, -0.1625071782912073, -0.2494283365327105, 0), (0.166855961257383, 0.47147635658029685, -0.010003156762386473, 0), (0, 0, 0.08, 0), (105.6277786068544, 299.6179302773181, 0.40427421257728235, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.42781188033281126, -0.1625069588679935, -0.184623035217522, 0), (0.1739850529212248, 0.46876832751655684, -0.009916843336477077, 0), (0, 0, 0.08, 0), (106.05559077601129, 299.45542320873847, 0.18724852670216607, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696581396497436, -0.007102010775440704, -0.005290627038528603, 0), (0.17754978507572616, 0.46741424220886074, -0.008068415419265632, 0), (0, 0, 0.08, 0), (106.27884500687594, 299.3706187239168, 0.09229169557414077, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696580170924904, -0.007102010309864681, -0.004999934729113788, 0), (0.17754975677529217, 0.467414252958946, -0.007625124957081876, 0), (0, 0, 0.08, 0), (106.29754158765967, 299.3635167133741, 0.08714641469031958, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696578940875952, -0.007102009842611778, -0.004702249925112277, 0), (0.17754972946414682, 0.46741426333326785, -0.00717117672068248, 0), (0, 0, 0.08, 0), (106.31623816721554, 299.3564147032979, 0.08229532236320655, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_01_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.01869657770633637, -0.007102009373710416, -0.004397572626523953, 0), (0.1775497031185722, 0.4674142733407791, -0.006706570868670596, 0), (0, 0, 0.08, 0), (106.33493474553916, 299.34931269368974, 0.07774541108738844, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.43422700635848344, -0.1649437837181722, -0.13057245133202172, 0), (0.12208068949361461, 0.38151299460434984, -0.0012964319261785096, 0), (0, 0, 0.08, 0), (104.90949347619268, 300.37214712903227, 0.8218137770996446, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.43422781350113837, -0.16494409031616897, -0.23516026694831393, 0), (0.127782178641894, 0.37934724908609496, -0.00468751676509771, 0), (0, 0, 0.08, 0), (105.34372088612247, 300.2072031920151, 0.6389474179594768, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.434228294113737, -0.16494427287983626, -0.2521389791583425, 0), (0.13348470489366093, 0.3771811096177089, -0.007949678579880964, 0), (0, 0, 0.08, 0), (105.77794893992993, 300.0422590104171, 0.39529779490614864, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.43422844819639295, -0.16494433140911724, -0.18150858796210717, 0), (0.1391880172261608, 0.3750146715516962, -0.007632187376007585, 0), (0, 0, 0.08, 0), (106.21217731108499, 299.8773147082726, 0.17847401134592372, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696576846110702, -0.007102009046946023, -0.004890618178849199, 0), (0.1420398483848544, 0.37393138604676324, -0.005966159178124819, 0), (0, 0, 0.08, 0), (106.43863982360624, 299.79129153804456, 0.08527440827544555, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696576495472073, -0.007102008913705049, -0.004590333296034997, 0), (0.14203986845944883, 0.3739313784213323, -0.00559983934755038, 0), (0, 0, 0.08, 0), (106.45733640027703, 299.7841895290643, 0.08053393253800345, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.01869657611902653, -0.007102008770743851, -0.004283056038621377, 0), (0.14203988927329192, 0.373931370515038, -0.005224992264380085, 0), (0, 0, 0.08, 0), (106.47603297658426, 299.77708752022204, 0.07609723787067527, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_02_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696575716688812, -0.007102008617891897, -0.003968786406608339, 0), (0.14203991080736955, 0.3739313623352132, -0.004841618009985456, 0), (0, 0, 0.08, 0), (106.49472955250215, 299.7699855115277, 0.07197131664806042, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4377900689059402, -0.1662972348153744, -0.13219439419648704, 0), (0.03052016752030795, 0.0953782504946048, -0.00032551093828681044, 0), (0, 0, 0.08, 0), (104.98579390469962, 300.61059275158175, 0.8210028056674119, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4377916069133079, -0.16629781903682783, -0.23777805947838648, 0), (0.03194553433165481, 0.09483681619499862, -0.001174161493905479, 0), (0, 0, 0.08, 0), (105.42358474260925, 300.44429522465566, 0.6360165788299752, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.43779265999432937, -0.16629821905613085, -0.2535888148881028, 0), (0.03337116737264978, 0.09429528076643123, -0.001979627938955092, 0), (0, 0, 0.08, 0), (105.86137687606308, 300.27799720560915, 0.39033314164673066, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.43779322814911836, -0.1662984348732266, -0.17962666042563563, 0), (0.03479700087346771, 0.09375366919203998, -0.0018650273361172434, 0), (0, 0, 0.08, 0), (106.29916982013481, 300.11169887864446, 0.17372540398986133, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696592175558635, -0.0071020148699290075, -0.004663521377981268, 0), (0.035509964996947474, 0.09348284540988061, -0.0014220311966605323, 0), (0, 0, 0.08, 0), (106.52741473029712, 300.0249986537729, 0.08158031308805289, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696592289273894, -0.0071020149130731625, -0.004357906858553792, 0), (0.0355099760456028, 0.09348284121296047, -0.0013288277888858363, 0), (0, 0, 0.08, 0), (106.54611132252955, 300.01789663888144, 0.07706959896978535, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696592365287756, -0.007102014942006463, -0.004045300012162911, 0), (0.03550998727182275, 0.09348283694862403, -0.00123349240811646, 0), (0, 0, 0.08, 0), (106.56480791485683, 300.01079462395387, 0.072867995534427, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_03_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696592403500745, -0.007102014956444691, -0.0037257008388086044, 0), (0.03550999867081828, 0.09348283261863344, -0.0011360250682528883, 0), (0, 0, 0.08, 0), (106.58350450724123, 300.00369260900464, 0.06898249510894122, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.44028468298076007, -0.16724482922654715, -0.13333622620842583, 0), (0.07630093041346697, 0.23844543189727574, -0.0008163210736519821, 0), (0, 0, 0.08, 0), (105.03920445366651, 300.7775045927777, 0.8204318896614426, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4402863821784564, -0.16724547467720186, -0.23960818174190046, 0), (0.07986495294208851, 0.23709161614533514, -0.002939624793486084, 0), (0, 0, 0.08, 0), (105.47948998624614, 300.6102594408258, 0.6339596856862795, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4402875572006053, -0.16724592101655844, -0.25456001122314664, 0), (0.083428992372518, 0.2357377939731009, -0.004935476946994227, 0), (0, 0, 0.08, 0), (105.91977695593565, 300.4430137429789, 0.3868755892037559, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4402882080472068, -0.1672461682446169, -0.17819171465216394, 0), (0.08699303597606445, 0.23438397021567425, -0.004586328111404157, 0), (0, 0, 0.08, 0), (106.36006483855957, 300.2757676983483, 0.1704997262661006, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696603827223157, -0.007102019295871287, -0.004500848862802262, 0), (0.08877506340233765, 0.23370705620050103, -0.003431705962210166, 0), (0, 0, 0.08, 0), (106.58955724449677, 300.1885936045781, 0.07915344450861753, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696604015616458, -0.0071020193674087295, -0.0041915023301424825, 0), (0.08877507573168941, 0.23370705151714333, -0.003195832326394546, 0), (0, 0, 0.08, 0), (106.6082538484182, 300.1814915852465, 0.07480726891214518, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696604163892516, -0.007102019423740558, -0.0038751634706335747, 0), (0.08877508803041678, 0.2337070468454101, -0.002954626637223276, 0), (0, 0, 0.08, 0), (106.62695045250796, 300.1743895658509, 0.07077393601175713, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_04_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.01869660427202291, -0.007102019464809928, -0.003551832284275462, 0), (0.08877510029854818, 0.23370704218530136, -0.002708088881024369, 0), (0, 0, 0.08, 0), (106.64564705672592, 300.1672875464066, 0.06706043813430262, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4438486939242523, -0.1685986405778408, -0.1349723380355069, 0), (0.07630093046131492, 0.238445431879029, -0.0008197907534290838, 0), (0, 0, 0.08, 0), (105.11550538410391, 301.0159500246658, 0.8196138337479021, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.44385041643025147, -0.1685992948822843, -0.24222054067377524, 0), (0.0798649531279807, 0.2370916160745935, -0.0029449577925508286, 0), (0, 0, 0.08, 0), (105.55935493928115, 300.8473510569358, 0.631017394393261, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.4438516019286567, -0.16859974520107812, -0.25591304473469356, 0), (0.08342899267739767, 0.2357377938572256, -0.0049144980824644136, 0), (0, 0, 0.08, 0), (106.00320594846062, 300.6787515368941, 0.38195060168902656, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.44385225041932586, -0.16859999153422223, -0.17604985021826203, 0), (0.08699303617402165, 0.23438397014052725, -0.00447481599569953, 0), (0, 0, 0.08, 0), (106.44705787463461, 300.5101516685264, 0.1659691542125488, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696616167929392, -0.00710202398357751, -0.004265608413430044, 0), (0.08877506346057373, 0.23370705617838894, -0.003252333261619403, 0), (0, 0, 0.08, 0), (106.67833230792823, 300.4223006607675, 0.07581142489670276, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.018696616325726723, -0.007102024043462052, -0.003950929827047117, 0), (0.08877507578203847, 0.2337070514979871, -0.0030123939449674397, 0), (0, 0, 0.08, 0), (106.69702892417507, 300.415198636754, 0.07170315577646416, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.01869661644337839, -0.007102024088169401, -0.00362925890013438, 0), (0.08877508807290724, 0.23370704682923815, -0.0027671225605441496, 0), (0, 0, 0.08, 0), (106.71572554055962, 300.4080966126882, 0.06791306141287343, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "S_05_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.0186966165208986, -0.0071020241176427135, -0.0033005956326918606, 0), (0.0887751003331374, 0.23370704217208527, -0.0025165190946602606, 0), (0, 0, 0.08, 0), (106.73442215704176, 300.40099458858526, 0.06444813414646028, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def "Lacznik"
+        {
+            def NurbsPatch "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/MaterialyDrog/road>
+                point3f[] points = [(106.09452, 298.68826, 0.103355624), (105.15635, 297.92502, 0.12062718), (105.72286, 297.7098, 0.12062732), (105.72286, 297.7098, 0.12062732)]
+                texCoord2f[] primvars:st = [(-98.5, -48.953346), (-99.10601, -49.999985), (-98.5, -49.999996), (-98.5, -49.999996)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Dawny lacznik przyciety do krawedzi drogi, bez nakladania i bez zmiany pozostalego profilu."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+    }
+
+    def "MaterialyDrog"
+    {
+        def Material "road"
+        {
+        }
+    }
+
+    over "TerenPrzyPochylni"
+    {
+        over "StokPolnocny" (
+            active = false
+        )
+        {
+        }
+
+        over "LacznikGorny" (
+            active = false
+        )
+        {
+        }
+
+        over "GornyPasPolnocny" (
+            active = false
+        )
+        {
+        }
+    }
+
+    over "KolizjeTerenPrzyPochylni"
+    {
+        over "StokPolnocny" (
+            active = false
+        )
+        {
+        }
+
+        over "LacznikGorny" (
+            active = false
+        )
+        {
+        }
+
+        over "GornyPasPolnocny" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

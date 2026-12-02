@@ -1,0 +1,82 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltDomkniecieCokolu20261123"
+    {
+        def NurbsPatch "Cokol" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/KladkaN8/Materialy/Beton>
+            point3f[] points = [(70.897255, 320.7264, -0.0020975), (72.419975, 324.69965, 0.02194325), (70.897255, 320.7264, 0.345), (72.419975, 324.69965, 0.345)]
+            custom string reconstruction:evidence = "Fills pre-existing vertical gap between mapped ground plane and 0.34 m plinth of Service_07. Exact facade projection derived from composed building. Ground edge interpolated from previous surface."
+            token[] semantics:labels:class = ["wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Kolizja" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (1.5227174651779476, 3.9732247527591653, 0, 0), (0.02334434412740169, -0.008946596965407927, 0, 0), (0, 0, 0.34709750000000017, 0), (71.65861442044934, 322.7130368503785, 0.1714512499999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "SzewChodnika" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/MaterialyDrog/sidewalk>
+            point3f[] points = [(64.853065, 323.91022, -0.116263695), (65.56354, 323.64032, -0.110405676), (64.86727, 323.9476, -0.1), (65.57774, 323.67773, -0.1)]
+            texCoord2f[] primvars:st = [(29.326666, 189.98666), (29.833334, 189.98666), (29.326666, 190.01334), (29.833334, 190.01334)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Closes pre-existing tiny open seam between two known sidewalk surfaces; surface heights interpolated between existing edges."
+            custom int semantic:classId = 11
+            token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+
+    def "KladkaN8"
+    {
+        def "Materialy"
+        {
+            def Material "Beton"
+            {
+            }
+        }
+    }
+
+    def "MaterialyDrog"
+    {
+        def Material "sidewalk"
+        {
+        }
+    }
+}
+

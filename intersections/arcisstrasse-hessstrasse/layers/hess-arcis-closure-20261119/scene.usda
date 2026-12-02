@@ -1,0 +1,17 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @collisions-facade-supplements.usdc@,
+        @collisions-supplements.usdc@,
+        @supplement.usda@,
+        @../hess-arcis-center-facades-20261119/basewall.usda@,
+        @../hess-arcis-center-facades-20261119/collisions-basewall.usdc@,
+        @../hess-arcis-center-facades-20261119/collisions.usdc@,
+        @../hess-arcis-center-facades-20261119/geometry.usda@,
+        @../../../../shared/buildings/layers/from-image-20261119/base/buildings-eksport-audit.usdc@
+    ]
+    upAxis = "Z"
+)
+

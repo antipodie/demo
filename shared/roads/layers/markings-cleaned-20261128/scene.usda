@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @correction-height-v3.usda@,
+        @../../../../streets/theresienstrasse/road/layers/arrows-theresien-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

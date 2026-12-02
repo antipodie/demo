@@ -1,0 +1,271 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def Scope "Tiles"
+    {
+        def Xform "Xn2_Yn1" (
+            prepend references = @./Xn2_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn2_Y00" (
+            prepend references = @./Xn2_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn2_Y01" (
+            prepend references = @./Xn2_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn2_Y02" (
+            prepend references = @./Xn2_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn2_Y03" (
+            prepend references = @./Xn2_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn2_Y04" (
+            prepend references = @./Xn2_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Yn1" (
+            prepend references = @./Xn1_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Y00" (
+            prepend references = @./Xn1_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Y01" (
+            prepend references = @./Xn1_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Y02" (
+            prepend references = @./Xn1_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Y03" (
+            prepend references = @./Xn1_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "Xn1_Y04" (
+            prepend references = @./Xn1_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Yn1" (
+            prepend references = @./X00_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Y00" (
+            prepend references = @./X00_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Y01" (
+            prepend references = @./X00_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Y02" (
+            prepend references = @./X00_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Y03" (
+            prepend references = @./X00_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X00_Y04" (
+            prepend references = @./X00_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Yn1" (
+            prepend references = @./X01_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Y00" (
+            prepend references = @./X01_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Y01" (
+            prepend references = @./X01_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Y02" (
+            prepend references = @./X01_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Y03" (
+            prepend references = @./X01_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X01_Y04" (
+            prepend references = @./X01_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Yn1" (
+            prepend references = @./X02_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Y00" (
+            prepend references = @./X02_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Y01" (
+            prepend references = @./X02_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Y02" (
+            prepend references = @./X02_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Y03" (
+            prepend references = @./X02_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X02_Y04" (
+            prepend references = @./X02_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Yn1" (
+            prepend references = @./X03_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Y00" (
+            prepend references = @./X03_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Y01" (
+            prepend references = @./X03_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Y02" (
+            prepend references = @./X03_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Y03" (
+            prepend references = @./X03_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X03_Y04" (
+            prepend references = @./X03_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Yn1" (
+            prepend references = @./X04_Yn1/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Y00" (
+            prepend references = @./X04_Y00/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Y01" (
+            prepend references = @./X04_Y01/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Y02" (
+            prepend references = @./X04_Y02/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Y03" (
+            prepend references = @./X04_Y03/tile.usda@</Tile>
+        )
+        {
+        }
+
+        def Xform "X04_Y04" (
+            prepend references = @./X04_Y04/tile.usda@</Tile>
+        )
+        {
+        }
+    }
+}
+

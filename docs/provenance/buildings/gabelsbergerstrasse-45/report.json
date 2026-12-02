@@ -1,0 +1,450 @@
+{
+  "building": "Gabelsbergerstraße 45, München",
+  "osm": "way/96113980",
+  "citygml": "DEBY_LOD2_4907517",
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690887.1951159266,
+    5335915.557704882,
+    560.97
+  ],
+  "joint_crop_points": 3857243,
+  "roof_assembly": {
+    "id": "Gabelsbergerstrasse_45_47",
+    "boundary_x_at_y2_12_m": 12.6,
+    "boundary_shear": 0.006396588486140725,
+    "plane_rows_abc": [
+      [
+        -0.0066,
+        -0.8896,
+        25.8668
+      ],
+      [
+        0.9007,
+        -0.0028,
+        11.4007
+      ],
+      [
+        -0.8712,
+        -0.0048,
+        34.2579
+      ],
+      [
+        -0.0021,
+        0.82,
+        10.0051
+      ],
+      [
+        0.0038,
+        0.5273,
+        12.2707
+      ],
+      [
+        0.0049,
+        -0.0923,
+        16.6044
+      ],
+      [
+        0.003,
+        0.0974,
+        14.9118
+      ]
+    ],
+    "roof_texture_scan_points": 1348132,
+    "heldout_plane_fit": {
+      "samples": 162420,
+      "median_m": 0.027,
+      "p95_m": 0.224,
+      "protocol": "held-out returns within 0.32 m of exported plane; excludes roof fixtures"
+    }
+  },
+  "coverage_45cm": {
+    "roof_percent": 100.0,
+    "south_percent": 20.7
+  },
+  "wall_lengths_m": {
+    "Street": 13.46,
+    "OuterEnd": 14.111,
+    "Courtyard": 13.67,
+    "PartyWall": 14.07
+  },
+  "openings": {
+    "Street": [
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          2.025,
+          1.55,
+          3.095,
+          3.26
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          2.035,
+          4.86,
+          3.085,
+          6.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          2.048,
+          8.01,
+          3.072,
+          9.77
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          2.1,
+          0.16,
+          3.02,
+          0.61
+        ],
+        "reveal_m": 0.094
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          3.865,
+          1.55,
+          4.935,
+          3.26
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          3.875,
+          4.86,
+          4.925,
+          6.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          3.888,
+          8.01,
+          4.913,
+          9.77
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          3.94,
+          0.16,
+          4.86,
+          0.61
+        ],
+        "reveal_m": 0.094
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          7.225,
+          1.55,
+          8.295,
+          3.26
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          7.235,
+          4.86,
+          8.285,
+          6.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          7.274,
+          8.01,
+          8.3,
+          9.77
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          7.3,
+          0.16,
+          8.22,
+          0.61
+        ],
+        "reveal_m": 0.094
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          10.745,
+          1.55,
+          11.815,
+          3.26
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          10.755,
+          4.86,
+          11.805,
+          6.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          10.768,
+          8.01,
+          11.792,
+          9.77
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          10.82,
+          0.16,
+          11.74,
+          0.61
+        ],
+        "reveal_m": 0.094
+      }
+    ],
+    "OuterEnd": [
+      {
+        "kind": "door",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          8.245,
+          0.15,
+          9.375,
+          3.01
+        ],
+        "reveal_m": 0.32
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          4.46,
+          1.49,
+          5.28,
+          3.3
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          6.18,
+          1.46,
+          6.66,
+          3.21
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          4.405,
+          4.95,
+          5.435,
+          6.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          6.14,
+          5.24,
+          6.58,
+          6.56
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          7.74,
+          6.6,
+          8.72,
+          8.0
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          4.41,
+          8.04,
+          5.51,
+          9.76
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_street_photo",
+        "bounds_uz_m": [
+          6.145,
+          8.48,
+          6.655,
+          9.62
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          7.775,
+          9.17,
+          9.025,
+          10.02
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.28,
+          4.97,
+          9.16,
+          5.98
+        ],
+        "reveal_m": 0.248
+      }
+    ],
+    "Courtyard": [
+      {
+        "kind": "window",
+        "source": "partially_visible_oblique_aerial_photo",
+        "bounds_uz_m": [
+          2.91,
+          8.0,
+          3.95,
+          9.68
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "partially_visible_oblique_aerial_photo",
+        "bounds_uz_m": [
+          5.43,
+          8.0,
+          6.47,
+          9.68
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "window",
+        "source": "partially_visible_oblique_aerial_photo",
+        "bounds_uz_m": [
+          7.03,
+          8.0,
+          7.89,
+          9.68
+        ],
+        "reveal_m": 0.248
+      },
+      {
+        "kind": "door",
+        "source": "partially_visible_oblique_aerial_photo",
+        "bounds_uz_m": [
+          10.14,
+          0.1,
+          11.24,
+          2.82
+        ],
+        "reveal_m": 0.24
+      }
+    ]
+  },
+  "photo_review": {
+    "roof_and_rear": "DJI_20241217084629_0118_D.JPG and DJI_20241217084639_0123_D.JPG",
+    "street": "NavigaTUM 0203, Wikimedia whole block and city restoration record",
+    "rear_limits": "Steep UAV views and vegetation obscure large stretches of the south ground and middle floors. Only partly visible or strongly supported features are modeled. Courtyard opening positions are approximate."
+  },
+  "textures": "Scan RGB with per-pitch exposure normalization for the roof. Procedural lime render, plaster trim and stone use colors from the photos.",
+  "sources": {
+    "navigatum": "https://nav.tum.de/building/s3",
+    "street": "https://commons.wikimedia.org/wiki/File:Gabelsbergerstr._45-47_Muenchen-1.jpg",
+    "gate": "https://commons.wikimedia.org/wiki/File:Gabelsbergerstr._47_Muenchen-1.jpg",
+    "restoration": "https://stadt.muenchen.de/dam/jcr%3A33754b3c-af8e-434e-a824-303609dc437a/fassadenpreis_brosch_web_neu.pdf",
+    "survey": "https://zenodo.org/records/14548134"
+  },
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "address_sign": 1,
+    "window": 24,
+    "glass_pane": 120,
+    "shutter": 8,
+    "window_guard": 8,
+    "vent": 4,
+    "door": 2,
+    "entrance_portal": 1,
+    "entrance_canopy": 1,
+    "roof": 1,
+    "roof_pitch": 7,
+    "dormer": 8,
+    "skylight": 6,
+    "roof_stack": 2
+  },
+  "prim_types": {
+    "Xform": 78,
+    "Scope": 2,
+    "": 8,
+    "Cube": 1636,
+    "BasisCurves": 12,
+    "Material": 26,
+    "Shader": 40
+  },
+  "mesh_prims": 0
+}

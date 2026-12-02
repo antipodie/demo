@@ -1,0 +1,15 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @disable-collisions.usda@,
+        @materials/uv-correction.usda@,
+        @markings.usda@,
+        @collisions-corrections.usdc@,
+        @correction-surface.usda@,
+        @../whole-network-flyover-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

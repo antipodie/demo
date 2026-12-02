@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../../../layers/hess-benches-20261120/sidewalk/interior.usda@,
+        @../../../layers/hess-benches-20261120/walls/walls-grass.usda@,
+        @../../../layers/hess-benches-20261120/benches.usda@,
+        @../../../layers/hess-benches-20261120/sidewalk/textures.usda@,
+        @without-bicycles.usda@,
+        @../../../layers/hess-recess-20261120/scene.usda@
+    ]
+)
+

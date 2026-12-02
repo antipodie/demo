@@ -1,0 +1,75 @@
+{
+  "building": "Diakoniewerk · niski budynek gospodarczy od Arcisstraße",
+  "citygml_id": "DEBY_LOD2_42364657",
+  "mesh_prims": 0,
+  "area_m2": 107.31497950075988,
+  "scan_points_inside": 69565,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 21.139205306840502,
+      "near_wall_returns": 8652,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 5.066493067007175,
+      "near_wall_returns": 769,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 6.508966815336884,
+      "near_wall_returns": 23,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 0.12107848672721604,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 4.833725271515216,
+      "near_wall_returns": 11,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 0.18337120796513606,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 9.75886028178281,
+      "near_wall_returns": 53,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 4.99627951571862,
+      "near_wall_returns": 367,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 46984,
+      "median_m": 0.02251364642145237
+    }
+  ],
+  "roof_cells_using_nearest_plane": 1013,
+  "semantic_counts": {
+    "building": 1,
+    "outbuilding": 1,
+    "wall": 8,
+    "door": 1,
+    "service_door": 1,
+    "roof": 1,
+    "flat_roof": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

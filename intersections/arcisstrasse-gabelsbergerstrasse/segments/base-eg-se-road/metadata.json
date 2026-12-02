@@ -1,0 +1,52 @@
+{
+  "segment_id": "base-eg-se-road",
+  "final_relative_directory": "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-se-road",
+  "source_prim": "/World/Siec/Road/EG_se_road",
+  "standalone_prim": "/World/Network/Road/EG_se_road",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      147.8406982421875,
+      -31.28758430480957,
+      0.9608034491539001
+    ],
+    [
+      152.03114318847656,
+      -28.109169006347656,
+      0.9691507816314697
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/EG_se_road",
+  "main_scene_prim": "/World/Network/Road/EG_se_road",
+  "assigned_components": {
+    "counts": {},
+    "composition_layers": [],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 35,
+      "curb_collision": 15,
+      "sidewalk_collision": 23
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/markings-continuity-20261119/collisions-corrections.usdc"
+    ]
+  },
+  "junction_id": "jct-0001"
+}

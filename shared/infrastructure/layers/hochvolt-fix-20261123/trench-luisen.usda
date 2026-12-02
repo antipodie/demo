@@ -1,0 +1,161 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-004/elements/trench-luisen-3c98e21105.usdc@
+    ]
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltWykopLuisenKontynuacja"
+    {
+        def NurbsPatch "Dno" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+            point3f[] points = [(63.70625, 321.1474, -1.771), (64.60929, 320.80435, -1.772), (64.31259, 322.3184, -1.775), (65.01371, 322.05206, -1.775)]
+            texCoord2f[] primvars:st = [(29.266, 187.99333), (29.91, 187.99333), (29.366667, 188.86667), (29.866667, 188.86667)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Dno i roznica poziomow widoczne w przekrojach oryginalnej PCD; polozenie muru interpolowane miedzy dolnymi a gornymi punktami, kontynuacja dalej nie jest ustalona."
+            token[] semantics:labels:class = ["ground"]
+            custom token terrain:surface = "gravel"
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Sciana" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(63.70625, 321.1474, -1.771), (64.31259, 322.3184, -1.775), (63.70625, 321.1474, -0.058), (64.31259, 322.3184, -0.08)]
+            texCoord2f[] primvars:st = [(29.266, 187.99333), (29.366667, 188.86667), (29.266, 187.99333), (29.366667, 188.86667)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Dno i roznica poziomow widoczne w przekrojach oryginalnej PCD; polozenie muru interpolowane miedzy dolnymi a gornymi punktami, kontynuacja dalej nie jest ustalona."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def "Kolizje"
+        {
+            def Cube "Dno_0_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.45339169479695035, -0.17222360781597976, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.02465333819487, 321.2599941030566, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_0_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.45339169479695035, -0.17222360781597976, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.45934846825793, 321.09487249968663, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Chodnik_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.523503812549045, -0.19885612448854972, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (63.55490214925578, 321.43843196476286, -0.147, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_1_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.41973787827593856, -0.15943999981314377, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.20993988158611, 321.6567208592256, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_1_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.41973787827593856, -0.15943999981314377, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.61098119512815, 321.5043828638585, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Chodnik_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5627665984902254, -0.21377033382519173, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (63.73738420793691, 321.8362240215987, -0.147, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_2_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.38608406175492677, -0.14665639181030776, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.39522642497735, 322.0534476153946, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_2_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.38608406175492677, -0.14665639181030776, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (64.76261392199837, 321.91389322803025, -1.796, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Chodnik_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.6020293844314057, -0.22868454316183376, 0, 0), (0.15861143262777408, 0.4175566123903156, 0, 0), (0, 0, 0.05, 0), (63.91986626661807, 322.2340160784346, -0.147, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Sciana" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.053281018492538766, -0.027588640205666943, 0, 0), (0.6063403549551978, 1.1710048565026556, 0, 0), (0, 0, 1.7, 0), (64.00941922481508, 321.73288985690914, -0.925, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

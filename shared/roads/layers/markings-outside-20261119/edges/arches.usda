@@ -1,0 +1,26 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../../../../streets/theresienstrasse/road/segments/base-t-west-road-000/elements/arches-aea34c7faf.usdc@
+    ]
+)
+
+def Xform "World"
+{
+    def Xform "KrawedziePrzedluzenia"
+    {
+    }
+
+    over "Siec"
+    {
+        over "Sidewalk"
+        {
+            over "T_west_south_000_walk" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+

@@ -1,0 +1,60 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../segments/arcis-hess-supplement/elements/geometry-42eab6473e.usdc@,
+        @../../../../streets/hessstrasse/road/segments/base-h-main-road-018/elements/geometry-42eab6473e.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Scope "Materials"
+    {
+        def Material "road"
+        {
+            token outputs:surface.connect = </World/Materials/road/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.1, 0.11, 0.12)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+
+        def Material "sidewalk"
+        {
+            token outputs:surface.connect = </World/Materials/sidewalk/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.45, 0.41)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+
+        def Material "curb"
+        {
+            token outputs:surface.connect = </World/Materials/curb/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.63, 0.61, 0.56)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+    }
+
+    def Xform "Intersection"
+    {
+    }
+}
+

@@ -1,0 +1,88 @@
+{
+  "id": "building-theresienstrasse-100",
+  "original_asset_name": "theresienstrasse-100",
+  "usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+  "address": {
+    "street": "Theresienstraße",
+    "house_number": "100",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "address_present_in_osm_geometry_match_unverified",
+  "osm_candidates": [
+    {
+      "osm_id": "node/1567316581",
+      "name": "1-2-Drive"
+    },
+    {
+      "osm_id": "way/116940811",
+      "name": "Jacob-Balde Studentenwohnheim"
+    }
+  ],
+  "address_group": "theresienstrasse-100",
+  "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "node/1567316581",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "100",
+        "live_name": "1-2-Drive"
+      },
+      {
+        "osm_id": "way/116940811",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "100",
+        "live_name": "Jacob-Balde Studentenwohnheim"
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "node/1567316581",
+        "status": "address_matches",
+        "street": "Theresienstraße",
+        "house_number": "100",
+        "name": "1-2-Drive"
+      },
+      {
+        "osm_id": "way/116940811",
+        "status": "address_matches",
+        "street": "Theresienstraße",
+        "house_number": "100",
+        "name": "Jacob-Balde Studentenwohnheim"
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "node/1567316581",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "100",
+        "live_name": "1-2-Drive"
+      },
+      {
+        "osm_id": "way/116940811",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "100",
+        "live_name": "Jacob-Balde Studentenwohnheim"
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "building-s5-arcisstrasse-19",
+  "original_asset_name": "s5-arcisstrasse-19",
+  "usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+  "address": {
+    "street": "Arcisstraße",
+    "house_number": "19",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "address_present_in_osm_geometry_match_unverified",
+  "osm_candidates": [
+    {
+      "osm_id": "way/96114071",
+      "name": null
+    }
+  ],
+  "address_group": "arcisstrasse-19",
+  "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "way/96114071",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Arcisstraße",
+        "live_house_number": "19",
+        "live_name": null
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "way/96114071",
+        "status": "address_matches",
+        "street": "Arcisstraße",
+        "house_number": "19",
+        "name": null
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "way/96114071",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Arcisstraße",
+        "live_house_number": "19",
+        "live_name": null
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

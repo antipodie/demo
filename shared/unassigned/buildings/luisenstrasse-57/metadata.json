@@ -1,0 +1,58 @@
+{
+  "id": "building-luisenstrasse-57",
+  "original_asset_name": "luisenstrasse-57",
+  "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+  "address": null,
+  "address_status": "unverified",
+  "osm_candidates": [],
+  "address_group": "unverified-address",
+  "notes": "Address not assigned because the available evidence was insufficient.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [],
+    "nearby_address_features": [
+      {
+        "osm_id": "node/244015487",
+        "street": "Theresienstraße",
+        "number": "43",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.0
+      },
+      {
+        "osm_id": "node/1567316525",
+        "street": "Theresienstraße",
+        "number": "43",
+        "name": "Tenmaya",
+        "distance_to_scene_bbox_m": 0.0
+      },
+      {
+        "osm_id": "way/96114029",
+        "street": "Theresienstraße",
+        "number": "45",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.0
+      }
+    ]
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+  "address_review_candidate": {
+    "addresses": [
+      "Theresienstraße 43"
+    ],
+    "evidence": [
+      "node/244015487",
+      "node/1567316525"
+    ],
+    "confidence": "candidate; OSM address nodes overlap scene bounds and original project report cites CityGML address; existing asset label says Luisenstraße 57",
+    "secondary_source": "https://orte.muenchen.de/121661.html"
+  },
+  "osm_live_verification": {
+    "candidate_tag_checks": [],
+    "bounding_box_checks": [],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

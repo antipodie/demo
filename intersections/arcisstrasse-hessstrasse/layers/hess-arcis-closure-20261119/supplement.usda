@@ -1,0 +1,169 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../segments/arcis-hess-supplement/elements/supplement-632e44a96d.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Uzupelnienie"
+    {
+    }
+
+    def Xform "UzupelnienieFasady"
+    {
+        def NurbsPatch "arcis_hess_front" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(267.88574, 352.34964, 0.2898598), (276.23828, 355.61255, 0.32)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(267.88574, 355.61255, 0.2898598), (267.88574, 355.61255, 0.32), (268.5818, 355.34064, 0.2917819), (268.5818, 355.34064, 0.32), (269.27783, 355.06873, 0.29370394), (269.27783, 355.06873, 0.32), (269.97388, 354.7968, 0.29562595), (269.97388, 354.7968, 0.32), (270.66992, 354.5249, 0.29754806), (270.66992, 354.5249, 0.32), (271.36597, 354.25302, 0.29947013), (271.36597, 354.25302, 0.32), (272.062, 353.9811, 0.3013922), (272.062, 353.9811, 0.32), (272.75803, 353.7092, 0.3033142), (272.75803, 353.7092, 0.32), (273.45407, 353.4373, 0.30523628), (273.45407, 353.4373, 0.32), (274.15012, 353.16537, 0.30715835), (274.15012, 353.16537, 0.32), (274.8462, 352.89346, 0.30908045), (274.8462, 352.89346, 0.32), (275.54224, 352.62155, 0.31100252), (275.54224, 352.62155, 0.32), (276.23828, 352.34964, 0.3129246), (276.23828, 352.34964, 0.32)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Arcis 31 USD facade base at z=0.32 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis_west_notch_enter_walk" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(276.23828, 352.09494, 0.3129246), (276.8903, 352.34964, 0.32)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(276.23828, 352.34964, 0.3129246), (276.23828, 352.34964, 0.32), (276.31976, 352.3178, 0.31314963), (276.31976, 352.3178, 0.32), (276.38647, 352.29175, 0.31333384), (276.38647, 352.29175, 0.32), (276.44128, 352.27036, 0.31348518), (276.44128, 352.27036, 0.32), (276.4872, 352.2524, 0.31361204), (276.4872, 352.2524, 0.32), (276.52725, 352.23676, 0.31372255), (276.52725, 352.23676, 0.32), (276.56427, 352.2223, 0.3138248), (276.56427, 352.2223, 0.32), (276.60132, 352.20782, 0.31392714), (276.60132, 352.20782, 0.32), (276.64136, 352.1922, 0.31403765), (276.64136, 352.1922, 0.32), (276.6873, 352.17426, 0.31416452), (276.6873, 352.17426, 0.32), (276.7421, 352.15283, 0.31431586), (276.7421, 352.15283, 0.32), (276.8088, 352.12677, 0.31450006), (276.8088, 352.12677, 0.32), (276.8903, 352.09494, 0.3147251), (276.8903, 352.09494, 0.32)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Arcis 31 USD facade base at z=0.32 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis_west_notch_flat_walk" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(276.8903, 351.65826, 0.3147251), (278.0081, 352.09494, 0.32)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(276.8903, 352.09494, 0.3147251), (276.8903, 352.09494, 0.32), (276.98346, 352.05856, 0.31498232), (276.98346, 352.05856, 0.32), (277.0766, 352.02216, 0.3152396), (277.0766, 352.02216, 0.32), (277.16977, 351.98578, 0.3154968), (277.16977, 351.98578, 0.32), (277.2629, 351.94937, 0.315754), (277.2629, 351.94937, 0.32), (277.35605, 351.913, 0.31601122), (277.35605, 351.913, 0.32), (277.44922, 351.8766, 0.31626847), (277.44922, 351.8766, 0.32), (277.54236, 351.8402, 0.3165257), (277.54236, 351.8402, 0.32), (277.6355, 351.80383, 0.31678292), (277.6355, 351.80383, 0.32), (277.72864, 351.76746, 0.3170401), (277.72864, 351.76746, 0.32), (277.82178, 351.73105, 0.3172973), (277.82178, 351.73105, 0.32), (277.91495, 351.69467, 0.3175546), (277.91495, 351.69467, 0.32), (278.0081, 351.65826, 0.3178118), (278.0081, 351.65826, 0.32)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Arcis 31 USD facade base at z=0.32 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis_return" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(278.0081, 351.34872, 0.3178118), (278.8005, 351.65826, 0.32)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(278.0081, 351.65826, 0.3178118), (278.0081, 351.65826, 0.32), (278.07837, 351.63083, 0.31800586), (278.07837, 351.63083, 0.32), (278.1479, 351.60367, 0.3181978), (278.1479, 351.60367, 0.32), (278.2166, 351.5768, 0.3183876), (278.2166, 351.5768, 0.32), (278.28458, 351.55026, 0.31857526), (278.28458, 351.55026, 0.32), (278.35178, 351.52402, 0.3187608), (278.35178, 351.52402, 0.32), (278.41818, 351.49808, 0.31894425), (278.41818, 351.49808, 0.32), (278.48383, 351.4724, 0.31912553), (278.48383, 351.4724, 0.32), (278.5487, 351.44708, 0.31930467), (278.5487, 351.44708, 0.32), (278.61282, 351.42203, 0.3194817), (278.61282, 351.42203, 0.32), (278.67615, 351.3973, 0.3196566), (278.67615, 351.3973, 0.32), (278.7387, 351.37286, 0.31982937), (278.7387, 351.37286, 0.32), (278.8005, 351.34872, 0.32), (278.8005, 351.34872, 0.32)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Arcis 31 USD facade base at z=0.32 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis_side" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(278.8005, 351.34872, 0.16000012), (281.86914, 359.1654, 0.32)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(278.8005, 351.34872, 0.31999984), (278.8005, 351.34872, 0.32), (279.05624, 352.00012, 0.30666652), (279.05624, 352.00012, 0.32), (279.31195, 352.6515, 0.2933332), (279.31195, 352.6515, 0.32), (279.56766, 353.3029, 0.2799999), (279.56766, 353.3029, 0.32), (279.8234, 353.95428, 0.2666666), (279.8234, 353.95428, 0.32), (280.0791, 354.60568, 0.2533333), (280.0791, 354.60568, 0.32), (280.3348, 355.25705, 0.23999998), (280.3348, 355.25705, 0.32), (280.59055, 355.90845, 0.22666664), (280.59055, 355.90845, 0.32), (280.84625, 356.55984, 0.21333334), (280.84625, 356.55984, 0.32), (281.102, 357.2112, 0.20000009), (281.102, 357.2112, 0.32), (281.3577, 357.8626, 0.18666676), (281.3577, 357.8626, 0.32), (281.6134, 358.514, 0.17333329), (281.6134, 358.514, 0.32), (281.86914, 359.1654, 0.16000012), (281.86914, 359.1654, 0.32)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Arcis 31 USD facade base at z=0.32 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "hess22_side" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(266.5188, 352.19183, 0.18678251), (267.88574, 355.61255, 0.2898598)]
+            rel material:binding = </World/Materials/UzupelnienieSciana>
+            point3f[] points = [(266.5188, 352.19183, 0.18678251), (266.5188, 352.19183, 0.24), (266.63272, 352.4769, 0.19537228), (266.63272, 352.4769, 0.24), (266.7466, 352.76196, 0.20396206), (266.7466, 352.76196, 0.24), (266.86053, 353.047, 0.21255183), (266.86053, 353.047, 0.24), (266.97446, 353.33206, 0.2211416), (266.97446, 353.33206, 0.24), (267.08835, 353.61713, 0.22973138), (267.08835, 353.61713, 0.24), (267.20227, 353.9022, 0.23832116), (267.20227, 353.9022, 0.24), (267.3162, 354.18726, 0.24691093), (267.3162, 354.18726, 0.24), (267.43008, 354.47232, 0.2555007), (267.43008, 354.47232, 0.24), (267.544, 354.7574, 0.26409048), (267.544, 354.7574, 0.24), (267.65793, 355.04242, 0.27268025), (267.65793, 355.04242, 0.24), (267.77182, 355.32748, 0.28127003), (267.77182, 355.32748, 0.24), (267.88574, 355.61255, 0.2898598), (267.88574, 355.61255, 0.24)]
+            custom string reconstruction:provenance = "interpolated vertical connection to existing Hess 22 side facade base at z=0.24 m"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+    }
+
+    def "Materials"
+    {
+        def Material "UzupelnienieChodnik"
+        {
+            token outputs:surface.connect = </World/Materials/UzupelnienieChodnik/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.48, 0.45, 0.41)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+
+        def Material "UzupelnienieSciana"
+        {
+            token outputs:surface.connect = </World/Materials/UzupelnienieSciana/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.5, 0.48, 0.44)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+    }
+}
+

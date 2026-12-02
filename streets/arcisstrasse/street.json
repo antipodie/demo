@@ -1,0 +1,194 @@
+{
+  "id": "str-0001",
+  "name": "Arcisstraße",
+  "osm_ways_in_source_extract": [
+    "way/1039998493",
+    "way/1039998494",
+    "way/1294707328",
+    "way/134929396",
+    "way/134929399",
+    "way/1498797845",
+    "way/1498797846",
+    "way/1576033893",
+    "way/344664988",
+    "way/344664991",
+    "way/377796541",
+    "way/377796542",
+    "way/51476080",
+    "way/51508352",
+    "way/78713667",
+    "way/945003875",
+    "way/945024792"
+  ],
+  "notes": "OSM ways are source references; they are not asserted to be one-to-one geometry segments in this scene.",
+  "road_segments": [
+    "road/segments/base-e-gt-road-000/metadata.json",
+    "road/segments/base-e-gt-road-001/metadata.json",
+    "road/segments/base-e-gt-road-002/metadata.json",
+    "road/segments/base-e-gt-road-003/metadata.json",
+    "road/segments/base-e-gt-road-004/metadata.json",
+    "road/segments/base-e-gt-road-005/metadata.json",
+    "road/segments/base-e-gt-road-006/metadata.json",
+    "road/segments/base-e-gt-road-007/metadata.json",
+    "road/segments/base-e-gt-road-008/metadata.json",
+    "road/segments/base-e-gt-road-009/metadata.json",
+    "road/segments/base-e-gt-road-010/metadata.json",
+    "road/segments/base-e-gt-road-011/metadata.json",
+    "road/segments/base-e-gt-road-012/metadata.json",
+    "road/segments/base-e-gt-road-013/metadata.json",
+    "road/segments/base-e-gt-road-014/metadata.json",
+    "road/segments/base-e-gt-road-015/metadata.json",
+    "road/segments/base-e-gt-road-016/metadata.json",
+    "road/segments/base-e-gt-road-017/metadata.json",
+    "road/segments/base-e-gt-road-018/metadata.json",
+    "road/segments/base-e-gt-road-019/metadata.json",
+    "road/segments/base-e-gt-road-020/metadata.json",
+    "road/segments/base-e-gt-road-021/metadata.json",
+    "road/segments/base-e-gt-road-022/metadata.json",
+    "road/segments/base-e-gt-road-023/metadata.json",
+    "road/segments/base-e-gt-road-024/metadata.json",
+    "road/segments/base-e-gt-road-025/metadata.json",
+    "road/segments/base-e-south-road-000/metadata.json",
+    "road/segments/base-e-south-road-001/metadata.json",
+    "road/segments/base-e-south-road-002/metadata.json",
+    "road/segments/base-e-south-road-003/metadata.json",
+    "road/segments/base-e-th-road-000/metadata.json",
+    "road/segments/base-e-th-road-001/metadata.json",
+    "road/segments/base-e-th-road-002/metadata.json",
+    "road/segments/base-e-th-road-003/metadata.json",
+    "road/segments/base-e-th-road-004/metadata.json",
+    "road/segments/base-e-th-road-005/metadata.json",
+    "road/segments/base-e-th-road-006/metadata.json",
+    "road/segments/base-e-th-road-007/metadata.json",
+    "road/segments/base-e-th-road-008/metadata.json",
+    "road/segments/base-e-th-road-009/metadata.json",
+    "road/segments/base-e-th-road-010/metadata.json",
+    "road/segments/base-e-th-road-011/metadata.json"
+  ],
+  "buildings": [
+    {
+      "id": "building-mensa-arcisstrasse-17",
+      "house_number": "17",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/17/mensa-arcisstrasse-17/metadata.json"
+    },
+    {
+      "id": "building-s5-arcisstrasse-19",
+      "house_number": "19",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/19/s5-arcisstrasse-19/metadata.json"
+    },
+    {
+      "id": "building-audimax",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/audimax/metadata.json"
+    },
+    {
+      "id": "building-bestelmeyer-nord-z7",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/bestelmeyer-nord-z7/metadata.json"
+    },
+    {
+      "id": "building-bestelmeyer-sued-z2",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/bestelmeyer-sued-z2/metadata.json"
+    },
+    {
+      "id": "building-eikon-turm",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/eikon-turm/metadata.json"
+    },
+    {
+      "id": "building-hauptgebaeude-z1",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/hauptgebaeude-z1/metadata.json"
+    },
+    {
+      "id": "building-heizkraftwerk-z8",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/heizkraftwerk-z8/metadata.json"
+    },
+    {
+      "id": "building-landwirtschaftsbau",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/landwirtschaftsbau/metadata.json"
+    },
+    {
+      "id": "building-theresianum",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/theresianum/metadata.json"
+    },
+    {
+      "id": "building-thierschbau",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/thierschbau/metadata.json"
+    },
+    {
+      "id": "building-verwaltungsbau-z10",
+      "house_number": "21",
+      "address_status": "osm_named_feature_address_matched",
+      "metadata": "buildings/21/verwaltungsbau-z10/metadata.json"
+    },
+    {
+      "id": "building-wienandsbau",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/wienandsbau/metadata.json"
+    },
+    {
+      "id": "building-wirtschaftswissenschaften-z5",
+      "house_number": "21",
+      "address_status": "osm_way_address_matched",
+      "metadata": "buildings/21/wirtschaftswissenschaften-z5/metadata.json"
+    },
+    {
+      "id": "building-arcisstrasse-31",
+      "house_number": "31",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/31/arcisstrasse-31/metadata.json"
+    },
+    {
+      "id": "building-arcisstrasse-32",
+      "house_number": "32",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/32/arcisstrasse-32/metadata.json"
+    },
+    {
+      "id": "building-arcisstrasse-33",
+      "house_number": "33",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/33/arcisstrasse-33/metadata.json"
+    },
+    {
+      "id": "building-arcisstrasse-35",
+      "house_number": "35",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/35/arcisstrasse-35/metadata.json"
+    },
+    {
+      "id": "building-arcisstrasse-37",
+      "house_number": "37",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/37/arcisstrasse-37/metadata.json"
+    }
+  ],
+  "intersections": [
+    "../../intersections/arcisstrasse-gabelsbergerstrasse",
+    "../../intersections/arcisstrasse-hessstrasse",
+    "../../intersections/arcisstrasse-theresienstrasse"
+  ],
+  "junction_ids": [
+    "jct-0001",
+    "jct-0002",
+    "jct-0003"
+  ]
+}

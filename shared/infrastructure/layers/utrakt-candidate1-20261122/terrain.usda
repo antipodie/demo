@@ -1,0 +1,587 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "UTraktPrzeswit1"
+    {
+        def Scope "Widok"
+        {
+            def NurbsPatch "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.27158, 245.4042, 0.08736807), (175.826, 245.19359, 0.08804303), (175.44489, 245.85182, 0.115513116), (175.99991, 245.64099, 0.09741533)]
+                texCoord2f[] primvars:st = [(21.896612, -2.4), (22.094307, -2.4), (21.897635, -2.24), (22.095541, -2.24)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.826, 245.19359, 0.08804303), (176.12242, 245.081, 0.08838), (175.99991, 245.64099, 0.09741533), (176.29286, 245.52972, 0.08838)]
+                texCoord2f[] primvars:st = [(22.094307, -2.4), (22.2, -2.4), (22.095541, -2.24), (22.2, -2.24)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.44489, 245.85182, 0.115513116), (175.99991, 245.64099, 0.09741533), (175.6182, 246.29945, 0.14066178), (176.17383, 246.0884, 0.10578983)]
+                texCoord2f[] primvars:st = [(21.897635, -2.24), (22.095541, -2.24), (21.898655, -2.08), (22.096775, -2.08)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.99991, 245.64099, 0.09741533), (176.29286, 245.52972, 0.08838), (176.17383, 246.0884, 0.10578983), (176.46332, 245.97844, 0.08838)]
+                texCoord2f[] primvars:st = [(22.095541, -2.24), (22.2, -2.24), (22.096775, -2.08), (22.2, -2.08)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.6182, 246.29945, 0.14066178), (176.17383, 246.0884, 0.10578983), (175.7915, 246.74709, 0.13157496), (176.34773, 246.5358, 0.10276392)]
+                texCoord2f[] primvars:st = [(21.898655, -2.08), (22.096775, -2.08), (21.899675, -1.92), (22.098011, -1.92)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.17383, 246.0884, 0.10578983), (176.46332, 245.97844, 0.08838), (176.34773, 246.5358, 0.10276392), (176.63376, 246.42715, 0.08838)]
+                texCoord2f[] primvars:st = [(22.096775, -2.08), (22.2, -2.08), (22.098011, -1.92), (22.2, -1.92)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.7915, 246.74709, 0.13157496), (176.34773, 246.5358, 0.10276392), (175.96481, 247.19472, 0.11853698), (176.52164, 246.9832, 0.098422274)]
+                texCoord2f[] primvars:st = [(21.899675, -1.92), (22.098011, -1.92), (21.900696, -1.76), (22.099245, -1.76)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.34773, 246.5358, 0.10276392), (176.63376, 246.42715, 0.08838), (176.52164, 246.9832, 0.098422274), (176.80421, 246.87587, 0.08838)]
+                texCoord2f[] primvars:st = [(22.098011, -1.92), (22.2, -1.92), (22.099245, -1.76), (22.2, -1.76)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(175.96481, 247.19472, 0.11853698), (176.52164, 246.9832, 0.098422274), (176.13812, 247.64235, 0.1068631), (176.69556, 247.4306, 0.094534874)]
+                texCoord2f[] primvars:st = [(21.900696, -1.76), (22.099245, -1.76), (21.901714, -1.6), (22.10048, -1.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_09" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.52164, 246.9832, 0.098422274), (176.80421, 246.87587, 0.08838), (176.69556, 247.4306, 0.094534874), (176.97466, 247.32458, 0.08838)]
+                texCoord2f[] primvars:st = [(22.099245, -1.76), (22.2, -1.76), (22.10048, -1.6), (22.2, -1.6)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_10" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.13812, 247.64235, 0.1068631), (176.69556, 247.4306, 0.094534874), (176.31143, 248.08998, 0.09861457), (176.86946, 247.878, 0.10788955)]
+                texCoord2f[] primvars:st = [(21.901714, -1.6), (22.10048, -1.6), (21.902735, -1.44), (22.101713, -1.44)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_11" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.69556, 247.4306, 0.094534874), (176.97466, 247.32458, 0.08838), (176.86946, 247.878, 0.10788955), (177.14511, 247.7733, 0.08838)]
+                texCoord2f[] primvars:st = [(22.10048, -1.6), (22.2, -1.6), (22.101713, -1.44), (22.2, -1.44)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_12" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.31143, 248.08998, 0.09861457), (176.86946, 247.878, 0.10788955), (176.42696, 248.38841, 0.09489693), (176.9854, 248.17628, 0.11832908)]
+                texCoord2f[] primvars:st = [(21.902735, -1.44), (22.101713, -1.44), (21.903412, -1.3333334), (22.102537, -1.3333334)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_13" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.86946, 247.878, 0.10788955), (177.14511, 247.7733, 0.08838), (176.9854, 248.17628, 0.11832908), (177.25874, 248.07245, 0.08838)]
+                texCoord2f[] primvars:st = [(22.101713, -1.44), (22.2, -1.44), (22.102537, -1.3333334), (22.2, -1.3333334)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_14" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.42696, 248.38841, 0.09489693), (176.9854, 248.17628, 0.11832908), (176.48363, 248.53477, 0.09307355), (177.04227, 248.32257, 0.12372515)]
+                texCoord2f[] primvars:st = [(21.903412, -1.3333334), (22.102537, -1.3333334), (21.903744, -1.2810167), (22.10294, -1.2810167)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_15" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.9854, 248.17628, 0.11832908), (177.25874, 248.07245, 0.08838), (177.04227, 248.32257, 0.12372515), (177.31447, 248.21918, 0.08838)]
+                texCoord2f[] primvars:st = [(22.102537, -1.3333334), (22.2, -1.3333334), (22.10294, -1.2810167), (22.2, -1.2810167)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_16" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.48363, 248.53477, 0.09307355), (177.04227, 248.32257, 0.12372515), (176.48444, 248.53687, 0.0930474), (177.04309, 248.32466, 0.12380383)]
+                texCoord2f[] primvars:st = [(21.903744, -1.2810167), (22.10294, -1.2810167), (21.90375, -1.2802666), (22.102945, -1.2802666)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_17" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(177.04227, 248.32257, 0.12372515), (177.31447, 248.21918, 0.08838), (177.04309, 248.32466, 0.12380383), (177.04309, 248.32466, 0.12380383)]
+                texCoord2f[] primvars:st = [(22.10294, -1.2810167), (22.2, -1.2810167), (22.102945, -1.2802666), (22.102945, -1.2802666)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "P_18" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(176.48444, 248.53687, 0.0930474), (177.04309, 248.32466, 0.12380383), (176.51723, 248.62155, 0.09202001), (177.07599, 248.4093, 0.12701)]
+                texCoord2f[] primvars:st = [(21.90375, -1.2802666), (22.102945, -1.2802666), (21.903942, -1.25), (22.10318, -1.25)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Mostkowanie luki do istniejacych brzegow; PCD w srodku lokalnie wyzsze o kilka cm, bez wprowadzenia garbu; linie proste, materiale zgodny z dziedzincem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "C_00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5602760627095867, -0.21282428857897598, -0.008798549489754344, 0), (0.1727075005424967, 0.45388113481079206, 0.018974580870766353, 0), (-0.00000768189601517144, -0.002085516675683518, 0.04995648667774707, 0), (175.63559801813176, 245.52369768258188, 0.07210664092532659, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.30026454562194227, -0.11405732381003593, -0.004431536736923368, 0), (0.17263166747067593, 0.4542816369489393, 0.004743597503601564, 0), (0.0004714813118391375, -0.0007011919133077522, 0.04999285984291456, 0), (176.0600642454436, 245.3616784215545, 0.06555815857064973, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5603784619368202, -0.21286318555162478, -0.026725824366535277, 0), (0.17317929086842287, 0.4537823321908021, 0.01692714405257949, 0), (0.0014615844845463255, -0.0024199254654394442, 0.04992001333669946, 0), (175.8084742531164, 245.97138104630497, 0.08988500747195598, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2965639936289077, -0.11265164650613989, -0.013465124970960642, 0), (0.17274006572041767, 0.4542454859260925, 0.004231809384168728, 0), (0.0018273270666926196, -0.0011602640326030687, 0.04995312465868357, 0), (176.2315654848014, 245.8099679591986, 0.07001472777472559, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_04" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.560733196697619, -0.21299793371976197, -0.032116747476579915, 0), (0.17225897830514528, 0.45440671499701163, -0.0061140623900823, 0), (0.0027226073311528067, -0.00036036425280437575, 0.04992451849468009, 0), (175.98145332227688, 246.41786791412625, 0.09523536276332872, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_05" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2929784706994883, -0.11128966369547533, -0.016185166996605688, 0), (0.172504095233504, 0.4543522895224282, -0.0015277870975666838, 0), (0.0024665414269253554, -0.0007685692161579432, 0.04993321013863655, 0), (176.4034250398565, 246.2578321133749, 0.07136183313739793, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_06" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5616636948941236, -0.21335138914981802, -0.024688583530491418, 0), (0.17221312830952998, 0.4543803605439077, -0.008782163163134392, 0), (0.0022398488428644085, 0.0001164988143338974, 0.04994966972050344, 0), (176.15530428210488, 246.86514613102028, 0.08784969653913928, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_07" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2896732976954838, -0.11003417351835472, -0.012444020842287656, 0), (0.1724945642570155, 0.45435317752522164, -0.0021943961599658283, 0), (0.0019557949436021537, -0.0005012261118718277, 0.04995921975494972, 0), (176.57585957533342, 246.70575844340723, 0.06950693847661157, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_08" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5625306191809205, -0.21368069564150907, -0.016378712184299874, 0), (0.17235578041945585, 0.45434296713200134, -0.007871033838035614, 0), (0.0015592552993707366, 0.000274259095803302, 0.04997492876292826, 0), (176.32925415946042, 247.31258389930713, 0.07960184229302851, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_09" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2863406504647585, -0.10876824708820587, -0.0082573215579963, 0), (0.1725277348449934, 0.4543416262928343, -0.0019665520151350047, 0), (0.0013314580790255996, -0.0002892589032442946, 0.049981432039015165, 0), (176.74835090600092, 247.15371246138739, 0.06743857064411285, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.563338386395795, -0.21398753095767747, -0.0015419737020276824, 0), (0.17258245022105292, 0.45431774783820816, 0.002584932288043416, 0), (0.00002516519793614181, -0.000294039656723552, 0.04999912906634562, 0), (176.50363078508872, 247.76038469711338, 0.07697595778306844, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_11" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2827182916648867, -0.10739227194689395, -0.013079472398990278, 0), (0.17283484325502246, 0.4541790261465956, 0.006747530330396389, 0), (0.0017726619550488916, -0.0014166366309205187, 0.04994848156099499, 0), (176.92030946629816, 247.60233615183571, 0.0698218639175086, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_12" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.563634408232218, -0.2140999766624536, 0.016511687326632926, 0), (0.11566870623064254, 0.30477048039452426, 0.0034212101683154697, 0), (-0.001465901721616166, -0.000004685555410591583, 0.04997850648216825, 0), (176.64904875193864, 248.13317140259667, 0.07994327874083337, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_13" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.27910934109688745, -0.10602139000445183, -0.025145615400131438, 0), (0.1161630480785109, 0.3045558623265755, 0.00527948706041781, 0), (0.003633640754640999, -0.002249515534287272, 0.049817028561800154, 0), (177.0628616120944, 247.97613592594118, 0.07583614245477285, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_14" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5635741310031993, -0.214077079988408, 0.027285506225596272, 0), (0.057781537062123196, 0.15235016016677638, 0.0018507219927312694, 0), (-0.00231506855791354, 0.0002713008448975088, 0.04994563898303553, 0), (176.73572324904006, 248.3553711911611, 0.08253335763370094, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_15" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2766511253280509, -0.10508762171236004, -0.033111826720988, 0), (0.058144465962062755, 0.15219813415441444, 0.002766141337621605, 0), (0.004893322430169933, -0.002772366139280905, 0.049682686940061574, 0), (177.14777432482754, 248.19900382807253, 0.07986221497789675, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C_18" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5634595924234845, -0.2140335718084855, 0.03315311813684092, 0), (0.03431170282581808, 0.09050749459629964, 0.0011577871539443692, 0), (-0.0027795768784028676, 0.0004151498975049966, 0.049920953545977566, 0), (176.78157210483428, 248.47288935463624, 0.0840098341849585, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

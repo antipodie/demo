@@ -1,0 +1,381 @@
+{
+  "version": "1.0.0",
+  "definition": "Stable primary semantic labels for the TUM campus reconstruction.",
+  "classes": [
+    {
+      "id": 0,
+      "name": "background",
+      "color": "#000000"
+    },
+    {
+      "id": 1,
+      "name": "unknown",
+      "color": "#FF00FF"
+    },
+    {
+      "id": 2,
+      "name": "building",
+      "color": "#A0A0A0"
+    },
+    {
+      "id": 3,
+      "name": "wall",
+      "color": "#D6B89C"
+    },
+    {
+      "id": 4,
+      "name": "roof",
+      "color": "#A65E45"
+    },
+    {
+      "id": 5,
+      "name": "window",
+      "color": "#36B9E8"
+    },
+    {
+      "id": 6,
+      "name": "window_frame",
+      "color": "#166B87"
+    },
+    {
+      "id": 7,
+      "name": "door",
+      "color": "#8E44AD"
+    },
+    {
+      "id": 8,
+      "name": "garage_door",
+      "color": "#62417A"
+    },
+    {
+      "id": 9,
+      "name": "column",
+      "color": "#E3C59D"
+    },
+    {
+      "id": 10,
+      "name": "pillar",
+      "color": "#B88B5A"
+    },
+    {
+      "id": 11,
+      "name": "canopy",
+      "color": "#F2CF98"
+    },
+    {
+      "id": 12,
+      "name": "balcony",
+      "color": "#D98D62"
+    },
+    {
+      "id": 13,
+      "name": "skylight",
+      "color": "#80DBEF"
+    },
+    {
+      "id": 14,
+      "name": "chimney",
+      "color": "#7A4C3A"
+    },
+    {
+      "id": 15,
+      "name": "road",
+      "color": "#555555"
+    },
+    {
+      "id": 16,
+      "name": "sidewalk",
+      "color": "#D6C84B"
+    },
+    {
+      "id": 17,
+      "name": "plaza",
+      "color": "#F0DD82"
+    },
+    {
+      "id": 18,
+      "name": "parking",
+      "color": "#777777"
+    },
+    {
+      "id": 19,
+      "name": "cycleway",
+      "color": "#E65B55"
+    },
+    {
+      "id": 20,
+      "name": "curb",
+      "color": "#FF9A22"
+    },
+    {
+      "id": 21,
+      "name": "shoulder",
+      "color": "#998E78"
+    },
+    {
+      "id": 22,
+      "name": "driveway",
+      "color": "#8A7770"
+    },
+    {
+      "id": 23,
+      "name": "road_marking",
+      "color": "#F5F5F5"
+    },
+    {
+      "id": 24,
+      "name": "lane_line",
+      "color": "#FFFFFF"
+    },
+    {
+      "id": 25,
+      "name": "crosswalk",
+      "color": "#B7E8FF"
+    },
+    {
+      "id": 26,
+      "name": "road_arrow",
+      "color": "#FFE880"
+    },
+    {
+      "id": 27,
+      "name": "stop_line",
+      "color": "#E5FFD1"
+    },
+    {
+      "id": 28,
+      "name": "cycle_symbol",
+      "color": "#FFB8B8"
+    },
+    {
+      "id": 29,
+      "name": "stairs",
+      "color": "#E76523"
+    },
+    {
+      "id": 30,
+      "name": "ramp",
+      "color": "#C92F4B"
+    },
+    {
+      "id": 31,
+      "name": "bridge",
+      "color": "#BF73D8"
+    },
+    {
+      "id": 32,
+      "name": "landing",
+      "color": "#EAAE77"
+    },
+    {
+      "id": 33,
+      "name": "tunnel",
+      "color": "#514460"
+    },
+    {
+      "id": 34,
+      "name": "ceiling",
+      "color": "#C2B9A8"
+    },
+    {
+      "id": 35,
+      "name": "floor",
+      "color": "#B2A99A"
+    },
+    {
+      "id": 36,
+      "name": "lightwell",
+      "color": "#9765B4"
+    },
+    {
+      "id": 37,
+      "name": "retaining_wall",
+      "color": "#D584C1"
+    },
+    {
+      "id": 38,
+      "name": "low_wall",
+      "color": "#B26090"
+    },
+    {
+      "id": 39,
+      "name": "gravel",
+      "color": "#C8A476"
+    },
+    {
+      "id": 40,
+      "name": "railing",
+      "color": "#FF7BCB"
+    },
+    {
+      "id": 41,
+      "name": "fence",
+      "color": "#873DA4"
+    },
+    {
+      "id": 42,
+      "name": "barrier",
+      "color": "#FF375E"
+    },
+    {
+      "id": 43,
+      "name": "bollard",
+      "color": "#D94391"
+    },
+    {
+      "id": 44,
+      "name": "pole",
+      "color": "#9162C4"
+    },
+    {
+      "id": 45,
+      "name": "streetlight",
+      "color": "#FFD15C"
+    },
+    {
+      "id": 46,
+      "name": "traffic_sign",
+      "color": "#FF6D35"
+    },
+    {
+      "id": 47,
+      "name": "traffic_light",
+      "color": "#FF3D3D"
+    },
+    {
+      "id": 48,
+      "name": "drain",
+      "color": "#5698A8"
+    },
+    {
+      "id": 49,
+      "name": "manhole",
+      "color": "#46717D"
+    },
+    {
+      "id": 50,
+      "name": "bench",
+      "color": "#B57035"
+    },
+    {
+      "id": 51,
+      "name": "bin",
+      "color": "#764B28"
+    },
+    {
+      "id": 52,
+      "name": "bike_rack",
+      "color": "#C785C8"
+    },
+    {
+      "id": 53,
+      "name": "tree",
+      "color": "#158A40"
+    },
+    {
+      "id": 54,
+      "name": "tree_trunk",
+      "color": "#785128"
+    },
+    {
+      "id": 55,
+      "name": "tree_crown",
+      "color": "#28B74B"
+    },
+    {
+      "id": 56,
+      "name": "shrub",
+      "color": "#56C675"
+    },
+    {
+      "id": 57,
+      "name": "grass",
+      "color": "#8BDD5B"
+    },
+    {
+      "id": 58,
+      "name": "soil",
+      "color": "#9B6A3C"
+    },
+    {
+      "id": 59,
+      "name": "water",
+      "color": "#1264DC"
+    },
+    {
+      "id": 60,
+      "name": "car",
+      "color": "#2852D6"
+    },
+    {
+      "id": 61,
+      "name": "truck",
+      "color": "#233C91"
+    },
+    {
+      "id": 62,
+      "name": "bus",
+      "color": "#6128C5"
+    },
+    {
+      "id": 63,
+      "name": "motorcycle",
+      "color": "#B042E8"
+    },
+    {
+      "id": 64,
+      "name": "bicycle",
+      "color": "#19B9BA"
+    },
+    {
+      "id": 65,
+      "name": "scooter",
+      "color": "#11D2A0"
+    },
+    {
+      "id": 66,
+      "name": "person",
+      "color": "#F0448A"
+    },
+    {
+      "id": 67,
+      "name": "cyclist",
+      "color": "#FF829C"
+    },
+    {
+      "id": 68,
+      "name": "scaffolding",
+      "color": "#B2A1E3"
+    },
+    {
+      "id": 69,
+      "name": "temporary_object",
+      "color": "#F0A8D0"
+    },
+    {
+      "id": 70,
+      "name": "sky",
+      "color": "#76B8F0"
+    },
+    {
+      "id": 71,
+      "name": "ground",
+      "color": "#8D785F"
+    },
+    {
+      "id": 72,
+      "name": "terrain",
+      "color": "#6D8B57"
+    },
+    {
+      "id": 73,
+      "name": "vegetation",
+      "color": "#238956"
+    }
+  ],
+  "aliases": {
+    "lane_marking": "road_marking",
+    "other": "unknown"
+  },
+  "color_space": "sRGB"
+}

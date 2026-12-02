@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../../../../shared/terrain/layers/terrain-n5-n8-20261120/junction-n5-n8.usda@,
+        @../../../../shared/terrain/layers/audit-grounds-n5-n8-20261120/trees/trees.usda@,
+        @../../../../shared/terrain/layers/terrain-n5-n8-20261120/passage.usda@,
+        @../../../../streets/arcisstrasse/road/layers/terrain-n8-arcis-20261120/terrain.usda@,
+        @../../../../shared/terrain/layers/hess-benches-sidewalk-20261120/scene.usda@
+    ]
+)
+

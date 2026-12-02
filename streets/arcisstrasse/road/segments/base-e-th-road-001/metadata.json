@@ -1,0 +1,58 @@
+{
+  "segment_id": "base-e-th-road-001",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-th-road-001",
+  "source_prim": "/World/Siec/Road/E_TH_road_001",
+  "standalone_prim": "/World/Network/Road/E_TH_road_001",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      232.1671905517578,
+      220.20730590820312,
+      0.45634835958480835
+    ],
+    [
+      244.90065002441406,
+      229.70152282714844,
+      0.5001823902130127
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_TH_road_001",
+  "main_scene_prim": "/World/Network/Road/E_TH_road_001",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 1
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-th-road-001/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-001/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-001/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-001/elements/geometry-98cfb47894.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 144,
+      "sidewalk_collision": 47,
+      "curb_collision": 34
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

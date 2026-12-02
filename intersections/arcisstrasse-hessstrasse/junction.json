@@ -1,0 +1,63 @@
+{
+  "id": "jct-0002",
+  "label": "Arcisstraße – Heßstraße",
+  "kind": "at_grade",
+  "center_xy_m": [
+    282.366,
+    337.319
+  ],
+  "bounds_xy_m": [
+    260.872,
+    317.746,
+    306.262,
+    358.716
+  ],
+  "source": {
+    "osm_node_ids": [
+      83870461
+    ],
+    "center_lon_lat": [
+      11.5700601,
+      48.1507764
+    ],
+    "osm_extract": "Official OpenStreetMap API map extract; retrieved UTC 2026-11-29T10:28:33.998508+00:00"
+  },
+  "junction_segment_ids": [
+    "arcis-hess-supplement"
+  ],
+  "approaches": [
+    {
+      "street_id": "str-0001",
+      "segment_ids": [
+        "base-e-th-road-011"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 51508352,
+          "adjacent_node_id": 618697472
+        },
+        {
+          "way_id": 1576033893,
+          "adjacent_node_id": 6262887387
+        }
+      ]
+    },
+    {
+      "street_id": "str-0004",
+      "segment_ids": [
+        "base-h-main-road-018"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 16786179,
+          "adjacent_node_id": 922831058
+        },
+        {
+          "way_id": 134929400,
+          "adjacent_node_id": 922879314
+        }
+      ]
+    }
+  ],
+  "approach_scope": "Segment IDs identify the mapped road surfaces nearest the junction on each represented approach. OSM approaches identify adjacent source nodes independently of scene coverage. Turn restrictions are not encoded."
+}

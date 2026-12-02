@@ -1,0 +1,1231 @@
+{
+  "building": "Luisenstraße 45",
+  "citygml_id": "DEBY_LOD2_4907196",
+  "source_crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "roof_fit": [
+    {
+      "plane": [
+        0.00894025287000834,
+        1.0112978359754436,
+        -69.52082912643947
+      ],
+      "inliers": 184005,
+      "median_m": 0.022031615989916986,
+      "p90_m": 0.06884592614098325
+    },
+    {
+      "plane": [
+        -0.9096139696162625,
+        0.012770650977742328,
+        37.0046133801671
+      ],
+      "inliers": 554996,
+      "median_m": 0.02031054983244651,
+      "p90_m": 0.06743779718772025
+    },
+    {
+      "plane": [
+        -0.00632240027994754,
+        -1.0477682636888215,
+        118.75021136883005
+      ],
+      "inliers": 421904,
+      "median_m": 0.021811754359042368,
+      "p90_m": 0.06175163083815677
+    },
+    {
+      "plane": [
+        0.8777102002003633,
+        -0.011995751648072329,
+        9.304080402308243
+      ],
+      "inliers": 402297,
+      "median_m": 0.015877314178965207,
+      "p90_m": 0.04681460623008889
+    }
+  ],
+  "facades": {
+    "Luisen": [
+      {
+        "left": 1.2751759103981462,
+        "right": 2.065175910398146,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.4803065265021664,
+        "right": 3.3403065265021668,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.490623586561089,
+        "right": 6.350623586561088,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.810759469443494,
+        "right": 7.610759469443495,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.511043875476425,
+        "right": 10.311043875476425,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.811181865070182,
+        "right": 11.631181865070182,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.511466271103098,
+        "right": 14.331466271103098,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.846605314052537,
+        "right": 15.636605314052536,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.556890773441136,
+        "right": 18.346890773441135,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.82202770967921,
+        "right": 19.68202770967921,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.84234582309383,
+        "right": 22.70234582309383,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 23.12247749255352,
+        "right": 23.92247749255352,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.2751759103981462,
+        "right": 2.065175910398146,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.4803065265021664,
+        "right": 3.3403065265021668,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.490623586561089,
+        "right": 6.350623586561088,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.810759469443494,
+        "right": 7.610759469443495,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.511043875476425,
+        "right": 10.311043875476425,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.811181865070182,
+        "right": 11.631181865070182,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.511466271103098,
+        "right": 14.331466271103098,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.846605314052537,
+        "right": 15.636605314052536,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.556890773441136,
+        "right": 18.346890773441135,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.82202770967921,
+        "right": 19.68202770967921,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.84234582309383,
+        "right": 22.70234582309383,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 23.12247749255352,
+        "right": 23.92247749255352,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.2751759103981462,
+        "right": 2.065175910398146,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.4803065265021664,
+        "right": 3.3403065265021668,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.490623586561089,
+        "right": 6.350623586561088,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.810759469443494,
+        "right": 7.610759469443495,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.511043875476425,
+        "right": 10.311043875476425,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.811181865070182,
+        "right": 11.631181865070182,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.511466271103098,
+        "right": 14.331466271103098,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.846605314052537,
+        "right": 15.636605314052536,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.556890773441136,
+        "right": 18.346890773441135,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.82202770967921,
+        "right": 19.68202770967921,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.84234582309383,
+        "right": 22.70234582309383,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 23.12247749255352,
+        "right": 23.92247749255352,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.2751759103981462,
+        "right": 2.065175910398146,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.4803065265021664,
+        "right": 3.3403065265021668,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.490623586561089,
+        "right": 6.350623586561088,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.810759469443494,
+        "right": 7.610759469443495,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.511043875476425,
+        "right": 10.311043875476425,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.811181865070182,
+        "right": 11.631181865070182,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.511466271103098,
+        "right": 14.331466271103098,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.846605314052537,
+        "right": 15.636605314052536,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.556890773441136,
+        "right": 18.346890773441135,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.82202770967921,
+        "right": 19.68202770967921,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.84234582309383,
+        "right": 22.70234582309383,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 23.12247749255352,
+        "right": 23.92247749255352,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.8052285781820216,
+        "right": 3.5352285781820214,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.160508770792251,
+        "right": 5.50050877079225,
+        "bottom": 0.83,
+        "top": 3.67,
+        "depth": 0.28,
+        "kind": "door",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.705735242262907,
+        "right": 8.255735242262908,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.861086009703518,
+        "right": 11.761086009703517,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.34152315230969,
+        "right": 15.581523152309689,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.206785437873386,
+        "right": 17.696785437873388,
+        "bottom": 0.83,
+        "top": 3.67,
+        "depth": 0.28,
+        "kind": "door",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 17.772002429142958,
+        "right": 20.252002429142955,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 21.34738690396525,
+        "right": 23.977386903965254,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 24.6476565630187,
+        "right": 25.7976565630187,
+        "bottom": 0.83,
+        "top": 3.67,
+        "depth": 0.28,
+        "kind": "door",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "Steinheil": [
+      {
+        "left": 4.225077319476611,
+        "right": 5.01507731947661,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.9400563997048006,
+        "right": 3.800056399704801,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.570150622357033,
+        "right": 9.430150622357033,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.270128363719828,
+        "right": 8.070128363719828,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.390214051105161,
+        "right": 13.190214051105162,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.210194470198747,
+        "right": 12.030194470198747,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.13027681042059,
+        "right": 16.95027681042059,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.025258066305051,
+        "right": 15.81525806630505,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.215344925197606,
+        "right": 21.005344925197605,
+        "bottom": 5.55,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.930324005425796,
+        "right": 19.790324005425795,
+        "bottom": 5.585999999999999,
+        "top": 7.22,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.225077319476611,
+        "right": 5.01507731947661,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.9400563997048006,
+        "right": 3.800056399704801,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.570150622357033,
+        "right": 9.430150622357033,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.270128363719828,
+        "right": 8.070128363719828,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.390214051105161,
+        "right": 13.190214051105162,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.210194470198747,
+        "right": 12.030194470198747,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.13027681042059,
+        "right": 16.95027681042059,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.025258066305051,
+        "right": 15.81525806630505,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.215344925197606,
+        "right": 21.005344925197605,
+        "bottom": 8.21,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.930324005425796,
+        "right": 19.790324005425795,
+        "bottom": 8.246,
+        "top": 9.83,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "partial_courtyard_scan_and_interpolated_openings",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.225077319476611,
+        "right": 5.01507731947661,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.9400563997048006,
+        "right": 3.800056399704801,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.570150622357033,
+        "right": 9.430150622357033,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.270128363719828,
+        "right": 8.070128363719828,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.390214051105161,
+        "right": 13.190214051105162,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.210194470198747,
+        "right": 12.030194470198747,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.13027681042059,
+        "right": 16.95027681042059,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.025258066305051,
+        "right": 15.81525806630505,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.215344925197606,
+        "right": 21.005344925197605,
+        "bottom": 10.89,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.930324005425796,
+        "right": 19.790324005425795,
+        "bottom": 10.926,
+        "top": 12.5,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.225077319476611,
+        "right": 5.01507731947661,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.9400563997048006,
+        "right": 3.800056399704801,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.570150622357033,
+        "right": 9.430150622357033,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.270128363719828,
+        "right": 8.070128363719828,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 12.390214051105161,
+        "right": 13.190214051105162,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.210194470198747,
+        "right": 12.030194470198747,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 16.13027681042059,
+        "right": 16.95027681042059,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.025258066305051,
+        "right": 15.81525806630505,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 20.215344925197606,
+        "right": 21.005344925197605,
+        "bottom": 13.64,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.930324005425796,
+        "right": 19.790324005425795,
+        "bottom": 13.676,
+        "top": 15.23,
+        "depth": 0.286,
+        "kind": "window",
+        "source": "tum2twin_rgb_and_signed_depth_projections",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.6350466929306793,
+        "right": 3.9450466929306796,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.925094390010408,
+        "right": 6.355094390010407,
+        "bottom": 0.83,
+        "top": 3.67,
+        "depth": 0.28,
+        "kind": "door",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.570130706734271,
+        "right": 9.05013070673427,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 10.21519011888621,
+        "right": 12.50519011888621,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.125260241961318,
+        "right": 16.97526024196132,
+        "bottom": 1.24,
+        "top": 3.93,
+        "depth": 0.23,
+        "kind": "storefront",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.280322164485877,
+        "right": 20.220322164485875,
+        "bottom": 0.83,
+        "top": 3.67,
+        "depth": 0.28,
+        "kind": "door",
+        "source": "partial_scan_and_registered_tenants",
+        "profile": null,
+        "mullions": []
+      }
+    ]
+  },
+  "semantic_counts": {
+    "building": 1,
+    "mixed_use_building": 1,
+    "wall": 11,
+    "window": 163,
+    "glass_pane": 362,
+    "storefront": 10,
+    "door": 5,
+    "plinth": 2,
+    "cornice": 2,
+    "storefront_sign": 1,
+    "address_sign": 1,
+    "party_wall": 1,
+    "roof": 1,
+    "roof_pitch": 4,
+    "dormer": 10,
+    "skylight": 21,
+    "chimney": 3
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5336.gml",
+    "copy_shop": "https://www.kopierzentrum-muenchen.de/de/anfahrt.html",
+    "yoga": "https://muenchen.sivananda.yoga/kontakt-formular/"
+  },
+  "joint": {
+    "neighbor": "Luisenstraße 43",
+    "shared_edge_xy": [
+      [
+        10.49,
+        71.25998908892525
+      ],
+      [
+        23.58,
+        71.21
+      ]
+    ]
+  },
+  "limitations": "Street-side upper window positions are based on RGB and near-surface scan projections. Lower rows of the Steinheil facade, ground-floor storefront divisions and the courtyard window layout are inferred in occluded areas. The sign is a neutral reconstruction identifying the verified copy shop. Albedo textures were drawn from observed color ranges."
+}

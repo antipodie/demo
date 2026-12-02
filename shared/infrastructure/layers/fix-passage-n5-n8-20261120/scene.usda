@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../barrier-n5-n8-20261120/barrier.usda@,
+        @../fix-n5-n8-entrance-20261120/entrance.usda@,
+        @plaza-southern/plaza.usda@,
+        @passage.usda@,
+        @../../../../intersections/arcisstrasse-hessstrasse/layers/hess-n5-n8-arcis-20261120/scene.usda@
+    ]
+)
+

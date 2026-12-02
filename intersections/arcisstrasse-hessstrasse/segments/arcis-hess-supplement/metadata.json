@@ -1,0 +1,55 @@
+{
+  "segment_id": "arcis-hess-supplement",
+  "final_relative_directory": "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement",
+  "scope": "Base road surface and assigned road components. The full scene composes component layers through their original source layers; individual surface.usdc is a surface-only snapshot.",
+  "main_scene_prim": null,
+  "assignment_extent_xy": [
+    260.87239999999997,
+    317.74629999999996,
+    306.26160000000004,
+    358.71630000000005
+  ],
+  "assigned_components": {
+    "counts": {
+      "road": 17,
+      "curb": 36,
+      "sidewalk": 34,
+      "road_marking": 111
+    },
+    "composition_layers": [
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/axes-semantic-0d4282bfb2.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/geometry_labels-8900065e2e.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/assignments-a5e0297fc8.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/geometry-42eab6473e.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/sidewalk-9c5cc66091.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/supplement-632e44a96d.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/assignments-new-cdfeb2e3e7.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/hess-widening-a699587c44.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/hess-west-51fd4be98c.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/zebra-aa657091d4.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-11cf82c323.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/correction-height-v3-8df9cd7f31.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/correction-older-v5-91fedaa926.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/added-fc934e6e80.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/classes-7f1f1d654c.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-da8f97690c.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-a4b268d807.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-0e8da92763.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-fe80337262.usdc",
+      "intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-26063e89ed.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 14880,
+      "curb_collision": 1674,
+      "sidewalk_collision": 10504
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "intersections/arcisstrasse-hessstrasse/layers/hess-arcis-center-facades-20261119/collisions.usdc",
+      "intersections/arcisstrasse-hessstrasse/layers/hess-arcis-closure-20261119/collisions-supplements.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/collisions-supplements-plan.usdc"
+    ]
+  },
+  "junction_id": "jct-0002"
+}

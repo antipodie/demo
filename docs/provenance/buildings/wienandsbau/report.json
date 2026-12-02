@@ -1,0 +1,139 @@
+{
+  "building": "Wienandsbau",
+  "osm": "way/31095011",
+  "citygml": "DEBY_LOD2_4906968",
+  "crop_points_in_joint_buffer": 34987407,
+  "sampled_points_in_joint_buffer": 4373515,
+  "roof_fit": {
+    "size_m": 0.18,
+    "observed_fraction": 0.8249,
+    "fit_cells": [
+      6426,
+      9310,
+      553,
+      56,
+      3,
+      9150
+    ],
+    "planar_regions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "barrel_profile": [
+      24.28687083326916,
+      -0.018915667424566473,
+      -0.05979612540975009,
+      0.017122977867894768,
+      0.42125329773444287
+    ]
+  },
+  "metrics": {
+    "protocol": "Compare held-out 0.93 m XY blocks from the source point cloud with the top of authored roof primitives. Sample height is the 88th percentile per raster cell.",
+    "main_roof": {
+      "samples": 9535,
+      "matched": 9529,
+      "median_m": 0.0452,
+      "p95_m": 0.2657,
+      "within_10cm": 0.7651
+    },
+    "all_observed_roof_columns": {
+      "samples": 9535,
+      "matched": 9529,
+      "median_m": 0.0452,
+      "p95_m": 0.2657,
+      "within_10cm": 0.7651
+    },
+    "common_lod2_columns": {
+      "samples": 9161,
+      "matched": 9161,
+      "median_m": 0.045,
+      "p95_m": 0.2291,
+      "within_10cm": 0.7719
+    },
+    "original_lod2_common_columns": {
+      "samples": 9161,
+      "median_m": 0.6895787249595386,
+      "p95_m": 1.6755315216239168
+    }
+  },
+  "prim_counts": {
+    "Xform": 1042,
+    "Scope": 2,
+    "Cube": 2630,
+    "Material": 30,
+    "Shader": 36,
+    "Mesh": 0
+  },
+  "semantic_labels": {
+    "building": 1,
+    "wall": 2,
+    "curtain_wall": 2,
+    "brise_soleil": 2,
+    "louver": 82,
+    "cornice": 2,
+    "window_band": 12,
+    "window": 929,
+    "door": 7,
+    "roof": 1,
+    "terrace": 1
+  },
+  "textures": {
+    "roof_dop20.jpg": {
+      "source": "DOP20 orthophoto, reprojected and exposure corrected"
+    },
+    "southgable.jpg": {
+      "scan_plane_points": 3781,
+      "atlas_pixel_coverage": 0.0066,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "northgable.jpg": {
+      "scan_plane_points": 6395,
+      "atlas_pixel_coverage": 0.0101,
+      "source": "scan_wall_color_and_material_grain"
+    }
+  }
+}

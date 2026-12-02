@@ -1,0 +1,60 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../segments/base-e-gt-road-005/elements/markings-a22b384202.usdc@,
+        @../../segments/base-e-gt-road-004/elements/markings-a22b384202.usdc@,
+        @../../segments/base-e-gt-road-006/elements/markings-a22b384202.usdc@,
+        @../../segments/base-e-gt-road-003/elements/markings-a22b384202.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "ArcisKontrolaPcd20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/ArcisKontrolaPcd20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/ArcisKontrolaPcd20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_004_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(154.20464, 23.794281, 0.703035), (154.74545, 24.690125, 0.70925677)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "Manual straight-line fit to visible paint in RGB point cloud; placement approximate."
+            custom string marking:source = "RGB_point_cloud_2024"
+            point3f[] points = [(154.32054, 23.794281, 0.7072485), (154.2819, 23.813896, 0.705844), (154.24327, 23.833513, 0.70443946), (154.20464, 23.853128, 0.703035), (154.46219, 24.07328, 0.7079179), (154.42354, 24.092896, 0.70690405), (154.3849, 24.11251, 0.7054935), (154.34627, 24.132128, 0.70368624), (154.60382, 24.352278, 0.70858735), (154.56519, 24.371895, 0.70756745), (154.52655, 24.39151, 0.7061508), (154.4879, 24.411125, 0.7043375), (154.74545, 24.631277, 0.70925677), (154.70682, 24.650892, 0.70783406), (154.66818, 24.67051, 0.7064114), (154.62955, 24.690125, 0.7049888)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

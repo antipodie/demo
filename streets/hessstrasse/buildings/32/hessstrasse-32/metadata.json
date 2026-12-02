@@ -1,0 +1,61 @@
+{
+  "id": "building-hessstrasse-32",
+  "original_asset_name": "hessstrasse-32",
+  "usd_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+  "address": {
+    "street": "Heßstraße",
+    "house_number": "32",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "address_present_in_osm_geometry_match_unverified",
+  "osm_candidates": [
+    {
+      "osm_id": "node/2836367331",
+      "name": null
+    }
+  ],
+  "address_group": "hessstrasse-32",
+  "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "node/2836367331",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Heßstraße",
+        "live_house_number": "32",
+        "live_name": null
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "node/2836367331",
+        "status": "address_matches",
+        "street": "Heßstraße",
+        "house_number": "32",
+        "name": null
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "node/2836367331",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Heßstraße",
+        "live_house_number": "32",
+        "live_name": null
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

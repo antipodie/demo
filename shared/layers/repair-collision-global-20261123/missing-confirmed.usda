@@ -1,0 +1,24 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "BrakiPodlozaAudyt20261123"
+    {
+        def Mesh "P_0000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "SemanticsLabelsAPI:class"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5]
+            uniform token physics:approximation = "none"
+            bool physics:collisionEnabled = 1
+            point3f[] points = [(74.62166, 156.55452, 2.415625), (75.0426, 156.39462, 2.4144993), (76.85474, 162.43324, 2.4219136), (75.0426, 156.39462, 2.4144993), (75.88932, 158.62367, 2.4168837), (76.85474, 162.43324, 2.4219136)]
+            uniform token purpose = "guide"
+            token[] semantics:labels:class = ["sidewalk"]
+            custom string source:visiblePrim = "/World/AudimaxNowyPlac/FoyerPrzedLukiem"
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

@@ -1,0 +1,54 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "HochvoltDnoKontynuacja20261123"
+    {
+        def NurbsPatch "Dno" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Zwir>
+            point3f[] points = [(64.31188, 322.31653, -1.775), (65.013, 322.0502, -1.775), (64.474266, 322.63138, -1.775), (65.1193, 322.38635, -1.775)]
+            texCoord2f[] primvars:st = [(29.366667, 188.86533), (29.866667, 188.86533), (29.393333, 189.1), (29.853333, 189.1)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Gravel bed continuation to qY 283.65: low PCD points at z~-1.76 observed until about qY 283.7. Sides and north edge extrapolated, not surveyed; 2 mm overlaps previous bed. Wall end not inferred."
+            token[] semantics:labels:class = ["ground"]
+            custom token terrain:surface = "gravel"
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def "Kolizje"
+        {
+            def Cube "Dno_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.3365381652101051, -0.1278360800283552, 0, 0), (0.1257054786945493, 0.3309291957899367, 0, 0), (0, 0, 0.05, 0), (64.55199420594508, 322.4135833561082, -1.8, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Dno_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.3365381652101051, -0.1278360800283552, 0, 0), (0.1257054786945493, 0.3309291957899367, 0, 0), (0, 0, 0.05, 0), (64.87918408878824, 322.2892982783028, -1.8, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

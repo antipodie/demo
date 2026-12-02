@@ -1,0 +1,17 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/hess-widening-a699587c44.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HessPoszerzenie"
+    {
+    }
+}
+

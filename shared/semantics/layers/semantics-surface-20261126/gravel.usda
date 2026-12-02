@@ -1,0 +1,1375 @@
+#usda 1.0
+
+over "World"
+{
+    over "HochvoltBarierkaLuisen20261123"
+    {
+        over "Dno"
+        {
+            over "Zwir_000" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_001" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_002" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_003" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_004" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_005" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_006" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_007" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_008" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_009" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_010" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_011" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_012" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_013" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_014" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_015" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_016" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_017" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_018" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_019" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_020" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_021" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_022" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_023" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_024" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_025" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_026" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_027" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_028" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_029" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_030" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_031" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_032" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_033" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_034" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_035" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_036" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_037" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_038" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_039" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_040" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_041" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_042" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_043" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_044" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_045" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_046" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_047" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_048" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_049" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_050" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_051" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_052" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_053" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_054" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_055" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_056" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_057" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_058" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_059" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_060" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_061" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_062" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_063" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_064" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_065" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_066" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_067" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_068" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_069" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_070" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_071" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_072" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_073" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_074" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_075" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_076" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_077" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_078" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_079" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "Zwir_080" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+        }
+    }
+
+    over "HochvoltDnoKontynuacja20261123"
+    {
+        over "Dno" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+    }
+
+    over "HochvoltDnoPodPodestem20261123"
+    {
+        over "Dno"
+        {
+            over "P_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_05" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_06" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_07" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_08" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_09" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_10" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+        }
+    }
+
+    over "HochvoltLuisenDomkniecie20261123"
+    {
+        over "DnoPrzyWiezy_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_12" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_13" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_14" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_15" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_16" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_17" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_18" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_19" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_20" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_21" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_22" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_23" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_24" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_25" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_26" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_27" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_28" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_29" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_30" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_31" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+
+        over "DnoPrzyWiezy_32" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+    }
+
+    over "HochvoltTeren"
+    {
+        over "DnoZwirowe" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+    }
+
+    over "HochvoltWschodSciany20261123"
+    {
+        over "DnoKlin"
+        {
+            over "P_060" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_061" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_062" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_063" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_064" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+
+            over "P_065" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+            )
+            {
+                custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+                custom int semantic:classId = 39
+                token[] semantics:labels:class = ["gravel"]
+                token[] semantics:labels:surface = ["gravel"]
+            }
+        }
+    }
+
+    over "HochvoltWykopLuisenKontynuacja"
+    {
+        over "Dno" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:surface"]
+        )
+        {
+            custom string reconstruction:surfaceEvidence = "authored_terrain_surface_and_material"
+            custom int semantic:classId = 39
+            token[] semantics:labels:class = ["gravel"]
+            token[] semantics:labels:surface = ["gravel"]
+        }
+    }
+}
+

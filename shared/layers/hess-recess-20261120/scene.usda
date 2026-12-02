@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @furniture/crown-densification.usda@,
+        @furniture/bicycles.usda@,
+        @furniture/furniture.usda@,
+        @terrain/terrain.usda@,
+        @../../infrastructure/layers/recess-tree-20261120/scene.usda@
+    ]
+)
+

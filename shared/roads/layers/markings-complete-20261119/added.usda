@@ -1,0 +1,1222 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-003/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-004/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-005/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-006/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-007/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-008/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-009/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-010/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-011/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-012/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-013/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-014/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-015/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-016/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-017/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-018/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-019/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-020/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-021/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-003/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-004/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-005/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-006/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-007/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-008/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-009/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-010/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-th-road-011/elements/added-fc934e6e80.usdc@,
+        @../../../../intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-002/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-005/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-006/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-007/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-008/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-014/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-015/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-019/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-001/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-003/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-004/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-009/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-010/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-011/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-012/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-013/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-017/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-018/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-016/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-016/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-019/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-011/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-012/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-013/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-014/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-015/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-017/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-018/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-002/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-020/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-007/elements/added-fc934e6e80.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-008/elements/added-fc934e6e80.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "DodaneOznakowania" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/DodaneOznakowania/Materials/FarbaBiala>
+
+        def Scope "Materials"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/DodaneOznakowania/Materials/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+
+            def Material "FarbaCzerwona"
+            {
+                token outputs:surface.connect = </World/DodaneOznakowania/Materials/FarbaCzerwona/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.47, 0.085, 0.065)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+
+            def Material "FarbaZolta"
+            {
+                token outputs:surface.connect = </World/DodaneOznakowania/Materials/FarbaZolta/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.95, 0.67, 0.05)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_0053_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(207.23158, 131.69771, 0.5597886), (207.83662, 132.95914, 0.5630462)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south lower track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; end stations approximated from light contrast, verified as lane track; no continuous raster outline"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(207.36191, 131.69771, 0.5630462), (207.31847, 131.71475, 0.56294394), (207.27502, 131.73178, 0.5628417), (207.23158, 131.74883, 0.56273943), (207.52016, 132.10114, 0.562085), (207.47672, 132.11818, 0.5619662), (207.43326, 132.13522, 0.56185645), (207.38982, 132.15227, 0.5617558), (207.67839, 132.50458, 0.56112367), (207.63495, 132.52162, 0.5609975), (207.5915, 132.53865, 0.5608803), (207.54807, 132.5557, 0.5607722), (207.83662, 132.908, 0.5601624), (207.79318, 132.92505, 0.5600378), (207.74974, 132.9421, 0.55991316), (207.7063, 132.95914, 0.5597886)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0072_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(221.78427, 168.85146, 0.47040752), (222.38843, 170.11314, 0.47462723)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south lower track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; end stations approximated from light contrast, verified as lane track; no continuous raster outline"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(221.91464, 168.85146, 0.47462723), (221.87119, 168.86847, 0.47462517), (221.82773, 168.88547, 0.47462314), (221.78427, 168.90248, 0.4746211), (222.07257, 169.255, 0.47322065), (222.02911, 169.27202, 0.4732762), (221.98566, 169.28902, 0.47327858), (221.9422, 169.30603, 0.4732278), (222.2305, 169.65857, 0.4718141), (222.18704, 169.67557, 0.47187406), (222.14359, 169.69258, 0.47188085), (222.10013, 169.70958, 0.4718345), (222.38843, 170.06212, 0.47040752), (222.34497, 170.07912, 0.47041875), (222.30151, 170.09613, 0.47043), (222.25806, 170.11314, 0.47044122)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0100_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(192.58542, 115.973976, 0.6276615), (193.18689, 117.23642, 0.6365272)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south upper track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; end stations approximated from brightness contrast, straight lane centerline fitted; no contour mask"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(192.71591, 115.973976, 0.6365272), (192.67241, 115.99088, 0.6364177), (192.62892, 116.00779, 0.63630813), (192.58542, 116.0247, 0.63619864), (192.87291, 116.377884, 0.63371235), (192.8294, 116.39479, 0.6336657), (192.7859, 116.4117, 0.6335459), (192.74242, 116.428604, 0.63335294), (193.02989, 116.78179, 0.6308975), (192.9864, 116.7987, 0.63084054), (192.9429, 116.815605, 0.6307105), (192.8994, 116.83251, 0.63050723), (193.18689, 117.1857, 0.62808275), (193.14339, 117.20261, 0.6279423), (193.0999, 117.21951, 0.6278019), (193.0564, 117.23642, 0.6276615)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0117_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(207.05214, 153.16031, 0.4150292), (207.61807, 154.32935, 0.4184603)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south upper track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; end stations approximated from brightness contrast, straight lane centerline fitted; no contour mask"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(207.1826, 153.16031, 0.4184603), (207.13911, 153.17725, 0.41751328), (207.09563, 153.19417, 0.41656622), (207.05214, 153.2111, 0.41561916), (207.32776, 153.53305, 0.4182545), (207.28427, 153.54999, 0.4172233), (207.24078, 153.56693, 0.41627932), (207.1973, 153.58386, 0.4154225), (207.47292, 153.90579, 0.41804865), (207.42943, 153.92273, 0.41702053), (207.38594, 153.93967, 0.41607958), (207.34245, 153.9566, 0.41522586), (207.61807, 154.27855, 0.4178428), (207.57458, 154.29549, 0.41690496), (207.5311, 154.31241, 0.41596708), (207.48761, 154.32935, 0.4150292)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0126_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(165.70282, 40.865486, 0.7738861), (166.53642, 42.702026, 0.7802991)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Photomesh korytarz.00000000, px about 646–705, south approach Arcis; direction and dimensions approximated."
+            custom string marking:source = "textured_mesh_2024"
+            point3f[] points = [(166.3775, 42.702026, 0.7738861), (166.43048, 42.681904, 0.77445924), (166.48346, 42.66178, 0.77503234), (166.53642, 42.64166, 0.77560544), (166.1526, 42.109966, 0.77545553), (166.20558, 42.089848, 0.77619445), (166.25856, 42.069725, 0.77676594), (166.31152, 42.049603, 0.77717), (165.92772, 41.51791, 0.777025), (165.98068, 41.497787, 0.7777623), (166.03366, 41.477665, 0.7783321), (166.08664, 41.457542, 0.77873456), (165.70282, 40.925854, 0.77859443), (165.75578, 40.90573, 0.77916265), (165.80876, 40.88561, 0.7797309), (165.86174, 40.865486, 0.7802991)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0128_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(166.55351, 40.542343, 0.7817468), (167.38712, 42.378883, 0.7874454)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Photomesh korytarz.00000000, px about 646–705, south approach Arcis; direction and dimensions approximated."
+            custom string marking:source = "textured_mesh_2024"
+            point3f[] points = [(167.2282, 42.378883, 0.7817468), (167.28117, 42.35876, 0.7821158), (167.33415, 42.33864, 0.7824848), (167.38712, 42.31852, 0.7828539), (167.0033, 41.786827, 0.78328466), (167.05627, 41.766705, 0.7838268), (167.10925, 41.746582, 0.7841934), (167.16223, 41.72646, 0.7843844), (166.77841, 41.19477, 0.7848225), (166.83138, 41.17465, 0.78536224), (166.88435, 41.154526, 0.78572637), (166.93733, 41.134403, 0.78591496), (166.55351, 40.60271, 0.7863604), (166.60648, 40.58259, 0.78672206), (166.65945, 40.562466, 0.78708375), (166.71243, 40.542343, 0.7874454)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0136_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(179.38165, 78.20096, 0.67667556), (179.94579, 79.3705, 0.67734545)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south upper track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(179.51219, 78.20096, 0.67734545), (179.46867, 78.21782, 0.6771344), (179.42517, 78.23468, 0.6769233), (179.38165, 78.25154, 0.67671216), (179.65672, 78.573944, 0.67731327), (179.61322, 78.590805, 0.67705715), (179.5697, 78.607666, 0.6768527), (179.52618, 78.62453, 0.67669994), (179.80125, 78.94692, 0.6772811), (179.75775, 78.96379, 0.6770316), (179.71423, 78.98065, 0.6768338), (179.67072, 78.99751, 0.6766877), (179.94579, 79.31991, 0.6772489), (179.90228, 79.33677, 0.6770578), (179.85876, 79.35363, 0.67686665), (179.81525, 79.3705, 0.67667556)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0155_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.82968, 115.394394, 0.6305775), (194.46669, 116.75025, 0.6388571)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south upper track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(193.96019, 115.394394, 0.6388571), (193.91669, 115.41128, 0.63883543), (193.87318, 115.42816, 0.63881373), (193.82968, 115.445045, 0.63879204), (194.12903, 115.82947, 0.6361518), (194.08551, 115.84635, 0.6361908), (194.042, 115.863235, 0.6361581), (193.9985, 115.88011, 0.63605386), (194.29785, 116.264534, 0.63344646), (194.25435, 116.28142, 0.63347447), (194.21085, 116.2983, 0.6334309), (194.16734, 116.315186, 0.6333157), (194.46669, 116.69961, 0.6307411), (194.42317, 116.71649, 0.6306866), (194.37967, 116.73337, 0.63063204), (194.33617, 116.75025, 0.6305775)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0172_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(208.27771, 152.58783, 0.4405794), (208.87917, 153.85028, 0.44402415)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south upper track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(208.40819, 152.58783, 0.44402415), (208.3647, 152.60474, 0.44319564), (208.3212, 152.62164, 0.44236717), (208.27771, 152.63855, 0.4415387), (208.56519, 152.99174, 0.44369423), (208.52168, 153.00865, 0.44278544), (208.4782, 153.02556, 0.44196033), (208.4347, 153.04247, 0.44121894), (208.72218, 153.39565, 0.44336432), (208.67868, 153.41255, 0.44245893), (208.63518, 153.42946, 0.4416372), (208.59169, 153.44637, 0.44089916), (208.87917, 153.79956, 0.4430344), (208.83568, 153.81647, 0.44221607), (208.79218, 153.83337, 0.44139773), (208.74869, 153.85028, 0.4405794)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0193_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.89319, 94.08278, 0.6350275), (194.42445, 95.1582, 0.6377367)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south lower track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(194.02356, 94.08278, 0.6361085), (193.9801, 94.099785, 0.6366512), (193.93665, 94.11679, 0.637194), (193.89319, 94.1338, 0.6377367), (194.1572, 94.42425, 0.6357482), (194.11374, 94.44125, 0.63630795), (194.07028, 94.45826, 0.6368528), (194.02682, 94.475266, 0.63738275), (194.29082, 94.76572, 0.63538784), (194.24736, 94.78272, 0.63594973), (194.2039, 94.79973, 0.63649666), (194.16045, 94.816734, 0.63702875), (194.42445, 95.107185, 0.6350275), (194.381, 95.12419, 0.6355766), (194.33754, 95.1412, 0.63612574), (194.29408, 95.1582, 0.6366748)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0208_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(208.46082, 131.33784, 0.5625837), (208.95476, 132.32036, 0.56447655)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south lower track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(208.59125, 131.33784, 0.56447655), (208.54778, 131.3548, 0.564449), (208.5043, 131.37177, 0.5644214), (208.46082, 131.38873, 0.5643938), (208.71242, 131.64839, 0.56388986), (208.66895, 131.66534, 0.56385887), (208.62547, 131.68231, 0.5638257), (208.58199, 131.69928, 0.56379044), (208.83359, 131.95892, 0.5633031), (208.79012, 131.97589, 0.5632666), (208.74664, 131.99286, 0.5632279), (208.70317, 132.00981, 0.56318706), (208.95476, 132.26947, 0.5627164), (208.91129, 132.28644, 0.5626722), (208.86781, 132.3034, 0.5626279), (208.82434, 132.32036, 0.5625837)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0226_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(222.99112, 168.5, 0.4696417), (223.48595, 169.4823, 0.47336173)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ corridor Arcis south lower track; contrast on road center line at resolution 12.8 px/m; line endpoints approximate; measured visible dash phase, replaces formerly synthetic rhythm"
+            custom string marking:source = "mesh_2024"
+            point3f[] points = [(223.12149, 168.5, 0.4731326), (223.07803, 168.517, 0.473209), (223.03458, 168.53401, 0.47328535), (222.99112, 168.55103, 0.47336173), (223.24298, 168.81042, 0.47196898), (223.19952, 168.82742, 0.47207454), (223.15607, 168.84444, 0.47215372), (223.11261, 168.86145, 0.4722065), (223.36446, 169.12085, 0.47080532), (223.321, 169.13786, 0.4709137), (223.27754, 169.15486, 0.4709957), (223.23409, 169.17188, 0.4710513), (223.48595, 169.43127, 0.4696417), (223.44249, 169.44829, 0.46972647), (223.39903, 169.46529, 0.4698113), (223.35558, 169.4823, 0.46989608)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0233_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(259.66098, 278.868, 0.34788105), (260.3847, 280.41245, 0.34967938)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Arcis north; visible photo white stroke, endpoints estimated on a straight fitted axis; phase measured"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(259.80066, 278.868, 0.34967938), (259.7541, 278.88626, 0.3494897), (259.70755, 278.9045, 0.34930003), (259.66098, 278.92276, 0.34911034), (259.99533, 279.36456, 0.34926116), (259.9488, 279.3828, 0.34897673), (259.90222, 279.40106, 0.34878987), (259.85568, 279.4193, 0.34870058), (260.19, 279.86115, 0.34884295), (260.14346, 279.8794, 0.34856135), (260.09692, 279.89764, 0.3483773), (260.05035, 279.9159, 0.3482908), (260.3847, 280.3577, 0.34842473), (260.33813, 280.37595, 0.3482435), (260.2916, 280.3942, 0.34806228), (260.24506, 280.41245, 0.34788105)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0254_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(81.551994, 269.78394, -0.031410407), (82.47354, 270.43832, -0.029813653)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Textura OBJ Theresien/Gabel; strzałka kierunkowa uproszczona; Theresien, widoczna na fotomeshu"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(82.47354, 270.43832, -0.029813653), (82.390686, 270.22018, -0.030225076), (82.30783, 270.00208, -0.030636499), (82.224976, 269.78394, -0.031047922), (82.16814, 270.4322, -0.030336784), (82.112305, 270.28522, -0.03058353), (82.05648, 270.13824, -0.030860854), (82.00065, 269.99127, -0.03116875), (81.862724, 270.4261, -0.030859914), (81.83392, 270.35025, -0.03097256), (81.80512, 270.27444, -0.031115782), (81.77632, 270.1986, -0.031289577), (81.55732, 270.41998, -0.031383045), (81.55554, 270.4153, -0.031392165), (81.553764, 270.4106, -0.031401284), (81.551994, 270.40594, -0.031410407)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0264_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.7843, 223.16013, 0.26367167), (211.70723, 224.01054, 0.27983913)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: widoczna kontynuacja na wlocie Arcis"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(209.7843, 223.87032, 0.26367167), (209.80206, 223.91705, 0.26384014), (209.81981, 223.9638, 0.26400858), (209.83757, 224.01054, 0.26417705), (210.40752, 223.63359, 0.26885813), (210.42528, 223.68033, 0.2689345), (210.44304, 223.72707, 0.26911435), (210.46078, 223.7738, 0.26939774), (211.03075, 223.39685, 0.27404457), (211.0485, 223.44359, 0.27413234), (211.06625, 223.49034, 0.27432364), (211.08401, 223.53708, 0.27461845), (211.65396, 223.16013, 0.279231), (211.67172, 223.20686, 0.27943373), (211.68947, 223.2536, 0.27963644), (211.70723, 223.30034, 0.27983913)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0276_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(210.60103, 225.31023, 0.2707013), (212.52396, 226.16064, 0.28849882)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: widoczna kontynuacja na wlocie Arcis"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(210.60103, 226.02043, 0.2707013), (210.61879, 226.06717, 0.2708363), (210.63655, 226.1139, 0.2709713), (210.6543, 226.16064, 0.2711063), (211.22426, 225.78369, 0.27645835), (211.242, 225.83043, 0.276534), (211.25977, 225.87717, 0.27668247), (211.27753, 225.92392, 0.2769038), (211.84747, 225.54695, 0.28221542), (211.86523, 225.5937, 0.28230456), (211.88298, 225.64044, 0.2824665), (211.90074, 225.68718, 0.2827013), (212.47069, 225.31023, 0.2879725), (212.48845, 225.35696, 0.28814793), (212.5062, 225.4037, 0.28832337), (212.52396, 225.45045, 0.28849882)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(53.491226, 278.10022, -0.055979054), (55.396965, 278.9361, -0.055226658)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(53.491226, 278.80524, -0.055979054), (53.507797, 278.84885, -0.055841006), (53.52437, 278.8925, -0.05570296), (53.54094, 278.9361, -0.05556491), (54.1099, 278.57022, -0.05587487), (54.126472, 278.61386, -0.055792335), (54.143044, 278.65747, -0.05565143), (54.159615, 278.7011, -0.05545216), (54.728573, 278.3352, -0.055770684), (54.745148, 278.37885, -0.055685293), (54.76172, 278.42245, -0.055541534), (54.77829, 278.4661, -0.055339407), (55.347248, 278.10022, -0.0556665), (55.36382, 278.14383, -0.055519883), (55.38039, 278.18747, -0.05537327), (55.396965, 278.23108, -0.055226658)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_06"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(62.771343, 274.5751, -0.05243515), (64.67708, 275.411, -0.05083744)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(62.771343, 275.28012, -0.05243515), (62.787914, 275.32376, -0.05226331), (62.804485, 275.36737, -0.052091464), (62.821056, 275.411, -0.051919624), (63.39002, 275.0451, -0.052077003), (63.40659, 275.08875, -0.05191286), (63.42316, 275.13235, -0.05174016), (63.43973, 275.176, -0.051558897), (64.00869, 274.81012, -0.051718853), (64.02526, 274.85373, -0.05155385), (64.04183, 274.89737, -0.051380288), (64.0584, 274.94098, -0.051198166), (64.627365, 274.5751, -0.051360704), (64.643936, 274.6187, -0.051186282), (64.66051, 274.66235, -0.05101186), (64.67708, 274.70596, -0.05083744)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_11"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(72.05146, 271.05, -0.04622855), (73.9572, 271.8859, -0.044116206)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(72.05146, 271.755, -0.04622855), (72.06803, 271.79865, -0.04605863), (72.0846, 271.84225, -0.045888707), (72.10117, 271.8859, -0.045718785), (72.670135, 271.52002, -0.04569079), (72.68671, 271.56363, -0.045557104), (72.70328, 271.60727, -0.045388374), (72.71985, 271.65088, -0.045184594), (73.28881, 271.285, -0.04515303), (73.30538, 271.3286, -0.045020532), (73.32195, 271.37225, -0.04485299), (73.338524, 271.41586, -0.0446504), (73.907486, 271.05, -0.04461527), (73.92406, 271.09363, -0.044448912), (73.94063, 271.13724, -0.04428256), (73.9572, 271.18088, -0.044116206)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_15"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(79.475555, 268.2299, -0.038591977), (81.381294, 269.0658, -0.03565976)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(79.475555, 268.93494, -0.038591977), (79.49213, 268.97855, -0.03843813), (79.5087, 269.0222, -0.038284283), (79.52527, 269.0658, -0.038130436), (80.09423, 268.69992, -0.037764482), (80.1108, 268.74353, -0.037667476), (80.12737, 268.78717, -0.03751494), (80.14394, 268.83078, -0.03730688), (80.712906, 268.4649, -0.03693699), (80.72948, 268.50854, -0.036841296), (80.74605, 268.55215, -0.03669007), (80.76262, 268.5958, -0.036483318), (81.33158, 268.2299, -0.0361095), (81.34815, 268.27353, -0.035959587), (81.36472, 268.31714, -0.035809673), (81.381294, 268.36078, -0.03565976)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_20"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(88.75568, 264.7048, -0.023162706), (90.66141, 265.54068, -0.018738741)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(88.75568, 265.40982, -0.023162706), (88.77225, 265.45343, -0.023020625), (88.78882, 265.49707, -0.022878544), (88.80539, 265.54068, -0.022736462), (89.37435, 265.1748, -0.021830803), (89.39092, 265.21844, -0.021737352), (89.40749, 265.26205, -0.021595048), (89.424065, 265.3057, -0.021403888), (89.99302, 264.9398, -0.020498898), (90.00959, 264.98343, -0.020405224), (90.02617, 265.02704, -0.020262696), (90.04274, 265.07068, -0.020071315), (90.611694, 264.7048, -0.019166993), (90.628265, 264.7484, -0.019024244), (90.64484, 264.79205, -0.018881492), (90.66141, 264.83566, -0.018738741)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_25"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(98.03579, 261.1797, -0.0019810714), (99.94153, 262.0156, 0.0026958447)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(98.03579, 261.8847, -0.0019810714), (98.05236, 261.92834, -0.0018309632), (98.06893, 261.97195, -0.0016808549), (98.0855, 262.0156, -0.0015307467), (98.654465, 261.6497, -0.0005738774), (98.671036, 261.69333, -0.00038728424), (98.68761, 261.73694, -0.00023661935), (98.70418, 261.78058, -0.00012188281), (99.27314, 261.4147, 0.0008333166), (99.28971, 261.4583, 0.0010204664), (99.30628, 261.50195, 0.0011716879), (99.32285, 261.54556, 0.001286981), (99.891815, 261.1797, 0.0022405107), (99.90839, 261.2233, 0.0023922888), (99.92496, 261.26694, 0.0025440669), (99.94153, 261.31055, 0.0026958447)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_30"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(107.31591, 257.65457, 0.016572872), (109.22165, 258.49048, 0.01957858)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(107.31591, 258.3596, 0.016572872), (107.33248, 258.40323, 0.016722612), (107.34905, 258.44684, 0.016872352), (107.36562, 258.49048, 0.017022092), (107.934586, 258.1246, 0.017429065), (107.95116, 258.1682, 0.0176982), (107.96773, 258.21185, 0.017846597), (107.9843, 258.25546, 0.017874256), (108.55326, 257.8896, 0.018285256), (108.56983, 257.9332, 0.018553048), (108.5864, 257.97684, 0.018700102), (108.602974, 258.02045, 0.018726418), (109.171936, 257.65457, 0.019141449), (109.18851, 257.6982, 0.01928716), (109.20508, 257.74182, 0.01943287), (109.22165, 257.78546, 0.01957858)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_35"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.59602, 254.12947, 0.024191832), (118.50176, 254.96536, 0.024771793)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(116.59602, 254.83449, 0.024191832), (116.612595, 254.87811, 0.024304597), (116.629166, 254.92174, 0.024417361), (116.645744, 254.96536, 0.024530126), (117.2147, 254.59947, 0.024282807), (117.23127, 254.64311, 0.02445854), (117.24784, 254.68674, 0.024567831), (117.26441, 254.73036, 0.024610681), (117.833374, 254.36447, 0.024373781), (117.849945, 254.4081, 0.024546042), (117.866516, 254.45172, 0.02465186), (117.88309, 254.49535, 0.024691237), (118.45205, 254.12947, 0.024464756), (118.46862, 254.1731, 0.024567101), (118.48519, 254.21672, 0.024669448), (118.50176, 254.26035, 0.024771793)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_40"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(125.876144, 250.60435, 0.023925813), (127.78188, 251.44025, 0.024217967)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(125.876144, 251.30937, 0.024018079), (125.892715, 251.353, 0.02408471), (125.90929, 251.39662, 0.024151338), (125.92586, 251.44025, 0.024217967), (126.49482, 251.07437, 0.023987323), (126.51139, 251.118, 0.024028428), (126.52796, 251.16162, 0.024093393), (126.54453, 251.20525, 0.024182223), (127.113495, 250.83936, 0.023956567), (127.130066, 250.883, 0.023996009), (127.14664, 250.92662, 0.02405931), (127.16321, 250.97025, 0.024146477), (127.73217, 250.60435, 0.023925813), (127.74874, 250.64798, 0.023987452), (127.76531, 250.6916, 0.024049092), (127.78188, 250.73523, 0.024110733)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0277_45"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.15627, 247.07924, 0.026048265), (137.062, 247.91515, 0.027773099)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(135.15627, 247.78427, 0.026048265), (135.17284, 247.8279, 0.026120264), (135.1894, 247.87152, 0.026192263), (135.20598, 247.91515, 0.026264261), (135.77493, 247.54926, 0.02653985), (135.7915, 247.59288, 0.026529424), (135.80807, 247.6365, 0.02660521), (135.82465, 247.68013, 0.026767207), (136.39362, 247.31425, 0.027031433), (136.41019, 247.35788, 0.027024796), (136.42676, 247.4015, 0.027104368), (136.44333, 247.44513, 0.027270153), (137.01228, 247.07924, 0.027523017), (137.02885, 247.12286, 0.027606377), (137.04543, 247.1665, 0.027689738), (137.062, 247.21013, 0.027773099)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0278_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(154.00473, 239.94765, 0.058962964), (155.83647, 240.75543, 0.06456838)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(154.00473, 240.62456, 0.058962964), (154.0213, 240.66818, 0.05915737), (154.03787, 240.7118, 0.05935178), (154.05444, 240.75543, 0.059546188), (154.59874, 240.39893, 0.06064005), (154.61531, 240.44255, 0.060773306), (154.63188, 240.48618, 0.060966708), (154.64845, 240.5298, 0.061220255), (155.19275, 240.1733, 0.062317133), (155.20932, 240.21692, 0.062449384), (155.22589, 240.26054, 0.06264178), (155.24246, 240.30417, 0.062894315), (155.78676, 239.94765, 0.06399422), (155.80333, 239.99127, 0.064185604), (155.8199, 240.0349, 0.064376995), (155.83647, 240.07852, 0.06456838)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0278_06"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(162.91483, 236.5631, 0.08678792), (164.74655, 237.37088, 0.09322248)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(162.91483, 237.24, 0.08678792), (162.9314, 237.28363, 0.08691383), (162.94797, 237.32726, 0.08703975), (162.96454, 237.37088, 0.08716566), (163.50882, 237.01437, 0.08883278), (163.52539, 237.058, 0.088935174), (163.54196, 237.10162, 0.089052446), (163.55853, 237.14525, 0.0891846), (164.10283, 236.78874, 0.09087765), (164.1194, 236.83237, 0.0909714), (164.13597, 236.87599, 0.09108003), (164.15254, 236.91962, 0.09120354), (164.69684, 236.5631, 0.092922516), (164.71341, 236.60672, 0.0930225), (164.72998, 236.65034, 0.09312249), (164.74655, 236.69397, 0.09322248)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0278_11"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(171.8249, 233.17856, 0.117607966), (173.65663, 233.98634, 0.123612136)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(171.8249, 233.85547, 0.117645636), (171.84148, 233.8991, 0.11763308), (171.85805, 233.94272, 0.11762052), (171.87462, 233.98634, 0.117607966), (172.4189, 233.62982, 0.11963447), (172.43547, 233.67345, 0.11965458), (172.45204, 233.71707, 0.11963355), (172.46861, 233.7607, 0.11957137), (173.01291, 233.40419, 0.12162331), (173.02948, 233.44781, 0.12163494), (173.04605, 233.49144, 0.12160543), (173.06262, 233.53506, 0.12153478), (173.60692, 233.17856, 0.123612136), (173.62349, 233.22218, 0.12357415), (173.64006, 233.26581, 0.12353617), (173.65663, 233.30943, 0.123498194)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0279_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(189.61584, 226.41263, 0.16640012), (191.46844, 227.22833, 0.17114699)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(189.61584, 227.09746, 0.16655567), (189.63242, 227.14108, 0.16650382), (189.64899, 227.18471, 0.16645198), (189.66556, 227.22833, 0.16640012), (190.21681, 226.86919, 0.16808611), (190.23338, 226.91281, 0.16797875), (190.24995, 226.95644, 0.16793428), (190.26653, 227.00006, 0.1679527), (190.81776, 226.6409, 0.16961655), (190.83435, 226.68452, 0.16951656), (190.85092, 226.72815, 0.16947947), (190.8675, 226.77177, 0.16950527), (191.41873, 226.41263, 0.17114699), (191.4353, 226.45625, 0.17111728), (191.45187, 226.49988, 0.17108756), (191.46844, 226.5435, 0.17105785)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0279_05"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(198.63026, 222.98845, 0.19429383), (200.48286, 223.80415, 0.20219578)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(198.63026, 223.67328, 0.19429383), (198.64684, 223.7169, 0.19437201), (198.6634, 223.76053, 0.1944502), (198.67998, 223.80415, 0.1945284), (199.23123, 223.445, 0.19682123), (199.2478, 223.48863, 0.19671687), (199.26437, 223.53226, 0.19680454), (199.28094, 223.57588, 0.19708419), (199.83218, 223.21672, 0.19934863), (199.84875, 223.26035, 0.19925374), (199.86533, 223.30397, 0.19935086), (199.8819, 223.3476, 0.19963998), (200.43315, 222.98845, 0.20187603), (200.44972, 223.03207, 0.2019826), (200.4663, 223.0757, 0.20208919), (200.48286, 223.11932, 0.20219578)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0279_10"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(207.64468, 219.56427, 0.2425555), (209.49728, 220.37997, 0.2557671)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Theresien: krawędź postoju widoczna między autami; interpolacja lokalna"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(207.64468, 220.2491, 0.2425555), (207.66125, 220.29272, 0.24276163), (207.67783, 220.33635, 0.24296774), (207.6944, 220.37997, 0.24317387), (208.24564, 220.02081, 0.24673359), (208.2622, 220.06445, 0.24678634), (208.27878, 220.10808, 0.24699903), (208.29535, 220.1517, 0.24737161), (208.8466, 219.79254, 0.25091168), (208.86317, 219.83617, 0.250971), (208.87975, 219.87979, 0.25119022), (208.89632, 219.92342, 0.25156936), (209.44756, 219.56427, 0.25508976), (209.46414, 219.6079, 0.25531554), (209.48071, 219.65152, 0.25554132), (209.49728, 219.69514, 0.2557671)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_03"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(120.01982, 260.41885, 0.006103231), (121.890274, 261.23874, 0.008878365)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(120.01982, 261.11734, 0.008878365), (120.03532, 261.1578, 0.00856479), (120.05081, 261.19827, 0.008251214), (120.06631, 261.23874, 0.007937639), (120.62781, 260.88452, 0.008280916), (120.6433, 260.925, 0.0080092335), (120.6588, 260.96545, 0.0076909843), (120.6743, 261.00592, 0.0073261694), (121.235794, 260.65167, 0.0076834676), (121.25129, 260.69214, 0.007407111), (121.26679, 260.7326, 0.0070841885), (121.28229, 260.77307, 0.0067147003), (121.84378, 260.41885, 0.0070860186), (121.859276, 260.45932, 0.0067584226), (121.87478, 260.4998, 0.0064308266), (121.890274, 260.54025, 0.006103231)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_08"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(129.13963, 256.92642, -0.0018249395), (131.01009, 257.7463, 0.00023206703)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(129.13963, 257.6249, 0.00023206703), (129.15514, 257.66537, -0.0001416681), (129.17062, 257.70584, -0.0005154032), (129.18613, 257.7463, -0.0008891384), (129.74762, 257.3921, -0.000072695504), (129.76312, 257.43256, -0.0005618719), (129.77861, 257.47302, -0.0009379974), (129.79411, 257.5135, -0.0012010721), (130.3556, 257.15924, -0.00037745803), (130.37111, 257.1997, -0.0008690248), (130.38661, 257.24017, -0.0012475407), (130.4021, 257.28064, -0.0015130058), (130.9636, 256.92642, -0.00068222056), (130.9791, 256.9669, -0.0010631268), (130.9946, 257.00735, -0.0014440331), (131.01009, 257.04782, -0.0018249395)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_13"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.25945, 253.43399, 0.0019426637), (140.12991, 254.25388, 0.0062299483)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(138.25945, 254.13248, 0.0030861201), (138.27495, 254.17294, 0.002704968), (138.29045, 254.21341, 0.0023238158), (138.30594, 254.25388, 0.0019426637), (138.86743, 253.89964, 0.004134063), (138.88293, 253.94011, 0.0035834492), (138.89844, 253.98058, 0.0032048018), (138.91393, 254.02104, 0.0029981206), (139.47543, 253.66681, 0.0051820055), (139.49092, 253.70729, 0.0046338965), (139.50642, 253.74776, 0.004257754), (139.52191, 253.78822, 0.004053578), (140.08342, 253.43399, 0.0062299483), (140.0989, 253.47446, 0.0058563105), (140.11441, 253.51492, 0.0054826727), (140.12991, 253.55539, 0.005109035)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_18"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(147.37927, 249.94156, 0.0238731), (149.24973, 250.76144, 0.030410746)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(147.37927, 250.64005, 0.024859024), (147.39476, 250.68051, 0.024530383), (147.41026, 250.72098, 0.024201741), (147.42577, 250.76144, 0.0238731), (147.98726, 250.40721, 0.026709598), (148.00275, 250.44768, 0.026353052), (148.01825, 250.48814, 0.026028344), (148.03375, 250.52861, 0.02573548), (148.59525, 250.17438, 0.02856017), (148.61073, 250.21486, 0.028207561), (148.62624, 250.25533, 0.027886791), (148.64174, 250.29579, 0.027597861), (149.20323, 249.94156, 0.030410746), (149.21873, 249.98203, 0.03009391), (149.23422, 250.02249, 0.029777076), (149.24973, 250.06296, 0.029460242)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_23"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(156.49908, 246.44913, 0.051656477), (158.36954, 247.26901, 0.057407256)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(156.49908, 247.14761, 0.052515816), (156.51459, 247.18808, 0.05222937), (156.53008, 247.22855, 0.051942926), (156.54558, 247.26901, 0.051656477), (157.10707, 246.91478, 0.054146294), (157.12257, 246.95525, 0.05396403), (157.13806, 246.99571, 0.053677652), (157.15356, 247.03618, 0.05328716), (157.71506, 246.68195, 0.055776775), (157.73056, 246.72243, 0.05559458), (157.74605, 246.7629, 0.055308267), (157.76155, 246.80336, 0.054917842), (158.32304, 246.44913, 0.057407256), (158.33855, 246.4896, 0.057121012), (158.35403, 246.53006, 0.05683477), (158.36954, 246.57053, 0.056548525)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0280_28"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(165.6189, 242.9567, 0.07129424), (167.48935, 243.77658, 0.075164825)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(165.6189, 243.65518, 0.07226629), (165.6344, 243.69565, 0.07194227), (165.64989, 243.73611, 0.07161826), (165.66539, 243.77658, 0.07129424), (166.22688, 243.42235, 0.073232464), (166.24239, 243.46281, 0.072950415), (166.25789, 243.50328, 0.07262119), (166.27338, 243.54375, 0.07224479), (166.83487, 243.18951, 0.07419864), (166.85037, 243.23, 0.073911384), (166.86588, 243.27046, 0.07357695), (166.88136, 243.31093, 0.07319535), (167.44286, 242.9567, 0.075164825), (167.45836, 242.99716, 0.07482518), (167.47386, 243.03763, 0.07448555), (167.48935, 243.0781, 0.074145906)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0282_04"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(191.85156, 232.91408, 0.13679597), (193.71391, 233.73085, 0.14670882)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(191.85156, 233.60945, 0.13770609), (191.86707, 233.64992, 0.13740271), (191.88257, 233.69038, 0.13709934), (191.89806, 233.73085, 0.13679597), (192.45685, 233.37766, 0.140707), (192.47235, 233.41812, 0.1402461), (192.48785, 233.4586, 0.1399544), (192.50334, 233.49907, 0.1398319), (193.06213, 233.14587, 0.1437079), (193.07764, 233.18634, 0.14325868), (193.09314, 233.2268, 0.14297865), (193.10863, 233.26727, 0.14286783), (193.66742, 232.91408, 0.14670882), (193.68292, 232.95454, 0.14644046), (193.69843, 232.99501, 0.14617212), (193.71391, 233.03548, 0.14590377)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0282_09"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(200.93086, 229.43716, 0.19040734), (202.7932, 230.25395, 0.20383286)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(200.93086, 230.13255, 0.19072677), (200.94635, 230.17302, 0.19062029), (200.96185, 230.21349, 0.19051382), (200.97734, 230.25395, 0.19040734), (201.53615, 229.90076, 0.19509546), (201.55164, 229.94122, 0.19481626), (201.56714, 229.98169, 0.19472405), (201.58263, 230.02216, 0.19481885), (202.14143, 229.66896, 0.19946417), (202.15692, 229.70943, 0.19919923), (202.17242, 229.7499, 0.1991213), (202.18791, 229.79037, 0.19923037), (202.74672, 229.43716, 0.20383286), (202.7622, 229.47765, 0.2037692), (202.77771, 229.51811, 0.20370553), (202.7932, 229.55858, 0.20364188)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0282_14"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(210.01015, 225.96027, 0.26498717), (211.87248, 226.77705, 0.282331)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien: dodatkowa północna biała linia równoległa, niezależna od krawędzi qY≈245,3; widoczna na x≈112–175"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(210.01015, 226.65565, 0.26498717), (210.02563, 226.69612, 0.26508585), (210.04114, 226.73659, 0.26518452), (210.05663, 226.77705, 0.2652832), (210.61543, 226.42386, 0.27063382), (210.63092, 226.46432, 0.2706628), (210.64642, 226.50479, 0.27077347), (210.66191, 226.54526, 0.27096578), (211.22072, 226.19206, 0.27628046), (211.2362, 226.23253, 0.27632147), (211.25171, 226.273, 0.2764441), (211.2672, 226.31346, 0.2766484), (211.826, 225.96027, 0.28192714), (211.84149, 226.00073, 0.28206176), (211.857, 226.0412, 0.28219637), (211.87248, 226.08167, 0.282331)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0284_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(54.416862, 278.46124, -0.05549791), (55.427147, 280.4049, -0.049949255)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien–Luisen: biała poprzeczna linia na południowym pasie"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(54.734703, 278.46124, -0.055437494), (54.628754, 278.5015, -0.055457633), (54.522808, 278.54175, -0.055477772), (54.416862, 278.582, -0.05549791), (54.96552, 279.0689, -0.053608082), (54.85957, 279.10913, -0.053406723), (54.753624, 279.14938, -0.053432576), (54.647675, 279.18964, -0.05368564), (55.19633, 279.67654, -0.05177867), (55.090385, 279.71677, -0.051583026), (54.98444, 279.75702, -0.05161459), (54.87849, 279.79727, -0.051873367), (55.427147, 280.28418, -0.049949255), (55.3212, 280.3244, -0.049986538), (55.215252, 280.36465, -0.050023817), (55.109306, 280.4049, -0.050061096)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["stop_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0284_01"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(55.109306, 280.28418, -0.050061096), (56.119595, 282.2278, -0.04566714)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Theresien–Luisen: biała poprzeczna linia na południowym pasie"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(55.427147, 280.28418, -0.049949255), (55.3212, 280.3244, -0.049986538), (55.215252, 280.36465, -0.050023817), (55.109306, 280.4049, -0.050061096), (55.657963, 280.8918, -0.048521884), (55.552017, 280.93207, -0.04826135), (55.446068, 280.9723, -0.04830217), (55.340122, 281.01254, -0.04864434), (55.88878, 281.49945, -0.047094513), (55.78283, 281.5397, -0.046837516), (55.676884, 281.57993, -0.046881873), (55.57094, 281.62018, -0.047227588), (56.119595, 282.1071, -0.04566714), (56.013645, 282.14734, -0.045715038), (55.9077, 282.18756, -0.045762934), (55.80175, 282.2278, -0.04581083)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["stop_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0287_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(119.14871, -7.1273184, 0.8040548), (120.67788, -6.418463, 0.8168151)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Textura OBJ Theresien/Gabel; strzałka kierunkowa uproszczona; Gabelsberger, widoczna na fotomeshu"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(119.14871, -6.5680356, 0.8060889), (119.16765, -6.518178, 0.80541086), (119.18659, -6.468321, 0.80473286), (119.20553, -6.418463, 0.8040548), (119.639496, -6.754463, 0.8096643), (119.65844, -6.7046056, 0.8088132), (119.677376, -6.6547484, 0.8081459), (119.69631, -6.604891, 0.80766225), (120.13028, -6.940891, 0.8132397), (120.14922, -6.891033, 0.8123993), (120.16816, -6.841176, 0.81174266), (120.187096, -6.7913184, 0.8112697), (120.62106, -7.1273184, 0.8168151), (120.64001, -7.0774612, 0.81616914), (120.65894, -7.0276036, 0.81552315), (120.67788, -6.977746, 0.8148772)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0352_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(90.64749, -1.2368174, 0.8290155), (91.16814, -0.918629, 0.8307955)]
+            custom token marking:confidence = "interpolated"
+            custom string marking:evidence = "OBJ Gabel: przerywana granica, rytm przybliżony w cieniach"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(90.64749, -1.0587999, 0.8307955), (90.6653, -1.0120763, 0.8303179), (90.6831, -0.9653526, 0.8298403), (90.7009, -0.918629, 0.8293627), (90.80324, -1.118139, 0.8306711), (90.82104, -1.0714154, 0.830218), (90.838844, -1.0246918, 0.8297433), (90.85664, -0.97796816, 0.82924694), (90.958984, -1.1774782, 0.8305467), (90.97678, -1.1307546, 0.8300965), (90.99459, -1.084031, 0.8296247), (91.01239, -1.0373074, 0.8291312), (91.11473, -1.2368174, 0.8304223), (91.13253, -1.1900938, 0.8299533), (91.15034, -1.1433702, 0.8294844), (91.16814, -1.0966465, 0.8290155)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0369_00"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(108.87011, -8.1784725, 0.8152071), (109.390755, -7.8602843, 0.8163857)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Gabel: przerywana granica, rytm przybliżony w cieniach"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(108.87011, -8.000455, 0.8158273), (108.88791, -7.9537315, 0.8156206), (108.905716, -7.9070077, 0.8154139), (108.923515, -7.8602843, 0.8152071), (109.025856, -8.059794, 0.81601346), (109.043655, -8.013071, 0.8157947), (109.06146, -7.9663467, 0.8155895), (109.07926, -7.9196234, 0.8153978), (109.1816, -8.119133, 0.81619954), (109.1994, -8.07241, 0.81598234), (109.2172, -8.025686, 0.8157786), (109.23501, -7.9789624, 0.8155884), (109.33735, -8.1784725, 0.8163857), (109.35515, -8.131749, 0.8161835), (109.37295, -8.085026, 0.81598127), (109.390755, -8.038301, 0.8157791)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0430_03"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(88.26697, -3.3791873, 0.84499085), (90.14062, -2.5383968, 0.8482936)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Gabel: ciągły odcinek granicy pasa"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(88.26697, -2.6783752, 0.8482936), (88.28494, -2.6317158, 0.8480779), (88.30291, -2.5850563, 0.8478621), (88.32088, -2.5383968, 0.8476464), (88.87355, -2.9119792, 0.84737414), (88.89152, -2.8653197, 0.8473016), (88.909485, -2.8186605, 0.8470973), (88.92746, -2.772001, 0.8467612), (89.480125, -3.1455834, 0.8464546), (89.4981, -3.098924, 0.8463935), (89.51607, -3.0522645, 0.84620064), (89.534035, -3.005605, 0.84587604), (90.08671, -3.3791873, 0.84553516), (90.104675, -3.3325279, 0.8453537), (90.12264, -3.2858684, 0.8451723), (90.14062, -3.2392092, 0.84499085)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0430_08"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(97.365654, -6.883248, 0.82668144), (99.239296, -6.0424576, 0.83054084)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Gabel: ciągły odcinek granicy pasa"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(97.365654, -6.182436, 0.83054084), (97.38362, -6.1357765, 0.8304807), (97.401596, -6.089117, 0.83042055), (97.41956, -6.0424576, 0.8303605), (97.97224, -6.41604, 0.82928914), (97.990204, -6.3693805, 0.8291746), (98.00817, -6.322721, 0.8291229), (98.02614, -6.2760615, 0.8291341), (98.57881, -6.649644, 0.82803744), (98.59678, -6.6029844, 0.82793134), (98.61475, -6.556325, 0.8278881), (98.63272, -6.509666, 0.82790774), (99.185394, -6.883248, 0.82678574), (99.20336, -6.836589, 0.82675093), (99.22133, -6.7899294, 0.8267162), (99.239296, -6.74327, 0.82668144)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0430_13"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(106.46434, -10.387309, 0.8185415), (108.33798, -9.546518, 0.8194985)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Gabel: ciągły odcinek granicy pasa"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(106.46434, -9.686497, 0.81855476), (106.48231, -9.639837, 0.8185966), (106.500275, -9.593178, 0.81863844), (106.51825, -9.546518, 0.81868035), (107.070915, -9.920101, 0.8188153), (107.08889, -9.873442, 0.8185415), (107.10686, -9.826782, 0.8185874), (107.124825, -9.780123, 0.81895304), (107.6775, -10.153705, 0.8190759), (107.695465, -10.107045, 0.8188061), (107.71343, -10.060386, 0.81885606), (107.73141, -10.013726, 0.8192257), (108.28407, -10.387309, 0.8193365), (108.30205, -10.34065, 0.8193905), (108.320015, -10.29399, 0.8194445), (108.33798, -10.247331, 0.8194985)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0430_18"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(115.56303, -13.89137, 0.8406144), (117.43667, -13.050579, 0.85143083)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "OBJ Gabel: ciągły odcinek granicy pasa"
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(115.56303, -13.1905575, 0.8406144), (115.58099, -13.143898, 0.840684), (115.59896, -13.097239, 0.84075356), (115.61693, -13.050579, 0.8408232), (116.1696, -13.424162, 0.84415513), (116.18757, -13.377502, 0.8438), (116.20554, -13.330843, 0.843868), (116.22351, -13.2841835, 0.84435904), (116.776184, -13.657765, 0.8476959), (116.79415, -13.611106, 0.84733915), (116.81212, -13.564446, 0.8474055), (116.83009, -13.517787, 0.84789497), (117.38276, -13.89137, 0.85123664), (117.40073, -13.84471, 0.8513014), (117.4187, -13.798051, 0.8513661), (117.43667, -13.751391, 0.85143083)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0455_03"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(153.02812, 2.5021298, 0.81941885), (153.88263, 4.381939, 0.8296393)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Arcis south (korytarz.00000000) continuous white separator observed almost continuously qY 10–59; grade and geometry as straight analytical segment, partial shadows; exact endpoints approximate."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(153.16779, 2.5021298, 0.8293121), (153.12123, 2.5203645, 0.82942116), (153.07468, 2.5385995, 0.82953024), (153.02812, 2.5568342, 0.8296393), (153.40607, 3.110498, 0.82601434), (153.35951, 3.1287327, 0.8259004), (153.31296, 3.1469676, 0.82601106), (153.2664, 3.1652024, 0.82634634), (153.64435, 3.718866, 0.8227166), (153.5978, 3.7371008, 0.82260424), (153.55124, 3.7553358, 0.8227165), (153.50468, 3.7735705, 0.82305336), (153.88263, 4.3272343, 0.81941885), (153.83607, 4.345469, 0.8195327), (153.78952, 4.3637037, 0.81964654), (153.74297, 4.381939, 0.8197603)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0455_08"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(156.60234, 11.627652, 0.7898242), (157.45685, 13.507462, 0.79303396)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Arcis south (korytarz.00000000) continuous white separator observed almost continuously qY 10–59; grade and geometry as straight analytical segment, partial shadows; exact endpoints approximate."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(156.742, 11.627652, 0.7926867), (156.69545, 11.645887, 0.79280245), (156.6489, 11.664122, 0.7929182), (156.60234, 11.682357, 0.79303396), (156.98029, 12.236021, 0.79173255), (156.93373, 12.254255, 0.7915292), (156.88718, 12.2724905, 0.79164314), (156.84062, 12.290725, 0.79207444), (157.21857, 12.844389, 0.79077834), (157.17201, 12.862623, 0.7905732), (157.12546, 12.880858, 0.7906854), (157.07889, 12.899094, 0.7911149), (157.45685, 13.452757, 0.7898242), (157.4103, 13.470992, 0.7899346), (157.36374, 13.489226, 0.79004496), (157.31717, 13.507462, 0.79015535)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0455_13"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(160.17654, 20.753176, 0.790034), (161.03105, 22.632984, 0.79205227)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Arcis south (korytarz.00000000) continuous white separator observed almost continuously qY 10–59; grade and geometry as straight analytical segment, partial shadows; exact endpoints approximate."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(160.31621, 20.753176, 0.790034), (160.26965, 20.77141, 0.7901023), (160.2231, 20.789644, 0.7901706), (160.17654, 20.80788, 0.79023886), (160.55449, 21.361544, 0.7906542), (160.50793, 21.379778, 0.7906509), (160.46138, 21.398012, 0.79071397), (160.41483, 21.416248, 0.79084337), (160.79277, 21.969912, 0.79127437), (160.74622, 21.988146, 0.7912659), (160.69966, 22.00638, 0.79132366), (160.6531, 22.024616, 0.7914478), (161.03105, 22.57828, 0.7918946), (160.9845, 22.596514, 0.7919472), (160.93794, 22.61475, 0.7919997), (160.89139, 22.632984, 0.79205227)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0455_18"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(163.75076, 29.878698, 0.7996632), (164.60527, 31.758507, 0.8006155)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Arcis south (korytarz.00000000) continuous white separator observed almost continuously qY 10–59; grade and geometry as straight analytical segment, partial shadows; exact endpoints approximate."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(163.89043, 29.878698, 0.799703), (163.84387, 29.896933, 0.7996897), (163.79732, 29.915167, 0.7996765), (163.75076, 29.933403, 0.7996632), (164.12871, 30.487066, 0.80000716), (164.08215, 30.5053, 0.8001766), (164.0356, 30.523535, 0.8001583), (163.98904, 30.54177, 0.79995227), (164.36699, 31.095434, 0.8003113), (164.32043, 31.113668, 0.8004757), (164.27388, 31.131903, 0.8004524), (164.22733, 31.150139, 0.80024135), (164.60527, 31.703802, 0.8006155), (164.55872, 31.722036, 0.8005872), (164.51216, 31.740273, 0.8005588), (164.4656, 31.758507, 0.80053043)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_0455_23"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(167.32497, 39.00422, 0.7900591), (168.17949, 40.88403, 0.79433614)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Arcis south (korytarz.00000000) continuous white separator observed almost continuously qY 10–59; grade and geometry as straight analytical segment, partial shadows; exact endpoints approximate."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(167.46465, 39.00422, 0.79433614), (167.41809, 39.022453, 0.7942627), (167.37152, 39.04069, 0.7941893), (167.32497, 39.058926, 0.79411584), (167.70293, 39.612587, 0.79299086), (167.65637, 39.630825, 0.7931165), (167.6098, 39.64906, 0.7930408), (167.56325, 39.667294, 0.7927636), (167.94121, 40.220955, 0.7916456), (167.89465, 40.239193, 0.7917689), (167.84808, 40.257427, 0.7916909), (167.80153, 40.27566, 0.79141134), (168.17949, 40.829327, 0.7903003), (168.13293, 40.84756, 0.7902199), (168.08636, 40.865795, 0.7901395), (168.03981, 40.88403, 0.7900591)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_line"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

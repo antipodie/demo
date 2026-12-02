@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @wall/wall.usda@,
+        @wedge/wedge.usda@,
+        @terrain/lane-eastern.usda@,
+        @terrain/connection-sidewalk.usda@,
+        @terrain/courtyard.usda@,
+        @../hochvolt-ramp-20261120/scene.usda@
+    ]
+)
+

@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-001/elements/markings-d4f66504d8.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-002/elements/markings-d4f66504d8.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowanieWeryfikacja20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowanieWeryfikacja20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowanieWeryfikacja20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_003_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-70.15344, 65.38685, 0.804397), (-69.38367, 65.77471, 0.8074536)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "Estimated curved arrow from color PCD, local pavement scan; partly obscured; replaces older arrow."
+            custom string marking:source = "point_cloud_2024"
+            point3f[] points = [(-70.15344, 65.58832, 0.8074536), (-70.15285, 65.65045, 0.80736965), (-70.15226, 65.712585, 0.8072857), (-70.151665, 65.77471, 0.8072018), (-69.912994, 65.521164, 0.8065734), (-69.90722, 65.58185, 0.80641615), (-69.90144, 65.642525, 0.80631393), (-69.89567, 65.70321, 0.80626684), (-69.67254, 65.454, 0.8056932), (-69.66158, 65.51324, 0.8055177), (-69.65063, 65.57247, 0.8053973), (-69.63966, 65.631714, 0.80533195), (-69.43209, 65.38685, 0.804813), (-69.41595, 65.44463, 0.8046743), (-69.39981, 65.50242, 0.8045356), (-69.38367, 65.56021, 0.804397)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

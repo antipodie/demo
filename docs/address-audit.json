@@ -1,0 +1,3255 @@
+{
+  "source": "local OpenStreetMap XML extract",
+  "original_file": "out/tum-exterior/osm.xml",
+  "file_modified": "2026-11-14T23:11:21.661338+00:00",
+  "bounds": {
+    "minlat": "48.1471000",
+    "minlon": "11.5646000",
+    "maxlat": "48.1524000",
+    "maxlon": "11.5711000"
+  },
+  "copyright": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/",
+  "live_osm_query": true,
+  "status_counts": {
+    "unverified": 18,
+    "address_present_in_osm_geometry_match_unverified": 37,
+    "osm_way_address_matched": 19,
+    "osm_named_feature_address_matched": 2
+  },
+  "buildings": {
+    "alte-pinakothek": {
+      "id": "building-alte-pinakothek",
+      "original_asset_name": "alte-pinakothek",
+      "usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+      "address": {
+        "street": "Barer Straße",
+        "house_number": "27",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_named_feature_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/4647135",
+          "name": "Alte Pinakothek"
+        }
+      ],
+      "address_group": "barer-strasse-27",
+      "notes": "The named OSM feature has this address; the scene asset corresponds to the same named building in the original project inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/4647135",
+            "status": "address_matches",
+            "street": "Barer Straße",
+            "house_number": "27",
+            "name": "Alte Pinakothek"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/4647135",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Barer Straße",
+            "live_house_number": "27",
+            "live_name": "Alte Pinakothek"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "arcisstrasse-31": {
+      "id": "building-arcisstrasse-31",
+      "original_asset_name": "arcisstrasse-31",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_31",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "31",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/79538091",
+          "name": "Collegium Oecumenicum"
+        }
+      ],
+      "address_group": "arcisstrasse-31",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_31",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/79538091",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "31",
+            "name": "Collegium Oecumenicum"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/79538091",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "31",
+            "live_name": "Collegium Oecumenicum"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "arcisstrasse-32": {
+      "id": "building-arcisstrasse-32",
+      "original_asset_name": "arcisstrasse-32",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_32",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "32",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/79518355",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-32",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_32",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/79518355",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "32",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/79518355",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "32",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "arcisstrasse-33": {
+      "id": "building-arcisstrasse-33",
+      "original_asset_name": "arcisstrasse-33",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_33",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "33",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/1324169601",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-33",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_33",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/1324169601",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "33",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/1324169601",
+            "distance_to_scene_bbox_m": 2.71,
+            "intersects_scene_bbox": false,
+            "live_street": "Arcisstraße",
+            "live_house_number": "33",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "arcisstrasse-35": {
+      "id": "building-arcisstrasse-35",
+      "original_asset_name": "arcisstrasse-35",
+      "usd_prim_path": "/World/Buildings/Building_arcisstrasse_35",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "35",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/79538092",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-35",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_arcisstrasse_35",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/79538092",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "35",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/79538092",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "35",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "arcisstrasse-37": {
+      "id": "building-arcisstrasse-37",
+      "original_asset_name": "arcisstrasse-37",
+      "usd_prim_path": "/World/Buildings/Building_arcisstrasse_37",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "37",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/13310598673",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-37",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_arcisstrasse_37",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/13310598673",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "37",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/13310598673",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "37",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "audimax": {
+      "id": "building-audimax",
+      "original_asset_name": "audimax",
+      "usd_prim_path": "/World/Buildings/Building_Audimax",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/50299848",
+          "name": "Audimax"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Audimax",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/50299848",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Audimax"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/50299848",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Audimax"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "bestelmeyer-nord-z7": {
+      "id": "building-bestelmeyer-nord-z7",
+      "original_asset_name": "bestelmeyer-nord-z7",
+      "usd_prim_path": "/World/Buildings/Building_Bestelmeyer_Nord_Z7",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/31095009",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Bestelmeyer_Nord_Z7",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/31095009",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/31095009",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "bestelmeyer-sued-z2": {
+      "id": "building-bestelmeyer-sued-z2",
+      "original_asset_name": "bestelmeyer-sued-z2",
+      "usd_prim_path": "/World/Buildings/Building_Zentralgebaeude_2_Z2",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/50300147",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Zentralgebaeude_2_Z2",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/50300147",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/50300147",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-east": {
+      "id": "building-diakoniewerk-courtyard-east",
+      "original_asset_name": "diakoniewerk-courtyard-east",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_east",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_east",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-link": {
+      "id": "building-diakoniewerk-courtyard-link",
+      "original_asset_name": "diakoniewerk-courtyard-link",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_link",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_link",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-south": {
+      "id": "building-diakoniewerk-courtyard-south",
+      "original_asset_name": "diakoniewerk-courtyard-south",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_south",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_south",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-southwest": {
+      "id": "building-diakoniewerk-courtyard-southwest",
+      "original_asset_name": "diakoniewerk-courtyard-southwest",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_southwest",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_southwest",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-terraces": {
+      "id": "building-diakoniewerk-courtyard-terraces",
+      "original_asset_name": "diakoniewerk-courtyard-terraces",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_terraces",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_terraces",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-courtyard-west": {
+      "id": "building-diakoniewerk-courtyard-west",
+      "original_asset_name": "diakoniewerk-courtyard-west",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_west",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_west",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-service-east": {
+      "id": "building-diakoniewerk-service-east",
+      "original_asset_name": "diakoniewerk-service-east",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_east",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_east",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-service-southwest": {
+      "id": "building-diakoniewerk-service-southwest",
+      "original_asset_name": "diakoniewerk-service-southwest",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_southwest",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_southwest",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-service-yard": {
+      "id": "building-diakoniewerk-service-yard",
+      "original_asset_name": "diakoniewerk-service-yard",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-service-yard-south": {
+      "id": "building-diakoniewerk-service-yard-south",
+      "original_asset_name": "diakoniewerk-service-yard-south",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard_south",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard_south",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "diakoniewerk-west-wing": {
+      "id": "building-diakoniewerk-west-wing",
+      "original_asset_name": "diakoniewerk-west-wing",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_west_wing",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_west_wing",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "eikon-turm": {
+      "id": "building-eikon-turm",
+      "original_asset_name": "eikon-turm",
+      "usd_prim_path": "/World/Buildings/Building_Eikon_Turm",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/31095012",
+          "name": "EIKON-Turm"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Eikon_Turm",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/31095012",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "EIKON-Turm"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/31095012",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "EIKON-Turm"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "elektrische-maschinen-n3": {
+      "id": "building-elektrische-maschinen-n3",
+      "original_asset_name": "elektrische-maschinen-n3",
+      "usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/22744230",
+          "name": "N3"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/22744230",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "N3"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/22744230",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "N3"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "elektro-physik-n4": {
+      "id": "building-elektro-physik-n4",
+      "original_asset_name": "elektro-physik-n4",
+      "usd_prim_path": "/World/Buildings/Building_Elektrophysik_N4",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/22744229",
+          "name": "N4"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrophysik_N4",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/22744229",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "N4"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/22744229",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "N4"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "elektrotechnik-n5": {
+      "id": "building-elektrotechnik-n5",
+      "original_asset_name": "elektrotechnik-n5",
+      "usd_prim_path": "/World/Buildings/Building_Elektrotechnik_N5",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/22744228",
+          "name": "N5"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrotechnik_N5",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/22744228",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "N5"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/22744228",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "N5"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-22": {
+      "id": "building-gabelsbergerstrasse-22",
+      "original_asset_name": "gabelsbergerstrasse-22",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_22",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "22",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/4470359377",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-22",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_22",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/4470359377",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "22",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/4470359377",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "22",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-45": {
+      "id": "building-gabelsbergerstrasse-45",
+      "original_asset_name": "gabelsbergerstrasse-45",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_45",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "45",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96113980",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-45",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_45",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96113980",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "45",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96113980",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "45",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-47": {
+      "id": "building-gabelsbergerstrasse-47",
+      "original_asset_name": "gabelsbergerstrasse-47",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_47",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "47",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96114068",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-47",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_47",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96114068",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "47",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96114068",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "47",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-49": {
+      "id": "building-gabelsbergerstrasse-49",
+      "original_asset_name": "gabelsbergerstrasse-49",
+      "usd_prim_path": "/World/Buildings/Building_96114051",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "49",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96114051",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-49",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_96114051",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96114051",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "49",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96114051",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "49",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-51": {
+      "id": "building-gabelsbergerstrasse-51",
+      "original_asset_name": "gabelsbergerstrasse-51",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_51",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "51",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/5898819726",
+          "name": "Galerie Britta Rettberg"
+        },
+        {
+          "osm_id": "way/96114112",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-51",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_51",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/5898819726",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "51",
+            "name": "Galerie Britta Rettberg"
+          },
+          {
+            "osm_id": "way/96114112",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "51",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/5898819726",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "51",
+            "live_name": "Galerie Britta Rettberg"
+          },
+          {
+            "osm_id": "way/96114112",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "51",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-53": {
+      "id": "building-gabelsbergerstrasse-53",
+      "original_asset_name": "gabelsbergerstrasse-53",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_53",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "53",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96113974",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-53",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_53",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96113974",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "53",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96113974",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "53",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "gabelsbergerstrasse-55-55a": {
+      "id": "building-gabelsbergerstrasse-55-55a",
+      "original_asset_name": "gabelsbergerstrasse-55-55a",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+      "address_review_candidate": {
+        "addresses": [
+          "Gabelsbergerstraße 55",
+          "Gabelsbergerstraße 55a"
+        ],
+        "evidence": [
+          "way/217617656",
+          "node/2830356252",
+          "node/3983672473"
+        ],
+        "confidence": "candidate; axis-aligned box overlaps and known operator address; individual building geometry association not independently surveyed",
+        "secondary_source": "https://www.brk-muenchen.de/asz-maxvorstadt.html"
+      },
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hauptgebaeude-z1": {
+      "id": "building-hauptgebaeude-z1",
+      "original_asset_name": "hauptgebaeude-z1",
+      "usd_prim_path": "/World/Buildings/Building_Hauptgebaeude_Z1",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/10053349",
+          "name": "Hauptgebäude"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hauptgebaeude_Z1",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/10053349",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Hauptgebäude"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/10053349",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Hauptgebäude"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "heizkraftwerk-z8": {
+      "id": "building-heizkraftwerk-z8",
+      "original_asset_name": "heizkraftwerk-z8",
+      "usd_prim_path": "/World/Buildings/Building_Heizkraftwerk_Z8",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/31095013",
+          "name": "Heizkraftwerk"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Heizkraftwerk_Z8",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/31095013",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Heizkraftwerk"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/31095013",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Heizkraftwerk"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-22": {
+      "id": "building-hessstrasse-22",
+      "original_asset_name": "hessstrasse-22",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_22",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "22",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/1567305589",
+          "name": null
+        },
+        {
+          "osm_id": "node/9427763239",
+          "name": "Algesiologikum MVZ"
+        },
+        {
+          "osm_id": "way/646923786",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-22",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_22",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/1567305589",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "22",
+            "name": null
+          },
+          {
+            "osm_id": "node/9427763239",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "22",
+            "name": "Algesiologikum MVZ"
+          },
+          {
+            "osm_id": "way/646923786",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "22",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/1567305589",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "22",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/9427763239",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "22",
+            "live_name": "Algesiologikum MVZ"
+          },
+          {
+            "osm_id": "way/646923786",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "22",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-24": {
+      "id": "building-hessstrasse-24",
+      "original_asset_name": "hessstrasse-24",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_24",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "24",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/40526201",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-24",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_24",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/40526201",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "24",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/40526201",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "24",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-28": {
+      "id": "building-hessstrasse-28",
+      "original_asset_name": "hessstrasse-28",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_28",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "28",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/40526209",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-28",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_28",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/40526209",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "28",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/40526209",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "28",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-28-pavilion": {
+      "id": "building-hessstrasse-28-pavilion",
+      "original_asset_name": "hessstrasse-28-pavilion",
+      "usd_prim_path": "/World/Buildings/Building_hessstrasse_28_pavilion",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_hessstrasse_28_pavilion",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-30": {
+      "id": "building-hessstrasse-30",
+      "original_asset_name": "hessstrasse-30",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_30",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "30",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/40527348",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-30",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_30",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/40527348",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "30",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/40527348",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "30",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-32": {
+      "id": "building-hessstrasse-32",
+      "original_asset_name": "hessstrasse-32",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "32",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2836367331",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-32",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2836367331",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "32",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2836367331",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "32",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-34": {
+      "id": "building-hessstrasse-34",
+      "original_asset_name": "hessstrasse-34",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_34",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "34",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2836367328",
+          "name": null
+        }
+      ],
+      "address_group": "hessstrasse-34",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_34",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2836367328",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "34",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2836367328",
+            "distance_to_scene_bbox_m": 13.76,
+            "intersects_scene_bbox": false,
+            "live_street": "Heßstraße",
+            "live_house_number": "34",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-34-courtyard": {
+      "id": "building-hessstrasse-34-courtyard",
+      "original_asset_name": "hessstrasse-34-courtyard",
+      "usd_prim_path": "/World/Buildings/Building_hessstrasse_34_courtyard",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_hessstrasse_34_courtyard",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hessstrasse-36": {
+      "id": "building-hessstrasse-36",
+      "original_asset_name": "hessstrasse-36",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_36",
+      "address": {
+        "street": "Heßstraße",
+        "house_number": "36",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/1332535427",
+          "name": null
+        },
+        {
+          "osm_id": "node/11663564758",
+          "name": "Goldankauf-Au"
+        }
+      ],
+      "address_group": "hessstrasse-36",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_36",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/1332535427",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "36",
+            "name": null
+          },
+          {
+            "osm_id": "node/11663564758",
+            "status": "address_matches",
+            "street": "Heßstraße",
+            "house_number": "36",
+            "name": "Goldankauf-Au"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/1332535427",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "36",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/11663564758",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Heßstraße",
+            "live_house_number": "36",
+            "live_name": "Goldankauf-Au"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "hochvolthaus": {
+      "id": "building-hochvolthaus",
+      "original_asset_name": "hochvolthaus",
+      "usd_prim_path": "/World/Buildings/Building_Hochvolthaus",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/22744232",
+          "name": "Hochvolthaus"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hochvolthaus",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/22744232",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "Hochvolthaus"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/22744232",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "Hochvolthaus"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "landwirtschaftsbau": {
+      "id": "building-landwirtschaftsbau",
+      "original_asset_name": "landwirtschaftsbau",
+      "usd_prim_path": "/World/Buildings/Building_Landwirtschaftsbau",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/50299720",
+          "name": "Landwirtschaftsbau"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Landwirtschaftsbau",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/50299720",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Landwirtschaftsbau"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/50299720",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Landwirtschaftsbau"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-24-26": {
+      "id": "building-luisenstrasse-24-26",
+      "original_asset_name": "luisenstrasse-24-26",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_24_26",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_24_26",
+      "address_review_candidate": {
+        "addresses": [
+          "Luisenstraße 24",
+          "Luisenstraße 26"
+        ],
+        "evidence": [
+          "node/2830356272",
+          "node/2830356229"
+        ],
+        "confidence": "candidate; both OSM address nodes fall within the axis-aligned scene bounds"
+      },
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-39": {
+      "id": "building-luisenstrasse-39",
+      "original_asset_name": "luisenstrasse-39",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_39",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "39",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2830356273",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-39",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_39",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2830356273",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "39",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2830356273",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "39",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-41": {
+      "id": "building-luisenstrasse-41",
+      "original_asset_name": "luisenstrasse-41",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_41",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "41",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/679059428",
+          "name": "Lubu Uni"
+        },
+        {
+          "osm_id": "node/2344984300",
+          "name": null
+        },
+        {
+          "osm_id": "node/4217607392",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-41",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_41",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/679059428",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "41",
+            "name": "Lubu Uni"
+          },
+          {
+            "osm_id": "node/2344984300",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "41",
+            "name": null
+          },
+          {
+            "osm_id": "node/4217607392",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "41",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/679059428",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "41",
+            "live_name": "Lubu Uni"
+          },
+          {
+            "osm_id": "node/2344984300",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "41",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/4217607392",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "41",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-43": {
+      "id": "building-luisenstrasse-43",
+      "original_asset_name": "luisenstrasse-43",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_43",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "43",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/483695273",
+          "name": "XOn Software GmbH"
+        },
+        {
+          "osm_id": "node/1567316542",
+          "name": "Stehcafe an der TU"
+        },
+        {
+          "osm_id": "node/9731302233",
+          "name": null
+        },
+        {
+          "osm_id": "node/9731302234",
+          "name": "Honorarkonsul von Georgien"
+        }
+      ],
+      "address_group": "luisenstrasse-43",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_43",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/483695273",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "43",
+            "name": "XOn Software GmbH"
+          },
+          {
+            "osm_id": "node/1567316542",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "43",
+            "name": "Stehcafe an der TU"
+          },
+          {
+            "osm_id": "node/9731302233",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "43",
+            "name": null
+          },
+          {
+            "osm_id": "node/9731302234",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "43",
+            "name": "Honorarkonsul von Georgien"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/483695273",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "43",
+            "live_name": "XOn Software GmbH"
+          },
+          {
+            "osm_id": "node/1567316542",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "43",
+            "live_name": "Stehcafe an der TU"
+          },
+          {
+            "osm_id": "node/9731302233",
+            "distance_to_scene_bbox_m": 17.38,
+            "intersects_scene_bbox": false,
+            "live_street": "Luisenstraße",
+            "live_house_number": "43",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/9731302234",
+            "distance_to_scene_bbox_m": 4.9,
+            "intersects_scene_bbox": false,
+            "live_street": "Luisenstraße",
+            "live_house_number": "43",
+            "live_name": "Honorarkonsul von Georgien"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-45": {
+      "id": "building-luisenstrasse-45",
+      "original_asset_name": "luisenstrasse-45",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_45",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "45",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2830356239",
+          "name": null
+        },
+        {
+          "osm_id": "node/3771471075",
+          "name": "Das Kopierzentrum"
+        }
+      ],
+      "address_group": "luisenstrasse-45",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_45",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2830356239",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "45",
+            "name": null
+          },
+          {
+            "osm_id": "node/3771471075",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "45",
+            "name": "Das Kopierzentrum"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2830356239",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "45",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/3771471075",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "45",
+            "live_name": "Das Kopierzentrum"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-47": {
+      "id": "building-luisenstrasse-47",
+      "original_asset_name": "luisenstrasse-47",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_47",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "47",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/415218812",
+          "name": null
+        },
+        {
+          "osm_id": "node/10095813702",
+          "name": "89Anju"
+        }
+      ],
+      "address_group": "luisenstrasse-47",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_47",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/415218812",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "47",
+            "name": null
+          },
+          {
+            "osm_id": "node/10095813702",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "47",
+            "name": "89Anju"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/415218812",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "47",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/10095813702",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "47",
+            "live_name": "89Anju"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-49": {
+      "id": "building-luisenstrasse-49",
+      "original_asset_name": "luisenstrasse-49",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "49",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/1302751028",
+          "name": null
+        },
+        {
+          "osm_id": "node/1567316487",
+          "name": "Luise"
+        },
+        {
+          "osm_id": "node/4217578505",
+          "name": "Kobeira"
+        },
+        {
+          "osm_id": "node/7160669066",
+          "name": "Printy"
+        }
+      ],
+      "address_group": "luisenstrasse-49",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/1302751028",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "49",
+            "name": null
+          },
+          {
+            "osm_id": "node/1567316487",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "49",
+            "name": "Luise"
+          },
+          {
+            "osm_id": "node/4217578505",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "49",
+            "name": "Kobeira"
+          },
+          {
+            "osm_id": "node/7160669066",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "49",
+            "name": "Printy"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/1302751028",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "49",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/1567316487",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "49",
+            "live_name": "Luise"
+          },
+          {
+            "osm_id": "node/4217578505",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "49",
+            "live_name": "Kobeira"
+          },
+          {
+            "osm_id": "node/7160669066",
+            "distance_to_scene_bbox_m": 10.68,
+            "intersects_scene_bbox": false,
+            "live_street": "Luisenstraße",
+            "live_house_number": "49",
+            "live_name": "Printy"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-51": {
+      "id": "building-luisenstrasse-51",
+      "original_asset_name": "luisenstrasse-51",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_51",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "51",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/540652443",
+          "name": null
+        },
+        {
+          "osm_id": "node/7938915915",
+          "name": "Atelier T51"
+        }
+      ],
+      "address_group": "luisenstrasse-51",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_51",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/540652443",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "51",
+            "name": null
+          },
+          {
+            "osm_id": "node/7938915915",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "51",
+            "name": "Atelier T51"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/540652443",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "51",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/7938915915",
+            "distance_to_scene_bbox_m": 75.2,
+            "intersects_scene_bbox": false,
+            "live_street": "Luisenstraße",
+            "live_house_number": "51",
+            "live_name": "Atelier T51"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-53": {
+      "id": "building-luisenstrasse-53",
+      "original_asset_name": "luisenstrasse-53",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_53",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "53",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/415218361",
+          "name": null
+        },
+        {
+          "osm_id": "node/1567316522",
+          "name": "Lidl"
+        }
+      ],
+      "address_group": "luisenstrasse-53",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_53",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/415218361",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "53",
+            "name": null
+          },
+          {
+            "osm_id": "node/1567316522",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "53",
+            "name": "Lidl"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/415218361",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "53",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/1567316522",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "53",
+            "live_name": "Lidl"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-55": {
+      "id": "building-luisenstrasse-55",
+      "original_asset_name": "luisenstrasse-55",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_55",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "55",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2324442310",
+          "name": null
+        },
+        {
+          "osm_id": "node/4718054599",
+          "name": "Mili"
+        },
+        {
+          "osm_id": "node/9819535959",
+          "name": "HiFi Klubben"
+        }
+      ],
+      "address_group": "luisenstrasse-55",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_55",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2324442310",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "55",
+            "name": null
+          },
+          {
+            "osm_id": "node/4718054599",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "55",
+            "name": "Mili"
+          },
+          {
+            "osm_id": "node/9819535959",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "55",
+            "name": "HiFi Klubben"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2324442310",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "55",
+            "live_name": null
+          },
+          {
+            "osm_id": "node/4718054599",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "55",
+            "live_name": "Mili"
+          },
+          {
+            "osm_id": "node/9819535959",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "55",
+            "live_name": "HiFi Klubben"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-57": {
+      "id": "building-luisenstrasse-57",
+      "original_asset_name": "luisenstrasse-57",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+      "address_review_candidate": {
+        "addresses": [
+          "Theresienstraße 43"
+        ],
+        "evidence": [
+          "node/244015487",
+          "node/1567316525"
+        ],
+        "confidence": "candidate; OSM address nodes overlap scene bounds and original project report cites CityGML address; existing asset label says Luisenstraße 57",
+        "secondary_source": "https://orte.muenchen.de/121661.html"
+      },
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-61": {
+      "id": "building-luisenstrasse-61",
+      "original_asset_name": "luisenstrasse-61",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_61",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "61",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2440477687",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-61",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_61",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2440477687",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "61",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2440477687",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "61",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-63": {
+      "id": "building-luisenstrasse-63",
+      "original_asset_name": "luisenstrasse-63",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_63",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "63",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/2440477688",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-63",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_63",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/2440477688",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "63",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/2440477688",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "63",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-67": {
+      "id": "building-luisenstrasse-67",
+      "original_asset_name": "luisenstrasse-67",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "67",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/116940877",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-67",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/116940877",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "67",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/116940877",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "67",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "luisenstrasse-67bc": {
+      "id": "building-luisenstrasse-67bc",
+      "original_asset_name": "luisenstrasse-67bc",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67b_67c",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "67b",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/1317215739",
+          "name": null
+        }
+      ],
+      "address_group": "luisenstrasse-67b",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67b_67c",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/1317215739",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "67b",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/1317215739",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "67b",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "materialpruefamt-n6": {
+      "id": "building-materialpruefamt-n6",
+      "original_asset_name": "materialpruefamt-n6",
+      "usd_prim_path": "/World/Buildings/Building_Materialpruefamt_N6",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/22744227",
+          "name": "Materialprüfamt"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Materialpruefamt_N6",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/22744227",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "Materialprüfamt"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/22744227",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "Materialprüfamt"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "mensa-arcisstrasse-17": {
+      "id": "building-mensa-arcisstrasse-17",
+      "original_asset_name": "mensa-arcisstrasse-17",
+      "usd_prim_path": "/World/Buildings/Building_Mensa_Arcisstrasse_17_S6",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "17",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/19183732",
+          "name": "Mensa Arcisstraße"
+        },
+        {
+          "osm_id": "way/1430089534",
+          "name": "StuLounge Arcisstraße"
+        }
+      ],
+      "address_group": "arcisstrasse-17",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Mensa_Arcisstrasse_17_S6",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/19183732",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "17",
+            "name": "Mensa Arcisstraße"
+          },
+          {
+            "osm_id": "way/1430089534",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "17",
+            "name": "StuLounge Arcisstraße"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/19183732",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "17",
+            "live_name": "Mensa Arcisstraße"
+          },
+          {
+            "osm_id": "way/1430089534",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "17",
+            "live_name": "StuLounge Arcisstraße"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "musiklabor-luisenstrasse-37a": {
+      "id": "building-musiklabor-luisenstrasse-37a",
+      "original_asset_name": "musiklabor-luisenstrasse-37a",
+      "usd_prim_path": "/World/Buildings/Building_Musiklabor_Luisenstrasse37a",
+      "address": {
+        "street": "Luisenstraße",
+        "house_number": "37a",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/8143714328",
+          "name": "Hochschule für Musik und Theater — Standort Luisenstraße"
+        },
+        {
+          "osm_id": "node/14349682001",
+          "name": "Carl Orff Auditorium (COA)"
+        },
+        {
+          "osm_id": "way/35395714",
+          "name": "Musiklabor"
+        }
+      ],
+      "address_group": "luisenstrasse-37a",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Musiklabor_Luisenstrasse37a",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/8143714328",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "37a",
+            "name": "Hochschule für Musik und Theater — Standort Luisenstraße"
+          },
+          {
+            "osm_id": "node/14349682001",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "37a",
+            "name": "Carl Orff Auditorium (COA)"
+          },
+          {
+            "osm_id": "way/35395714",
+            "status": "address_matches",
+            "street": "Luisenstraße",
+            "house_number": "37a",
+            "name": "Musiklabor"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/8143714328",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "37a",
+            "live_name": "Hochschule für Musik und Theater — Standort Luisenstraße"
+          },
+          {
+            "osm_id": "node/14349682001",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "37a",
+            "live_name": "Carl Orff Auditorium (COA)"
+          },
+          {
+            "osm_id": "way/35395714",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Luisenstraße",
+            "live_house_number": "37a",
+            "live_name": "Musiklabor"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "n9-reflexionsarmerraum": {
+      "id": "building-n9-reflexionsarmerraum",
+      "original_asset_name": "n9-reflexionsarmerraum",
+      "usd_prim_path": "/World/Buildings/Building_N9_ReflexionsarmerRaum",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/694786638",
+          "name": "Reflexionsarmer Raum"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_N9_ReflexionsarmerRaum",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/694786638",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "Reflexionsarmer Raum"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/694786638",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "Reflexionsarmer Raum"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "s2-gabelsbergerstrasse-39": {
+      "id": "building-s2-gabelsbergerstrasse-39",
+      "original_asset_name": "s2-gabelsbergerstrasse-39",
+      "usd_prim_path": "/World/Buildings/Building_S2_Gabelsbergerstrasse_39",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "39",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/54293421",
+          "name": null
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-39",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_S2_Gabelsbergerstrasse_39",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/54293421",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "39",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/54293421",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "39",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "s5-arcisstrasse-19": {
+      "id": "building-s5-arcisstrasse-19",
+      "original_asset_name": "s5-arcisstrasse-19",
+      "usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "19",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96114071",
+          "name": null
+        }
+      ],
+      "address_group": "arcisstrasse-19",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96114071",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "19",
+            "name": null
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96114071",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "19",
+            "live_name": null
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "studitum-gabelsbergerstrasse-43": {
+      "id": "building-studitum-gabelsbergerstrasse-43",
+      "original_asset_name": "studitum-gabelsbergerstrasse-43",
+      "usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+      "address": {
+        "street": "Gabelsbergerstraße",
+        "house_number": "43",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "way/96113963",
+          "name": "StudiTum"
+        }
+      ],
+      "address_group": "gabelsbergerstrasse-43",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/96113963",
+            "status": "address_matches",
+            "street": "Gabelsbergerstraße",
+            "house_number": "43",
+            "name": "StudiTum"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/96113963",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Gabelsbergerstraße",
+            "live_house_number": "43",
+            "live_name": "StudiTum"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "theresianum": {
+      "id": "building-theresianum",
+      "original_asset_name": "theresianum",
+      "usd_prim_path": "/World/Buildings/Building_Theresianum",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/61408162",
+          "name": "Theresianum"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Theresianum",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/61408162",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Theresianum"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/61408162",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Theresianum"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "theresienstrasse-100": {
+      "id": "building-theresienstrasse-100",
+      "original_asset_name": "theresienstrasse-100",
+      "usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "100",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "osm_candidates": [
+        {
+          "osm_id": "node/1567316581",
+          "name": "1-2-Drive"
+        },
+        {
+          "osm_id": "way/116940811",
+          "name": "Jacob-Balde Studentenwohnheim"
+        }
+      ],
+      "address_group": "theresienstrasse-100",
+      "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "node/1567316581",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "100",
+            "name": "1-2-Drive"
+          },
+          {
+            "osm_id": "way/116940811",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "100",
+            "name": "Jacob-Balde Studentenwohnheim"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "node/1567316581",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "100",
+            "live_name": "1-2-Drive"
+          },
+          {
+            "osm_id": "way/116940811",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "100",
+            "live_name": "Jacob-Balde Studentenwohnheim"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "thierschbau": {
+      "id": "building-thierschbau",
+      "original_asset_name": "thierschbau",
+      "usd_prim_path": "/World/Buildings/Building_Thierschbau",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/61408163",
+          "name": "Thierschbau"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Thierschbau",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/61408163",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Thierschbau"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/61408163",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Thierschbau"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "tum-courtyard-modules": {
+      "id": "building-tum-courtyard-modules",
+      "original_asset_name": "tum-courtyard-modules",
+      "usd_prim_path": "/World/Buildings/Building_TUM_Courtyard_Modules",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_TUM_Courtyard_Modules",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "tum-pavilion-z7": {
+      "id": "building-tum-pavilion-z7",
+      "original_asset_name": "tum-pavilion-z7",
+      "usd_prim_path": "/World/Buildings/Building_TUM_Pavilion_Z7",
+      "address": null,
+      "address_status": "unverified",
+      "osm_candidates": [],
+      "address_group": "unverified-address",
+      "notes": "Address not assigned because the available evidence was insufficient.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_TUM_Pavilion_Z7",
+      "osm_live_verification": {
+        "candidate_tag_checks": [],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "u-trakt": {
+      "id": "building-u-trakt",
+      "original_asset_name": "u-trakt",
+      "usd_prim_path": "/World/Buildings/Building_U_Trakt",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/58216509",
+          "name": "U-Trakt"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_U_Trakt",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/58216509",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "U-Trakt"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/58216509",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "U-Trakt"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "verfuegungsgebaeude-n8": {
+      "id": "building-verfuegungsgebaeude-n8",
+      "original_asset_name": "verfuegungsgebaeude-n8",
+      "usd_prim_path": "/World/Buildings/Building_Verfuegungsgebaeude_N8",
+      "address": {
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/43035346",
+          "name": "N8"
+        }
+      ],
+      "address_group": "theresienstrasse-90",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Verfuegungsgebaeude_N8",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/43035346",
+            "status": "address_matches",
+            "street": "Theresienstraße",
+            "house_number": "90",
+            "name": "N8"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/43035346",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Theresienstraße",
+            "live_house_number": "90",
+            "live_name": "N8"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "verwaltungsbau-z10": {
+      "id": "building-verwaltungsbau-z10",
+      "original_asset_name": "verwaltungsbau-z10",
+      "usd_prim_path": "/World/Buildings/Building_Verwaltungsbau_Z10",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_named_feature_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "relation/6758375",
+          "name": "Verwaltungsbau"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "The named OSM feature has this address; the scene asset corresponds to the same named building in the original project inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Verwaltungsbau_Z10",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "relation/6758375",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Verwaltungsbau"
+          }
+        ],
+        "bounding_box_checks": [],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "wienandsbau": {
+      "id": "building-wienandsbau",
+      "original_asset_name": "wienandsbau",
+      "usd_prim_path": "/World/Buildings/Building_Wienandsbau",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/31095011",
+          "name": "Wienandsbau"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Wienandsbau",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/31095011",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Wienandsbau"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/31095011",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Wienandsbau"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    },
+    "wirtschaftswissenschaften-z5": {
+      "id": "building-wirtschaftswissenschaften-z5",
+      "original_asset_name": "wirtschaftswissenschaften-z5",
+      "usd_prim_path": "/World/Buildings/Building_Wirtschaftswissenschaften_Z5",
+      "address": {
+        "street": "Arcisstraße",
+        "house_number": "21",
+        "city": "München",
+        "country": "DE"
+      },
+      "address_status": "osm_way_address_matched",
+      "osm_candidates": [
+        {
+          "osm_id": "way/50299584",
+          "name": "Wirtschaftswissenschaften"
+        }
+      ],
+      "address_group": "arcisstrasse-21",
+      "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+      "legacy_usd_prim_path": "/World/Buildings/Building_Wirtschaftswissenschaften_Z5",
+      "osm_live_verification": {
+        "candidate_tag_checks": [
+          {
+            "osm_id": "way/50299584",
+            "status": "address_matches",
+            "street": "Arcisstraße",
+            "house_number": "21",
+            "name": "Wirtschaftswissenschaften"
+          }
+        ],
+        "bounding_box_checks": [
+          {
+            "osm_id": "way/50299584",
+            "distance_to_scene_bbox_m": 0.0,
+            "intersects_scene_bbox": true,
+            "live_street": "Arcisstraße",
+            "live_house_number": "21",
+            "live_name": "Wirtschaftswissenschaften"
+          }
+        ],
+        "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+      }
+    }
+  },
+  "spatial_review": "docs/osm-spatial-review.json",
+  "live_source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.5646,48.1471,11.5711,48.1524",
+  "live_retrieved_utc": "2026-11-29T10:28:33.998508+00:00",
+  "live_tag_check_summary": {
+    "matching_live_address": 58,
+    "no_recorded_candidate": 18
+  }
+}

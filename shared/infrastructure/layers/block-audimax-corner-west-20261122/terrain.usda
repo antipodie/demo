@@ -1,0 +1,88 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "AudimaxPrzeswitZachodni"
+    {
+        custom string reconstruction:evidence = "Dno Z−560=0.92 wg mediany 202 punktów LAZ. Pionowa granica z istniejącym wyższym placem jest roboczą interpretacją, funkcja schodka/muru niepotwierdzona."
+
+        def "Materialy"
+        {
+            def Material "Plyty" (
+                prepend references = @../block-audimax-north-20261122/terrain.usda@</World/KwartalAudimaxPolnoc/Materialy/Plyty>
+            )
+            {
+            }
+
+            def Material "Beton" (
+                prepend references = @../../../terrain/layers/terrain-n5-n8-20261120/passage.usda@</World/TerenN5N8/Materialy/Beton>
+            )
+            {
+            }
+        }
+
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "Dno" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.314728594972236, -0.8792638116573055, 0, 0), (0.28745398505287517, 0.7567443924326366, 0, 0), (0, 0, 0.04, 0), (82.76170487574817, 208.46161054929067, 0.9, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "DolnaNawierzchnia" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(81.43831, 207.59564, 0.92), (84.0757, 209.29251, 0.92)]
+            rel material:binding = </World/AudimaxPrzeswitZachodni/Materialy/Plyty>
+            point3f[] points = [(81.43831, 208.52065, 0.92), (83.87347, 207.59564, 0.92), (81.74227, 209.29251, 0.92), (84.0757, 208.40614, 0.92)]
+            texCoord2f[] primvars:st = [(50.234604, 91.5), (51.53707, 91.5), (50.239635, 91.91475), (51.487686, 91.91475)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["ground"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "PionoweLicoPrzyPlacu" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(81.74227, 208.40614, 0.92), (84.0757, 209.29251, 1.3676319)]
+            rel material:binding = </World/AudimaxPrzeswitZachodni/Materialy/Beton>
+            point3f[] points = [(81.74227, 209.29251, 0.92), (84.0757, 208.40614, 0.92), (81.74227, 209.29251, 1.3676319), (84.0757, 208.40614, 1.363964)]
+            texCoord2f[] primvars:st = [(50.239635, 0.46), (51.487686, 0.46), (50.239635, 0.68381596), (51.487686, 0.681982)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+}
+

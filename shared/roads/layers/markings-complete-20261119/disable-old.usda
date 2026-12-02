@@ -1,0 +1,884 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "Oznakowanie"
+    {
+        over "Mark_0675_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0676_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0677_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0678_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0679_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0680_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0681_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0682_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0683_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0684_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0685_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0686_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0687_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0688_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0689_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0690_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0691_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0692_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0693_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0694_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0695_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0696_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0697_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0698_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0699_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0701_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0702_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0703_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0704_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0705_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0706_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0707_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0708_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0709_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0710_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0711_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0712_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0713_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0714_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0715_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0716_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0717_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0718_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0719_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0741_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0742_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0744_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0745_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0748_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0749_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0750_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0752_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0753_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0754_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0755_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0756_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0757_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0758_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0759_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0763_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0764_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0766_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0767_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0768_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0769_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0770_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0771_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0772_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0773_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0774_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0775_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0776_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0777_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0778_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0779_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0780_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0781_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0782_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0783_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0784_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0785_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0795_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0795_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0796_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0796_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0797_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0797_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0798_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0798_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0799_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0799_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0800_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0800_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0801_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0801_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0802_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0825_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0825_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0826_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0826_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0827_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0827_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0828_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0828_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0829_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0829_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0830_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0830_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0831_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0831_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0832_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0832_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0833_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0833_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0834_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0834_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0835_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0835_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0836_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0836_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0837_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0837_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0838_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0838_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0839_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0839_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_02" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_03" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_04" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_05" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_06" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_07" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_08" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_000_09" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_01" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_02" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_03" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_04" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_05" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_06" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_07" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_08" (
+            active = false
+        )
+        {
+        }
+
+        over "Curve_002_09" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

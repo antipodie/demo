@@ -1,0 +1,3 @@
+# Gabelsbergerstraße 55 i 55a
+
+Jeden georeferencjonowany budynek według CityGML. Adresy 55 i 55a mają osobne primy wejść i etykiety. Fasady od Gabelsbergerstraße i Luisenstraße powstały z LoD3, chmury i referencji ulicznej. Zdjęcia TUM2TWIN potwierdzają cofnięte tarasy, przeszklenia i galerie od podwórza. Dolne partie tylnej elewacji mają ograniczone pokrycie, a podział części okien i paneli jest przybliżony. Tekstura dachówki pochodzi z RGB chmury. Tynk, kamień i okładziny mają proceduralne tekstury dopasowane kolorystycznie. Styk z nr 53 dopasowano do płaszczyzny istniejącego USD. Szczegóły w [raporcie](report.json).

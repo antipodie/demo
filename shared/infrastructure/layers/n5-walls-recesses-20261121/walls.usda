@@ -1,0 +1,155 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def "World"
+{
+    def Xform "N5MuryWnek"
+    {
+        def NurbsPatch "SciankaZachodCzolo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(205.26813, 314.76904, -3.1553044), (205.55363, 315.52063, 0.5698077)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(205.26813, 314.76904, -3.1553044), (205.55363, 315.52063, -3.1432552), (205.26813, 314.76904, 0.52651536), (205.55363, 315.52063, 0.5698077)]
+            custom string reconstruction:evidence = "INTERPRETACJA: odsłonięcie pod mostkiem nie ma pomiarów PCD; krótka ścianka łączy mury czołowy/tylny z brzegiem mostka, dno interpolowano między istniejącymi dnami. Pozostawiono szeroki prześwit pod mostkiem."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaZachodCzolo" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (0.0747862589355906, -0.028408017784083375, 0, 0), (0.2855005787300041, 0.7516019023025965, 0, 0), (0, 0, 3.7018199069329647, 0), (205.448278402786, 315.13063920397894, -1.3293945688510984, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "SciankaZachodFasada" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(206.45914, 317.90445, -3.1050396), (206.59409, 318.2597, 0.81441635)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(206.45914, 317.90445, -3.1050396), (206.59409, 318.2597, -3.0993445), (206.45914, 317.90445, 0.78249687), (206.59409, 318.2597, 0.81441635)]
+            custom string reconstruction:evidence = "INTERPRETACJA: odsłonięcie pod mostkiem nie ma pomiarów PCD; krótka ścianka łączy mury czołowy/tylny z brzegiem mostka, dno interpolowano między istniejącymi dnami. Pozostawiono szeroki prześwit pod mostkiem."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaZachodFasada" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (0.0747862589355906, -0.028408017784083375, 0, 0), (0.13493808447437333, 0.3552347299439956, 0, 0), (0, 0, 3.9075363372254963, 0), (206.56400330125575, 318.0678695236738, -1.176271313490356, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "SciankaWschodCzolo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.397, 313.24774, -3.1143768), (209.66689, 313.9582, 0.57077724)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.397, 313.24774, -3.1143768), (209.66689, 313.9582, -3.102987), (209.397, 313.24774, 0.54459137), (209.66689, 313.9582, 0.57077724)]
+            custom string reconstruction:evidence = "INTERPRETACJA: odsłonięcie pod mostkiem nie ma pomiarów PCD; krótka ścianka łączy mury czołowy/tylny z brzegiem mostka, dno interpolowano między istniejącymi dnami. Pozostawiono szeroki prześwit pod mostkiem."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaWschodCzolo" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (0.0747862589355906, -0.028408017784083375, 0, 0), (0.26987616894876687, 0.7104694598880442, 0, 0), (0, 0, 3.678968213707822, 0), (209.4945485901979, 313.617172464846, -1.2998927607000657, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "SciankaWschodFasada" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(210.57239, 316.342, -3.0647712), (210.70732, 316.69724, 0.8168055)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(210.57239, 316.342, -3.0647712), (210.70732, 316.69724, -3.0590763), (210.57239, 316.342, 0.78457075), (210.70732, 316.69724, 0.8168055)]
+            custom string reconstruction:evidence = "INTERPRETACJA: odsłonięcie pod mostkiem nie ma pomiarów PCD; krótka ścianka łączy mury czołowy/tylny z brzegiem mostka, dno interpolowano między istniejącymi dnami. Pozostawiono szeroki prześwit pod mostkiem."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaWschodFasada" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (0.0747862589355906, -0.028408017784083375, 0, 0), (0.13493808447437333, 0.3552347299439956, 0, 0), (0, 0, 3.869341985508198, 0), (210.60246128377696, 316.5338365633335, -1.155100244773068, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "MurekZachod" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "INTERPRETACJA: betonowe podwyższenie istniejącej ściany do z=0,82; wysokość nie została bezpośrednio potwierdzona przez PCD. Przerwa przy wejściu zachowana."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (11.320769946373243, -4.300263692064943, 0, 0), (0.06746904223718667, 0.1776173649719978, 0, 0), (0, 0, 0.15999999999999992, 0), (198.9958423837865, 317.0542668760396, 0.74, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "MurekWschod" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            custom string reconstruction:evidence = "INTERPRETACJA: betonowe podwyższenie istniejącej ściany do z=0,82; wysokość nie została bezpośrednio potwierdzona przez PCD. Przerwa przy wejściu zachowana."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (7.160784293081678, -2.720067702825557, 0, 0), (0.06746904223718667, 0.1776173649719978, 0, 0), (0, 0, 0.15999999999999992, 0), (212.94366126061357, 311.7988911921111, 0.74, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

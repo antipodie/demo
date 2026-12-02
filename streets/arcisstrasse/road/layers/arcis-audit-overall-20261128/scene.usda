@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @hide.usda@,
+        @markings.usda@,
+        @../arcis-inspection-pcd-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

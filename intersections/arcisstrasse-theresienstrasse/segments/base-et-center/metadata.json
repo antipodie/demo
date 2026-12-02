@@ -1,0 +1,57 @@
+{
+  "segment_id": "base-et-center",
+  "final_relative_directory": "intersections/arcisstrasse-theresienstrasse/segments/base-et-center",
+  "source_prim": "/World/Siec/Road/ET_center",
+  "standalone_prim": "/World/Network/Road/ET_center",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      226.66676330566406,
+      205.6130828857422,
+      0.3606123924255371
+    ],
+    [
+      243.76699829101562,
+      221.14805603027344,
+      0.4545721113681793
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/ET_center",
+  "main_scene_prim": "/World/Network/Road/ET_center",
+  "assigned_components": {
+    "counts": {
+      "road_marking": 90
+    },
+    "composition_layers": [
+      "intersections/arcisstrasse-theresienstrasse/segments/base-et-center/elements/geometry_labels-8900065e2e.usdc",
+      "intersections/arcisstrasse-theresienstrasse/segments/base-et-center/elements/markings-11cf82c323.usdc",
+      "intersections/arcisstrasse-theresienstrasse/segments/base-et-center/elements/correction-older-v5-91fedaa926.usdc",
+      "intersections/arcisstrasse-theresienstrasse/segments/base-et-center/elements/markings-b214b67200.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 304
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_id": "jct-0003"
+}

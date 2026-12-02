@@ -1,0 +1,52 @@
+{
+  "name": "TUM · Pawilon przy Z7",
+  "citygml_ids": [
+    "DEBY_LOD2_4959793"
+  ],
+  "mesh_prims": 0,
+  "footprint_m2": 193.93,
+  "roof_fit": [
+    {
+      "inliers": 34589,
+      "median_abs_m": 0.014
+    },
+    {
+      "inliers": 7035,
+      "median_abs_m": 0.0195
+    },
+    {
+      "inliers": 26218,
+      "median_abs_m": 0.0182
+    },
+    {
+      "inliers": 9536,
+      "median_abs_m": 0.0194
+    }
+  ],
+  "semantics": {
+    "building": 1,
+    "university_building": 1,
+    "building_volume": 1,
+    "roof": 1,
+    "roof_pitch": 4,
+    "wall": 4
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "osm": "https://www.openstreetmap.org/way/42918168"
+  },
+  "limitations": [
+    "Wall surfaces are partly occluded. Windows or doors without corroborating geometry are omitted.",
+    "The group ground level follows the courtyard scan on the northmost module.",
+    "Roof and trim textures are procedural, with colours estimated from the point cloud."
+  ],
+  "exported_roof": {
+    "uncovered_projected_area_m2": 0.0,
+    "panels": 590,
+    "disconnected_roofs": 1
+  }
+}

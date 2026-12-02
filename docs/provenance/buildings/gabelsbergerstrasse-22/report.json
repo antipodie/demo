@@ -1,0 +1,1074 @@
+{
+  "building": "Gabelsbergerstraße 22, München",
+  "citygml_id": "DEBY_LOD2_4907207",
+  "osm_parent": "way/98343740",
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "crs": "EPSG:32632+5773",
+  "original_lod2_coverage_45cm": {
+    "roof_45cm": 40.3,
+    "wall_45cm": 45.5,
+    "wall_directions": {
+      "E": [
+        425,
+        91.2,
+        97.2
+      ],
+      "N": [
+        415,
+        16.6,
+        22.7
+      ],
+      "NE": [
+        57,
+        88.5,
+        97.6
+      ],
+      "S": [
+        444,
+        60.3,
+        68.8
+      ],
+      "W": [
+        443,
+        10.3,
+        19.1
+      ]
+    }
+  },
+  "facades": {
+    "Luisen": [
+      {
+        "left": 0.785,
+        "right": 2.315,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.375,
+        "right": 4.865,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.615,
+        "right": 7.625,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.325000000000001,
+        "right": 10.475,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.04,
+        "right": 13.02,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.325,
+        "right": 14.495000000000001,
+        "bottom": 4.54,
+        "top": 5.98,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.785,
+        "right": 2.315,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.375,
+        "right": 4.865,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.615,
+        "right": 7.625,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.325000000000001,
+        "right": 10.475,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.04,
+        "right": 13.02,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.325,
+        "right": 14.495000000000001,
+        "bottom": 7.46,
+        "top": 8.9,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.785,
+        "right": 2.315,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.375,
+        "right": 4.865,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.615,
+        "right": 7.625,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.325000000000001,
+        "right": 10.475,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.04,
+        "right": 13.02,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.325,
+        "right": 14.495000000000001,
+        "bottom": 10.39,
+        "top": 11.830000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.785,
+        "right": 2.315,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.375,
+        "right": 4.865,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.615,
+        "right": 7.625,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.325000000000001,
+        "right": 10.475,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.04,
+        "right": 13.02,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.325,
+        "right": 14.495000000000001,
+        "bottom": 13.32,
+        "top": 14.760000000000002,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.785,
+        "right": 2.315,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.375,
+        "right": 4.865,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.615,
+        "right": 7.625,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 8.325000000000001,
+        "right": 10.475,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.04,
+        "right": 13.02,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 13.325,
+        "right": 14.495000000000001,
+        "bottom": 16.24,
+        "top": 17.68,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.05,
+        "right": 2.55,
+        "bottom": 1.43,
+        "top": 3.32,
+        "depth": 0.24,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.22,
+        "right": 5.9799999999999995,
+        "bottom": 1.43,
+        "top": 3.32,
+        "depth": 0.24,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 7.660000000000001,
+        "right": 9.440000000000001,
+        "bottom": 1.43,
+        "top": 3.32,
+        "depth": 0.24,
+        "kind": "window",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.354999999999999,
+        "right": 14.705,
+        "bottom": 1.13,
+        "top": 3.75,
+        "depth": 0.45,
+        "kind": "storefront",
+        "source": "oblique_street_photograph_and_citygml",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "GabelsbergerCorner": [
+      {
+        "left": 2.515,
+        "right": 4.485,
+        "bottom": 4.245,
+        "top": 6.25,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.6499999999999995,
+        "right": 7.63,
+        "bottom": 4.245,
+        "top": 6.25,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.59,
+        "right": 10.649999999999999,
+        "bottom": 5.12,
+        "top": 6.42,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.515,
+        "right": 4.485,
+        "bottom": 7.175,
+        "top": 9.18,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.6499999999999995,
+        "right": 7.63,
+        "bottom": 7.175,
+        "top": 9.18,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.59,
+        "right": 10.649999999999999,
+        "bottom": 8.05,
+        "top": 9.35,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.515,
+        "right": 4.485,
+        "bottom": 10.084999999999999,
+        "top": 12.09,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.6499999999999995,
+        "right": 7.63,
+        "bottom": 10.084999999999999,
+        "top": 12.09,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.59,
+        "right": 10.649999999999999,
+        "bottom": 10.959999999999999,
+        "top": 12.26,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.515,
+        "right": 4.485,
+        "bottom": 13.005,
+        "top": 15.010000000000002,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.6499999999999995,
+        "right": 7.63,
+        "bottom": 13.005,
+        "top": 15.010000000000002,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.59,
+        "right": 10.649999999999999,
+        "bottom": 13.88,
+        "top": 15.180000000000001,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.515,
+        "right": 4.485,
+        "bottom": 15.925,
+        "top": 17.93,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.6499999999999995,
+        "right": 7.63,
+        "bottom": 15.925,
+        "top": 17.93,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.59,
+        "right": 10.649999999999999,
+        "bottom": 16.8,
+        "top": 18.1,
+        "depth": 0.17,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.18500000000000005,
+        "right": 4.695,
+        "bottom": 1.05,
+        "top": 3.8,
+        "depth": 0.78,
+        "kind": "storefront",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.17,
+        "right": 6.49,
+        "bottom": 1.1,
+        "top": 3.7,
+        "depth": 0.25,
+        "kind": "door",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.585,
+        "right": 8.475,
+        "bottom": 1.29,
+        "top": 3.69,
+        "depth": 0.25,
+        "kind": "storefront",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 9.639999999999999,
+        "right": 10.56,
+        "bottom": 2.11,
+        "top": 3.41,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.962274078028708,
+        "right": 13.992274078028709,
+        "bottom": 1.37,
+        "top": 3.72,
+        "depth": 0.35,
+        "kind": "door",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.917274078028708,
+        "right": 14.022274078028708,
+        "bottom": 4.12,
+        "top": 6.9,
+        "depth": 0.29,
+        "kind": "stairwell_glazing",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.917274078028708,
+        "right": 14.022274078028708,
+        "bottom": 7.04,
+        "top": 9.83,
+        "depth": 0.29,
+        "kind": "stairwell_glazing",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.917274078028708,
+        "right": 14.022274078028708,
+        "bottom": 9.97,
+        "top": 12.74,
+        "depth": 0.29,
+        "kind": "stairwell_glazing",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.917274078028708,
+        "right": 14.022274078028708,
+        "bottom": 12.88,
+        "top": 15.66,
+        "depth": 0.29,
+        "kind": "stairwell_glazing",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 11.917274078028708,
+        "right": 14.022274078028708,
+        "bottom": 15.8,
+        "top": 18.34,
+        "depth": 0.29,
+        "kind": "stairwell_glazing",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "EntranceReturn": [
+      {
+        "left": 0.61,
+        "right": 1.3900000000000001,
+        "bottom": 5.08,
+        "top": 6.380000000000001,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.8450000000000002,
+        "right": 2.6350000000000002,
+        "bottom": 5.08,
+        "top": 6.380000000000001,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.445,
+        "right": 6.215,
+        "bottom": 4.265000000000001,
+        "top": 6.23,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.61,
+        "right": 1.3900000000000001,
+        "bottom": 8.01,
+        "top": 9.31,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.8450000000000002,
+        "right": 2.6350000000000002,
+        "bottom": 8.01,
+        "top": 9.31,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.445,
+        "right": 6.215,
+        "bottom": 7.195,
+        "top": 9.16,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.61,
+        "right": 1.3900000000000001,
+        "bottom": 10.92,
+        "top": 12.219999999999999,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.8450000000000002,
+        "right": 2.6350000000000002,
+        "bottom": 10.92,
+        "top": 12.219999999999999,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.445,
+        "right": 6.215,
+        "bottom": 10.104999999999999,
+        "top": 12.069999999999999,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.61,
+        "right": 1.3900000000000001,
+        "bottom": 13.840000000000002,
+        "top": 15.14,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.8450000000000002,
+        "right": 2.6350000000000002,
+        "bottom": 13.840000000000002,
+        "top": 15.14,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.445,
+        "right": 6.215,
+        "bottom": 13.025,
+        "top": 14.99,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.61,
+        "right": 1.3900000000000001,
+        "bottom": 16.76,
+        "top": 18.060000000000002,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.8450000000000002,
+        "right": 2.6350000000000002,
+        "bottom": 16.76,
+        "top": 18.060000000000002,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.445,
+        "right": 6.215,
+        "bottom": 15.945,
+        "top": 17.91,
+        "depth": 0.19,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.575,
+        "right": 1.305,
+        "bottom": 1.83,
+        "top": 3.24,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.81,
+        "right": 2.5500000000000003,
+        "bottom": 1.83,
+        "top": 3.24,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.375,
+        "right": 6.025,
+        "bottom": 1.83,
+        "top": 3.24,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "StreetEnd": [
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 1.93,
+        "top": 3.3499999999999996,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 4.970000000000001,
+        "top": 6.390000000000001,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 7.9,
+        "top": 9.32,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 10.809999999999999,
+        "top": 12.229999999999999,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 13.73,
+        "top": 15.15,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 1.23,
+        "right": 2.8699999999999997,
+        "bottom": 16.650000000000002,
+        "top": 18.07,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.35,
+        "right": 8.465743132631562,
+        "bottom": 4.2,
+        "top": 6.96,
+        "depth": 1.02,
+        "kind": "loggia",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.35,
+        "right": 8.465743132631562,
+        "bottom": 7.13,
+        "top": 9.87,
+        "depth": 1.02,
+        "kind": "loggia",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.35,
+        "right": 8.465743132631562,
+        "bottom": 10.04,
+        "top": 12.790000000000001,
+        "depth": 1.02,
+        "kind": "loggia",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.35,
+        "right": 8.465743132631562,
+        "bottom": 12.96,
+        "top": 15.71,
+        "depth": 1.02,
+        "kind": "loggia",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.35,
+        "right": 8.465743132631562,
+        "bottom": 15.88,
+        "top": 18.36,
+        "depth": 1.02,
+        "kind": "loggia",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.9350000000000005,
+        "right": 7.125,
+        "bottom": 1.96,
+        "top": 3.44,
+        "depth": 0.2,
+        "kind": "window",
+        "source": "user_street_level_reference_2023_and_tum2twin_point_cloud",
+        "profile": null,
+        "mullions": []
+      }
+    ]
+  },
+  "evidence_limit": "The three faces visible in the supplied 2023 street-level image use projected scan elevations and the photographed window and balcony arrangement. The exact width of some openings and geometry behind the glass are approximate. The earlier oblique and café photographs also informed materials. Photogrammetry coverage elsewhere has a sharp boundary across the building.",
+  "street_reference": {
+    "source": "user-supplied street-level screenshot, 2023",
+    "identity": "number 22 and Müller storefront visible at the entrance",
+    "reconstruction": "5 balconies on each of the three faces framing the street entrance, continuous glazing, and café fascia. Roof and parcel georeference use the prior surveyed sources."
+  },
+  "roof": "The roof over the corner wing was reconstructed by completing the visible 2024 scan with CityGML ridge/footprint and photo references. The roof height differs from LoD2 in the scanned corner wing.",
+  "materials": "Albedo tiles generated from visual references. Street-facing roof pitches use terracotta courses seen in the corner photograph, while gray faces on the inner wing are assigned standing-seam metal based on scan color and ridge patterns. The street plaster, balcony finishes and storefront plinth use the two street photographs as color references. Unseen surfaces use inferred finishes. Roof UVs follow the slope with shared coordinates across the individual cubes.",
+  "scope": "Only reference parcel DEBY_LOD2_4907207; adjacent buildings and inner-block outbuildings excluded.",
+  "sources": {
+    "citygml": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2",
+    "osm": "https://www.openstreetmap.org/way/98343740",
+    "scan": "https://zenodo.org/records/15282970",
+    "corner_photo": "https://mapio.net/expose/20669306/",
+    "shop_photo": "https://de.restaurantguru.com/Muller-Cafe-and-Baeckerei-Munich-5"
+  },
+  "semantic_counts": {
+    "building": 1,
+    "wall": 10,
+    "window": 79,
+    "glass_pane": 164,
+    "storefront": 3,
+    "door": 2,
+    "stairwell_glazing": 5,
+    "stair_landing": 5,
+    "balcony": 15,
+    "storefront_sign": 2,
+    "address_sign": 1,
+    "step": 3,
+    "roof": 1,
+    "roof_pitch": 9,
+    "skylight": 5,
+    "roof_vent": 3
+  },
+  "prim_types": {
+    "Xform": 139,
+    "Scope": 2,
+    "": 28,
+    "Cube": 3448,
+    "Material": 26,
+    "Shader": 46
+  },
+  "mesh_prims": 0
+}

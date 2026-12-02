@@ -1,0 +1,58 @@
+{
+  "segment_id": "base-eg-center",
+  "final_relative_directory": "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center",
+  "source_prim": "/World/Siec/Road/EG_center",
+  "standalone_prim": "/World/Network/Road/EG_center",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      134.83865356445312,
+      -28.109169006347656,
+      0.9238869547843933
+    ],
+    [
+      152.8831329345703,
+      -12.615500450134277,
+      0.9863796830177307
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/EG_center",
+  "main_scene_prim": "/World/Network/Road/EG_center",
+  "assigned_components": {
+    "counts": {
+      "road_marking": 106
+    },
+    "composition_layers": [
+      "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/geometry_labels-8900065e2e.usdc",
+      "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/markings-11cf82c323.usdc",
+      "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/correction-height-v3-8df9cd7f31.usdc",
+      "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/markings-47fd8e31f8.usdc",
+      "intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/markings-6ccb8a030a.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 315
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_id": "jct-0001"
+}

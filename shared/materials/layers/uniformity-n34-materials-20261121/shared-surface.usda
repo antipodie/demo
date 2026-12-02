@@ -1,0 +1,32 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "N3PrzycietaNawierzchnia"
+    {
+        over "Pow_00_00" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            custom string reconstruction:material_evidence = "Wizualne ujednolicenie placu z droga; kolor PCD nie wskazuje ostrego uskoku, rodzaj nawierzchni pozostaje niepewny. Klasa i metryczne UV bez zmian."
+        }
+
+        over "Pow_00_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            custom string reconstruction:material_evidence = "Wizualne ujednolicenie placu z droga; kolor PCD nie wskazuje ostrego uskoku, rodzaj nawierzchni pozostaje niepewny. Klasa i metryczne UV bez zmian."
+        }
+
+        over "Pow_00_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            custom string reconstruction:material_evidence = "Wizualne ujednolicenie placu z droga; kolor PCD nie wskazuje ostrego uskoku, rodzaj nawierzchni pozostaje niepewny. Klasa i metryczne UV bez zmian."
+        }
+    }
+}
+

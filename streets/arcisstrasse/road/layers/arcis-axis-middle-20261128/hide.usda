@@ -1,0 +1,21 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../segments/base-e-gt-road-012/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-011/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-013/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-014/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-015/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-016/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-017/elements/hide-8b054269f4.usdc@,
+        @../../segments/base-e-gt-road-018/elements/hide-8b054269f4.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+    }
+}
+

@@ -1,0 +1,85 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "AudimaxLataSkos"
+    {
+        custom string reconstruction:source = "Planarna powierzchnia budynku dopasowana do przekrojów PCD 2024; granice wg istniejących ścian i własnej podłogi, bez kopiowania mesha."
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </World/AudimaxLataSkos/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.6, 0.62, 0.62)
+                float inputs:roughness = 0.85
+                token outputs:surface
+            }
+        }
+
+        def NurbsPatch "Plat_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(73.17982, 166.86044, 3.0655968), (74.18858, 167.98866, 6.8461432)]
+            rel material:binding = </World/AudimaxLataSkos/Material>
+            point3f[] points = [(73.17982, 167.68411, 5.656349), (73.821106, 166.86044, 3.0655968), (73.2955, 167.98866, 6.8461432), (74.18858, 167.82785, 6.844951)]
+            token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plat_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(73.821106, 166.49428, 2.36), (75.22101, 167.82785, 6.844951)]
+            rel material:binding = </World/AudimaxLataSkos/Material>
+            point3f[] points = [(73.821106, 166.86044, 3.0655968), (74.785065, 166.49428, 2.36), (74.18858, 167.82785, 6.844951), (75.22101, 167.64195, 6.8435726)]
+            token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Plat_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(74.785065, 166.06657, 2.36), (77.6008, 167.64195, 6.8435726)]
+            rel material:binding = </World/AudimaxLataSkos/Material>
+            point3f[] points = [(74.785065, 166.49428, 2.36), (77.16516, 166.06657, 2.36), (75.22101, 167.64195, 6.8435726), (77.6008, 167.21342, 6.8403955)]
+            token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+}
+

@@ -1,0 +1,186 @@
+{
+  "name": "Theresianum",
+  "tum_id": "0506",
+  "osm_id": "way/61408162",
+  "citygml_id": "DEBY_LOD2_60042",
+  "boundary": "Clip the shared LoD2 object to the Theresianum survey footprint, calibrated to the building seams.",
+  "crop_points": 11033984,
+  "crop_padding_m": 5,
+  "sampled_points": 1379340,
+  "roof_grid_m": 0.15,
+  "roof_scan_coverage": 0.9799,
+  "holdout_protocol": "Spatial blocks of 0.86 m from the photogrammetric survey. Height in each raster cell is its 88th percentile.",
+  "usd_roof": {
+    "samples": 10094,
+    "matched": 10094,
+    "median_m": 0.0243,
+    "p95_m": 0.3294,
+    "within_10cm": 0.8614
+  },
+  "original_lod2_same_samples": {
+    "samples": 10094,
+    "matched": 10094,
+    "median_m": 0.2386,
+    "p95_m": 0.6702,
+    "within_10cm": 0.1124
+  },
+  "roof_plane_support": {
+    "0": 0,
+    "3": 553,
+    "5": 15236,
+    "10": 15663,
+    "13": 2977,
+    "15": 0,
+    "16": 288
+  },
+  "semantic_parts": {
+    "wall": 4,
+    "cornice": 2,
+    "window": 90,
+    "pilaster": 2,
+    "door": 4,
+    "party_wall": 4,
+    "downpipe": 2,
+    "roof": 1,
+    "roof_terrace": 1,
+    "roof_covering": 1,
+    "gutter": 2,
+    "skylight": 4,
+    "roof_plant": 1,
+    "roof_vent": 6,
+    "entrance": 1,
+    "skybridge": 1,
+    "railing": 1,
+    "stay_cable": 4
+  },
+  "openings_by_source": {
+    "texture2lod3_geometry_checked_against_survey": 31,
+    "courtyard_photo_and_scan_bay_profile": 48,
+    "recessed_entry_layout_interpreted_from_scan": 5,
+    "partial_side_scan_and_bay_sections": 10
+  },
+  "bridge": {
+    "osm_id": "way/50295550",
+    "span_m": 19.812810462597685,
+    "deck_end_elevations_local_m": [
+      8.806193821193125,
+      7.784965503370794
+    ],
+    "slope": -0.05154383926249079
+  },
+  "prim_counts": {
+    "Xform": 133,
+    "Scope": 2,
+    "": 11,
+    "Cube": 2944,
+    "Cylinder": 18,
+    "Material": 33,
+    "Shader": 45,
+    "Mesh": 0
+  },
+  "textures": {
+    "roof_dop20.jpg": {
+      "source": "DOP20 reprojected into the survey chart and tone corrected"
+    },
+    "streeteast.jpg": {
+      "point_rgb_samples": 96750,
+      "atlas_pixel_coverage": 0.0923
+    },
+    "streetwest.jpg": {
+      "point_rgb_samples": 22742,
+      "atlas_pixel_coverage": 0.0914
+    },
+    "southcourt.jpg": {
+      "point_rgb_samples": 18610,
+      "atlas_pixel_coverage": 0.0217
+    },
+    "entrancewall.jpg": {
+      "point_rgb_samples": 15118,
+      "atlas_pixel_coverage": 0.0246
+    },
+    "eastreturn.jpg": {
+      "point_rgb_samples": 4911,
+      "atlas_pixel_coverage": 0.011
+    }
+  },
+  "z5_courtyard_refit": {
+    "profile_parameters": [
+      -3.3836940627941074,
+      0.1770809762359485,
+      74.96899167811789,
+      96.24502922146104,
+      1.590415142577388,
+      0.295565042260439,
+      0.00043778485298674025
+    ],
+    "held_out_sections": 80,
+    "old_p95_m": 0.0466,
+    "new_p95_m": 0.0382,
+    "measured_steep_run_pct": 17.71,
+    "lower_facades": {
+      "z5_west": {
+        "stations": 33,
+        "median_profile_residual_m": 0.043
+      },
+      "z5_north": {
+        "stations": 35,
+        "median_profile_residual_m": 0.069
+      },
+      "survey_supported_lower_windows": 9,
+      "z6_local_return": {
+        "face": "SouthCourt",
+        "local_panel_corrections": [
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Masonry/Block_01_00",
+            "delta_m": -0.045,
+            "returns_near_plane": 58
+          },
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Masonry/Block_01_01",
+            "delta_m": -0.093,
+            "returns_near_plane": 155
+          },
+          {
+            "prim": "/Building_Theresianum/Geometry/Facades/SouthCourt/Window_01/StoneJamb_1",
+            "delta_m": -0.03,
+            "returns_near_plane": 34
+          }
+        ]
+      },
+      "z5_west_xy": [
+        [
+          59.66407154991936,
+          175.1
+        ],
+        [
+          60.12452849341186,
+          210.36
+        ]
+      ],
+      "z5_north_xy": [
+        [
+          59.75,
+          210.23420081441546
+        ],
+        [
+          97.04,
+          210.0507270903577
+        ]
+      ]
+    },
+    "drive_width_m": 4.72,
+    "drop_m": 3.76,
+    "running_profile_bounds": [
+      74.64,
+      199.79,
+      97.03,
+      204.51
+    ],
+    "authored_ramp_check": {
+      "ramp_panels": 118,
+      "max_vertical_joint_m": 0.00094,
+      "exported_profile_sections": 40,
+      "exported_profile_p95_m": 0.015
+    }
+  }
+}

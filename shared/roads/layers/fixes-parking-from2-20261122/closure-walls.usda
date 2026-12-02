@@ -1,0 +1,110 @@
+#usda 1.0
+
+over "World"
+{
+    over "KwartalAudimaxParkingPoludnie"
+    {
+        over "Korekta20261122"
+        {
+            def NurbsPatch "DomkniecieSciany_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(86.57825, 60.805508, 0.58), (89.17094, 62.18251, 0.65197426)]
+                rel material:binding = </World/KwartalAudimaxParkingPoludnie/Materialy/Asfalt>
+                point3f[] points = [(86.57825, 61.728767, 0.58), (89.008804, 60.805508, 0.61), (86.7506, 62.18251, 0.65197426), (89.17094, 61.232346, 0.61)]
+                texCoord2f[] primvars:st = [(78.7, 23.8), (80, 23.8), (78.7, 24.042688), (80, 24.028297)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["road"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            over "Kolizje"
+            {
+                def Cube "Domkniecie_0" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (2.4279524152780176, -0.9376819209333562, -0.005993332039073664, 0), (0.17589771107731889, 0.45521601216079033, 0.03728272153830736, 0), (-0.0010120571326800885, -0.002875455529249584, 0.03988367455312386, 0), (87.878018162471, 61.48999898915002, 0.5757094250016391, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "Domkniecie_1" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (4.66652874886687, -1.8022262766740416, 0.030014242759632936, 0), (0.16449437000523778, 0.42592773818572355, 0.000015161684065762258, 0), (-0.00022435473845778856, 0.00008522251936069798, 0.03999928001943942, 0), (91.42206749217065, 60.1182246338712, 0.6049999005280637, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "Domkniecie_2" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (8.444221882731044, -3.2611817867443986, 0.05431166058197666, 0), (0.14455491011275576, 0.3742981957741559, 0.000013323835200017567, 0), (-0.00022435473845778745, 0.00008522251936069958, 0.039999280019439414, 0), (97.97537125612325, 57.58732064119998, 0.6471495283636687, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def NurbsPatch "DomkniecieSciany_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(89.008804, 59.030006, 0.61), (93.825424, 61.232346, 0.64)]
+                rel material:binding = </World/KwartalAudimaxParkingPoludnie/Materialy/Asfalt>
+                point3f[] points = [(89.008804, 60.805508, 0.61), (93.682945, 59.030006, 0.64), (89.17094, 61.232346, 0.61), (93.825424, 59.4051, 0.64)]
+                texCoord2f[] primvars:st = [(80, 23.8), (82.5, 23.8), (80, 24.028297), (82.5, 24.000624)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["road"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "DomkniecieSciany_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(93.682945, 55.81635, 0.64), (102.250046, 59.4051, 0.6943)]
+                rel material:binding = </World/KwartalAudimaxParkingPoludnie/Materialy/Asfalt>
+                point3f[] points = [(93.682945, 59.030006, 0.64), (102.143135, 55.81635, 0.6943), (93.825424, 59.4051, 0.64), (102.250046, 56.097797, 0.6943)]
+                texCoord2f[] primvars:st = [(82.5, 23.8), (87.025, 23.8), (82.5, 24.000624), (87.025, 23.950535)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["road"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+    }
+}
+

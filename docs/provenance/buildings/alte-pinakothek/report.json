@@ -1,0 +1,128 @@
+{
+  "official_roof_surfaces": 46,
+  "roof_holdout_cells": 17331,
+  "holdout_cell_size_m": 0.2,
+  "source_lod2_median_m": 0.30888243122787884,
+  "source_lod2_p95_m": 2.416660973782509,
+  "refit_plan_median_m": 0.06620068033417326,
+  "refit_plan_p95_m": 0.5959505980301874,
+  "fit_cells_by_surface": [
+    266,
+    268,
+    699,
+    206,
+    967,
+    6583,
+    932,
+    984,
+    106,
+    270,
+    12589,
+    316,
+    112,
+    10081,
+    756,
+    6379,
+    235,
+    6387,
+    162,
+    244,
+    1309,
+    942,
+    265,
+    1032,
+    336,
+    980,
+    215,
+    946,
+    1432,
+    220,
+    1072,
+    6568,
+    367,
+    320,
+    138,
+    223,
+    206,
+    66,
+    821,
+    61,
+    264,
+    252,
+    589,
+    592,
+    390,
+    650
+  ],
+  "authored_roof_vs_dom20": {
+    "samples": 17331,
+    "matched": 17331,
+    "median_m": 0.0662,
+    "p95_m": 0.596,
+    "within_10cm": 0.6522
+  },
+  "prims": {
+    "Xform": 441,
+    "Scope": 2,
+    "Cube": 13944,
+    "Cylinder": 56,
+    "Sphere": 56,
+    "Material": 30,
+    "Shader": 62,
+    "Mesh": 0
+  },
+  "parts": {
+    "wall": 14,
+    "cornice": 74,
+    "plinth": 12,
+    "quoin": 24,
+    "pilaster": 77,
+    "window": 152,
+    "blind_window": 24,
+    "pediment": 4,
+    "column": 28,
+    "metal_brace": 8,
+    "door": 3,
+    "staircase": 3,
+    "clerestory": 2,
+    "roof": 1,
+    "skylight": 13
+  },
+  "osm_id": "way/4647135",
+  "citygml_id": "DEBY_LOD2_4959320",
+  "registration": {
+    "utm_z_offset": 45.826560205078124,
+    "z_ground_samples": 1712,
+    "z_ground_p05": 45.209192241210964,
+    "z_ground_p95": 46.47960844238283,
+    "city_id": "DEBY_LOD2_4959320"
+  },
+  "photos": {
+    "South": {
+      "photo_index": 15,
+      "projected_pixels": 1186518,
+      "tie_rms_px": 0.97
+    },
+    "East": {
+      "photo_index": 11,
+      "projected_pixels": 408643,
+      "tie_rms_px": 2.95
+    },
+    "North": {
+      "photo_index": 6,
+      "projected_pixels": 678464,
+      "tie_rms_px": 7.49
+    },
+    "West": {
+      "photo_index": 16,
+      "projected_pixels": 548775,
+      "tie_rms_px": 2.11
+    }
+  },
+  "asset_origin": [
+    691150.7163916808,
+    5335976.266586469,
+    561.1565602050782
+  ],
+  "roof_partition_m": 0.2
+}

@@ -1,0 +1,762 @@
+{
+  "name": "Zentralgebäude 2 (TUM Z2)",
+  "citygml_ids": [
+    "DEBY_LOD2_4906970",
+    "DEBY_LOD2_4906972",
+    "DEBY_LOD2_4906974",
+    "DEBY_LOD2_4906976",
+    "DEBY_LOD2_4906977",
+    "DEBY_LOD2_4906981"
+  ],
+  "footprint_m2": 3065.07,
+  "crop_points": 12205712,
+  "sample_stride": 3,
+  "semantics": {
+    "building": 1,
+    "university_building": 1,
+    "building_volume": 6,
+    "wall": 30,
+    "window": 273,
+    "gate": 1,
+    "arch": 6,
+    "ornament": 1,
+    "passage": 3,
+    "pedestrian_access": 2,
+    "gate_leaf": 6,
+    "vehicle_access": 1,
+    "roof": 6,
+    "roof_pitch": 33,
+    "roof_flashing": 8,
+    "skylight": 55,
+    "roof_fascia": 2,
+    "arcade": 2,
+    "door": 4,
+    "flat_roof": 1,
+    "roof_vent": 2,
+    "roof_housing": 3
+  },
+  "mesh_prims": 0,
+  "arcade_openings": {
+    "east_arches": 9,
+    "south_arches": 7
+  },
+  "roof_fit": {
+    "WestPavilion": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 25.2,
+          "inliers": 37944,
+          "median_m": 0.020492863899773894
+        },
+        {
+          "surface": 1,
+          "area_m2": 19.4,
+          "inliers": 11926,
+          "median_m": 0.035230824510172454
+        },
+        {
+          "surface": 2,
+          "area_m2": 27.73,
+          "inliers": 26994,
+          "median_m": 0.014794271907065948
+        },
+        {
+          "surface": 3,
+          "area_m2": 35.28,
+          "inliers": 15890,
+          "median_m": 0.047961298285015275
+        },
+        {
+          "surface": 4,
+          "area_m2": 27.47,
+          "inliers": 32357,
+          "median_m": 0.04319987766678679
+        },
+        {
+          "surface": 5,
+          "area_m2": 19.4,
+          "inliers": 18516,
+          "median_m": 0.047099181278712265
+        }
+      ]
+    },
+    "SouthwestWing": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 42.11,
+          "inliers": 56466,
+          "median_m": 0.015205648742472988
+        },
+        {
+          "surface": 1,
+          "area_m2": 176.5,
+          "inliers": 338212,
+          "median_m": 0.0286073089833927
+        },
+        {
+          "surface": 2,
+          "area_m2": 152.4,
+          "inliers": 100465,
+          "median_m": 0.03000041537593745
+        }
+      ]
+    },
+    "CourtyardWing": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 23.32,
+          "inliers": 28154,
+          "median_m": 0.010438210725277841
+        },
+        {
+          "surface": 1,
+          "area_m2": 144.45,
+          "inliers": 137612,
+          "median_m": 0.014126456331595705
+        },
+        {
+          "surface": 2,
+          "area_m2": 147.57,
+          "inliers": 96913,
+          "median_m": 0.01428130618486989
+        }
+      ]
+    },
+    "SouthLoggiaWing": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 131.5,
+          "inliers": 213269,
+          "median_m": 0.019451245283100604
+        },
+        {
+          "surface": 1,
+          "area_m2": 82.88,
+          "inliers": 49910,
+          "median_m": 0.02320848629051042
+        },
+        {
+          "surface": 2,
+          "area_m2": 58.71,
+          "inliers": 46973,
+          "median_m": 0.016644883985531322
+        }
+      ]
+    },
+    "InnerEastWing": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 34.59,
+          "inliers": 21341,
+          "median_m": 0.026601144325340442
+        },
+        {
+          "surface": 1,
+          "area_m2": 20.38,
+          "inliers": 7129,
+          "median_m": 0.05242322297352331
+        },
+        {
+          "surface": 2,
+          "area_m2": 364.81,
+          "inliers": 214996,
+          "median_m": 0.026392839938619517
+        },
+        {
+          "surface": 3,
+          "area_m2": 18.26,
+          "inliers": 6984,
+          "median_m": 0.05311451668636735
+        },
+        {
+          "surface": 4,
+          "area_m2": 6.51,
+          "inliers": 3943,
+          "median_m": 0.03051348105215368
+        },
+        {
+          "surface": 5,
+          "area_m2": 61.48,
+          "inliers": 16207,
+          "median_m": 0.05837664300477741
+        },
+        {
+          "surface": 6,
+          "area_m2": 17.67,
+          "inliers": 7249,
+          "median_m": 0.030824146003979536
+        },
+        {
+          "surface": 7,
+          "area_m2": 7.07,
+          "inliers": 2965,
+          "median_m": 0.04803485267591867
+        }
+      ]
+    },
+    "ArcisWing": {
+      "surface_fits": [
+        {
+          "surface": 0,
+          "area_m2": 530.78,
+          "inliers": 520070,
+          "median_m": 0.0194612189760619
+        },
+        {
+          "surface": 1,
+          "area_m2": 53.09,
+          "inliers": 14650,
+          "median_m": 0.043059936577698465
+        },
+        {
+          "surface": 2,
+          "area_m2": 78.62,
+          "inliers": 26855,
+          "median_m": 0.017662295684946372
+        },
+        {
+          "surface": 3,
+          "area_m2": 25.7,
+          "inliers": 13110,
+          "median_m": 0.020146484761554007
+        },
+        {
+          "surface": 4,
+          "area_m2": 26.25,
+          "inliers": 15109,
+          "median_m": 0.01662535541289145
+        },
+        {
+          "surface": 5,
+          "area_m2": 74.99,
+          "inliers": 35426,
+          "median_m": 0.018584114513632954
+        },
+        {
+          "surface": 6,
+          "area_m2": 105.38,
+          "inliers": 99781,
+          "median_m": 0.016334954275766478
+        },
+        {
+          "surface": 7,
+          "area_m2": 19.42,
+          "inliers": 7661,
+          "median_m": 0.029958461478500453
+        },
+        {
+          "surface": 8,
+          "area_m2": 20.43,
+          "inliers": 10573,
+          "median_m": 0.019516466923416687
+        },
+        {
+          "surface": 9,
+          "area_m2": 388.57,
+          "inliers": 193802,
+          "median_m": 0.021431111653328117
+        },
+        {
+          "surface": 10,
+          "area_m2": 96.77,
+          "inliers": 42773,
+          "median_m": 0.022990620556484487
+        }
+      ]
+    }
+  },
+  "metal_roof_revision": {
+    "scan_points_in_shared_fit": 129409,
+    "shared_plane": [
+      0.1051217983390239,
+      -0.0014050533813267597,
+      0.5360043575623599
+    ],
+    "fit_median_abs_m": 0.02529324272229516,
+    "step_joints": [
+      {
+        "surfaces": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 16.171,
+        "max_height_step_m": 2.593
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 10.721,
+        "max_height_step_m": 1.866
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 9.671,
+        "max_height_step_m": 2.613
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 3.6,
+        "max_height_step_m": 3.016
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "length_m": 3.6,
+        "max_height_step_m": 6.066
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "length_m": 4.96,
+        "max_height_step_m": 4.319
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "length_m": 5.07,
+        "max_height_step_m": 3.047
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "length_m": 4.11,
+        "max_height_step_m": 1.678
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 4.12,
+        "max_height_step_m": 2.152
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 4.96,
+        "max_height_step_m": 2.157
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 0.95,
+        "max_height_step_m": 3.05
+      },
+      {
+        "surfaces": [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "length_m": 5.955,
+        "max_height_step_m": 0.654
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "length_m": 5.946,
+        "max_height_step_m": 1.302
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "length_m": 4.31,
+        "max_height_step_m": 1.236
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "length_m": 3.55,
+        "max_height_step_m": 1.813
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "length_m": 3.54,
+        "max_height_step_m": 4.633
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "length_m": 7.776,
+        "max_height_step_m": 0.099
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            5
+          ]
+        ],
+        "length_m": 5.48,
+        "max_height_step_m": 1.116
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            7
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "length_m": 5.48,
+        "max_height_step_m": 1.856
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "length_m": 5.47,
+        "max_height_step_m": 0.517
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "length_m": 16.711,
+        "max_height_step_m": 0.29
+      },
+      {
+        "surfaces": [
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "length_m": 4.48,
+        "max_height_step_m": 0.725
+      },
+      {
+        "surfaces": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "length_m": 11.071,
+        "max_height_step_m": 0.134
+      },
+      {
+        "surfaces": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "length_m": 5.31,
+        "max_height_step_m": 4.359
+      }
+    ],
+    "standing_seam_segments": 52,
+    "standing_seam_pitch_m": 0.918,
+    "raised_details": {
+      "CentralRoofMonitor": {
+        "points": 5043,
+        "height_samples": 206,
+        "roof_top_at_centroid_m": 24.019,
+        "footprint_m2": 12.67
+      },
+      "SouthRaisedCover": {
+        "points": 4858,
+        "height_samples": 104,
+        "roof_top_at_centroid_m": 24.15,
+        "footprint_m2": 6.551
+      },
+      "SmallRoofHood": {
+        "points": 380,
+        "height_samples": 11,
+        "roof_top_at_centroid_m": 23.989,
+        "footprint_m2": 0.712
+      }
+    }
+  },
+  "roof_closure": {
+    "grid_m": 0.055,
+    "projected_roof_cells": 1019492,
+    "assigned_perimeter_cells": 6203,
+    "step_samples_closed": 3808,
+    "max_unbacked_step_gap_m": 5.742,
+    "step_solids": 225,
+    "eave_strips": 46,
+    "verification": {
+      "plan_hole_area_before_m2": 0.03911,
+      "plan_hole_area_after_m2": 0.0,
+      "panel_edge_samples": 214985,
+      "nonoverlapping_height_edges_bridged": 3402,
+      "edges_at_glazed_courtyard_abutment": 184,
+      "unbridged_height_edges_outside_courtyard_abutment": 0
+    }
+  },
+  "courtyard_junction": {
+    "coordinates": "building survey axes, metres",
+    "wall_endpoints": [
+      [
+        183.51,
+        11.78
+      ],
+      [
+        173.61,
+        11.876
+      ]
+    ],
+    "window_centres_x_m": [
+      175.46,
+      178.59
+    ],
+    "source": "TUM2Twin facade projection, recessed dark return clusters at both windows",
+    "notes": "Moulding and flashing profiles are approximated from the point cloud.",
+    "verification": {
+      "semantic_windows": 2,
+      "unobstructed_glazing_samples": 48
+    }
+  },
+  "clock_tower_gate": {
+    "street_level_reference": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "openings": 3,
+    "vehicle_passages": 1,
+    "pedestrian_passages": 2,
+    "vehicle_width_m": 3.91,
+    "depth_m": 12.25,
+    "notes": "Portal relief and plaques are simplified. Concealed vaults are interpolated between measured faces.",
+    "exported_clearances": [
+      {
+        "opening": 0,
+        "clear_width_m": 2.03,
+        "clearance_above_pavement_m": 2.56,
+        "tested_points": 56350,
+        "checked_depth_m": 12.74
+      },
+      {
+        "opening": 1,
+        "clear_width_m": 3.47,
+        "clearance_above_pavement_m": 3.45,
+        "tested_points": 56350,
+        "checked_depth_m": 12.74
+      },
+      {
+        "opening": 2,
+        "clear_width_m": 2.03,
+        "clearance_above_pavement_m": 2.56,
+        "tested_points": 56350,
+        "checked_depth_m": 12.74
+      }
+    ]
+  },
+  "sources": {
+    "navigatum": "https://nav.tum.de/building/z2",
+    "photograph": "https://nav.tum.de/cdn/lg/0502_0.webp",
+    "photo_credit": "David Bonello, CC0 1.0",
+    "las": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "osm": "https://www.openstreetmap.org/way/50300147"
+  },
+  "party_walls": [
+    {
+      "asset": "Thierschbau",
+      "area": "west side of WestPavilion"
+    },
+    {
+      "citygml": "DEBY_LOD2_4906973",
+      "area": "inner side of SouthwestWing and south end of CourtyardWing"
+    },
+    {
+      "citygml": "DEBY_LOD2_4906980",
+      "area": "lower south-facing returns at the north courtyard"
+    },
+    {
+      "citygml": "DEBY_LOD2_108580336",
+      "area": "inner-east north and west contacts"
+    }
+  ],
+  "limits": [
+    "Exterior reconstruction. No interiors beyond the exterior loggias.",
+    "Roof trim, ornament, obscured courtyard openings and mechanical housings are simplified.",
+    "Contacts with buildings still absent from the scene follow CityGML and scan."
+  ],
+  "roof_revision": {
+    "gate_roof_sampling_m": 0.045,
+    "method": "Six roof planes fit to TUM2Twin, with four closed and flashed step edges.",
+    "details": [
+      "Preserved roof lantern with separate glazing",
+      "Counterflashing follows the contact with Thierschbau",
+      "Flashing follows the seam with the southern wing and the inner east sheet-metal roof"
+    ],
+    "exported_roof_vs_scan": {
+      "compared_cells": 4486,
+      "median_vertical_offset_m": 0.042,
+      "p90_vertical_offset_m": 0.4
+    }
+  }
+}

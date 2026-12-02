@@ -1,0 +1,1254 @@
+{
+  "building": "Luisenstraße 55",
+  "citygml_id": "DEBY_LOD2_4907180",
+  "source_crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690788.83,
+    5335988.9,
+    559.84
+  ],
+  "roof_fit": [
+    {
+      "surface": "street_pitch",
+      "plane": [
+        -0.9843051122982692,
+        0.01109429232196455,
+        40.56316398847355
+      ],
+      "inliers": 144667,
+      "median_m": 0.020348427936397684,
+      "p90_m": 0.04755104834117816
+    },
+    {
+      "surface": "court_pitch",
+      "plane": [
+        0.9960557308298452,
+        -0.003522189570637835,
+        5.926065838686555
+      ],
+      "inliers": 77840,
+      "median_m": 0.014877552040031716,
+      "p90_m": 0.03922226655707846
+    },
+    {
+      "surface": "street_zinc_skirt",
+      "plane": [
+        -0.23629356061360132,
+        0.001715342871602159,
+        23.703864892348072
+      ],
+      "inliers": 57183,
+      "median_m": 0.02046605728398987,
+      "p90_m": 0.05603146121330838
+    },
+    {
+      "surface": "court_zinc_skirt",
+      "plane": [
+        0.22227363110866796,
+        -0.012621743289515331,
+        17.780110693726186
+      ],
+      "inliers": 8491,
+      "median_m": 0.017166138550386734,
+      "p90_m": 0.0497944462591029
+    },
+    {
+      "surface": "tower_roof",
+      "plane": [
+        -0.0940227870305395,
+        0.004986730998088229,
+        22.123445663971793
+      ],
+      "inliers": 17214,
+      "median_m": 0.021808945395688895,
+      "p90_m": 0.06307097881189846
+    },
+    {
+      "surface": "tower_upper_roof",
+      "plane": [
+        -0.12874355298752155,
+        0.0014361103773654843,
+        24.86118835474637
+      ],
+      "inliers": 22700,
+      "median_m": 0.015332908752794694,
+      "p90_m": 0.04439718266876655
+    },
+    {
+      "surface": "south_dormer",
+      "plane": [
+        0.09430871009931868,
+        -0.001175519863045789,
+        19.3277452165536
+      ],
+      "inliers": 387,
+      "median_m": 0.016552074552947715,
+      "p90_m": 0.04462156730677549
+    },
+    {
+      "surface": "north_dormer",
+      "plane": [
+        0.13162831806802477,
+        -0.009495439991271596,
+        20.440831802746928
+      ],
+      "inliers": 3351,
+      "median_m": 0.012039392325430498,
+      "p90_m": 0.0415804432952811
+    }
+  ],
+  "semantic_counts": {
+    "building": 1,
+    "mixed_use_building": 1,
+    "wall": 4,
+    "window": 92,
+    "glass_pane": 224,
+    "oriel_window": 2,
+    "window_guard": 8,
+    "stair_tower": 1,
+    "door": 5,
+    "retail_frontage": 2,
+    "storefront": 6,
+    "storefront_sign": 5,
+    "awning": 2,
+    "party_wall": 5,
+    "annex": 1,
+    "roof": 1,
+    "roof_pitch": 4,
+    "roof_extension": 3,
+    "skylight": 9,
+    "dormer": 2,
+    "roof_terrace": 2,
+    "chimney": 6
+  },
+  "mesh_prims": 0,
+  "front": {
+    "wall_windows": [
+      {
+        "left": 0.8701440376486202,
+        "right": 1.8301440376486202,
+        "bottom": 4.93,
+        "top": 6.21,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 1,
+        "axis": 1
+      },
+      {
+        "left": 3.0303755648319086,
+        "right": 4.010375564831909,
+        "bottom": 4.96,
+        "top": 6.21,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 1,
+        "axis": 2
+      },
+      {
+        "left": 18.342010125407096,
+        "right": 19.342010125407096,
+        "bottom": 4.93,
+        "top": 6.21,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 1,
+        "axis": 3
+      },
+      {
+        "left": 20.59725018815476,
+        "right": 21.587250188154762,
+        "bottom": 4.96,
+        "top": 6.21,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 1,
+        "axis": 4
+      },
+      {
+        "left": 0.8701440376486202,
+        "right": 1.8301440376486202,
+        "bottom": 7.69,
+        "top": 9.07,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 2,
+        "axis": 1
+      },
+      {
+        "left": 3.0303755648319086,
+        "right": 4.010375564831909,
+        "bottom": 7.720000000000001,
+        "top": 9.07,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 2,
+        "axis": 2
+      },
+      {
+        "left": 18.342010125407096,
+        "right": 19.342010125407096,
+        "bottom": 7.69,
+        "top": 9.07,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 2,
+        "axis": 3
+      },
+      {
+        "left": 20.59725018815476,
+        "right": 21.587250188154762,
+        "bottom": 7.720000000000001,
+        "top": 9.07,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 2,
+        "axis": 4
+      },
+      {
+        "left": 0.8701440376486202,
+        "right": 1.8301440376486202,
+        "bottom": 10.4,
+        "top": 11.88,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 3,
+        "axis": 1
+      },
+      {
+        "left": 3.0303755648319086,
+        "right": 4.010375564831909,
+        "bottom": 10.43,
+        "top": 11.88,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 3,
+        "axis": 2
+      },
+      {
+        "left": 18.342010125407096,
+        "right": 19.342010125407096,
+        "bottom": 10.4,
+        "top": 11.88,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 3,
+        "axis": 3
+      },
+      {
+        "left": 20.59725018815476,
+        "right": 21.587250188154762,
+        "bottom": 10.43,
+        "top": 11.88,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 3,
+        "axis": 4
+      },
+      {
+        "left": 0.8701440376486202,
+        "right": 1.8301440376486202,
+        "bottom": 13.11,
+        "top": 14.61,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 4,
+        "axis": 1
+      },
+      {
+        "left": 3.0303755648319086,
+        "right": 4.010375564831909,
+        "bottom": 13.139999999999999,
+        "top": 14.61,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 4,
+        "axis": 2
+      },
+      {
+        "left": 18.342010125407096,
+        "right": 19.342010125407096,
+        "bottom": 13.11,
+        "top": 14.61,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 4,
+        "axis": 3
+      },
+      {
+        "left": 20.59725018815476,
+        "right": 21.587250188154762,
+        "bottom": 13.139999999999999,
+        "top": 14.61,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": [],
+        "floor": 4,
+        "axis": 4
+      }
+    ],
+    "wing_floor_bounds_m": [
+      [
+        4.93,
+        6.21
+      ],
+      [
+        7.69,
+        9.07
+      ],
+      [
+        10.4,
+        11.88
+      ],
+      [
+        13.11,
+        14.61
+      ]
+    ],
+    "wing_bounds_y": [
+      [
+        191.98,
+        195.88,
+        0.751
+      ],
+      [
+        200.04,
+        204.15,
+        0.757
+      ]
+    ],
+    "setback_windows": [
+      {
+        "left": 1.5252016527080512,
+        "right": 2.255201652708051,
+        "bottom": 16.03,
+        "top": 17.36,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.335285941406111,
+        "right": 3.0252859414061115,
+        "bottom": 16.03,
+        "top": 17.36,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 5.560645502054837,
+        "right": 6.540645502054837,
+        "bottom": 16.03,
+        "top": 17.36,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 14.051543870203854,
+        "right": 14.891543870203854,
+        "bottom": 16.03,
+        "top": 17.36,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 15.49669857730792,
+        "right": 16.346698577307922,
+        "bottom": 16.03,
+        "top": 17.36,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 18.387011192352663,
+        "right": 19.317011192352663,
+        "bottom": 16.03,
+        "top": 17.23,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 19.927174435021048,
+        "right": 20.837174435021044,
+        "bottom": 16.03,
+        "top": 17.23,
+        "depth": 0.26,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "stair_windows": [
+      {
+        "left": 0.5502091213268321,
+        "right": 3.370209121326832,
+        "bottom": 3.07,
+        "top": 4.58,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 5.11,
+        "top": 6.38,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 6.76,
+        "top": 8.22,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 9.47,
+        "top": 10.95,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 12.23,
+        "top": 13.73,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 15.0,
+        "top": 16.4,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.605209121326832,
+        "right": 3.315209121326832,
+        "bottom": 17.9,
+        "top": 19.27,
+        "depth": 0.28,
+        "kind": "window",
+        "source": "tum2twin_facade_sections_and_rgb",
+        "profile": null,
+        "mullions": []
+      }
+    ],
+    "stair_door": {
+      "left": 0.5902091213268319,
+      "right": 3.330209121326832,
+      "bottom": 0.43,
+      "top": 2.92,
+      "depth": 0.34,
+      "kind": "door",
+      "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+      "profile": null,
+      "mullions": []
+    },
+    "storefronts": [
+      {
+        "left": 0.4801781799060587,
+        "right": 2.8601781799060584,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 2.8403574267576532,
+        "right": 3.8603574267576537,
+        "bottom": 0.45999999999999996,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "door",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.9905142677527916,
+        "right": 5.650514267752792,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.135768200792537,
+        "right": 8.265768200792536,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 0.8402187238367711,
+        "right": 3.260218723836771,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 3.5354363807279756,
+        "right": 4.6454363807279755,
+        "bottom": 0.45999999999999996,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "door",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 4.770588953940944,
+        "right": 6.270588953940944,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      },
+      {
+        "left": 6.970838619198514,
+        "right": 8.750838619198515,
+        "bottom": 0.59,
+        "top": 3.68,
+        "depth": 0.244,
+        "kind": "storefront",
+        "source": "tum2twin_and_lowbeats_storefront_photo_2021",
+        "profile": null,
+        "mullions": []
+      }
+    ]
+  },
+  "courtyard_windows": [
+    {
+      "left": 0.987840563907713,
+      "right": 2.0878405639077133,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 0.987840563907713,
+      "right": 2.0878405639077133,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 0.987840563907713,
+      "right": 2.0878405639077133,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 0.987840563907713,
+      "right": 2.0878405639077133,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 0.987840563907713,
+      "right": 2.0878405639077133,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 2.621796163059658,
+      "right": 3.7217961630596585,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 2.621796163059658,
+      "right": 3.7217961630596585,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 2.621796163059658,
+      "right": 3.7217961630596585,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 2.621796163059658,
+      "right": 3.7217961630596585,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 2.621796163059658,
+      "right": 3.7217961630596585,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 4.255751762211603,
+      "right": 5.355751762211603,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 4.255751762211603,
+      "right": 5.355751762211603,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 4.255751762211603,
+      "right": 5.355751762211603,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 4.255751762211603,
+      "right": 5.355751762211603,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 4.255751762211603,
+      "right": 5.355751762211603,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 5.889707361363549,
+      "right": 6.989707361363549,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 5.889707361363549,
+      "right": 6.989707361363549,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 5.889707361363549,
+      "right": 6.989707361363549,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 5.889707361363549,
+      "right": 6.989707361363549,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 5.889707361363549,
+      "right": 6.989707361363549,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 7.523662960515494,
+      "right": 8.623662960515494,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 7.523662960515494,
+      "right": 8.623662960515494,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 7.523662960515494,
+      "right": 8.623662960515494,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 7.523662960515494,
+      "right": 8.623662960515494,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 7.523662960515494,
+      "right": 8.623662960515494,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 6
+    },
+    {
+      "left": 1.5446206148130985,
+      "right": 2.644620614813099,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 1.5446206148130985,
+      "right": 2.644620614813099,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 1.5446206148130985,
+      "right": 2.644620614813099,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 1.5446206148130985,
+      "right": 2.644620614813099,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 1.5446206148130985,
+      "right": 2.644620614813099,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 3.770155018052016,
+      "right": 4.8701550180520154,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 3.770155018052016,
+      "right": 4.8701550180520154,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 3.770155018052016,
+      "right": 4.8701550180520154,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 3.770155018052016,
+      "right": 4.8701550180520154,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 3.770155018052016,
+      "right": 4.8701550180520154,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 5.995689421290932,
+      "right": 7.095689421290932,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 5.995689421290932,
+      "right": 7.095689421290932,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 5.995689421290932,
+      "right": 7.095689421290932,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 5.995689421290932,
+      "right": 7.095689421290932,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 5.995689421290932,
+      "right": 7.095689421290932,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 8.221223824529849,
+      "right": 9.32122382452985,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 8.221223824529849,
+      "right": 9.32122382452985,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 8.221223824529849,
+      "right": 9.32122382452985,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 8.221223824529849,
+      "right": 9.32122382452985,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 8.221223824529849,
+      "right": 9.32122382452985,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 10.446758227768767,
+      "right": 11.546758227768768,
+      "bottom": 5.17,
+      "top": 6.56,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 10.446758227768767,
+      "right": 11.546758227768768,
+      "bottom": 7.99,
+      "top": 9.37,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 10.446758227768767,
+      "right": 11.546758227768768,
+      "bottom": 10.88,
+      "top": 12.23,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 10.446758227768767,
+      "right": 11.546758227768768,
+      "bottom": 13.7,
+      "top": 15.11,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    },
+    {
+      "left": 10.446758227768767,
+      "right": 11.546758227768768,
+      "bottom": 16.14,
+      "top": 17.42,
+      "depth": 0.26,
+      "kind": "window",
+      "source": "citygml_and_sparse_courtyard_scan",
+      "profile": null,
+      "mullions": [],
+      "facade_segment": 8
+    }
+  ],
+  "survey_coverage": {
+    "grid_proximity_m": 0.45,
+    "roof_pct": 72.7,
+    "street_east_pct": 85.4,
+    "court_west_pct": 2.1,
+    "points_in_citygml_footprint": 1583477
+  },
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5336.gml",
+    "osm": "way/987970915",
+    "storefront_photo_2021": "https://www.lowbeats.de/muenchens-erster-hifi-klubben-interview-mit-martin-ludwig/",
+    "roof_orthophoto_reference": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm"
+  },
+  "roof_revision": {
+    "rear_dormers": 2,
+    "roof_terraces": 2,
+    "surveyed_pitches": 8,
+    "reference_attribution": "Bayerische Vermessungsverwaltung, DOP20, CC BY 4.0. Visual reference."
+  },
+  "alignment": {
+    "neighbor": "Luisenstraße 53",
+    "party_wall_length_m": 13.181,
+    "footprint_overlap_m2": 0.0
+  },
+  "limitations": "The storefront image predates the scan. The rear annex envelope follows CityGML. Courtyard opening positions and low rear roof finishes are approximated due to sparse coverage. Procedural albedo maps use colors matched to imagery."
+}

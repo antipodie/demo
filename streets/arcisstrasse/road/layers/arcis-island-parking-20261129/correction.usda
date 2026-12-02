@@ -1,0 +1,12 @@
+#usda 1.0
+
+over "World"
+{
+    over "ArcisAudytCalosci20261128"
+    {
+        over "Mark_035_000" ( active = false ) {}
+        over "Mark_036_000" ( active = false ) {}
+        over "Mark_037_000" ( active = false ) {}
+        over "Mark_038_000" ( active = false ) {}
+    }
+}

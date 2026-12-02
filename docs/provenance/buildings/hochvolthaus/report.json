@@ -1,0 +1,98 @@
+{
+  "name": "Hochvolthaus (TUM N2)",
+  "address": "Theresienstraße 90, München",
+  "citygml_id": "DEBY_LOD2_4906982",
+  "osm": "way/22744232",
+  "building_code": "0102",
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "stair_tower": 1,
+    "stair_bridge": 2,
+    "window": 80,
+    "wall": 41,
+    "glazed_link": 1,
+    "door": 7,
+    "plinth": 40,
+    "hall_slit_glazing": 14,
+    "roof": 1,
+    "flat_roof": 3,
+    "skylight": 6,
+    "solar_array": 3,
+    "roof_fixture": 3,
+    "roof_vent": 3,
+    "roof_tube_assembly": 1,
+    "rooftop_fixture": 1
+  },
+  "mesh_prims": 0,
+  "point_count_in_crop": 9551831,
+  "footprint_m2": 1385.4033000033194,
+  "theresienstrasse_wall_length_m": 33.95443564528052,
+  "roof_fits": [
+    {
+      "area_m2": 28.47,
+      "inliers": 21421,
+      "median_m": 0.041244211289306776
+    },
+    {
+      "area_m2": 1336.27,
+      "inliers": 571296,
+      "median_m": 0.04671900616141578
+    },
+    {
+      "area_m2": 20.67,
+      "inliers": 6490,
+      "median_m": 0.021829674189918435
+    }
+  ],
+  "roof_cells_using_nearest_observed_plane": 1308,
+  "roof_tube": {
+    "centers_local_xyz": [
+      [
+        79.54,
+        272.74,
+        28.1
+      ],
+      [
+        79.52,
+        280.43,
+        28.4
+      ],
+      [
+        79.82,
+        292.88,
+        28.68
+      ],
+      [
+        80.08,
+        300.72,
+        28.56
+      ]
+    ],
+    "pendant_end_local_xyz": [
+      80.06,
+      300.7,
+      10.76
+    ],
+    "horizontal_span_m": 27.98,
+    "end_overhang_m": 7.5,
+    "notes": "Centerline from the 2024 scan; joint sizes and brace collars visually estimated."
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/22744232",
+    "architecture": "https://www.arc.ed.tum.de/nb/lehre/projekt/",
+    "photographs": [
+      "https://commons.wikimedia.org/wiki/File:TUM-N2_Muenchen-01.jpg",
+      "https://commons.wikimedia.org/wiki/File:TUM-N2_Muenchen-02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Theresienstr._90_Muenchen-1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Theresienstr._90_Muenchen-3.jpg"
+    ]
+  },
+  "limitations": [
+    "The north elevation upper grid was checked against a facade projection and photography. Lower workshop openings, stair glazing details and rooftop equipment dimensions are approximate.",
+    "The main outline follows CityGML and the roof is adjusted to the 2024 scan. Architecture is exterior only. Brick, concrete and roof albedos are procedural.",
+    "The old northern balcony railing is omitted in accordance with the 2026 TUM project description."
+  ]
+}

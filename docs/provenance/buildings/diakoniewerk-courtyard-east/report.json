@@ -1,0 +1,85 @@
+{
+  "building": "Diakoniewerk · oficyna wschodnia",
+  "citygml_id": "DEBY_LOD2_4959465",
+  "mesh_prims": 0,
+  "area_m2": 212.26900671112108,
+  "scan_points_inside": 172761,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 12.741605079137763,
+      "near_wall_returns": 231,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 13.385204518265397,
+      "near_wall_returns": 137,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 6.3454077884734525,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 1.0697100991433297,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 6.550059245321388,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 12.36242510929911,
+      "near_wall_returns": 24890,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 0.15264337516860407,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_08": {
+      "edge_m": 14.887232784772625,
+      "near_wall_returns": 90,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_09": {
+      "edge_m": 4.000562460719461,
+      "near_wall_returns": 457,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_10": {
+      "edge_m": 6.682043100600392,
+      "near_wall_returns": 68,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 115021,
+      "median_m": 0.03589802327703673
+    }
+  ],
+  "roof_cells_using_nearest_plane": 595,
+  "semantic_counts": {
+    "building": 1,
+    "courtyard_building": 1,
+    "wall": 10,
+    "window": 11,
+    "roof": 1,
+    "flat_roof": 1,
+    "roof_vent": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

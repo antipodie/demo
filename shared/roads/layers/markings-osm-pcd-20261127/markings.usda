@@ -1,0 +1,919 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-002/elements/markings-1bb4e35abf.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-003/elements/markings-1bb4e35abf.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-001/elements/markings-1bb4e35abf.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-002/elements/markings-1bb4e35abf.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowanieOsmPcd20261127" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowanieOsmPcd20261127/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowanieOsmPcd20261127/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_001_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(151.61192, 3.3759005, 0.824142), (152.07623, 4.2402196, 0.8288121)]
+            custom token marking:confidence = "visible_fragment_type_unresolved"
+            custom string marking:evidence = "arcis-south-zrodlo.png; pcd-analiza.json; may be part of arrow"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM way 51476080"
+            point3f[] points = [(151.77084, 3.3759005, 0.8288121), (151.71788, 3.3960228, 0.82874537), (151.6649, 3.416145, 0.8286786), (151.61192, 3.4362674, 0.8286118), (151.87265, 3.6438844, 0.82732946), (151.81967, 3.664007, 0.8272324), (151.7667, 3.6841292, 0.8271632), (151.71373, 3.7042515, 0.82712185), (151.97444, 3.9118686, 0.82584673), (151.92146, 3.9319909, 0.8257473), (151.8685, 3.9521134, 0.82567567), (151.81552, 3.9722357, 0.8256319), (152.07623, 4.1798525, 0.82436407), (152.02325, 4.199975, 0.82429004), (151.97029, 4.2200975, 0.824216), (151.91731, 4.2402196, 0.824142)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["road_marking_unresolved"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.63142, 61.419373, 1.0409), (142.0774, 62.34072, 1.0418401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.7436, 61.419373, 1.0409), (141.7062, 61.433575, 1.0409), (141.66882, 61.44778, 1.0409), (141.63142, 61.461983, 1.0409), (141.85487, 61.712284, 1.0412134), (141.81747, 61.72649, 1.0412134), (141.78009, 61.740692, 1.0412134), (141.74269, 61.754898, 1.0412134), (141.96614, 62.0052, 1.0415267), (141.92874, 62.0194, 1.0415267), (141.89134, 62.033607, 1.0415267), (141.85396, 62.04781, 1.0415267), (142.0774, 62.29811, 1.0418401), (142.04001, 62.312313, 1.0418401), (142.00261, 62.32652, 1.0418401), (141.96523, 62.34072, 1.0418401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.96523, 62.29811, 1.0418401), (142.4112, 63.21946, 1.04278)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.0774, 62.29811, 1.0418401), (142.04001, 62.312313, 1.0418401), (142.00261, 62.32652, 1.0418401), (141.96523, 62.34072, 1.0418401), (142.18866, 62.591022, 1.0421534), (142.15128, 62.60523, 1.0421534), (142.11388, 62.61943, 1.0421534), (142.07649, 62.633636, 1.0421534), (142.29993, 62.883938, 1.0424666), (142.26254, 62.89814, 1.0424666), (142.22514, 62.912346, 1.0424666), (142.18774, 62.926548, 1.0424666), (142.4112, 63.17685, 1.04278), (142.3738, 63.19105, 1.04278), (142.33641, 63.205257, 1.04278), (142.29901, 63.21946, 1.04278)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.29901, 63.17685, 1.04278), (142.745, 64.0982, 1.04372)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.4112, 63.17685, 1.04278), (142.3738, 63.19105, 1.04278), (142.33641, 63.205257, 1.04278), (142.29901, 63.21946, 1.04278), (142.52246, 63.46976, 1.0430933), (142.48506, 63.483967, 1.0430933), (142.44768, 63.49817, 1.0430933), (142.41028, 63.512375, 1.0430933), (142.63373, 63.762676, 1.0434067), (142.59633, 63.77688, 1.0434067), (142.55893, 63.791084, 1.0434067), (142.52155, 63.805286, 1.0434067), (142.745, 64.05559, 1.04372), (142.7076, 64.06979, 1.04372), (142.6702, 64.084, 1.04372), (142.63281, 64.0982, 1.04372)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.63281, 64.05559, 1.04372), (143.07878, 64.97694, 1.04466)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.745, 64.05559, 1.04372), (142.7076, 64.06979, 1.04372), (142.6702, 64.084, 1.04372), (142.63281, 64.0982, 1.04372), (142.85625, 64.3485, 1.0440333), (142.81886, 64.3627, 1.0440333), (142.78146, 64.37691, 1.0440333), (142.74408, 64.39111, 1.0440333), (142.96751, 64.64141, 1.0443467), (142.93013, 64.65562, 1.0443467), (142.89273, 64.66982, 1.0443467), (142.85533, 64.68403, 1.0443467), (143.07878, 64.934326, 1.04466), (143.04138, 64.94853, 1.04466), (143.004, 64.96274, 1.04466), (142.9666, 64.97694, 1.04466)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.9666, 64.934326, 1.04466), (143.41258, 65.855675, 1.0456)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.07878, 64.934326, 1.04466), (143.04138, 64.94853, 1.04466), (143.004, 64.96274, 1.04466), (142.9666, 64.97694, 1.04466), (143.19005, 65.22724, 1.0449734), (143.15265, 65.24144, 1.0449734), (143.11526, 65.255646, 1.0449734), (143.07787, 65.26985, 1.0449734), (143.30132, 65.52015, 1.0452867), (143.26392, 65.534355, 1.0452867), (143.22653, 65.54856, 1.0452867), (143.18913, 65.56277, 1.0452867), (143.41258, 65.813065, 1.0456), (143.37518, 65.82727, 1.0456), (143.33778, 65.84148, 1.0456), (143.3004, 65.855675, 1.0456)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.3004, 65.813065, 1.0456), (143.74637, 66.73441, 1.04654)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.41258, 65.813065, 1.0456), (143.37518, 65.82727, 1.0456), (143.33778, 65.84148, 1.0456), (143.3004, 65.855675, 1.0456), (143.52383, 66.10598, 1.0459133), (143.48645, 66.12018, 1.0459133), (143.44905, 66.134384, 1.0459133), (143.41167, 66.14859, 1.0459133), (143.6351, 66.39889, 1.0462266), (143.59772, 66.41309, 1.0462266), (143.56032, 66.4273, 1.0462266), (143.52292, 66.441505, 1.0462266), (143.74637, 66.6918, 1.04654), (143.70898, 66.70601, 1.04654), (143.67159, 66.720215, 1.04654), (143.63419, 66.73441, 1.04654)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_006"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.63419, 66.6918, 1.04654), (144.08017, 67.61315, 1.04748)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.74637, 66.6918, 1.04654), (143.70898, 66.70601, 1.04654), (143.67159, 66.720215, 1.04654), (143.63419, 66.73441, 1.04654), (143.85764, 66.98472, 1.0468533), (143.82024, 66.99892, 1.0468533), (143.78285, 67.01312, 1.0468533), (143.74545, 67.02733, 1.0468533), (143.9689, 67.277626, 1.0471667), (143.9315, 67.29183, 1.0471667), (143.89412, 67.30604, 1.0471667), (143.85672, 67.320244, 1.0471667), (144.08017, 67.57054, 1.04748), (144.04277, 67.58475, 1.04748), (144.00537, 67.59895, 1.04748), (143.96799, 67.61315, 1.04748)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_007"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.96799, 67.57054, 1.04748), (144.41396, 68.49189, 1.04842)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(144.08017, 67.57054, 1.04748), (144.04277, 67.58475, 1.04748), (144.00537, 67.59895, 1.04748), (143.96799, 67.61315, 1.04748), (144.19144, 67.86346, 1.0477934), (144.15404, 67.877655, 1.0477934), (144.11664, 67.89186, 1.0477934), (144.07925, 67.90607, 1.0477934), (144.30269, 68.156364, 1.0481067), (144.2653, 68.17057, 1.0481067), (144.2279, 68.18478, 1.0481067), (144.19052, 68.19898, 1.0481067), (144.41396, 68.44928, 1.04842), (144.37657, 68.463486, 1.04842), (144.33917, 68.47769, 1.04842), (144.30177, 68.49189, 1.04842)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_008"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(144.30177, 68.44928, 1.04842), (144.74776, 69.37063, 1.04936)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(144.41396, 68.44928, 1.04842), (144.37657, 68.463486, 1.04842), (144.33917, 68.47769, 1.04842), (144.30177, 68.49189, 1.04842), (144.52522, 68.742195, 1.0487334), (144.48782, 68.7564, 1.0487334), (144.45044, 68.7706, 1.0487334), (144.41304, 68.784805, 1.0487334), (144.63649, 69.0351, 1.0490466), (144.59909, 69.04931, 1.0490466), (144.5617, 69.063515, 1.0490466), (144.5243, 69.07772, 1.0490466), (144.74776, 69.32802, 1.04936), (144.71036, 69.342224, 1.04936), (144.67297, 69.35643, 1.04936), (144.63557, 69.37063, 1.04936)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_009"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(144.63557, 69.32802, 1.04936), (145.08154, 70.24937, 1.0503)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(144.74776, 69.32802, 1.04936), (144.71036, 69.342224, 1.04936), (144.67297, 69.35643, 1.04936), (144.63557, 69.37063, 1.04936), (144.85902, 69.62093, 1.0496733), (144.82162, 69.63514, 1.0496733), (144.78423, 69.64934, 1.0496733), (144.74684, 69.66354, 1.0496733), (144.97028, 69.91384, 1.0499867), (144.93289, 69.92805, 1.0499867), (144.8955, 69.94225, 1.0499867), (144.85811, 69.95646, 1.0499867), (145.08154, 70.20676, 1.0503), (145.04416, 70.22096, 1.0503), (145.00676, 70.23517, 1.0503), (144.96936, 70.24937, 1.0503)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_010"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(144.96936, 70.20676, 1.0503), (145.41534, 71.128105, 1.05124)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(145.08154, 70.20676, 1.0503), (145.04416, 70.22096, 1.0503), (145.00676, 70.23517, 1.0503), (144.96936, 70.24937, 1.0503), (145.19281, 70.49967, 1.0506133), (145.15543, 70.51388, 1.0506133), (145.11803, 70.528076, 1.0506133), (145.08063, 70.54228, 1.0506133), (145.30408, 70.79258, 1.0509267), (145.26668, 70.806786, 1.0509267), (145.2293, 70.82099, 1.0509267), (145.1919, 70.8352, 1.0509267), (145.41534, 71.085495, 1.05124), (145.37794, 71.0997, 1.05124), (145.34056, 71.11391, 1.05124), (145.30316, 71.128105, 1.05124)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_011"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(145.30316, 71.085495, 1.05124), (145.74913, 72.00684, 1.05218)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(145.41534, 71.085495, 1.05124), (145.37794, 71.0997, 1.05124), (145.34056, 71.11391, 1.05124), (145.30316, 71.128105, 1.05124), (145.52661, 71.37841, 1.0515534), (145.48921, 71.39262, 1.0515534), (145.45181, 71.406815, 1.0515534), (145.41443, 71.42102, 1.0515534), (145.63788, 71.67132, 1.0518667), (145.60048, 71.685524, 1.0518667), (145.56308, 71.69973, 1.0518667), (145.5257, 71.713936, 1.0518667), (145.74913, 71.96423, 1.05218), (145.71175, 71.97844, 1.05218), (145.67435, 71.992645, 1.05218), (145.63696, 72.00684, 1.05218)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_003_012"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(145.63696, 71.96423, 1.05218), (146.08293, 72.88558, 1.05312)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; endpoints occluded"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(145.74913, 71.96423, 1.05218), (145.71175, 71.97844, 1.05218), (145.67435, 71.992645, 1.05218), (145.63696, 72.00684, 1.05218), (145.8604, 72.25715, 1.0524933), (145.82301, 72.271355, 1.0524933), (145.78561, 72.28555, 1.0524933), (145.74821, 72.29976, 1.0524933), (145.97166, 72.550064, 1.0528066), (145.93427, 72.56426, 1.0528066), (145.89688, 72.57847, 1.0528066), (145.85948, 72.592674, 1.0528066), (146.08293, 72.84297, 1.05312), (146.04553, 72.85718, 1.05312), (146.00815, 72.87138, 1.05312), (145.97075, 72.88558, 1.05312)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(136.92664, 62.88844, 1.04084), (137.74982, 63.297127, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(136.92664, 63.184948, 1.04084), (136.94084, 63.22234, 1.0408801), (136.95503, 63.25973, 1.04092), (136.96924, 63.297127, 1.0409601), (137.18683, 63.08611, 1.04084), (137.20103, 63.123505, 1.0408801), (137.21523, 63.160896, 1.04092), (137.22943, 63.198288, 1.0409601), (137.44702, 62.987274, 1.04084), (137.46123, 63.024666, 1.0408801), (137.47543, 63.06206, 1.04092), (137.48962, 63.099453, 1.0409601), (137.70721, 62.88844, 1.04084), (137.72142, 62.92583, 1.0408801), (137.73563, 62.963223, 1.04092), (137.74982, 63.000618, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(137.70721, 62.59193, 1.04084), (138.53041, 63.000618, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(137.70721, 62.88844, 1.04084), (137.72142, 62.92583, 1.0408801), (137.73563, 62.963223, 1.04092), (137.74982, 63.000618, 1.0409601), (137.9674, 62.7896, 1.04084), (137.98161, 62.826996, 1.0408801), (137.99582, 62.864388, 1.04092), (138.01003, 62.901783, 1.0409601), (138.2276, 62.690765, 1.04084), (138.2418, 62.728157, 1.0408801), (138.25601, 62.765553, 1.04092), (138.27022, 62.802944, 1.0409601), (138.4878, 62.59193, 1.04084), (138.502, 62.629322, 1.0408801), (138.5162, 62.666714, 1.04092), (138.53041, 62.70411, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.4878, 62.29542, 1.04084), (139.31099, 62.70411, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(138.4878, 62.59193, 1.04084), (138.502, 62.629322, 1.0408801), (138.5162, 62.666714, 1.04092), (138.53041, 62.70411, 1.0409601), (138.74799, 62.49309, 1.04084), (138.76219, 62.530487, 1.0408801), (138.7764, 62.56788, 1.04092), (138.7906, 62.605274, 1.0409601), (139.00818, 62.394257, 1.04084), (139.02238, 62.43165, 1.0408801), (139.03659, 62.469044, 1.04092), (139.0508, 62.506435, 1.0409601), (139.26837, 62.29542, 1.04084), (139.28258, 62.332813, 1.0408801), (139.29678, 62.370205, 1.04092), (139.31099, 62.4076, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(139.26837, 61.998913, 1.04084), (140.09157, 62.4076, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(139.26837, 62.29542, 1.04084), (139.28258, 62.332813, 1.0408801), (139.29678, 62.370205, 1.04092), (139.31099, 62.4076, 1.0409601), (139.52856, 62.196583, 1.04084), (139.54277, 62.23398, 1.0408801), (139.55698, 62.27137, 1.04092), (139.57118, 62.308765, 1.0409601), (139.78876, 62.097748, 1.04084), (139.80296, 62.13514, 1.0408801), (139.81717, 62.172535, 1.04092), (139.83138, 62.209927, 1.0409601), (140.04895, 61.998913, 1.04084), (140.06316, 62.036304, 1.0408801), (140.07736, 62.0737, 1.04092), (140.09157, 62.11109, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.04895, 61.702404, 1.04084), (140.87215, 62.11109, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(140.04895, 61.998913, 1.04084), (140.06316, 62.036304, 1.0408801), (140.07736, 62.0737, 1.04092), (140.09157, 62.11109, 1.0409601), (140.30914, 61.900074, 1.04084), (140.32335, 61.93747, 1.0408801), (140.33755, 61.97486, 1.04092), (140.35176, 62.012257, 1.0409601), (140.56935, 61.80124, 1.04084), (140.58354, 61.83863, 1.0408801), (140.59775, 61.876026, 1.04092), (140.61195, 61.913418, 1.0409601), (140.82954, 61.702404, 1.04084), (140.84373, 61.739796, 1.0408801), (140.85794, 61.77719, 1.04092), (140.87215, 61.814583, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_004_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.82954, 61.405895, 1.04084), (141.65273, 61.814583, 1.0409601)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(140.82954, 61.702404, 1.04084), (140.84373, 61.739796, 1.0408801), (140.85794, 61.77719, 1.04092), (140.87215, 61.814583, 1.0409601), (141.08974, 61.603565, 1.04084), (141.10394, 61.64096, 1.0408801), (141.11813, 61.678352, 1.04092), (141.13234, 61.715748, 1.0409601), (141.34993, 61.50473, 1.04084), (141.36414, 61.542126, 1.0408801), (141.37833, 61.579517, 1.04092), (141.39253, 61.61691, 1.0409601), (141.61012, 61.405895, 1.04084), (141.62433, 61.443287, 1.0408801), (141.63853, 61.480682, 1.04092), (141.65273, 61.518074, 1.0409601)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.00969, 65.73966, 1.04389), (138.83289, 66.14835, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(138.00969, 66.03617, 1.04389), (138.0239, 66.07356, 1.04393), (138.0381, 66.11096, 1.04397), (138.05229, 66.14835, 1.04401), (138.26988, 65.93734, 1.04389), (138.28409, 65.97473, 1.04393), (138.2983, 66.01212, 1.04397), (138.31248, 66.049515, 1.04401), (138.53008, 65.8385, 1.04389), (138.54428, 65.87589, 1.04393), (138.55849, 65.913284, 1.04397), (138.5727, 65.950676, 1.04401), (138.79027, 65.73966, 1.04389), (138.80447, 65.777054, 1.04393), (138.81868, 65.81445, 1.04397), (138.83289, 65.851845, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.79027, 65.44315, 1.04389), (139.61346, 65.851845, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(138.79027, 65.73966, 1.04389), (138.80447, 65.777054, 1.04393), (138.81868, 65.81445, 1.04397), (138.83289, 65.851845, 1.04401), (139.05046, 65.64083, 1.04389), (139.06467, 65.67822, 1.04393), (139.07887, 65.715614, 1.04397), (139.09308, 65.753006, 1.04401), (139.31065, 65.54199, 1.04389), (139.32486, 65.579384, 1.04393), (139.33907, 65.616776, 1.04397), (139.35327, 65.654175, 1.04401), (139.57085, 65.44315, 1.04389), (139.58505, 65.480545, 1.04393), (139.59926, 65.517944, 1.04397), (139.61346, 65.555336, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(139.57085, 65.146645, 1.04389), (140.39404, 65.555336, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(139.57085, 65.44315, 1.04389), (139.58505, 65.480545, 1.04393), (139.59926, 65.517944, 1.04397), (139.61346, 65.555336, 1.04401), (139.83104, 65.34432, 1.04389), (139.84525, 65.381714, 1.04393), (139.85945, 65.419106, 1.04397), (139.87366, 65.4565, 1.04401), (140.09123, 65.24548, 1.04389), (140.10544, 65.282875, 1.04393), (140.11964, 65.32027, 1.04397), (140.13385, 65.357666, 1.04401), (140.35143, 65.146645, 1.04389), (140.36563, 65.18404, 1.04393), (140.37984, 65.221436, 1.04397), (140.39404, 65.25883, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.35143, 64.850136, 1.04389), (141.17462, 65.25883, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(140.35143, 65.146645, 1.04389), (140.36563, 65.18404, 1.04393), (140.37984, 65.221436, 1.04397), (140.39404, 65.25883, 1.04401), (140.61162, 65.04781, 1.04389), (140.62582, 65.085205, 1.04393), (140.64003, 65.1226, 1.04397), (140.65424, 65.15999, 1.04401), (140.87181, 64.948975, 1.04389), (140.88602, 64.98637, 1.04393), (140.90022, 65.02376, 1.04397), (140.91443, 65.06116, 1.04401), (141.13202, 64.850136, 1.04389), (141.14621, 64.88753, 1.04393), (141.16042, 64.92493, 1.04397), (141.17462, 64.96232, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.13202, 64.55363, 1.04389), (141.9552, 64.96232, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.13202, 64.850136, 1.04389), (141.14621, 64.88753, 1.04393), (141.16042, 64.92493, 1.04397), (141.17462, 64.96232, 1.04401), (141.39221, 64.751305, 1.04389), (141.4064, 64.7887, 1.04393), (141.42061, 64.82609, 1.04397), (141.43481, 64.86348, 1.04401), (141.6524, 64.652466, 1.04389), (141.66661, 64.68986, 1.04393), (141.6808, 64.72725, 1.04397), (141.695, 64.76465, 1.04401), (141.9126, 64.55363, 1.04389), (141.9268, 64.59102, 1.04393), (141.94101, 64.62842, 1.04397), (141.9552, 64.66581, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_005_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.9126, 64.25712, 1.04389), (142.7358, 64.66581, 1.04401)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.9126, 64.55363, 1.04389), (141.9268, 64.59102, 1.04393), (141.94101, 64.62842, 1.04397), (141.9552, 64.66581, 1.04401), (142.17279, 64.454796, 1.04389), (142.187, 64.49219, 1.04393), (142.2012, 64.52958, 1.04397), (142.2154, 64.56697, 1.04401), (142.43298, 64.35596, 1.04389), (142.44719, 64.39335, 1.04393), (142.4614, 64.43074, 1.04397), (142.4756, 64.46814, 1.04401), (142.69318, 64.25712, 1.04389), (142.70738, 64.29452, 1.04393), (142.72159, 64.33191, 1.04397), (142.7358, 64.3693, 1.04401)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(139.12115, 68.66568, 1.04702), (139.94434, 69.07436, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(139.12115, 68.96219, 1.04702), (139.13536, 68.99958, 1.04706), (139.14955, 69.03697, 1.0471), (139.16376, 69.07436, 1.04714), (139.38135, 68.86335, 1.04702), (139.39555, 68.90074, 1.04706), (139.40974, 68.93813, 1.0471), (139.42395, 68.975525, 1.04714), (139.64154, 68.76451, 1.04702), (139.65575, 68.8019, 1.04706), (139.66995, 68.8393, 1.0471), (139.68414, 68.87669, 1.04714), (139.90173, 68.66568, 1.04702), (139.91594, 68.70307, 1.04706), (139.93015, 68.74046, 1.0471), (139.94434, 68.777855, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(139.90173, 68.36917, 1.04702), (140.72493, 68.777855, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(139.90173, 68.66568, 1.04702), (139.91594, 68.70307, 1.04706), (139.93015, 68.74046, 1.0471), (139.94434, 68.777855, 1.04714), (140.16193, 68.56684, 1.04702), (140.17613, 68.60423, 1.04706), (140.19034, 68.641624, 1.0471), (140.20454, 68.679016, 1.04714), (140.42212, 68.468, 1.04702), (140.43633, 68.505394, 1.04706), (140.45053, 68.54279, 1.0471), (140.46474, 68.580185, 1.04714), (140.68231, 68.36917, 1.04702), (140.69652, 68.40656, 1.04706), (140.71072, 68.443954, 1.0471), (140.72493, 68.481346, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.68231, 68.07266, 1.04702), (141.50551, 68.481346, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(140.68231, 68.36917, 1.04702), (140.69652, 68.40656, 1.04706), (140.71072, 68.443954, 1.0471), (140.72493, 68.481346, 1.04714), (140.9425, 68.27033, 1.04702), (140.95671, 68.307724, 1.04706), (140.97092, 68.345116, 1.0471), (140.98512, 68.38251, 1.04714), (141.2027, 68.17149, 1.04702), (141.2169, 68.208885, 1.04706), (141.23111, 68.246284, 1.0471), (141.24532, 68.283676, 1.04714), (141.46289, 68.07266, 1.04702), (141.4771, 68.110054, 1.04706), (141.4913, 68.147446, 1.0471), (141.50551, 68.18484, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.46289, 67.77615, 1.04702), (142.28609, 68.18484, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.46289, 68.07266, 1.04702), (141.4771, 68.110054, 1.04706), (141.4913, 68.147446, 1.0471), (141.50551, 68.18484, 1.04714), (141.72308, 67.97382, 1.04702), (141.73729, 68.011215, 1.04706), (141.7515, 68.04861, 1.0471), (141.7657, 68.086, 1.04714), (141.98328, 67.874985, 1.04702), (141.99748, 67.91238, 1.04706), (142.01169, 67.949776, 1.0471), (142.0259, 67.98717, 1.04714), (142.24347, 67.77615, 1.04702), (142.25768, 67.813545, 1.04706), (142.27188, 67.85094, 1.0471), (142.28609, 67.88833, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.24347, 67.479645, 1.04702), (143.06667, 67.88833, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.24347, 67.77615, 1.04702), (142.25768, 67.813545, 1.04706), (142.27188, 67.85094, 1.0471), (142.28609, 67.88833, 1.04714), (142.50368, 67.677315, 1.04702), (142.51787, 67.71471, 1.04706), (142.53207, 67.7521, 1.0471), (142.54628, 67.78949, 1.04714), (142.76387, 67.578476, 1.04702), (142.77806, 67.61587, 1.04706), (142.79227, 67.65327, 1.0471), (142.80647, 67.69066, 1.04714), (143.02406, 67.479645, 1.04702), (143.03827, 67.51704, 1.04706), (143.05246, 67.55443, 1.0471), (143.06667, 67.59182, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_006_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.02406, 67.183136, 1.04702), (143.84724, 67.59182, 1.04714)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.02406, 67.479645, 1.04702), (143.03827, 67.51704, 1.04706), (143.05246, 67.55443, 1.0471), (143.06667, 67.59182, 1.04714), (143.28426, 67.380806, 1.04702), (143.29846, 67.4182, 1.04706), (143.31265, 67.45559, 1.0471), (143.32686, 67.49299, 1.04714), (143.54445, 67.28197, 1.04702), (143.55865, 67.31936, 1.04706), (143.57286, 67.35676, 1.0471), (143.58705, 67.39415, 1.04714), (143.80464, 67.183136, 1.04702), (143.81885, 67.22053, 1.04706), (143.83305, 67.25792, 1.0471), (143.84724, 67.29531, 1.04714)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.23616, 71.601036, 1.05016), (141.05936, 72.00973, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(140.23616, 71.897545, 1.05016), (140.25037, 71.93494, 1.0502), (140.26457, 71.972336, 1.05024), (140.27878, 72.00973, 1.05028), (140.49635, 71.798706, 1.05016), (140.51056, 71.836105, 1.0502), (140.52477, 71.8735, 1.05024), (140.53897, 71.91089, 1.05028), (140.75655, 71.699875, 1.05016), (140.77075, 71.73727, 1.0502), (140.78496, 71.77466, 1.05024), (140.79916, 71.81205, 1.05028), (141.01674, 71.601036, 1.05016), (141.03094, 71.63843, 1.0502), (141.04515, 71.67583, 1.05024), (141.05936, 71.71322, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.01674, 71.30453, 1.05016), (141.83994, 71.71322, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.01674, 71.601036, 1.05016), (141.03094, 71.63843, 1.0502), (141.04515, 71.67583, 1.05024), (141.05936, 71.71322, 1.05028), (141.27695, 71.5022, 1.05016), (141.29114, 71.5396, 1.0502), (141.30534, 71.57699, 1.05024), (141.31955, 71.61438, 1.05028), (141.53714, 71.403366, 1.05016), (141.55133, 71.44076, 1.0502), (141.56554, 71.47815, 1.05024), (141.57974, 71.51554, 1.05028), (141.79733, 71.30453, 1.05016), (141.81154, 71.34192, 1.0502), (141.82573, 71.37932, 1.05024), (141.83994, 71.41671, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.79733, 71.00802, 1.05016), (142.62051, 71.41671, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.79733, 71.30453, 1.05016), (141.81154, 71.34192, 1.0502), (141.82573, 71.37932, 1.05024), (141.83994, 71.41671, 1.05028), (142.05753, 71.20569, 1.05016), (142.07173, 71.24309, 1.0502), (142.08592, 71.28048, 1.05024), (142.10013, 71.31787, 1.05028), (142.31772, 71.10686, 1.05016), (142.33192, 71.14425, 1.0502), (142.34613, 71.18164, 1.05024), (142.36032, 71.21903, 1.05028), (142.57791, 71.00802, 1.05016), (142.59212, 71.04541, 1.0502), (142.60632, 71.08281, 1.05024), (142.62051, 71.1202, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.57791, 70.71151, 1.05016), (143.40111, 71.1202, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.57791, 71.00802, 1.05016), (142.59212, 71.04541, 1.0502), (142.60632, 71.08281, 1.05024), (142.62051, 71.1202, 1.05028), (142.8381, 70.90919, 1.05016), (142.85231, 70.94658, 1.0502), (142.86652, 70.98397, 1.05024), (142.88072, 71.02136, 1.05028), (143.0983, 70.81035, 1.05016), (143.1125, 70.84774, 1.0502), (143.12671, 70.88513, 1.05024), (143.14091, 70.92252, 1.05028), (143.35849, 70.71151, 1.05016), (143.3727, 70.7489, 1.0502), (143.3869, 70.7863, 1.05024), (143.40111, 70.82369, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.35849, 70.415, 1.05016), (144.18169, 70.82369, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.35849, 70.71151, 1.05016), (143.3727, 70.7489, 1.0502), (143.3869, 70.7863, 1.05024), (143.40111, 70.82369, 1.05028), (143.61868, 70.61268, 1.05016), (143.63289, 70.65007, 1.0502), (143.6471, 70.68746, 1.05024), (143.6613, 70.72485, 1.05028), (143.87888, 70.51384, 1.05016), (143.89308, 70.55123, 1.0502), (143.90729, 70.58862, 1.05024), (143.9215, 70.626015, 1.05028), (144.13907, 70.415, 1.05016), (144.15327, 70.45239, 1.0502), (144.16748, 70.48979, 1.05024), (144.18169, 70.52718, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_007_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(144.13907, 70.11849, 1.05016), (144.96227, 70.52718, 1.05028)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(144.13907, 70.415, 1.05016), (144.15327, 70.45239, 1.0502), (144.16748, 70.48979, 1.05024), (144.18169, 70.52718, 1.05028), (144.39926, 70.31617, 1.05016), (144.41347, 70.35356, 1.0502), (144.42767, 70.39095, 1.05024), (144.44188, 70.428345, 1.05028), (144.65945, 70.21733, 1.05016), (144.67366, 70.25472, 1.0502), (144.68787, 70.292114, 1.05024), (144.70207, 70.329506, 1.05028), (144.91965, 70.11849, 1.05016), (144.93385, 70.15588, 1.0502), (144.94806, 70.19328, 1.05024), (144.96227, 70.230675, 1.05028)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(141.26596, 74.31204, 1.0530599), (142.08914, 74.720726, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(141.26596, 74.60855, 1.0530599), (141.28017, 74.64594, 1.0531), (141.29436, 74.683334, 1.05314), (141.30856, 74.720726, 1.05318), (141.52615, 74.50971, 1.0530599), (141.54036, 74.547104, 1.0531), (141.55455, 74.584496, 1.05314), (141.56876, 74.62189, 1.05318), (141.78635, 74.41087, 1.0530599), (141.80055, 74.448265, 1.0531), (141.81476, 74.485664, 1.05314), (141.82895, 74.523056, 1.05318), (142.04654, 74.31204, 1.0530599), (142.06075, 74.349434, 1.0531), (142.07495, 74.386826, 1.05314), (142.08914, 74.42422, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.04654, 74.01553, 1.0530599), (142.86974, 74.42422, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.04654, 74.31204, 1.0530599), (142.06075, 74.349434, 1.0531), (142.07495, 74.386826, 1.05314), (142.08914, 74.42422, 1.05318), (142.30673, 74.2132, 1.0530599), (142.32094, 74.250595, 1.0531), (142.33514, 74.28799, 1.05314), (142.34935, 74.32538, 1.05318), (142.56693, 74.114365, 1.0530599), (142.58113, 74.15176, 1.0531), (142.59534, 74.189156, 1.05314), (142.60954, 74.22655, 1.05318), (142.82712, 74.01553, 1.0530599), (142.84132, 74.052925, 1.0531), (142.85553, 74.09032, 1.05314), (142.86974, 74.12771, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(142.82712, 73.719025, 1.0530599), (143.65031, 74.12771, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(142.82712, 74.01553, 1.0530599), (142.84132, 74.052925, 1.0531), (142.85553, 74.09032, 1.05314), (142.86974, 74.12771, 1.05318), (143.08731, 73.916695, 1.0530599), (143.10152, 73.95409, 1.0531), (143.11572, 73.99148, 1.05314), (143.12993, 74.02888, 1.05318), (143.3475, 73.817856, 1.0530599), (143.36171, 73.85525, 1.0531), (143.37592, 73.89265, 1.05314), (143.39012, 73.93004, 1.05318), (143.6077, 73.719025, 1.0530599), (143.6219, 73.75642, 1.0531), (143.63611, 73.79381, 1.05314), (143.65031, 73.8312, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(143.6077, 73.422516, 1.0530599), (144.4309, 73.8312, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(143.6077, 73.719025, 1.0530599), (143.6219, 73.75642, 1.0531), (143.63611, 73.79381, 1.05314), (143.65031, 73.8312, 1.05318), (143.86789, 73.620186, 1.0530599), (143.8821, 73.65758, 1.0531), (143.8963, 73.69497, 1.05314), (143.9105, 73.73237, 1.05318), (144.12808, 73.52135, 1.0530599), (144.14229, 73.55874, 1.0531), (144.1565, 73.59614, 1.05314), (144.1707, 73.63353, 1.05318), (144.38828, 73.422516, 1.0530599), (144.40248, 73.45991, 1.0531), (144.41669, 73.4973, 1.05314), (144.4309, 73.53469, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_004"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(144.38828, 73.12601, 1.0530599), (145.21147, 73.53469, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(144.38828, 73.422516, 1.0530599), (144.40248, 73.45991, 1.0531), (144.41669, 73.4973, 1.05314), (144.4309, 73.53469, 1.05318), (144.64847, 73.32368, 1.0530599), (144.66267, 73.36107, 1.0531), (144.67688, 73.39846, 1.05314), (144.69109, 73.43586, 1.05318), (144.90868, 73.22484, 1.0530599), (144.92287, 73.26223, 1.0531), (144.93707, 73.29963, 1.05314), (144.95128, 73.33702, 1.05318), (145.16887, 73.12601, 1.0530599), (145.18306, 73.1634, 1.0531), (145.19727, 73.20079, 1.05314), (145.21147, 73.23818, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_008_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(145.16887, 72.8295, 1.0530599), (145.99205, 73.23818, 1.05318)]
+            custom token marking:confidence = "photomesh_approximate"
+            custom string marking:evidence = "dojazd-arcis-parkowanie.png; some lines partially covered by cars"
+            custom string marking:source = "2024 photomesh and PCD; OSM contextual road layout OSM context only"
+            point3f[] points = [(145.16887, 73.12601, 1.0530599), (145.18306, 73.1634, 1.0531), (145.19727, 73.20079, 1.05314), (145.21147, 73.23818, 1.05318), (145.42906, 73.02717, 1.0530599), (145.44327, 73.06456, 1.0531), (145.45746, 73.10195, 1.05314), (145.47166, 73.13935, 1.05318), (145.68925, 72.92833, 1.0530599), (145.70346, 72.96572, 1.0531), (145.71765, 73.00312, 1.05314), (145.73186, 73.04051, 1.05318), (145.94945, 72.8295, 1.0530599), (145.96365, 72.86689, 1.0531), (145.97786, 72.90428, 1.05314), (145.99205, 72.94167, 1.05318)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

@@ -1,0 +1,52 @@
+{
+  "segment_id": "base-e-gt-road-025",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-gt-road-025",
+  "source_prim": "/World/Siec/Road/E_GT_road_025",
+  "standalone_prim": "/World/Network/Road/E_GT_road_025",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      225.4594268798828,
+      202.43467712402344,
+      0.34371909499168396
+    ],
+    [
+      239.75436401367188,
+      210.58448791503906,
+      0.4121686518192291
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_GT_road_025",
+  "main_scene_prim": "/World/Network/Road/E_GT_road_025",
+  "assigned_components": {
+    "counts": {},
+    "composition_layers": [],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 203
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-flyover-20261119/collisions-corrections-side.usdc"
+    ]
+  },
+  "junction_ids": [
+    "jct-0003"
+  ]
+}

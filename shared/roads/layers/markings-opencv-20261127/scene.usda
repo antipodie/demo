@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @../markings-osm-pcd-20261127/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

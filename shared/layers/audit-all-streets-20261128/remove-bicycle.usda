@@ -1,0 +1,104 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "Oznakowanie"
+    {
+        over "Mark_0638_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0639_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0640_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0641_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0642_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0643_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0644_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Mark_0645_00" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_0_0" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_0_1" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_0_2" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_0_3" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_1_0" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_1_1" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_1_2" (
+            active = false
+        )
+        {
+        }
+
+        over "Wheel_0_1_3" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

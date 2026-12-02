@@ -1,0 +1,1960 @@
+{
+  "osm_source": "Official OpenStreetMap API map extract; retrieved UTC 2026-11-29T10:28:33.998508+00:00",
+  "osm_api_url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.5646,48.1471,11.5711,48.1524",
+  "scene_origin_utm32_m": [
+    690866.2964874019,
+    5335915.7762823785
+  ],
+  "coordinate_frame_source": "survey:origin of /World/Buildings/Building_96114051; other building origins compose into this frame",
+  "limitation": "Axis-aligned USD bounding box overlap is an approximate screening test; it does not prove that an address belongs to the building. This extract was retrieved from the public OSM API; bounding-box screening is not a cadastral address verification.",
+  "buildings": [
+    {
+      "asset": "alte-pinakothek",
+      "usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek",
+      "status": "osm_named_feature_address_matched",
+      "xy_bounds_m": [
+        204.77,
+        8.28,
+        364.37,
+        111.04
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/4647135",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Barer Straße",
+          "live_house_number": "27",
+          "live_name": "Alte Pinakothek"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Alte_Pinakothek"
+    },
+    {
+      "asset": "arcisstrasse-31",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_31",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        266.78,
+        350.22,
+        291.76,
+        386.7
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/79538091",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "31",
+          "live_name": "Collegium Oecumenicum"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_31"
+    },
+    {
+      "asset": "arcisstrasse-32",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_32",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        293.23,
+        334.0,
+        315.18,
+        361.55
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/79518355",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "32",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_32"
+    },
+    {
+      "asset": "arcisstrasse-33",
+      "usd_prim_path": "/World/Buildings/Building_Arcisstrasse_33",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        279.83,
+        382.04,
+        295.93,
+        398.91
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/1324169601",
+          "distance_to_scene_bbox_m": 2.71,
+          "intersects_scene_bbox": false,
+          "live_street": "Arcisstraße",
+          "live_house_number": "33",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Arcisstrasse_33"
+    },
+    {
+      "asset": "arcisstrasse-35",
+      "usd_prim_path": "/World/Buildings/Building_arcisstrasse_35",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        274.96,
+        390.87,
+        306.11,
+        424.74
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/79538092",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "35",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_arcisstrasse_35"
+    },
+    {
+      "asset": "arcisstrasse-37",
+      "usd_prim_path": "/World/Buildings/Building_arcisstrasse_37",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        240.28,
+        393.52,
+        281.59,
+        420.41
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/13310598673",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "37",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_arcisstrasse_37"
+    },
+    {
+      "asset": "audimax",
+      "usd_prim_path": "/World/Buildings/Building_Audimax",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        66.1,
+        159.73,
+        124.29,
+        209.14
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/50299848",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Audimax"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Audimax"
+    },
+    {
+      "asset": "bestelmeyer-nord-z7",
+      "usd_prim_path": "/World/Buildings/Building_Bestelmeyer_Nord_Z7",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        134.58,
+        146.3,
+        222.84,
+        240.5
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/31095009",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Bestelmeyer_Nord_Z7"
+    },
+    {
+      "asset": "bestelmeyer-sued-z2",
+      "usd_prim_path": "/World/Buildings/Building_Zentralgebaeude_2_Z2",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        55.3,
+        -8.93,
+        161.4,
+        60.02
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/50300147",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Zentralgebaeude_2_Z2"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-east",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_east",
+      "status": "unverified",
+      "xy_bounds_m": [
+        149.61,
+        432.73,
+        175.26,
+        452.94
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "way/646923786",
+          "street": "Heßstraße",
+          "number": "22",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/1324169601",
+          "street": "Arcisstraße",
+          "number": "33",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_east"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-link",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_link",
+      "status": "unverified",
+      "xy_bounds_m": [
+        173.93,
+        458.19,
+        178.47,
+        462.09
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_link"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-south",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_south",
+      "status": "unverified",
+      "xy_bounds_m": [
+        154.98,
+        450.46,
+        177.96,
+        466.04
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_south"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-southwest",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_southwest",
+      "status": "unverified",
+      "xy_bounds_m": [
+        146.98,
+        458.13,
+        160.43,
+        474.84
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_southwest"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-terraces",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_terraces",
+      "status": "unverified",
+      "xy_bounds_m": [
+        158.02,
+        459.68,
+        176.65,
+        471.75
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_terraces"
+    },
+    {
+      "asset": "diakoniewerk-courtyard-west",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_west",
+      "status": "unverified",
+      "xy_bounds_m": [
+        140.11,
+        439.94,
+        156.54,
+        461.26
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_courtyard_west"
+    },
+    {
+      "asset": "diakoniewerk-service-east",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_east",
+      "status": "unverified",
+      "xy_bounds_m": [
+        253.99,
+        427.14,
+        275.64,
+        439.45
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_east"
+    },
+    {
+      "asset": "diakoniewerk-service-southwest",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_southwest",
+      "status": "unverified",
+      "xy_bounds_m": [
+        187.89,
+        457.5,
+        204.08,
+        465.21
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_southwest"
+    },
+    {
+      "asset": "diakoniewerk-service-yard",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard",
+      "status": "unverified",
+      "xy_bounds_m": [
+        216.39,
+        437.3,
+        227.11,
+        446.76
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard"
+    },
+    {
+      "asset": "diakoniewerk-service-yard-south",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard_south",
+      "status": "unverified",
+      "xy_bounds_m": [
+        214.81,
+        443.54,
+        228.44,
+        451.74
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_service_yard_south"
+    },
+    {
+      "asset": "diakoniewerk-west-wing",
+      "usd_prim_path": "/World/Buildings/Building_diakoniewerk_west_wing",
+      "status": "unverified",
+      "xy_bounds_m": [
+        168.3,
+        404.83,
+        249.3,
+        451.42
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "way/646923786",
+          "street": "Heßstraße",
+          "number": "22",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/1324169601",
+          "street": "Arcisstraße",
+          "number": "33",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_diakoniewerk_west_wing"
+    },
+    {
+      "asset": "eikon-turm",
+      "usd_prim_path": "/World/Buildings/Building_Eikon_Turm",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        50.83,
+        93.26,
+        69.41,
+        109.62
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/31095012",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "EIKON-Turm"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Eikon_Turm"
+    },
+    {
+      "asset": "elektrische-maschinen-n3",
+      "usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        72.15,
+        336.24,
+        146.16,
+        398.5
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/22744230",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "N3"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3"
+    },
+    {
+      "asset": "elektro-physik-n4",
+      "usd_prim_path": "/World/Buildings/Building_Elektrophysik_N4",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        149.58,
+        323.49,
+        189.75,
+        366.97
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/22744229",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "N4"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrophysik_N4"
+    },
+    {
+      "asset": "elektrotechnik-n5",
+      "usd_prim_path": "/World/Buildings/Building_Elektrotechnik_N5",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        193.3,
+        310.35,
+        231.26,
+        350.09
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/22744228",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "N5"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Elektrotechnik_N5"
+    },
+    {
+      "asset": "gabelsbergerstrasse-22",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_22",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -77.63,
+        67.29,
+        -47.69,
+        92.07
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/4470359377",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "22",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_22"
+    },
+    {
+      "asset": "gabelsbergerstrasse-45",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_45",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        33.13,
+        -8.84,
+        51.78,
+        10.8
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96113980",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "45",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_45"
+    },
+    {
+      "asset": "gabelsbergerstrasse-47",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_47",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        21.1,
+        -4.27,
+        38.67,
+        16.45
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96114068",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "47",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_47"
+    },
+    {
+      "asset": "gabelsbergerstrasse-49",
+      "usd_prim_path": "/World/Buildings/Building_96114051",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -0.53,
+        -5.09,
+        21.52,
+        22.42
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96114051",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "49",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_96114051"
+    },
+    {
+      "asset": "gabelsbergerstrasse-51",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_51",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -14.51,
+        0.48,
+        7.83,
+        27.65
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/5898819726",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "51",
+          "live_name": "Galerie Britta Rettberg"
+        },
+        {
+          "osm_id": "way/96114112",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "51",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_51"
+    },
+    {
+      "asset": "gabelsbergerstrasse-53",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_53",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -31.16,
+        14.85,
+        -5.3,
+        35.4
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96113974",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "53",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_53"
+    },
+    {
+      "asset": "gabelsbergerstrasse-55-55a",
+      "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+      "status": "unverified",
+      "xy_bounds_m": [
+        -51.52,
+        21.63,
+        -26.08,
+        43.31
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "node/2830356229",
+          "street": "Luisenstraße",
+          "number": "26",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.57
+        },
+        {
+          "osm_id": "node/2830356252",
+          "street": "Gabelsbergerstraße",
+          "number": "55a",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "node/3983672473",
+          "street": "Gabelsbergerstraße",
+          "number": "55a",
+          "name": "Alten- und Service-Zentrum Maxvorstadt",
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/96113974",
+          "street": "Gabelsbergerstraße",
+          "number": "53",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/217617656",
+          "street": "Gabelsbergerstraße",
+          "number": "55",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+      "address_review_candidate": {
+        "addresses": [
+          "Gabelsbergerstraße 55",
+          "Gabelsbergerstraße 55a"
+        ],
+        "evidence": [
+          "way/217617656",
+          "node/2830356252",
+          "node/3983672473"
+        ],
+        "confidence": "candidate; axis-aligned box overlaps and known operator address; individual building geometry association not independently surveyed",
+        "secondary_source": "https://www.brk-muenchen.de/asz-maxvorstadt.html"
+      }
+    },
+    {
+      "asset": "hauptgebaeude-z1",
+      "usd_prim_path": "/World/Buildings/Building_Hauptgebaeude_Z1",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        86.64,
+        46.76,
+        181.38,
+        189.88
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/10053349",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Hauptgebäude"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hauptgebaeude_Z1"
+    },
+    {
+      "asset": "heizkraftwerk-z8",
+      "usd_prim_path": "/World/Buildings/Building_Heizkraftwerk_Z8",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        3.55,
+        48.0,
+        78.29,
+        108.83
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/31095013",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Heizkraftwerk"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Heizkraftwerk_Z8"
+    },
+    {
+      "asset": "hessstrasse-22",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_22",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        220.99,
+        352.19,
+        271.07,
+        406.89
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/1567305589",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "22",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/9427763239",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "22",
+          "live_name": "Algesiologikum MVZ"
+        },
+        {
+          "osm_id": "way/646923786",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "22",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_22"
+    },
+    {
+      "asset": "hessstrasse-24",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_24",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        188.16,
+        370.69,
+        221.06,
+        402.69
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/40526201",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "24",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_24"
+    },
+    {
+      "asset": "hessstrasse-28",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_28",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        156.62,
+        383.69,
+        182.71,
+        413.86
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/40526209",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "28",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_28"
+    },
+    {
+      "asset": "hessstrasse-28-pavilion",
+      "usd_prim_path": "/World/Buildings/Building_hessstrasse_28_pavilion",
+      "status": "unverified",
+      "xy_bounds_m": [
+        180.85,
+        398.91,
+        190.65,
+        407.54
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_hessstrasse_28_pavilion"
+    },
+    {
+      "asset": "hessstrasse-30",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_30",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        124.39,
+        396.66,
+        152.85,
+        426.03
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/40527348",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "30",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_30"
+    },
+    {
+      "asset": "hessstrasse-32",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_32",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        143.76,
+        419.64,
+        157.79,
+        439.69
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2836367331",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "32",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_32"
+    },
+    {
+      "asset": "hessstrasse-34",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_34",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        99.35,
+        408.96,
+        122.59,
+        436.19
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2836367328",
+          "distance_to_scene_bbox_m": 13.76,
+          "intersects_scene_bbox": false,
+          "live_street": "Heßstraße",
+          "live_house_number": "34",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_34"
+    },
+    {
+      "asset": "hessstrasse-34-courtyard",
+      "usd_prim_path": "/World/Buildings/Building_hessstrasse_34_courtyard",
+      "status": "unverified",
+      "xy_bounds_m": [
+        135.36,
+        422.32,
+        150.7,
+        442.91
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "node/2836367328",
+          "street": "Heßstraße",
+          "number": "34",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/40527348",
+          "street": "Heßstraße",
+          "number": "30",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_hessstrasse_34_courtyard"
+    },
+    {
+      "asset": "hessstrasse-36",
+      "usd_prim_path": "/World/Buildings/Building_Hessstrasse_36",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        62.88,
+        421.07,
+        91.03,
+        441.93
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/1332535427",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "36",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/11663564758",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Heßstraße",
+          "live_house_number": "36",
+          "live_name": "Goldankauf-Au"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hessstrasse_36"
+    },
+    {
+      "asset": "hochvolthaus",
+      "usd_prim_path": "/World/Buildings/Building_Hochvolthaus",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        60.83,
+        282.28,
+        110.46,
+        329.33
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/22744232",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "Hochvolthaus"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Hochvolthaus"
+    },
+    {
+      "asset": "landwirtschaftsbau",
+      "usd_prim_path": "/World/Buildings/Building_Landwirtschaftsbau",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        -15.94,
+        114.85,
+        52.55,
+        186.88
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/50299720",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Landwirtschaftsbau"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Landwirtschaftsbau"
+    },
+    {
+      "asset": "luisenstrasse-24-26",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_24_26",
+      "status": "unverified",
+      "xy_bounds_m": [
+        -57.94,
+        9.93,
+        -37.58,
+        30.88
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "node/2830356229",
+          "street": "Luisenstraße",
+          "number": "26",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "node/2830356272",
+          "street": "Luisenstraße",
+          "number": "24",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/217617656",
+          "street": "Gabelsbergerstraße",
+          "number": "55",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_24_26",
+      "address_review_candidate": {
+        "addresses": [
+          "Luisenstraße 24",
+          "Luisenstraße 26"
+        ],
+        "evidence": [
+          "node/2830356272",
+          "node/2830356229"
+        ],
+        "confidence": "candidate; both OSM address nodes fall within the axis-aligned scene bounds"
+      }
+    },
+    {
+      "asset": "luisenstrasse-39",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_39",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -60.08,
+        85.87,
+        -41.62,
+        105.96
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2830356273",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "39",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_39"
+    },
+    {
+      "asset": "luisenstrasse-41",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_41",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -53.08,
+        101.07,
+        -34.44,
+        123.77
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/679059428",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "41",
+          "live_name": "Lubu Uni"
+        },
+        {
+          "osm_id": "node/2344984300",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "41",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/4217607392",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "41",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_41"
+    },
+    {
+      "asset": "luisenstrasse-43",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_43",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -50.42,
+        119.28,
+        -29.51,
+        137.95
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/483695273",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "43",
+          "live_name": "XOn Software GmbH"
+        },
+        {
+          "osm_id": "node/1567316542",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "43",
+          "live_name": "Stehcafe an der TU"
+        },
+        {
+          "osm_id": "node/9731302233",
+          "distance_to_scene_bbox_m": 17.38,
+          "intersects_scene_bbox": false,
+          "live_street": "Luisenstraße",
+          "live_house_number": "43",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/9731302234",
+          "distance_to_scene_bbox_m": 4.9,
+          "intersects_scene_bbox": false,
+          "live_street": "Luisenstraße",
+          "live_house_number": "43",
+          "live_name": "Honorarkonsul von Georgien"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_43"
+    },
+    {
+      "asset": "luisenstrasse-45",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_45",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -45.23,
+        131.15,
+        -20.07,
+        164.18
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2830356239",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "45",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/3771471075",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "45",
+          "live_name": "Das Kopierzentrum"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_45"
+    },
+    {
+      "asset": "luisenstrasse-47",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_47",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -29.82,
+        166.94,
+        -6.26,
+        196.16
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/415218812",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "47",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/10095813702",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "47",
+          "live_name": "89Anju"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_47"
+    },
+    {
+      "asset": "luisenstrasse-49",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -18.85,
+        190.47,
+        3.59,
+        220.13
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/1302751028",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "49",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/1567316487",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "49",
+          "live_name": "Luise"
+        },
+        {
+          "osm_id": "node/4217578505",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "49",
+          "live_name": "Kobeira"
+        },
+        {
+          "osm_id": "node/7160669066",
+          "distance_to_scene_bbox_m": 10.68,
+          "intersects_scene_bbox": false,
+          "live_street": "Luisenstraße",
+          "live_house_number": "49",
+          "live_name": "Printy"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49"
+    },
+    {
+      "asset": "luisenstrasse-51",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_51",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -9.72,
+        214.88,
+        9.1,
+        233.25
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/540652443",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "51",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/7938915915",
+          "distance_to_scene_bbox_m": 75.2,
+          "intersects_scene_bbox": false,
+          "live_street": "Luisenstraße",
+          "live_house_number": "51",
+          "live_name": "Atelier T51"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_51"
+    },
+    {
+      "asset": "luisenstrasse-53",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_53",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -5.5,
+        227.81,
+        13.34,
+        243.75
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/415218361",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "53",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/1567316522",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "53",
+          "live_name": "Lidl"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_53"
+    },
+    {
+      "asset": "luisenstrasse-55",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_55",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -6.9,
+        238.73,
+        21.61,
+        264.53
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2324442310",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "55",
+          "live_name": null
+        },
+        {
+          "osm_id": "node/4718054599",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "55",
+          "live_name": "Mili"
+        },
+        {
+          "osm_id": "node/9819535959",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "55",
+          "live_name": "HiFi Klubben"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_55"
+    },
+    {
+      "asset": "luisenstrasse-57",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+      "status": "unverified",
+      "xy_bounds_m": [
+        7.13,
+        259.73,
+        31.1,
+        290.52
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "node/244015487",
+          "street": "Theresienstraße",
+          "number": "43",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "node/1567316525",
+          "street": "Theresienstraße",
+          "number": "43",
+          "name": "Tenmaya",
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/96114029",
+          "street": "Theresienstraße",
+          "number": "45",
+          "name": null,
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_57",
+      "address_review_candidate": {
+        "addresses": [
+          "Theresienstraße 43"
+        ],
+        "evidence": [
+          "node/244015487",
+          "node/1567316525"
+        ],
+        "confidence": "candidate; OSM address nodes overlap scene bounds and original project report cites CityGML address; existing asset label says Luisenstraße 57",
+        "secondary_source": "https://orte.muenchen.de/121661.html"
+      }
+    },
+    {
+      "asset": "luisenstrasse-61",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_61",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        35.87,
+        328.85,
+        53.76,
+        347.7
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2440477687",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "61",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_61"
+    },
+    {
+      "asset": "luisenstrasse-63",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_63",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        41.33,
+        342.69,
+        62.52,
+        369.91
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/2440477688",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "63",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_63"
+    },
+    {
+      "asset": "luisenstrasse-67",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        50.2,
+        364.8,
+        72.51,
+        395.41
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/116940877",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "67",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67"
+    },
+    {
+      "asset": "luisenstrasse-67bc",
+      "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67b_67c",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        59.91,
+        390.34,
+        79.44,
+        413.82
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/1317215739",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "67b",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_67b_67c"
+    },
+    {
+      "asset": "materialpruefamt-n6",
+      "usd_prim_path": "/World/Buildings/Building_Materialpruefamt_N6",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        201.52,
+        229.42,
+        251.79,
+        305.04
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/22744227",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "Materialprüfamt"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Materialpruefamt_N6"
+    },
+    {
+      "asset": "mensa-arcisstrasse-17",
+      "usd_prim_path": "/World/Buildings/Building_Mensa_Arcisstrasse_17_S6",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        17.78,
+        -82.54,
+        120.7,
+        -14.95
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/19183732",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "17",
+          "live_name": "Mensa Arcisstraße"
+        },
+        {
+          "osm_id": "way/1430089534",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "17",
+          "live_name": "StuLounge Arcisstraße"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Mensa_Arcisstrasse_17_S6"
+    },
+    {
+      "asset": "musiklabor-luisenstrasse-37a",
+      "usd_prim_path": "/World/Buildings/Building_Musiklabor_Luisenstrasse37a",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        -137.29,
+        18.24,
+        -69.54,
+        68.3
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/8143714328",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "37a",
+          "live_name": "Hochschule für Musik und Theater — Standort Luisenstraße"
+        },
+        {
+          "osm_id": "node/14349682001",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "37a",
+          "live_name": "Carl Orff Auditorium (COA)"
+        },
+        {
+          "osm_id": "way/35395714",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Luisenstraße",
+          "live_house_number": "37a",
+          "live_name": "Musiklabor"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Musiklabor_Luisenstrasse37a"
+    },
+    {
+      "asset": "n9-reflexionsarmerraum",
+      "usd_prim_path": "/World/Buildings/Building_N9_ReflexionsarmerRaum",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        104.26,
+        321.66,
+        120.12,
+        337.68
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/694786638",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "Reflexionsarmer Raum"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_N9_ReflexionsarmerRaum"
+    },
+    {
+      "asset": "s2-gabelsbergerstrasse-39",
+      "usd_prim_path": "/World/Buildings/Building_S2_Gabelsbergerstrasse_39",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        88.77,
+        -32.44,
+        109.83,
+        -10.56
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/54293421",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "39",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_S2_Gabelsbergerstrasse_39"
+    },
+    {
+      "asset": "s5-arcisstrasse-19",
+      "usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        107.62,
+        -41.36,
+        131.33,
+        -17.87
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96114071",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "19",
+          "live_name": null
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_S5_Arcisstrasse_19"
+    },
+    {
+      "asset": "studitum-gabelsbergerstrasse-43",
+      "usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        50.67,
+        -17.84,
+        71.45,
+        3.86
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/96113963",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Gabelsbergerstraße",
+          "live_house_number": "43",
+          "live_name": "StudiTum"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_StudiTUM_Gabelsbergerstrasse_43"
+    },
+    {
+      "asset": "theresianum",
+      "usd_prim_path": "/World/Buildings/Building_Theresianum",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        81.93,
+        217.27,
+        139.87,
+        258.63
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/61408162",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Theresianum"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Theresianum"
+    },
+    {
+      "asset": "theresienstrasse-100",
+      "usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100",
+      "status": "address_present_in_osm_geometry_match_unverified",
+      "xy_bounds_m": [
+        18.94,
+        297.5,
+        48.72,
+        333.73
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "node/1567316581",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "100",
+          "live_name": "1-2-Drive"
+        },
+        {
+          "osm_id": "way/116940811",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "100",
+          "live_name": "Jacob-Balde Studentenwohnheim"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Theresienstrasse_100"
+    },
+    {
+      "asset": "thierschbau",
+      "usd_prim_path": "/World/Buildings/Building_Thierschbau",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        -41.21,
+        21.88,
+        63.03,
+        121.28
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/61408163",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Thierschbau"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Thierschbau"
+    },
+    {
+      "asset": "tum-courtyard-modules",
+      "usd_prim_path": "/World/Buildings/Building_TUM_Courtyard_Modules",
+      "status": "unverified",
+      "xy_bounds_m": [
+        39.89,
+        181.62,
+        55.13,
+        202.3
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "way/31095011",
+          "street": "Arcisstraße",
+          "number": "21",
+          "name": "Wienandsbau",
+          "distance_to_scene_bbox_m": 0.0
+        },
+        {
+          "osm_id": "way/144291476",
+          "street": "Arcisstraße",
+          "number": "21",
+          "name": "Technische Universität München",
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_TUM_Courtyard_Modules"
+    },
+    {
+      "asset": "tum-pavilion-z7",
+      "usd_prim_path": "/World/Buildings/Building_TUM_Pavilion_Z7",
+      "status": "unverified",
+      "xy_bounds_m": [
+        172.1,
+        181.48,
+        189.29,
+        201.71
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [
+        {
+          "osm_id": "way/144291476",
+          "street": "Arcisstraße",
+          "number": "21",
+          "name": "Technische Universität München",
+          "distance_to_scene_bbox_m": 0.0
+        }
+      ],
+      "legacy_usd_prim_path": "/World/Buildings/Building_TUM_Pavilion_Z7"
+    },
+    {
+      "asset": "u-trakt",
+      "usd_prim_path": "/World/Buildings/Building_U_Trakt",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        97.27,
+        225.05,
+        208.95,
+        332.82
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/58216509",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "U-Trakt"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_U_Trakt"
+    },
+    {
+      "asset": "verfuegungsgebaeude-n8",
+      "usd_prim_path": "/World/Buildings/Building_Verfuegungsgebaeude_N8",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        227.49,
+        295.42,
+        266.24,
+        341.87
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/43035346",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Theresienstraße",
+          "live_house_number": "90",
+          "live_name": "N8"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Verfuegungsgebaeude_N8"
+    },
+    {
+      "asset": "verwaltungsbau-z10",
+      "usd_prim_path": "/World/Buildings/Building_Verwaltungsbau_Z10",
+      "status": "osm_named_feature_address_matched",
+      "xy_bounds_m": [
+        142.78,
+        78.58,
+        188.15,
+        131.85
+      ],
+      "candidate_spatial_checks": [],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Verwaltungsbau_Z10"
+    },
+    {
+      "asset": "wienandsbau",
+      "usd_prim_path": "/World/Buildings/Building_Wienandsbau",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        24.66,
+        105.11,
+        84.6,
+        226.83
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/31095011",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Wienandsbau"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Wienandsbau"
+    },
+    {
+      "asset": "wirtschaftswissenschaften-z5",
+      "usd_prim_path": "/World/Buildings/Building_Wirtschaftswissenschaften_Z5",
+      "status": "osm_way_address_matched",
+      "xy_bounds_m": [
+        10.08,
+        180.02,
+        93.07,
+        276.83
+      ],
+      "candidate_spatial_checks": [
+        {
+          "osm_id": "way/50299584",
+          "distance_to_scene_bbox_m": 0.0,
+          "intersects_scene_bbox": true,
+          "live_street": "Arcisstraße",
+          "live_house_number": "21",
+          "live_name": "Wirtschaftswissenschaften"
+        }
+      ],
+      "nearby_address_features": [],
+      "legacy_usd_prim_path": "/World/Buildings/Building_Wirtschaftswissenschaften_Z5"
+    }
+  ],
+  "summary": {
+    "building_count": 76,
+    "with_osm_candidate_geometry": 57,
+    "candidate_bbox_intersections": 55,
+    "candidate_bbox_nonintersections": 2,
+    "recorded_address_live_tag_checks": {
+      "matching_live_address": 58,
+      "no_recorded_candidate": 18
+    }
+  },
+  "online_osm_query": "Official public OpenStreetMap API map endpoint, retrieved 2026-11-29T10:28:33.998508+00:00",
+  "license": "https://opendatacommons.org/licenses/odbl/"
+}

@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @symbols.usda@,
+        @../correction-arcis-luisen-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

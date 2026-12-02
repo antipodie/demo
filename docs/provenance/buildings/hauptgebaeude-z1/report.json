@@ -1,0 +1,382 @@
+{
+  "name": "Hauptgebäude / Institutsbau (Z1)",
+  "citygml_id": "DEBY_LOD2_108580336",
+  "mesh_prims": 0,
+  "semantics": {
+    "building": 1,
+    "university_building": 1,
+    "wall": 49,
+    "window": 608,
+    "door": 8,
+    "roof": 1,
+    "flat_roof": 8,
+    "roof_pitch": 6,
+    "roof_detail": 1,
+    "roof_vent": 4,
+    "main_entrance": 1
+  },
+  "footprint_m2": 4799.39,
+  "footprint_internal_courts": 0,
+  "window_and_door_counts_by_facade": [
+    {
+      "face": 0,
+      "length_m": 1.95,
+      "openings": 0
+    },
+    {
+      "face": 1,
+      "length_m": 13.4,
+      "openings": 2
+    },
+    {
+      "face": 2,
+      "length_m": 20.82,
+      "openings": 15
+    },
+    {
+      "face": 3,
+      "length_m": 17.92,
+      "openings": 16
+    },
+    {
+      "face": 4,
+      "length_m": 4.78,
+      "openings": 0
+    },
+    {
+      "face": 6,
+      "length_m": 13.11,
+      "openings": 1
+    },
+    {
+      "face": 7,
+      "length_m": 6.73,
+      "openings": 0
+    },
+    {
+      "face": 8,
+      "length_m": 21.24,
+      "openings": 13
+    },
+    {
+      "face": 9,
+      "length_m": 3.96,
+      "openings": 5
+    },
+    {
+      "face": 10,
+      "length_m": 29.03,
+      "openings": 67
+    },
+    {
+      "face": 11,
+      "length_m": 15.2,
+      "openings": 14
+    },
+    {
+      "face": 12,
+      "length_m": 9.36,
+      "openings": 0
+    },
+    {
+      "face": 13,
+      "length_m": 10.49,
+      "openings": 0
+    },
+    {
+      "face": 14,
+      "length_m": 4.64,
+      "openings": 0
+    },
+    {
+      "face": 15,
+      "length_m": 18.0,
+      "openings": 16
+    },
+    {
+      "face": 16,
+      "length_m": 17.97,
+      "openings": 16
+    },
+    {
+      "face": 17,
+      "length_m": 13.44,
+      "openings": 1
+    },
+    {
+      "face": 18,
+      "length_m": 4.83,
+      "openings": 0
+    },
+    {
+      "face": 19,
+      "length_m": 6.82,
+      "openings": 1
+    },
+    {
+      "face": 20,
+      "length_m": 4.36,
+      "openings": 0
+    },
+    {
+      "face": 21,
+      "length_m": 11.14,
+      "openings": 6
+    },
+    {
+      "face": 22,
+      "length_m": 4.32,
+      "openings": 0
+    },
+    {
+      "face": 23,
+      "length_m": 52.6,
+      "openings": 20
+    },
+    {
+      "face": 24,
+      "length_m": 4.83,
+      "openings": 0
+    },
+    {
+      "face": 25,
+      "length_m": 121.3,
+      "openings": 59
+    },
+    {
+      "face": 26,
+      "length_m": 5.51,
+      "openings": 0
+    },
+    {
+      "face": 27,
+      "length_m": 3.93,
+      "openings": 5
+    },
+    {
+      "face": 28,
+      "length_m": 4.78,
+      "openings": 0
+    },
+    {
+      "face": 29,
+      "length_m": 22.1,
+      "openings": 24
+    },
+    {
+      "face": 30,
+      "length_m": 10.49,
+      "openings": 0
+    },
+    {
+      "face": 31,
+      "length_m": 9.36,
+      "openings": 0
+    },
+    {
+      "face": 32,
+      "length_m": 13.42,
+      "openings": 7
+    },
+    {
+      "face": 33,
+      "length_m": 25.07,
+      "openings": 60
+    },
+    {
+      "face": 34,
+      "length_m": 32.74,
+      "openings": 54
+    },
+    {
+      "face": 35,
+      "length_m": 13.16,
+      "openings": 3
+    },
+    {
+      "face": 36,
+      "length_m": 6.69,
+      "openings": 0
+    },
+    {
+      "face": 37,
+      "length_m": 15.27,
+      "openings": 15
+    },
+    {
+      "face": 38,
+      "length_m": 6.82,
+      "openings": 0
+    },
+    {
+      "face": 39,
+      "length_m": 17.81,
+      "openings": 8
+    },
+    {
+      "face": 40,
+      "length_m": 52.59,
+      "openings": 50
+    },
+    {
+      "face": 41,
+      "length_m": 12.0,
+      "openings": 3
+    },
+    {
+      "face": 42,
+      "length_m": 17.68,
+      "openings": 8
+    },
+    {
+      "face": 43,
+      "length_m": 2.75,
+      "openings": 0
+    },
+    {
+      "face": 44,
+      "length_m": 121.29,
+      "openings": 59
+    },
+    {
+      "face": 45,
+      "length_m": 28.74,
+      "openings": 49
+    },
+    {
+      "face": 46,
+      "length_m": 5.36,
+      "openings": 0
+    },
+    {
+      "face": 47,
+      "length_m": 11.97,
+      "openings": 3
+    },
+    {
+      "face": 48,
+      "length_m": 6.69,
+      "openings": 0
+    },
+    {
+      "face": 49,
+      "length_m": 17.95,
+      "openings": 16
+    }
+  ],
+  "roof_fits": [
+    {
+      "inliers": 241176,
+      "area_m2": 939.996,
+      "median_abs_m": 0.0241,
+      "height_offset_at_center_m": -0.191
+    },
+    {
+      "inliers": 99230,
+      "area_m2": 195.381,
+      "median_abs_m": 0.0359,
+      "height_offset_at_center_m": -0.325
+    },
+    {
+      "inliers": 5872,
+      "area_m2": 22.179,
+      "median_abs_m": 0.0125,
+      "height_offset_at_center_m": -0.091
+    },
+    {
+      "inliers": 17584,
+      "area_m2": 45.539,
+      "median_abs_m": 0.0282,
+      "height_offset_at_center_m": 0.167
+    },
+    {
+      "inliers": 8698,
+      "area_m2": 58.676,
+      "median_abs_m": 0.0381,
+      "height_offset_at_center_m": -0.294
+    },
+    {
+      "inliers": 84264,
+      "area_m2": 189.28,
+      "median_abs_m": 0.0256,
+      "height_offset_at_center_m": -0.09
+    },
+    {
+      "inliers": 5585,
+      "area_m2": 36.019,
+      "median_abs_m": 0.0182,
+      "height_offset_at_center_m": -0.231
+    },
+    {
+      "inliers": 160176,
+      "area_m2": 1136.869,
+      "median_abs_m": 0.0172,
+      "height_offset_at_center_m": -0.188
+    },
+    {
+      "inliers": 5958,
+      "area_m2": 35.848,
+      "median_abs_m": 0.0231,
+      "height_offset_at_center_m": -0.145
+    },
+    {
+      "inliers": 0,
+      "area_m2": 0.766,
+      "median_abs_m": null,
+      "height_offset_at_center_m": 0.0
+    },
+    {
+      "inliers": 314574,
+      "area_m2": 1017.794,
+      "median_abs_m": 0.0185,
+      "height_offset_at_center_m": -0.148
+    },
+    {
+      "inliers": 33241,
+      "area_m2": 45.183,
+      "median_abs_m": 0.0193,
+      "height_offset_at_center_m": -0.335
+    },
+    {
+      "inliers": 14872,
+      "area_m2": 58.217,
+      "median_abs_m": 0.032,
+      "height_offset_at_center_m": -0.159
+    },
+    {
+      "inliers": 228420,
+      "area_m2": 1017.705,
+      "median_abs_m": 0.0223,
+      "height_offset_at_center_m": -0.107
+    }
+  ],
+  "coverage": {
+    "grid_m": 0.07,
+    "covered_cells": 984173,
+    "edge_extrapolation_cells": 4704
+  },
+  "trimmed_footprint_at_z2_m2": 0.0619,
+  "sources": {
+    "survey_laz": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "navigatum": "https://nav.tum.de/building/z1",
+    "department": "https://www.arc.ed.tum.de/arc/ueber-uns/geschichte/",
+    "entrance_architect": "https://www.sitzbergerarchitekten.de/project/tum-0501",
+    "reference_photo": "https://commons.wikimedia.org/wiki/File:TU_M%C3%BCnchen_GO-2.jpg",
+    "photo_credit": "Gras-Ober, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "limits": [
+    "Exterior reconstruction. Interiors are outside the reconstruction.",
+    "Window layouts in tree shadows and partly occluded elevations use measured bay spacing.",
+    "The courtyard-facing elevations below the Z10 terrace are only partly observed.",
+    "Fixtures, stone details and roof fittings use simplified prim geometry."
+  ],
+  "exported_roof": {
+    "uncovered_projected_area_m2": 0.0,
+    "panels": 836,
+    "protected_courtyard_holes": 0
+  }
+}

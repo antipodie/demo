@@ -1,0 +1,40 @@
+#usda 1.0
+
+def "World"
+{
+    def Xform "HochvoltLicoPodmur"
+    {
+        def Mesh "Lico" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:part", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+            rel material:binding = </World/HochvoltLicoPodmur/Material>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(107.213196, 302.8723, 0.28), (107.52124, 302.7547, 0.28), (107.52124, 302.7547, 0.34), (107.213196, 302.8723, 0.34)]
+            color3f[] primvars:displayColor = [(0.296, 0.283, 0.235)] (
+                interpolation = "constant"
+            )
+            token[] semantics:labels:class = ["building"]
+            token[] semantics:labels:part = ["plinth"]
+            custom string source:approximation = "Interpolated vertical face from approximate tread top to modeled plinth bottom. Face is not an independently measured foundation or proven solid."
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "Material"
+        {
+            token outputs:surface.connect = </World/HochvoltLicoPodmur/Material/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.296, 0.283, 0.235)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+    }
+}
+

@@ -1,0 +1,2775 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "DomkniecieWewnatrzUTraktu"
+    {
+        def "Widok"
+        {
+            def NurbsPatch "Podloze00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(122.91584, 292.24866, 0.125), (122.93453, 292.24158, 0.125), (123.45929, 293.64682, 0.134375), (126.357254, 292.546, 0.134375)]
+                texCoord2f[] primvars:st = [(0.0372459, 6), (0.043912567, 6), (0.0410959, 6.5), (1.0744293, 6.5)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "EKSTRAPOLACJA z przyleglej analitycznej podlogi pod U-Traktem; brak punktow PCD/ULS w obszarze; obrys i funkcja niewymierzone. Lokalny zakres ograniczony do widocznej luki; nie jest niezaleznym pomiarem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Podloze01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(123.45929, 293.64682, 0.134375), (126.357254, 292.546, 0.134375), (124.365036, 295.97705, 0.15), (127.263, 294.87622, 0.15)]
+                texCoord2f[] primvars:st = [(0.0410959, 6.5), (1.0744293, 6.5), (0.047512565, 7.3333335), (1.080846, 7.3333335)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "EKSTRAPOLACJA z przyleglej analitycznej podlogi pod U-Traktem; brak punktow PCD/ULS w obszarze; obrys i funkcja niewymierzone. Lokalny zakres ograniczony do widocznej luki; nie jest niezaleznym pomiarem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Podloze02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(124.365036, 295.97705, 0.15), (127.263, 294.87622, 0.15), (125.814224, 299.7054, 0.18428572), (128.71219, 298.6046, 0.18428572)]
+                texCoord2f[] primvars:st = [(0.047512565, 7.3333335), (1.080846, 7.3333335), (0.057779234, 8.666667), (1.0911126, 8.666667)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "EKSTRAPOLACJA z przyleglej analitycznej podlogi pod U-Traktem; brak punktow PCD/ULS w obszarze; obrys i funkcja niewymierzone. Lokalny zakres ograniczony do widocznej luki; nie jest niezaleznym pomiarem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Podloze03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(125.814224, 299.7054, 0.18428572), (128.71219, 298.6046, 0.18428572), (125.99538, 300.17148, 0.18925), (128.89334, 299.07065, 0.18925)]
+                texCoord2f[] primvars:st = [(0.057779234, 8.666667), (1.0911126, 8.666667), (0.059062567, 8.833333), (1.0923959, 8.833333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "EKSTRAPOLACJA z przyleglej analitycznej podlogi pod U-Traktem; brak punktow PCD/ULS w obszarze; obrys i funkcja niewymierzone. Lokalny zakres ograniczony do widocznej luki; nie jest niezaleznym pomiarem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Podloze04" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenUTrakt/MaterialNawierzchni>
+                point3f[] points = [(125.99538, 300.17148, 0.18925), (128.89334, 299.07065, 0.18925), (126.538826, 301.5696, 0.20414285), (126.55752, 301.5625, 0.20414285)]
+                texCoord2f[] primvars:st = [(0.059062567, 8.833333), (1.0923959, 8.833333), (0.06291257, 9.333333), (0.069579236, 9.333333)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "EKSTRAPOLACJA z przyleglej analitycznej podlogi pod U-Traktem; brak punktow PCD/ULS w obszarze; obrys i funkcja niewymierzone. Lokalny zakres ograniczony do widocznej luki; nie jest niezaleznym pomiarem."
+                token[] semantics:labels:class = ["ground"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def "Kolizja"
+        {
+            def "Podloze00"
+            {
+                def Cube "C_000_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09730255194844517, -0.036960969374916885, 1.3877787807814457e-17, 0), (0.17739386705238064, 0.46700279392330346, 0.0031222499999999927, 0), (-0.0000887733217381038, -0.00023370249471647546, 0.03999921877288744, 0), (123.0575213270915, 292.46241201794527, 0.10656289061355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.28460996444920283, -0.10811083542182585, 2.7755575615628914e-17, 0), (0.1773938670526719, 0.4670027939232337, 0.003122249999999983, 0), (-0.00008877332173823414, -0.0002337024947164047, 0.03999921877288744, 0), (123.33696821863754, 292.89112002114763, 0.1096878906135563, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.4719173769499392, -0.179260701468678, 0, 0), (0.17739386705267796, 0.46700279392320404, 0.003122249999999993, 0), (-0.00008877332173824314, -0.00023370249471641586, 0.03999921877288745, 0), (123.61641511018358, 293.31982802435016, 0.11281289061355627, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0997150119140926, -0.037877357045516646, -1.3877787807814455e-17, 0), (0.17739386705309657, 0.46700279392329513, 0.0031222500000000473, 0), (-0.00008877332173836619, -0.00023370249471624856, 0.039999218772887445, 0), (123.15603010902277, 292.424992854735, 0.1065628906135563, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487516, -0.11079126935788965, -1.3877787807814457e-17, 0), (0.17739386705266086, 0.46700279392323657, 0.003122250000000021, 0), (-0.00008877332173822505, -0.00023370249471641206, 0.039999218772887445, 0), (123.6251064057865, 292.7816689687578, 0.10968789061355629, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778341057, -0.1837051816703763, 0, 0), (0.17739386705267612, 0.46700279392321226, 0.003122249999999993, 0), (-0.00008877332173823973, -0.0002337024947164134, 0.039999218772887445, 0), (124.09418270255026, 293.13834508278063, 0.11281289061355627, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09971501191410681, -0.03787735704543138, 1.3877787807814457e-17, 0), (0.1773938670526396, 0.46700279392321026, 0.0031222499999999397, 0), (-0.00008877332173823008, -0.00023370249471642038, 0.03999921877288744, 0), (123.25574512093687, 292.38711549768954, 0.10656289061355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487587, -0.11079126935791805, 1.3877787807814457e-17, 0), (0.17739386705269494, 0.46700279392321764, 0.003122249999999984, 0), (-0.00008877332173824631, -0.0002337024947164038, 0.03999921877288744, 0), (123.91677281563526, 292.6708776993999, 0.1096878906135563, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778339636, -0.18370518167040473, 0, 0), (0.17739386705272098, 0.4670027939232446, 0.003122249999999993, 0), (-0.00008877332173824579, -0.00023370249471638634, 0.03999921877288744, 0), (124.57780051033366, 292.9546399011102, 0.11281289061355629, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0997150119140926, -0.0378773570454598, -1.3877787807814457e-17, 0), (0.1773938670528561, 0.46700279392336325, 0.003122250000000101, 0), (-0.00008877332173825515, -0.00023370249471630695, 0.03999921877288744, 0), (123.35546013285096, 292.3492381406441, 0.10656289061355631, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487587, -0.11079126935794648, -1.3877787807814457e-17, 0), (0.17739386705276394, 0.46700279392327965, 0.003122250000000039, 0), (-0.00008877332173824981, -0.00023370249471636303, 0.03999921877288744, 0), (124.20843922548401, 292.56008643004196, 0.1096878906135563, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.4836178077834177, -0.1837051816703763, 0, 0), (0.17739386705268367, 0.46700279392323957, 0.003122249999999993, 0), (-0.00008877332173823357, -0.00023370249471640062, 0.039999218772887445, 0), (125.06141831811706, 292.7709347194398, 0.11281289061355627, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09971501191411392, -0.03787735704540296, 0, 0), (0.17739386705241478, 0.4670027939230015, 0.003122249999999993, 0), (-0.00008877332173821186, -0.00023370249471657906, 0.03999921877288744, 0), (123.45517514476506, 292.3113607835987, 0.10656289061355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487516, -0.1107912693578612, 1.3877787807814457e-17, 0), (0.17739386705258164, 0.4670027939231474, 0.0031222499999999658, 0), (-0.0000887733217382267, -0.00023370249471646638, 0.03999921877288744, 0), (124.50010563533277, 292.4492951606841, 0.1096878906135563, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778340346, -0.1837051816703763, 0, 0), (0.177393867052689, 0.4670027939232388, 0.003122249999999993, 0), (-0.00008877332173823563, -0.0002337024947163992, 0.03999921877288744, 0), (125.54503612590047, 292.5872295377695, 0.11281289061355629, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def "Podloze01"
+            {
+                def Cube "C_000_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.21483563449206142, -1.3877787807814457e-17, 0), (0.22178139484028053, 0.5838563235101086, 0.0039034999999999903, 0), (-0.00008877332173821842, -0.0002337024947164013, 0.03999921877288744, 0), (123.86935680587021, 293.8254613900085, 0.11632851561355625, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.21483563449206142, 0, 0), (0.22178139484026346, 0.5838563235100637, 0.003903500000000004, 0), (-0.00008877332173822642, -0.00023370249471641981, 0.03999921877288744, 0), (124.09579330569741, 294.4080201181229, 0.12023476561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.21483563449206142, 0, 0), (0.22178139484026346, 0.5838563235100637, 0.003903500000000004, 0), (-0.00008877332173822642, -0.00023370249471641981, 0.03999921877288744, 0), (124.32222980552461, 294.9905788462374, 0.12414101561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.2148356344921183, 0, 0), (0.22178139484031492, 0.5838563235100446, 0.003903500000000004, 0), (-0.00008877332173824687, -0.00023370249471641184, 0.03999921877288744, 0), (124.54866630535183, 295.57313757435173, 0.12804726561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 1.3877787807814457e-17, 0), (0.22178139484030487, 0.5838563235100793, 0.0039034999999999903, 0), (-0.00008877332173823516, -0.00023370249471640295, 0.03999921877288744, 0), (124.44193910084573, 293.6079625038492, 0.11632851561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507187, -0.22016213782663382, 0, 0), (0.22178139484032527, 0.5838563235100434, 0.0039035000000000046, 0), (-0.00008877332173825031, -0.0002337024947164095, 0.03999921877288744, 0), (124.66837560067293, 294.1905212319636, 0.12023476561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.22178139484030157, 0.5838563235100779, 0.003903500000000004, 0), (-0.00008877332173823405, -0.0002337024947164054, 0.03999921877288744, 0), (124.89481210050015, 294.773079960078, 0.12414101561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, 0, 0), (0.22178139484031872, 0.5838563235100405, 0.003903500000000004, 0), (-0.00008877332173824913, -0.0002337024947164121, 0.03999921877288744, 0), (125.12124860032736, 295.3556386881924, 0.12804726561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507116, -0.22016213782660543, -1.3877787807814457e-17, 0), (0.22178139484031112, 0.5838563235100743, 0.0039034999999999903, 0), (-0.00008877332173823669, -0.00023370249471640342, 0.03999921877288744, 0), (125.02153260759646, 293.3878003660226, 0.11632851561355625, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.2217813948403034, 0.5838563235100825, 0.003903500000000004, 0), (-0.00008877332173823333, -0.00023370249471640352, 0.03999921877288744, 0), (125.24796910742367, 293.970359094137, 0.12023476561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507259, -0.22016213782660543, 0, 0), (0.22178139484030454, 0.5838563235100713, 0.003903500000000004, 0), (-0.00008877332173823668, -0.00023370249471640661, 0.039999218772887445, 0), (125.47440560725087, 294.5529178222514, 0.12414101561355627, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 0, 0), (0.2217813948403031, 0.5838563235100745, 0.003903500000000004, 0), (-0.00008877332173823539, -0.00023370249471640604, 0.03999921877288744, 0), (125.70084210707809, 295.13547655036575, 0.12804726561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507472, -0.22016213782666227, 1.3877787807814457e-17, 0), (0.2217813948403485, 0.5838563235100578, 0.0039034999999999903, 0), (-0.00008877332173825397, -0.00023370249471639786, 0.039999218772887445, 0), (125.60112611434718, 293.1676382281959, 0.11632851561355627, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782666227, -1.3877787807814457e-17, 0), (0.22178139484035506, 0.5838563235100607, 0.0039034999999999903, 0), (-0.00008877332173825347, -0.00023370249471639585, 0.03999921877288744, 0), (125.8275626141744, 293.7501969563104, 0.12023476561355625, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782666227, 0, 0), (0.22178139484035148, 0.5838563235100512, 0.003903500000000004, 0), (-0.00008877332173825604, -0.0002337024947164001, 0.03999921877288744, 0), (126.05399911400161, 294.33275568442474, 0.12414101561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507259, -0.22016213782660543, 0, 0), (0.22178139484030454, 0.5838563235100713, 0.003903500000000004, 0), (-0.00008877332173823668, -0.00023370249471640661, 0.039999218772887445, 0), (126.2804356138288, 294.91531441253915, 0.12804726561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.220162137826577, 0, 0), (0.22178139484026854, 0.5838563235100591, 0.003903500000000004, 0), (-0.00008877332173822914, -0.00023370249471641981, 0.03999921877288744, 0), (126.18071962109792, 292.9474760903693, 0.11632851561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 1.3877787807814455e-17, 0), (0.22178139484030157, 0.5838563235100779, 0.0039034999999999903, 0), (-0.00008877332173823456, -0.00023370249471640426, 0.03999921877288744, 0), (126.40715612092512, 293.5300348184837, 0.12023476561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 0, 0), (0.2217813948403031, 0.5838563235100745, 0.003903500000000004, 0), (-0.00008877332173823539, -0.00023370249471640604, 0.03999921877288744, 0), (126.63359262075234, 294.11259354659813, 0.12414101561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507472, -0.22016213782660543, 0, 0), (0.22178139484029827, 0.5838563235100763, 0.003903500000000004, 0), (-0.00008877332173823347, -0.00023370249471640678, 0.03999921877288744, 0), (126.86002912057955, 294.69515227471254, 0.12804726561355628, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def "Podloze02"
+            {
+                def Cube "C_000_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.565571083200318, -0.21483563449206144, 2.7755575615628914e-17, 0), (0.23657723743616255, 0.6228075000390751, 0.005710514285714313, 0), (-0.00012174417549314902, -0.00032050076501406987, 0.039998530693206205, 0), (124.78266717393349, 296.1751583258718, 0.13285787751053976, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.21483563449206142, 0, 0), (0.23657723743613657, 0.6228075000390146, 0.005710514285714285, 0), (-0.00012174417549315736, -0.0003205007650141011, 0.039998530693206205, 0), (125.02419944041583, 296.7965543025271, 0.13857216322482546, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003322, -0.21483563449206144, 1.3877787807814457e-17, 0), (0.23657723743613848, 0.6228075000390274, 0.005710514285714299, 0), (-0.00012174417549315487, -0.0003205007650140959, 0.039998530693206205, 0), (125.2657317068982, 297.41795027918243, 0.1442864489391112, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003251, -0.21483563449206142, 1.3877787807814457e-17, 0), (0.23657723743613837, 0.6228075000390193, 0.0057105142857142716, 0), (-0.00012174417549315703, -0.0003205007650140976, 0.039998530693206205, 0), (125.50726397338055, 298.03934625583776, 0.1500007346533969, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003322, -0.21483563449206144, 1.3877787807814457e-17, 0), (0.2365772374361367, 0.6228075000390226, 0.005710514285714299, 0), (-0.0001217441754931558, -0.00032050076501409844, 0.039998530693206205, 0), (125.7487962398629, 298.66074223249313, 0.15571502036768262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5655710832003322, -0.21483563449203305, 0, 0), (0.23657723743609801, 0.6228075000390032, 0.005710514285714285, 0), (-0.00012174417549314641, -0.0003205007650141186, 0.039998530693206205, 0), (125.99032850634526, 299.28213820914846, 0.16142930608196832, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, -2.7755575615628914e-17, 0), (0.2365772374362216, 0.6228075000390586, 0.005710514285714312, 0), (-0.00012174417549317401, -0.0003205007650140573, 0.039998530693206205, 0), (125.35524946890902, 295.9576594397125, 0.13285787751053976, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 0, 0), (0.2365772374361594, 0.6228075000389751, 0.005710514285714285, 0), (-0.00012174417549317965, -0.00032050076501410847, 0.0399985306932062, 0), (125.59678173539135, 296.57905541636774, 0.13857216322482546, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507259, -0.22016213782663385, 0, 0), (0.23657723743620443, 0.6228075000390055, 0.005710514285714285, 0), (-0.0001217441754931866, -0.00032050076501408147, 0.039998530693206205, 0), (125.83831400187373, 297.2004513930231, 0.1442864489391112, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.23657723743617842, 0.6228075000390327, 0.0057105142857142585, 0), (-0.0001217441754931667, -0.0003205007650140783, 0.039998530693206205, 0), (126.07984626835609, 297.82184736967844, 0.1500007346533969, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782663382, -1.3877787807814457e-17, 0), (0.23657723743619571, 0.622807500038998, 0.0057105142857142716, 0), (-0.00012174417549318469, -0.0003205007650140869, 0.039998530693206205, 0), (126.32137853483843, 298.44324334633376, 0.15571502036768262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, -1.3877787807814457e-17, 0), (0.2365772374361785, 0.622807500038945, 0.005710514285714299, 0), (-0.00012174417549319675, -0.00032050076501411465, 0.039998530693206205, 0), (126.5629108013208, 299.06463932298914, 0.16142930608196832, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, 0, 0), (0.2365772374362216, 0.6228075000390586, 0.005710514285714312, 0), (-0.00012174417549317567, -0.00032050076501405664, 0.039998530693206205, 0), (125.93484297565973, 295.7374973018858, 0.13285787751053973, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782666227, 0, 0), (0.23657723743621129, 0.6228075000389586, 0.005710514285714285, 0), (-0.00012174417549320527, -0.0003205007650140972, 0.039998530693206205, 0), (126.1763752421421, 296.35889327854113, 0.13857216322482546, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 0, 0), (0.23657723743616654, 0.622807500038994, 0.005710514285714285, 0), (-0.00012174417549317597, -0.00032050076501409877, 0.039998530693206205, 0), (126.41790750862444, 296.9802892551965, 0.1442864489391112, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, 0, 0), (0.23657723743618186, 0.6228075000390342, 0.005710514285714258, 0), (-0.00012174417549316752, -0.00032050076501407654, 0.039998530693206205, 0), (126.65943977510682, 297.60168523185183, 0.1500007346533969, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.23657723743617842, 0.6228075000390327, 0.0057105142857142585, 0), (-0.0001217441754931667, -0.0003205007650140783, 0.039998530693206205, 0), (126.90097204158917, 298.22308120850715, 0.15571502036768262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, 0, 0), (0.2365772374361785, 0.622807500038945, 0.005710514285714285, 0), (-0.00012174417549319729, -0.00032050076501411356, 0.039998530693206205, 0), (127.14250430807152, 298.8444771851625, 0.16142930608196832, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.220162137826577, 0, 0), (0.23657723743616807, 0.6228075000390785, 0.005710514285714313, 0), (-0.0001217441754931483, -0.0003205007650140674, 0.03999853069320621, 0), (126.51443648241047, 295.5173351640592, 0.13285787751053973, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.220162137826577, -2.7755575615628914e-17, 0), (0.23657723743614217, 0.6228075000390179, 0.005710514285714285, 0), (-0.00012174417549315677, -0.00032050076501409855, 0.039998530693206205, 0), (126.75596874889283, 296.1387311407145, 0.13857216322482543, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.23657723743616313, 0.6228075000389925, 0.005710514285714285, 0), (-0.00012174417549317512, -0.0003205007650141005, 0.039998530693206205, 0), (126.99750101537519, 296.76012711736985, 0.1442864489391112, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782660546, -1.3877787807814457e-17, 0), (0.2365772374361801, 0.6228075000390295, 0.0057105142857142716, 0), (-0.00012174417549316792, -0.0003205007650140801, 0.03999853069320621, 0), (127.23903328185756, 297.3815230940252, 0.1500007346533969, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.220162137826577, 0, 0), (0.23657723743614564, 0.6228075000390193, 0.005710514285714258, 0), (-0.00012174417549315867, -0.00032050076501409465, 0.03999853069320621, 0), (127.48056554833992, 298.00291907068055, 0.15571502036768262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507472, -0.22016213782657704, 1.3877787807814457e-17, 0), (0.23657723743613882, 0.6228075000390164, 0.005710514285714299, 0), (-0.00012174417549315872, -0.00032050076501410007, 0.03999853069320621, 0), (127.72209781482226, 298.62431504733587, 0.16142930608196832, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782666227, 0, 0), (0.236577237436239, 0.6228075000390237, 0.005710514285714314, 0), (-0.00012174417549319423, -0.0003205007650140641, 0.039998530693206205, 0), (127.0940299891612, 295.2971730262326, 0.13285787751053973, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507259, -0.22016213782663385, 2.7755575615628914e-17, 0), (0.23657723743620085, 0.6228075000389961, 0.005710514285714285, 0), (-0.0001217441754931901, -0.00032050076501408565, 0.039998530693206205, 0), (127.33556225564357, 295.9185690028879, 0.13857216322482546, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, 0, 0), (0.23657723743620096, 0.6228075000390042, 0.005710514285714285, 0), (-0.00012174417549318572, -0.00032050076501408315, 0.039998530693206205, 0), (127.57709452212592, 296.53996497954324, 0.1442864489391112, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507543, -0.22016213782663385, 1.3877787807814457e-17, 0), (0.23657723743619063, 0.6228075000389999, 0.0057105142857142716, 0), (-0.00012174417549318374, -0.00032050076501408716, 0.0399985306932062, 0), (127.8186267886083, 297.1613609561986, 0.1500007346533969, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782663382, 1.3877787807814457e-17, 0), (0.23657723743619752, 0.6228075000390028, 0.0057105142857142716, 0), (-0.00012174417549318542, -0.0003205007650140837, 0.039998530693206205, 0), (128.06015905509065, 297.78275693285394, 0.15571502036768262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782663382, 0, 0), (0.2365772374361939, 0.6228075000389933, 0.005710514285714313, 0), (-0.00012174417549318732, -0.0003205007650140913, 0.039998530693206205, 0), (128.30169132157303, 298.4041529095093, 0.16142930608196832, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def "Podloze03"
+            {
+                def Cube "C_000_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.565571083200318, -0.21483563449206144, 1.3877787807814457e-17, 0), (0.17739386705263802, 0.46700279392318883, 0.004959917142857165, 0), (-0.00014101856646743624, -0.00037124205943260563, 0.03999802861513577, 0), (126.20167887671282, 299.8258850593691, 0.16676884283528925, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.579593506750733, -0.22016213782663385, -1.3877787807814457e-17, 0), (0.17739386705266028, 0.4670027939231185, 0.004959917142857165, 0), (-0.00014101856646748495, -0.00037124205943263636, 0.03999802861513577, 0), (126.77426117168835, 299.60838617320974, 0.16676884283528925, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507259, -0.22016213782660543, 0, 0), (0.17739386705265067, 0.4670027939231477, 0.004959917142857151, 0), (-0.00014101856646746424, -0.0003712420594326227, 0.03999802861513577, 0), (127.35385467843908, 299.38822403538313, 0.16676884283528925, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507543, -0.22016213782660543, 1.3877787807814455e-17, 0), (0.1773938670526601, 0.4670027939231955, 0.004959917142857165, 0), (-0.00014101856646744584, -0.0003712420594325899, 0.03999802861513577, 0), (127.93344818518982, 299.1680618975565, 0.16676884283528925, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.5795935067507401, -0.22016213782660543, 0, 0), (0.17739386705264326, 0.4670027939231397, 0.004959917142857179, 0), (-0.00014101856646746487, -0.0003712420594326334, 0.03999802861513577, 0), (128.51304169194057, 298.9478997597299, 0.16676884283528925, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def "Podloze04"
+            {
+                def Cube "C_000_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.4719173769499605, -0.17926070146864959, 1.3877787807814457e-17, 0), (0.1773938670526562, 0.4670027939232419, 0.00495991714285714, 0), (-0.00014101856646741852, -0.00037124205943256253, 0.03999802861513577, 0), (126.33367923073246, 300.3106015315052, 0.17173312854957495, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2846099644491886, -0.10811083542182587, 0, 0), (0.17739386705267857, 0.4670027939232278, 0.004959917142857151, 0), (-0.00014101856646743855, -0.00037124205943256036, 0.03999802861513577, 0), (126.41653073890996, 300.8139874932857, 0.17669741426386065, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_000_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09748985936095522, -0.03703211924101879, 1.3877787807814457e-17, 0), (0.1770387668303227, 0.46606796568659675, 0.0049499885714285865, 0), (-0.00014101856646737734, -0.00037124205943255, 0.03999802861513577, 0), (126.49929939557926, 301.3168700691045, 0.18165673569243207, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778338215, -0.18370518167043315, -1.3877787807814457e-17, 0), (0.1773938670527121, 0.46700279392313493, 0.004959917142857129, 0), (-0.00014101856646750585, -0.0003712420594325966, 0.039998028615135774, 0), (126.81144682309915, 300.1291185899356, 0.17173312854957498, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487587, -0.11079126935794648, 0, 0), (0.17739386705272026, 0.4670027939231649, 0.004959917142857151, 0), (-0.00014101856646749652, -0.00037124205943257565, 0.03999802861513577, 0), (126.70466892605893, 300.7045364408958, 0.17669741426386065, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_001_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09990696331203708, -0.037950270957793464, -1.3877787807814455e-17, 0), (0.17703876683051656, 0.4660679656863537, 0.0049499885714285345, 0), (-0.00014101856646761007, -0.00037124205943259213, 0.03999802861513577, 0), (126.59799780691574, 301.27937887400503, 0.18165673569243213, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778341057, -0.18370518167040473, 0, 0), (0.1773938670526949, 0.46700279392318905, 0.004959917142857123, 0), (-0.00014101856646746782, -0.0003712420594325727, 0.03999802861513577, 0), (127.29506463088254, 299.9454134082652, 0.17173312854957495, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487445, -0.11079126935788963, 1.3877787807814457e-17, 0), (0.1773938670526683, 0.467002793923245, 0.004959917142857187, 0), (-0.00014101856646742608, -0.0003712420594325576, 0.03999802861513577, 0), (126.99633533590767, 300.59374517153793, 0.17669741426386065, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_002_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09990696331202287, -0.037950270957793464, 0, 0), (0.1770387668304914, 0.466067965686221, 0.00494998857142856, 0), (-0.00014101856646767078, -0.0003712420594326845, 0.03999802861513577, 0), (126.69790477022778, 301.24142860304727, 0.18165673569243207, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.48361780778341057, -0.18370518167034788, 0, 0), (0.17739386705269033, 0.46700279392332217, 0.004959917142857123, 0), (-0.00014101856646739502, -0.00037124205943249585, 0.03999802861513577, 0), (127.77868243866595, 299.7617082265948, 0.17173312854957495, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487587, -0.11079126935791805, -1.3877787807814457e-17, 0), (0.17739386705268045, 0.4670027939231803, 0.004959917142857133, 0), (-0.0001410185664674627, -0.00037124205943258676, 0.03999802861513577, 0), (127.28800174575642, 300.48295390218, 0.17669741426386065, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_003_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09990696331203708, -0.03795027095773662, -1.3877787807814457e-17, 0), (0.17703876683035225, 0.4660679656866189, 0.004949988571428481, 0), (-0.00014101856646737032, -0.00037124205943251716, 0.039998028615135774, 0), (126.79781173353982, 301.20347833208956, 0.18165673569243207, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.4836178077834177, -0.1837051816703763, 0, 0), (0.177393867052693, 0.467002793923263, 0.004959917142857123, 0), (-0.00014101856646742762, -0.0003712420594325298, 0.039998028615135774, 0), (128.26230024644937, 299.57800304492446, 0.17173312854957495, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.2916664098487587, -0.11079126935791805, 0, 0), (0.17739386705268068, 0.4670027939231808, 0.004959917142857151, 0), (-0.0001410185664674647, -0.00037124205943258703, 0.03999802861513576, 0), (127.57966815560519, 300.3721626328221, 0.17669741426386068, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_004_002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.09990696331204418, -0.03795027095773662, 2.7755575615628914e-17, 0), (0.17703876683036424, 0.46606796568668396, 0.004949988571428798, 0), (-0.00014101856646736677, -0.0003712420594324902, 0.03999802861513577, 0), (126.89771869685185, 301.16552806113174, 0.18165673569243207, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+            }
+
+            def "Laczniki"
+            {
+                def Cube "C_0000" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007731478893674648, -0.002936849536695263, 0, 0), (0.024924991641406477, 0.06561692875059506, 0.00043869642421226485, 0), (-0.00008877332173732249, -0.00023370249471677836, 0.03999921877288744, 0), (123.11442828258535, 292.74728578505795, 0.10835361382566241, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0001" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007728767270975823, -0.0029358195102986424, 0, 0), (0.025347560906430765, 0.0667293743520221, 0.0004461339242119999, 0), (-0.0000887733217391155, -0.00023370249471613085, 0.03999921877288744, 0), (123.13957301667506, 292.81347711816073, 0.10879615399987422, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0002" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007726055603086479, -0.0029347894666216234, 0, 0), (0.025347560906098087, 0.06672937435221611, 0.000446133924212333, 0), (-0.00008877332173785943, -0.0002337024947165708, 0.03999921877288744, 0), (123.16492903541965, 292.8802246740558, 0.10924241292408607, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0003" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007723343935197136, -0.002933759423001448, 0, 0), (0.025347560906171913, 0.06672937435218806, 0.000446133924212333, 0), (-0.00008877332173811797, -0.00023370249471647256, 0.03999921877288744, 0), (123.1902850541642, 292.94697222995086, 0.10968867184829809, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0004" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007720632267322003, -0.0029327293793812714, 0, 0), (0.02534756090618794, 0.06672937435213054, 0.000446133924212333, 0), (-0.00008877332173829368, -0.00023370249471658594, 0.03999921877288744, 0), (123.2156410729088, 293.01371978584586, 0.1101349307725101, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0005" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007717920599432659, -0.0029316993357610954, 0, 0), (0.02534756090625826, 0.06672937435209303, 0.0004461339242119722, 0), (-0.00008877332173849331, -0.00023370249471633172, 0.03999921877288744, 0), (123.24099709165336, 293.0804673417409, 0.11058118969672193, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0006" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007715254079911914, -0.00293068644197092, 0, 0), (0.0249249916414093, 0.0656169287505994, 0.00043869642421226485, 0), (-0.00008877332173731978, -0.00023370249471676017, 0.039999218772887445, 0), (123.26614180319149, 293.14665868341, 0.11102372987093374, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0007" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.008791488271953085, -0.003339500581205357, 0, 0), (0.02492499164196005, 0.06561692875038479, 0.0004386964242122926, 0), (-0.00008877332173929972, -0.0002337024947160442, 0.03999921877288744, 0), (123.29969146319189, 293.2117700468061, 0.11147861382566276, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0008" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.008789422602049513, -0.0033387159238316144, 0, 0), (0.025347560906326033, 0.06672937435216335, 0.000446133924212333, 0), (-0.00008877332173857907, -0.0002337024947161789, 0.03999921877288744, 0), (123.3248358743052, 293.27796150259354, 0.11192115399987476, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0009" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00878735689772725, -0.0033379312533838856, 0, 0), (0.025347560906123213, 0.06672937435220656, 0.000446133924212333, 0), (-0.00008877332173794739, -0.00023370249471653734, 0.03999921877288743, 0), (123.350191570068, 293.3447091811751, 0.11236741292408678, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0010" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.008785291193390776, -0.0033371465829645786, 0, 0), (0.02534756090613715, 0.06672937435214443, 0.0004461339242119722, 0), (-0.00008877332173805658, -0.00023370249471647869, 0.03999921877288744, 0), (123.3755472658308, 293.41145685975675, 0.1128136718482986, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0011" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.008783225489068514, -0.0033363619125452715, 0, 0), (0.025347560906154785, 0.06672937435219997, 0.000446133924212333, 0), (-0.00008877332173804542, -0.00023370249471648126, 0.039999218772887445, 0), (123.40090296159357, 293.4782045383384, 0.11325993077251044, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0012" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00878115978473204, -0.0033355772421259644, 0, 0), (0.025347560906187613, 0.06672937435218751, 0.000446133924212333, 0), (-0.0000887733217381604, -0.00023370249471643754, 0.039999218772887445, 0), (123.42625865735639, 293.5449522169201, 0.11370618969672246, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0013" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00877912847369089, -0.0033348056362569873, 0, 0), (0.024924991641985278, 0.065616928750386, 0.00043869642421226485, 0), (-0.00008877332173935845, -0.00023370249471596656, 0.03999921877288744, 0), (123.45140305129027, 293.6111436792331, 0.11414872987093447, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0014" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01514798963313524, -0.005754056494026827, 0, 0), (0.024933944760440887, 0.06564049851377152, 0.00043885400505416783, 0), (-0.0000887733217384365, -0.00023370249471633804, 0.03999921877288743, 0), (123.48043876773829, 293.67798317702085, 0.11460369261608336, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0015" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.015145923233831127, -0.005753271559569839, 0, 0), (0.025356514024814338, 0.06675294411552422, 0.0004462915050542082, 0), (-0.00008877332173781018, -0.00023370249471651826, 0.039999218772887445, 0), (123.50559213233507, 293.744198202433, 0.11504639037113722, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0016" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.015143856800023059, -0.0057524866120957086, 0, 0), (0.025356514024985236, 0.0667529441154593, 0.0004462915050542082, 0), (-0.00008877332173840848, -0.000233702494716291, 0.039999218772887445, 0), (123.53095678158127, 293.8109694506394, 0.11549280687619111, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0017" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.015141790366300256, -0.005751701664621578, 0, 0), (0.025356514025031387, 0.06675294411544178, 0.0004462915050545968, 0), (-0.00008877332173864733, -0.00023370249471643301, 0.039999218772887424, 0), (123.55632143082752, 293.8777406988458, 0.11593922338124521, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0018" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01513972393252061, -0.005750916717090604, 0, 0), (0.025356514024941733, 0.06675294411547583, 0.0004462915050542082, 0), (-0.00008877332173825615, -0.00023370249471634877, 0.03999921877288744, 0), (123.58168608007377, 293.94451194705226, 0.1163856398862993, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0019" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.015137657498769386, -0.005750131769616473, 0, 0), (0.025356514025029496, 0.06675294411544248, 0.0004462915050542082, 0), (-0.00008877332173856344, -0.00023370249471623208, 0.03999921877288744, 0), (123.60705072931998, 294.0112831952586, 0.11683205639135319, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0020" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.015135625458285062, -0.005749359886607408, 0, 0), (0.024933944760455684, 0.06564049851374287, 0.00043885400505416783, 0), (-0.0000887733217385436, -0.00023370249471637937, 0.03999921877288744, 0), (123.63220407673731, 294.0774982271965, 0.11727475414640706, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0021" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.007960604397567295, -0.003023884260528576, 0, 0), (0.021769418261352456, 0.05730964276837488, 0.0003831562347418327, 0), (-0.00008877332173852254, -0.00023370249471612033, 0.039999218772887445, 0), (123.65992218620809, 294.13966111916665, 0.11769946873092708, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0022" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00795938202051616, -0.0030234199331289346, 0, 0), (0.021769418261344865, 0.057309642768388555, 0.0003831562347421935, 0), (-0.00008877332173854596, -0.00023370249471631917, 0.03999921877288744, 0), (123.6816993176623, 294.19698922633603, 0.11808274996566878, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0023" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012456658938759801, -0.0047317380719107405, 0, 0), (0.02730409975119027, 0.07188011108423618, 0.00048057030868556283, 0), (-0.00008877332173798453, -0.0002337024947165598, 0.039999218772887445, 0), (123.70940601040816, 294.2631505522094, 0.11853080076789903, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0024" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012455102188226874, -0.0047311467307054045, 0, 0), (0.02772666901578176, 0.07299255668598052, 0.00048800780868596405, 0), (-0.00008877332173802407, -0.0002337024947164505, 0.03999921877288744, 0), (123.7369292751714, 294.33560528698854, 0.11901521482658448, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0025" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012453545413990241, -0.004730555380490387, 0, 0), (0.027726669015774776, 0.07299255668598319, 0.00048800780868596405, 0), (-0.00008877332173800169, -0.00023370249471645898, 0.03999921877288744, 0), (123.76466382457878, 294.40861624456414, 0.11950334763527012, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0026" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012451988639739398, -0.004729964030275369, 0, 0), (0.02772666901577478, 0.07299255668592095, 0.00048800780868560323, 0), (-0.00008877332173806837, -0.00023370249471643518, 0.03999921877288744, 0), (123.79239837398615, 294.4816272021396, 0.11999148044395558, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0027" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012450431865502765, -0.004729372680117194, 0, 0), (0.027726669016059025, 0.07299255668581296, 0.000488007808685631, 0), (-0.00008877332173898353, -0.00023370249471610282, 0.03999921877288744, 0), (123.82013292339353, 294.55463815971507, 0.1204796132526409, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0028" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01244887509125192, -0.004728781329845333, 0, 0), (0.02772666901580913, 0.07299255668597013, 0.00048800780868596405, 0), (-0.00008877332173811171, -0.00023370249471641727, 0.039999218772887445, 0), (123.8478674728009, 294.62764911729056, 0.12096774606132636, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0029" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012447318317015288, -0.004728189979630315, 0, 0), (0.027726669015802147, 0.07299255668597278, 0.00048800780868596405, 0), (-0.00008877332173808932, -0.00023370249471642572, 0.03999921877288744, 0), (123.87560202220826, 294.7006600748661, 0.12145587887001202, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0030" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012445785239037832, -0.004727607630570674, 0, 0), (0.027304099751147285, 0.07188011108422408, 0.000480570308685535, 0), (-0.00008877332173790101, -0.0002337024947166685, 0.03999921877288744, 0), (123.90312527513524, 294.77311481414137, 0.12194029292869746, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0031" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016943372581849303, -0.006436043686107951, 0, 0), (0.021762842390475625, 0.057292331290075035, 0.0003830404950424249, 0), (-0.0000887733217386399, -0.00023370249471624387, 0.03999921877288744, 0), (123.93082852473336, 294.83926754323386, 0.1223882858610778, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0032" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0169421268776091, -0.0064355704977003825, 0, 0), (0.02218541165493143, 0.058404776891830275, 0.00039047799504279834, 0), (-0.0000887733217382356, -0.00023370249471642453, 0.03999921877288744, 0), (123.95281037661255, 294.8971345572954, 0.12277517010612013, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0033" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0169408811496794, -0.006435097300339976, 0, 0), (0.02218541165495883, 0.05840477689179827, 0.0003904779950424653, 0), (-0.00008877332173832688, -0.00023370249471624816, 0.03999921877288744, 0), (123.97500351313586, 294.9555577941532, 0.12316577310116245, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0034" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016939659118008876, -0.0064346331041633675, 0, 0), (0.021762842390484205, 0.057292331290066376, 0.0003830404950423971, 0), (-0.0000887733217386831, -0.00023370249471623013, 0.03999921877288744, 0), (123.99698535317879, 295.0134248127107, 0.12355265734620455, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0035" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009756095978076473, -0.0037059127170095967, 0, 0), (0.026204975658061295, 0.06898658364234263, 0.00046122499389689153, 0), (-0.00008877332173779595, -0.00023370249471646072, 0.039999218772887445, 0), (124.02534016319547, 295.07725100088703, 0.12398850311050495, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0036" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009755272146492189, -0.003705599779550539, 0, 0), (0.026627544922662272, 0.07009902924406575, 0.0004686624938973205, 0), (-0.00008877332173791601, -0.00023370249471639425, 0.03999921877288745, 0), (124.05176393740612, 295.14681234742613, 0.12445357185440174, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0037" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009754448301833918, -0.0037052868371461045, 0, 0), (0.026627544922790035, 0.07009902924389273, 0.00046866249389693193, 0), (-0.00008877332173854385, -0.00023370249471634902, 0.039999218772887445, 0), (124.07839899625557, 295.2169299167636, 0.12492235934829855, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0038" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00975362445723249, -0.003704973894713248, 0, 0), (0.026627544922673316, 0.07009902924402232, 0.00046866249389729275, 0), (-0.00008877332173803435, -0.00023370249471646418, 0.039999218772887445, 0), (124.10503405510504, 295.287047486101, 0.12539114684219535, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0039" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00975281367013281, -0.003704665912295013, 0, 0), (0.026204975658234455, 0.06898658364224843, 0.0004612249938968916, 0), (-0.00008877332173844647, -0.0002337024947163099, 0.03999921877288744, 0), (124.13145782279346, 295.35660883511764, 0.12585621558609214, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0040" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014250801593647111, -0.005413254130786527, 0, 0), (0.02730409975123773, 0.07188011108421816, 0.00048057030868556283, 0), (-0.00008877332173813883, -0.00023370249471650124, 0.039999218772887445, 0), (124.16138193873506, 295.4286087664677, 0.1263433007678994, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0041" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014249943764724549, -0.005412928279213247, 0, 0), (0.027726669015760774, 0.0729925566859993, 0.00048800780868596405, 0), (-0.00008877332173793391, -0.00023370249471645017, 0.03999921877288744, 0), (124.18890485403752, 295.5010636339917, 0.12682771482658484, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0042" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01424908592274221, -0.00541260242269459, 0, 0), (0.02772666901574565, 0.07299255668590358, 0.00048800780868560323, 0), (-0.00008877332173803553, -0.00023370249471653872, 0.03999921877288744, 0), (124.21663905397878, 295.574074724314, 0.1273158476352703, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0043" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014248228080759873, -0.005412276566175933, 0, 0), (0.027726669015771848, 0.07299255668591666, 0.00048800780868560323, 0), (-0.00008877332173807046, -0.00023370249471645172, 0.03999921877288744, 0), (124.24437325392, 295.64708581463634, 0.12780398044395558, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0044" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014247370238777535, -0.005411950709657276, 0, 0), (0.027726669015805217, 0.07299255668594859, 0.00048800780868596405, 0), (-0.00008877332173814811, -0.00023370249471647711, 0.03999921877288744, 0), (124.27210745386127, 295.72009690495867, 0.12829211325264106, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0045" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014246512396795197, -0.005411624853110197, 0, 0), (0.02772666901567227, 0.07299255668592605, 0.000488007808685631, 0), (-0.00008877332173781713, -0.0002337024947166542, 0.03999921877288744, 0), (124.29984165380252, 295.793107995281, 0.12878024606132654, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0046" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014245654554812859, -0.00541129899659154, 0, 0), (0.02772666901570564, 0.072992556685958, 0.00048800780868596405, 0), (-0.00008877332173788969, -0.00023370249471666625, 0.03999921877288744, 0), (124.32757585374378, 295.8661190856034, 0.12926837887001202, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0047" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0142448097703749, -0.005410978100087505, 0, 0), (0.027304099751296874, 0.07188011108421871, 0.0004805703086855351, 0), (-0.00008877332173827629, -0.0002337024947163587, 0.03999921877288744, 0), (124.35509876252397, 295.9385739556049, 0.12975279292869746, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0048" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011705586220244868, -0.004446438506903405, 0, 0), (0.025870215576809748, 0.06810530236739132, 0.0006244566773485893, 0), (-0.00012174417549342717, -0.000320500765014154, 0.0399985306932062, 0), (124.38854055161825, 296.00878311755287, 0.1303251344206426, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0049" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01170477693005978, -0.004446131093089889, 0, 0), (0.026292784841434727, 0.06921774796909451, 0.0006346566773486606, 0), (-0.00012174417549362528, -0.00032050076501379595, 0.039998530693206205, 0), (124.41462955847682, 296.0774631855789, 0.13095486252656222, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0050" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011703967626843337, -0.004445823674274152, 0, 0), (0.02629278484122631, 0.06921774796916828, 0.0006346566773486606, 0), (-0.00012174417549267683, -0.0003205007650141812, 0.03999853069320621, 0), (124.44092984997414, 296.1466994764033, 0.13158969063248188, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0051" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011703158323655316, -0.004445516255486837, 0, 0), (0.026292784841103117, 0.06921774796919206, 0.0006346566773486605, 0), (-0.00012174417549217716, -0.00032050076501447753, 0.039998530693206205, 0), (124.4672301414715, 296.21593576722773, 0.13222451873840155, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0052" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011702349020424663, -0.004445208836727943, 0, 0), (0.02629278484121459, 0.06921774796913892, 0.0006346566773486606, 0), (-0.00012174417549272652, -0.0003205007650143189, 0.03999853069320621, 0), (124.49353043296884, 296.2851720580521, 0.13285934684432119, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0053" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011701539717236642, -0.004444901417997471, 0, 0), (0.026292784841404095, 0.06921774796910075, 0.0006346566773486606, 0), (-0.00012174417549349997, -0.00032050076501386837, 0.0399985306932062, 0), (124.51983072446617, 296.3544083488766, 0.13349417495024082, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0054" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01170073041403441, -0.004444593999210156, 0, 0), (0.026292784841307003, 0.0692177479691092, 0.0006346566773486607, 0), (-0.00012174417549313785, -0.0003205007650141377, 0.039998530693206205, 0), (124.54613101596352, 296.423644639701, 0.13412900305616052, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0055" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011699921110832179, -0.004444286580451262, 0, 0), (0.02629278484136628, 0.0692177479690867, 0.0006346566773486607, 0), (-0.0001217441754934123, -0.0003205007650140334, 0.039998530693206205, 0), (124.57243130746086, 296.4928809305254, 0.13476383116208018, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0056" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011699124797971194, -0.004443984096127451, 0, 0), (0.025870215576761287, 0.06810530236746117, 0.0006244566773486171, 0), (-0.00012174417549304382, -0.00032050076501407394, 0.039998530693206205, 0), (124.59852030783077, 296.56156100101623, 0.13539355926799979, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0057" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016497166852417422, -0.006266549711142488, 0, 0), (0.02325243107755487, 0.06121378635657913, 0.0005612684520498734, 0), (-0.00012174417549314732, -0.00032050076501416143, 0.039998530693206205, 0), (124.6263681355349, 296.62764339180495, 0.1360078260222791, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0058" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016496438116973877, -0.006266272896539249, 0, 0), (0.023675000342134368, 0.06232623195824276, 0.0005714684520499447, 0), (-0.00012174417549333249, -0.00032050076501407085, 0.03999853069320621, 0), (124.64983931761688, 296.68943195911976, 0.13657436590290004, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0059" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01649570936854161, -0.006265996076990632, 0, 0), (0.0236750003421336, 0.06232623195824305, 0.0005714684520499447, 0), (-0.00012174417549332856, -0.0003205007650140724, 0.03999853069320621, 0), (124.67352178433762, 296.75177674923293, 0.13714600578352099, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0060" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016494980620137767, -0.006265719257442015, 0, 0), (0.023675000342097186, 0.06232623195825688, 0.0005714684520499724, 0), (-0.0001217441754931472, -0.00032050076501415905, 0.039998530693206205, 0), (124.69720425105838, 296.8141215393461, 0.1377176456641419, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0061" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016494264862046748, -0.006265447372385324, 0, 0), (0.023252431077665406, 0.06121378635656556, 0.0005612684520499012, 0), (-0.00012174417549363329, -0.0003205007650138461, 0.039998530693206205, 0), (124.72067542665168, 296.87591010912564, 0.13828418554476282, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0062" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009306276625139276, -0.0035350460850906984, 0, 0), (0.023252401309623093, 0.06121370799061345, 0.000561267733512838, 0), (-0.00012174417549249687, -0.00032050076501438554, 0.03999853069320621, 0), (124.7482521844827, 296.93768135082837, 0.13886308280586745, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0063" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009305547890633648, -0.003534769270885363, 0, 0), (0.023674970574472858, 0.06232615359217443, 0.0005714677335129092, 0), (-0.00012174417549408337, -0.00032050076501376304, 0.039998530693206205, 0), (124.77172333679641, 296.99946983977736, 0.13942962196795133, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0064" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009304819143125087, -0.0035344924516493847, 0, 0), (0.02367497057425533, 0.06232615359228008, 0.0005714677335129092, 0), (-0.0001217441754928862, -0.00032050076501409947, 0.039998530693206205, 0), (124.79540577374888, 297.06181455152466, 0.14000126113003525, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0065" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009304090395630737, -0.0035342156324986718, 0, 0), (0.023674970574497675, 0.06232615359218802, 0.0005714677335129092, 0), (-0.00012174417549413243, -0.000320500765013626, 0.039998530693206205, 0), (124.81908821070138, 297.124159263272, 0.14057290029211916, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0066" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009303374638449213, -0.0035339437477546194, 0, 0), (0.023252401309945683, 0.06121370799052474, 0.0005612677335128379, 0), (-0.00012174417549406826, -0.00032050076501361147, 0.039998530693206205, 0), (124.84255935652642, 297.18594775468574, 0.14113943945420304, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0067" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014101336299262357, -0.005356478824722899, 0, 0), (0.02587021557678351, 0.06810530236745813, 0.0006244566773485893, 0), (-0.00012174417549312611, -0.00032050076501400097, 0.039998530693206205, 0), (124.8704072095435, 297.2520300910225, 0.14175370584921435, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0068" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014100527009034636, -0.005356171410880961, 0, 0), (0.02629278484131448, 0.06921774796910637, 0.0006346566773486607, 0), (-0.00012174417549317246, -0.0003205007650141245, 0.03999853069320621, 0), (124.89649621640208, 297.32071015904853, 0.14238343395513395, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0069" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014099717705846615, -0.005355863992122067, 0, 0), (0.026292784841335133, 0.06921774796908234, 0.0006346566773481609, 0), (-0.00012174417549322198, -0.00032050076501389185, 0.039998530693206205, 0), (124.92279650789939, 297.3899464498729, 0.14301826206105336, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0070" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014098908402630173, -0.005355556573363174, 0, 0), (0.026292784841412856, 0.069217747969069, 0.0006346566773486607, 0), (-0.00012174417549362796, -0.00032050076501395153, 0.039998530693206205, 0), (124.94909679939673, 297.4591827406973, 0.14365309016697278, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0071" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014098099099442152, -0.00535524915460428, 0, 0), (0.02629278484144069, 0.06921774796906383, 0.0006346566773486605, 0), (-0.0001217441754937402, -0.0003205007650138837, 0.0399985306932062, 0), (124.97539709089406, 297.5284190315217, 0.14428791827289247, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0072" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01409728979622571, -0.005354941735788543, 0, 0), (0.02629278484126735, 0.06921774796912428, 0.0006346566773486607, 0), (-0.00012174417549295425, -0.0003205007650142074, 0.03999853069320621, 0), (125.00169738239143, 297.59765532234616, 0.1449227463788121, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0073" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014096480493037689, -0.0053546343170296495, 0, 0), (0.026292784841272725, 0.06921774796906, 0.0006346566773481888, 0), (-0.0001217441754930799, -0.00032050076501417515, 0.039998530693206205, 0), (125.02799767388876, 297.66689161317055, 0.14555757448473153, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0074" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014095671189821246, -0.005354326898242334, 0, 0), (0.026292784841253213, 0.06921774796915807, 0.0006346566773486606, 0), (-0.0001217441754928014, -0.0003205007650141338, 0.039998530693206205, 0), (125.0542979653861, 297.73612790399494, 0.14619240259065094, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0075" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014094874876974472, -0.005354024413946945, 0, 0), (0.0258702155767483, 0.06810530236746071, 0.0006244566773485893, 0), (-0.00012174417549299411, -0.0003205007650141018, 0.039998530693206205, 0), (125.08038696575599, 297.80480797448575, 0.14682213069657057, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0076" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011705586220244868, -0.004446438506874983, 0, 0), (0.025870215576693542, 0.06810530236752071, 0.0006244566773485894, 0), (-0.00012174417549261395, -0.00032050076501406185, 0.03999853069320621, 0), (125.11313735106532, 297.8729710475189, 0.14746799156349974, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0077" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011704776930045568, -0.004446131093061467, 0, 0), (0.026292784841304515, 0.06921774796911015, 0.0006346566773486607, 0), (-0.00012174417549312634, -0.00032050076501414213, 0.03999853069320621, 0), (125.13922635792392, 297.94165111554497, 0.14809771966941937, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0078" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011703967626857548, -0.004445823674274152, 0, 0), (0.02629278484117775, 0.06921774796912449, 0.000634656677348161, 0), (-0.00012174417549254747, -0.00032050076501422985, 0.039998530693206205, 0), (125.16552664942124, 298.01088740636936, 0.14873254777533876, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0079" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011703158323655316, -0.004445516255486837, 0, 0), (0.026292784841103117, 0.06921774796919206, 0.0006346566773486605, 0), (-0.00012174417549217716, -0.00032050076501447753, 0.039998530693206205, 0), (125.19182694091857, 298.0801236971937, 0.1493673758812582, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0080" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011702349020467295, -0.004445208836784786, 0, 0), (0.026292784841426498, 0.06921774796906383, 0.0006346566773486884, 0), (-0.00012174417549369646, -0.0003205007650139415, 0.039998530693206205, 0), (125.2181272324159, 298.14935998801815, 0.15000220398717784, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0081" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011701539717279275, -0.004444901418025893, 0, 0), (0.026292784841456075, 0.06921774796904719, 0.0006346566773486606, 0), (-0.00012174417549384468, -0.00032050076501389423, 0.039998530693206205, 0), (125.24442752391325, 298.21859627884254, 0.15063703209309748, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0082" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011700730414077043, -0.0044445939992385775, 0, 0), (0.02629278484134012, 0.06921774796900597, 0.000634656677348161, 0), (-0.00012174417549347403, -0.000320500765014141, 0.039998530693206205, 0), (125.2707278154106, 298.28783256966693, 0.15127186019901692, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0083" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011699921110889022, -0.004444286580451262, 0, 0), (0.026292784841254642, 0.0692177479691291, 0.0006346566773486607, 0), (-0.00012174417549289541, -0.0003205007650142298, 0.039998530693206205, 0), (125.29702810690793, 298.3570688604913, 0.1519066883049363, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0084" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011699124798042249, -0.004443984096155873, 0, 0), (0.02587021557674206, 0.0681053023673886, 0.0006244566773485893, 0), (-0.00012174417549319744, -0.00032050076501437513, 0.039998530693206205, 0), (125.32311710727782, 298.42574893098214, 0.15253641641085594, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0085" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016497166852474265, -0.006266549711142488, 0, 0), (0.023252431077484852, 0.06121378635660572, 0.0005612684520499012, 0), (-0.00012174417549278677, -0.00032050076501431653, 0.039998530693206205, 0), (125.35096493498199, 298.4918313217709, 0.15315068316513622, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0086" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01649643811703072, -0.006266272896567671, 0, 0), (0.023675000342147486, 0.062326231958209355, 0.0005714684520499447, 0), (-0.00012174417549349694, -0.0003205007650141545, 0.0399985306932062, 0), (125.37443611706396, 298.5536198890857, 0.15371722304575716, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0087" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.016495709368598455, -0.006265996077019054, 0, 0), (0.023675000342146715, 0.062326231958209646, 0.0005714684520499447, 0), (-0.00012174417549349301, -0.000320500765014156, 0.03999853069320619, 0), (125.39811858378471, 298.61596467919895, 0.1542888629263781, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0088" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01649498062016619, -0.006265719257470437, 0, 0), (0.023675000342164822, 0.06232623195825961, 0.0005714684520499447, 0), (-0.00012174417549339208, -0.0003205007650139021, 0.039998530693206205, 0), (125.42180105050545, 298.6783094693121, 0.15486050280699906, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0089" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01649426486210359, -0.006265447372385324, 0, 0), (0.023252431077598962, 0.061213786356601595, 0.0005612684520498734, 0), (-0.00012174417549324184, -0.0003205007650139201, 0.039998530693206205, 0), (125.44527222609875, 298.74009803909166, 0.15542704268761995, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0090" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009306276625167698, -0.003535046085147542, 0, 0), (0.02325240130986533, 0.0612137079904538, 0.0005612677335123384, 0), (-0.00012174417549389191, -0.0003205007650138832, 0.03999853069320621, 0), (125.47284898392982, 298.8018692807945, 0.15600593994872533, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0091" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009305547890647858, -0.003534769270913785, 0, 0), (0.023674970574615258, 0.06232615359214336, 0.0005714677335129092, 0), (-0.00012174417549473707, -0.00032050076501339637, 0.039998530693206205, 0), (125.49632013624351, 298.86365776974344, 0.15657247911080896, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0092" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009304819143139298, -0.003534492451649385, 0, 0), (0.02367497057422194, 0.06232615359228737, 0.0005714677335124374, 0), (-0.00012174417549263245, -0.00032050076501392085, 0.03999853069320621, 0), (125.52000257319597, 298.92600248149074, 0.15714411827289262, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0093" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009304090395616527, -0.0035342156324134066, 0, 0), (0.023674970574022482, 0.0623261535923455, 0.0005714677335129092, 0), (-0.00012174417549176746, -0.0003205007650146428, 0.039998530693206205, 0), (125.54368501014844, 298.9883471932381, 0.15771575743497632, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0094" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.009303374638449213, -0.0035339437476977764, 0, 0), (0.023252401309596375, 0.06121370799058978, 0.000561267733512366, 0), (-0.00012174417549237217, -0.00032050076501430157, 0.039998530693206205, 0), (125.56715615597346, 299.05013568465176, 0.15828229659705995, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0095" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014101336299262357, -0.005356478824694477, 0, 0), (0.02587021557665053, 0.06810530236746942, 0.0006244566773485892, 0), (-0.00012174417549262284, -0.0003205007650143766, 0.039998530693206205, 0), (125.59500400899057, 299.1162180209885, 0.15889656299207147, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0096" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014100527009077268, -0.005356171410909383, 0, 0), (0.026292784841374574, 0.06921774796910657, 0.0006346566773486606, 0), (-0.00012174417549337992, -0.000320500765013939, 0.039998530693206205, 0), (125.62109301584914, 299.18489808901455, 0.15952629109799113, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0097" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014099717705846615, -0.005355863992122067, 0, 0), (0.026292784841319847, 0.06921774796904209, 0.0006346566773481888, 0), (-0.00012174417549329812, -0.0003205007650140923, 0.039998530693206205, 0), (125.64739330734648, 299.254134379839, 0.16016111920391052, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0098" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014098908402658594, -0.005355556573334752, 0, 0), (0.026292784841254035, 0.06921774796915775, 0.0006346566773486884, 0), (-0.00012174417549281053, -0.0003205007650141464, 0.03999853069320621, 0), (125.67369359884381, 299.32337067066334, 0.1607959473098299, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0099" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014098099099456363, -0.00535524915460428, 0, 0), (0.026292784841415735, 0.0692177479690679, 0.0006346566773486607, 0), (-0.00012174417549364129, -0.00032050076501394644, 0.039998530693206205, 0), (125.69999389034115, 299.3926069614878, 0.1614307754157496, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0100" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014097289796254131, -0.005354941735845387, 0, 0), (0.026292784841464936, 0.06921774796904923, 0.0006346566773486606, 0), (-0.00012174417549386909, -0.00032050076501385986, 0.039998530693206205, 0), (125.72629418183851, 299.4618432523122, 0.16206560352166927, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0101" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014096480493037689, -0.0053546343170296495, 0, 0), (0.026292784841272725, 0.06921774796906, 0.000634656677348161, 0), (-0.00012174417549307457, -0.00032050076501416116, 0.039998530693206205, 0), (125.75259447333582, 299.53107954313657, 0.16270043162758865, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0102" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014095671189849668, -0.005354326898327599, 0, 0), (0.026292784841563353, 0.06921774796901184, 0.0006346566773486607, 0), (-0.00012174417549432483, -0.0003205007650136868, 0.039998530693206205, 0), (125.77889476483317, 299.60031583396096, 0.1633352597335081, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0103" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.014094874876988683, -0.005354024413975367, 0, 0), (0.025870215576837875, 0.06810530236740366, 0.0006244566773485893, 0), (-0.00012174417549348761, -0.00032050076501402276, 0.039998530693206205, 0), (125.80498376520305, 299.6689959044518, 0.16396498783942773, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0104" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01110650728020346, -0.0042188747080444955, 0, 0), (0.02493245524788671, 0.06563657725980522, 0.0006971092871072005, 0), (-0.00014101856646641566, -0.0003712420594327311, 0.03999802861513577, 0), (125.83697459889504, 299.73606405965495, 0.16464935319312968, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0105" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011105603429285793, -0.004218531374760914, 0, 0), (0.02535502451250318, 0.0667490228614548, 0.0007089242871078649, 0), (-0.00014101856646695385, -0.00037124205943285846, 0.03999802861513577, 0), (125.86212589270525, 299.80227538461355, 0.1653525685516653, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0106" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.01110469956330462, -0.00421818803576457, 0, 0), (0.025355024512615475, 0.06674902286137294, 0.0007089242871073099, 0), (-0.0001410185664676128, -0.00037124205943249363, 0.03999802861513577, 0), (125.88748847115525, 299.8690429323702, 0.16606169141020094, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0107" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011103795697309238, -0.004217844696739803, 0, 0), (0.025355024512621654, 0.06674902286137599, 0.0007089242871073098, 0), (-0.00014101856646762725, -0.0003712420594324582, 0.039998028615135774, 0), (125.91285104960525, 299.9358104801267, 0.1667708142687363, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0108" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011102891831328066, -0.004217501357715037, 0, 0), (0.025355024512597676, 0.0667490228613851, 0.0007089242871073098, 0), (-0.00014101856646749392, -0.0003712420594325088, 0.039998028615135774, 0), (125.93821362805525, 300.0025780278833, 0.16747993712727166, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0109" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011101987965346893, -0.00421715801869027, 0, 0), (0.02535502451259257, 0.06674902286144388, 0.0007089242871078649, 0), (-0.000141018566467366, -0.00037124205943257375, 0.03999802861513577, 0), (125.96357620650528, 300.0693455756399, 0.16818905998580735, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0110" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.011101099144013915, -0.004216820394475462, 0, 0), (0.02493245524804929, 0.06563657725970425, 0.0006971092871072282, 0), (-0.00014101856646748807, -0.0003712420594325625, 0.039998028615135774, 0), (125.98872749280068, 300.13555690345305, 0.16889227534434295, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0111" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012377275670047538, -0.004701583851868918, 0, 0), (0.024932455248067687, 0.06563657725976489, 0.0006971092871077833, 0), (-0.00014101856646745045, -0.0003712420594325325, 0.03999802861513577, 0), (126.01516642184492, 300.2032344198512, 0.16961363890741565, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0112" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012376371819129872, -0.004701240518556915, 0, 0), (0.025355024512532194, 0.06674902286143299, 0.0007089242871073098, 0), (-0.0001410185664670447, -0.0003712420594325514, 0.03999802861513577, 0), (126.04031771565514, 300.2694457448098, 0.17031685426595128, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0113" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012375467953120278, -0.00470089717956057, 0, 0), (0.025355024512689683, 0.06674902286135555, 0.0007089242871078649, 0), (-0.0001410185664680961, -0.0003712420594325826, 0.039998028615135774, 0), (126.06568029410516, 300.33621329256636, 0.17102597712448692, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0114" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012374564087153317, -0.004700553840507382, 0, 0), (0.025355024512516398, 0.0667490228614444, 0.0007089242871073098, 0), (-0.0001410185664669369, -0.0003712420594325623, 0.03999802861513577, 0), (126.09104287255515, 300.402980840323, 0.1717350999830226, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0115" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012373660221157934, -0.004700210501511037, 0, 0), (0.02535502451266554, 0.06674902286142155, 0.0007089242871078649, 0), (-0.00014101856646775193, -0.0003712420594323972, 0.03999802861513577, 0), (126.11640545100519, 300.4697483880796, 0.17244422284155825, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0116" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012372756355190972, -0.004699867162457849, 0, 0), (0.025355024512454482, 0.06674902286141106, 0.0007089242871073098, 0), (-0.00014101856646680244, -0.00037124205943292953, 0.03999802861513577, 0), (126.14176802945518, 300.5365159358362, 0.17315334570009389, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0117" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.012371867533829572, -0.004699529538271463, 0, 0), (0.024932455248143606, 0.06563657725973605, 0.0006971092871077833, 0), (-0.00014101856646787984, -0.0003712420594323695, 0.03999802861513578, 0), (126.16691931575059, 300.6027272636493, 0.17385656105862954, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0118" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004140529129358583, -0.0015728053096211172, 0, 0), (0.024932455247742936, 0.06563657725988825, 0.0006971092871077833, 0), (-0.00014101856646561364, -0.0003712420594332302, 0.03999802861513577, 0), (126.19579000954315, 300.66948105933716, 0.17457792462170085, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0119" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004139625278426706, -0.0015724619763659575, 0, 0), (0.025355024512932763, 0.06674902286122938, 0.0007089242871073098, 0), (-0.0001410185664694625, -0.00037124205943191906, 0.03999802861513577, 0), (126.22094130335336, 300.73569238429576, 0.17528113998023642, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0120" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004138721412459745, -0.0015721186373127694, 0, 0), (0.02535502451242195, 0.06674902286151409, 0.0007089242871078649, 0), (-0.00014101856646639712, -0.0003712420594329118, 0.039998028615135774, 0), (126.24630388180336, 300.80245993205233, 0.17599026283877206, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0121" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004137817546450151, -0.0015717752982595812, 0, 0), (0.025355024512096074, 0.06674902286159866, 0.0007089242871073098, 0), (-0.0001410185664646191, -0.00037124205943347277, 0.039998028615135774, 0), (126.27166646025339, 300.86922747980896, 0.17669938569730775, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0122" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004136913680468979, -0.0015714319592916581, 0, 0), (0.025355024512836718, 0.06674902286132811, 0.0007089242871078649, 0), (-0.0001410185664688089, -0.00037124205943215373, 0.03999802861513577, 0), (126.29702903870339, 300.9359950275656, 0.1774085085558434, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0123" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004136009814516228, -0.0015710886202668914, 0, 0), (0.025355024512597683, 0.06674902286135127, 0.0007089242871073097, 0), (-0.0001410185664676188, -0.0003712420594326493, 0.03999802861513577, 0), (126.3223916171534, 301.00276257532215, 0.17811763141437903, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0124" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.004135120993140617, -0.0015707509960520838, 0, 0), (0.024932455248354465, 0.06563657725962754, 0.0006971092871077833, 0), (-0.00014101856646917918, -0.00037124205943203653, 0.03999802861513577, 0), (126.34754290344883, 301.06897390313526, 0.17882084677291465, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0125" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0030903515051079467, -0.0011738889170942457, 0, 0), (0.024881726644691814, 0.06550303036887303, 0.0006956909197607941, 0), (-0.00014101856646639205, -0.0003712420594329469, 0.03999802861513576, 0), (126.37279599337828, 301.13702545954203, 0.17954150115231252, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0126" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.003089449462038374, -0.0011735462705360078, 0, 0), (0.025304295909567266, 0.06661547597042425, 0.0007075059197608757, 0), (-0.0001410185664682589, -0.0003712420594322169, 0.03999802861513577, 0), (126.39789655768136, 301.20310323795314, 0.18024329814350137, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0127" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0030885474039479277, -0.0011732036182365846, 0, 0), (0.025304295909234373, 0.06661547597054529, 0.0007075059197608757, 0), (-0.0001410185664664237, -0.00037124205943294417, 0.03999802861513577, 0), (126.42320840662424, 301.26973723916217, 0.18095100263469033, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0128" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.00308764534582906, -0.001172860965965583, 0, 0), (0.025304295909612414, 0.06661547597031103, 0.0007075059197603206, 0), (-0.00014101856646875526, -0.00037124205943223033, 0.03999802861513576, 0), (126.4485202555671, 301.33637124037114, 0.18165870712587903, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0129" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.003086743287695981, -0.0011725183136377382, 0, 0), (0.025304295909082425, 0.0666154759706084, 0.0007075059197608757, 0), (-0.0001410185664655569, -0.0003712420594332433, 0.03999802861513577, 0), (126.47383210451, 301.40300524158016, 0.18236641161706768, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0130" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.003085841229605535, -0.0011721756613951584, 0, 0), (0.025304295909821473, 0.06661547597032229, 0.0007075059197608757, 0), (-0.00014101856646969553, -0.0003712420594317012, 0.03999802861513577, 0), (126.49914395345287, 301.4696392427892, 0.18307411610825663, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def Cube "C_0131" (
+                    prepend apiSchemas = ["PhysicsCollisionAPI"]
+                )
+                {
+                    uniform token purpose = "guide"
+                    double size = 1
+                    matrix4d xformOp:transform = ( (0.0030849542161490717, -0.0011718387239056938, 0, 0), (0.024881726645203238, 0.06550303036867876, 0.0006956909197607941, 0), (-0.00014101856646929058, -0.00037124205943184604, 0.03999802861513577, 0), (126.52424451024118, 301.5357170240547, 0.18377591309944558, 1) )
+                    uniform token[] xformOpOrder = ["xformOp:transform"]
+                }
+
+                def "Koncowki"
+                {
+                    def Cube "C_0000" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.007734144221387851, -0.002937861977756029, 0, 0), (0.00033379594279814615, 0.0008787431069470684, 0.00000587503051685534, 0), (-0.00008877332174104545, -0.0002337024947241847, 0.03999921877288738, 0), (123.10170700730643, 292.71380007871386, 0.10812973437881473, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0001" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.007715208726992273, -0.002930669214435966, 0, 0), (0.00023437134821692018, 0.0006170003295537865, 0.000004125091549761484, 0), (-0.00008877332173756312, -0.00023370249471350046, 0.03999921877288745, 0), (123.27881205618576, 293.18001401597223, 0.11124673434829858, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0002" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.00879351867510536, -0.0033402718422337325, 0, 0), (0.00033379594281923985, 0.0008787431069958992, 0.000005875030516827584, 0), (-0.00008877332173619938, -0.00023370249470964523, 0.03999921877288748, 0), (123.28697050537524, 293.17828421987207, 0.11125473437881503, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0003" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.008779093100201862, -0.003334792199353842, 0, 0), (0.00024502262103710164, 0.0006450406121727742, 0.000004312561032920881, 0), (-0.00008877332173707494, -0.00023370249471465218, 0.03999921877288745, 0), (123.46407862493123, 293.6445130338321, 0.11437182808304087, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0004" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.015150020764991723, -0.005754828031854231, 0, 0), (0.00033379594282620633, 0.0008787431070216746, 0.000005875030516827584, 0), (-0.00008877332173303386, -0.0002337024947032892, 0.03999921877288753, 0), (123.46771333299793, 293.64448556534353, 0.11437973437881463, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0005" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.015135595759161902, -0.005749348605235127, 0, 0), (0.00017169951711183584, 0.0004520119863112334, 0.0000030220256551360958, 0), (-0.00008877332173846662, -0.0002337024947153123, 0.03999921877288744, 0), (123.6448474625485, 294.1107828534418, 0.11749728588124556, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0006" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.007961845163293901, -0.0030243555729896343, 0, 0), (0.0000404434329627605, 0.00010647040116491604, 7.118313089249373e-7, 0), (-0.000029328668753210074, -0.00007720994235732841, 0.013214824168831551, 0), (123.64860301131891, 294.10986440262025, 0.1308929750812386, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0007" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.007961826144196493, -0.0030243483484468925, 0, 0), (0.0002604728388789815, 0.0006857144811062335, 0.000004584495139070555, 0), (-0.00008877332173995035, -0.0002337024947206458, 0.03999921877288741, 0), (123.64881608096186, 294.11042529595005, 0.11750400464650351, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0008" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.007959357826024416, -0.0030234107426849732, 0, 0), (0.00024502262105084363, 0.0006450406122067722, 0.00000431256103361477, 0), (-0.00008877332174690345, -0.00023370249473973705, 0.03999921877288728, 0), (123.69279709902357, 294.2262049400671, 0.1182780780830399, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0009" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.012458191257650242, -0.00473232013263214, 0, 0), (0.00033379594282717615, 0.0008787431070213063, 0.0000058750305171884065, 0), (-0.00008877332173874368, -0.00023370249471754378, 0.039999218772887424, 0), (123.69549574757885, 294.2265330395083, 0.11828598437881488, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0010" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.012445760733882594, -0.0047275983221481965, 0, 0), (0.000245022621058388, 0.00064504061222693, 0.000004312561033281703, 0), (-0.00008877332173724297, -0.0002337024947144126, 0.03999921877288745, 0), (123.91699039739686, 294.80961576197126, 0.12218432808304035, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0011" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.01694459416549421, -0.006436507712123785, 0, 0), (0.00033379594282837506, 0.0008787431070208508, 0.000005875030516827584, 0), (-0.00008877332173361063, -0.00023370249470307014, 0.039999218772887535, 0), (123.91968904595208, 294.8099438614125, 0.12219223437881502, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0012" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.016939638823160408, -0.00643462539503048, 0, 0), (0.00017190150998378718, 0.0004525437478505249, 0.0000030255808639023662, 0), (-0.00008877332173579451, -0.00023370249470901038, 0.039999218772887486, 0), (124.00804328409924, 295.0425356230111, 0.12374728410364152, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0013" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009756916753673295, -0.0037062244936691973, 0, 0), (0.00004032223566730785, 0.00010615134010363972, 7.096981558818438e-7, 0), (-0.00002924787318128865, -0.00007699724189381445, 0.013178419542142755, 0), (124.01180331860648, 295.04161546825503, 0.1371611763280068, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0014" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009756906267782028, -0.003706220510565572, 0, 0), (0.0002606748317682246, 0.0006862462426835726, 0.000004588050348169892, 0), (-0.00008877332174043269, -0.00023370249471985218, 0.03999921877288742, 0), (124.01201638398283, 295.0421763632055, 0.12375400286889968, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0015" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009752800200828915, -0.003704660795932568, 0, 0), (0.0002450226210409143, 0.000645040612171326, 0.000004312561032893125, 0), (-0.00008877332173788498, -0.00023370249471262345, 0.039999218772887465, 0), (124.14477337749057, 295.39166302132264, 0.12609057808304086, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0016" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014251645959802772, -0.005413574868384785, 0, 0), (0.00033379594282382955, 0.0008787431070225775, 0.0000058750305171884065, 0), (-0.00008877332173785363, -0.00023370249471788191, 0.03999921877288743, 0), (124.14747201988212, 295.3919911231051, 0.12609848437881524, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0017" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014244796580086927, -0.0054109730896811925, 0, 0), (0.00023437134821625876, 0.0006170003295540377, 0.000004125091549761484, 0), (-0.0000887733217373126, -0.00023370249471359566, 0.03999921877288746, 0), (124.36895855349174, 295.9750608854426, 0.12999673434829892, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0018" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.01170638216112252, -0.004446740849914477, 0, 0), (0.00030082508908246407, 0.0007919448367495443, 0.0000072613324398063126, 0), (-0.00012174417549423522, -0.0003205007650161792, 0.039998530693206184, 0), (124.37533111363832, 295.9740094702162, 0.13000629389104537, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0019" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.01169911135758639, -0.004443978990707365, 0, 0), (0.0001790809135123059, 0.00047144407153582897, 0.000004322664876599269, 0), (-0.00012174417548752224, -0.00032050076500009537, 0.03999853069320634, 0), (124.61166848247275, 296.5961745465893, 0.13571093046381727, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0020" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.01649788231904381, -0.006266821485525043, 0, 0), (0.00030082508909159706, 0.0007919448367744967, 0.000007261332439806311, 0), (-0.0001217441754902951, -0.0003205007650061744, 0.03999853069320628, 0), (124.6144676300417, 296.5963154871894, 0.1357205796053312, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0021" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.016494255065595098, -0.006265443651102487, 0, 0), (0.00010594152499271104, 0.0002788990904036638, 0.000002557222319732322, 0), (-0.00007299054941361752, -0.0001921531509096381, 0.023980734349389538, 0), (124.73245376071479, 296.90691745108774, 0.14657797807856043, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0022" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.00930700098450643, -0.003535321237450262, 0, 0), (0.00006958659751786038, 0.00018319198966888534, 0.0000016796850940969945, 0), (-0.000048755414874347424, -0.00012835232324257914, 0.01601838404095275, 0), (124.73619957580095, 296.9059530364404, 0.150563119250642, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0023" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009306991903329731, -0.0035353177878789666, 0, 0), (0.0001789898191070573, 0.000471204258615539, 0.000004320466035129256, 0), (-0.00012168643082696056, -0.0003203487478083507, 0.03997955892871258, 0), (124.73641264047492, 296.90651393165757, 0.13858679445748043, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0024" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009303361278611533, -0.003533938672859449, 0, 0), (0.0001790809135218432, 0.0004714440715660259, 0.00000432266487709887, 0), (-0.00012174417549281187, -0.0003205007650174805, 0.039998530693206184, 0), (124.8543986239946, 297.2171155030856, 0.1414252161781025, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0025" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014102132240097376, -0.0053567811677339705, 0, 0), (0.0003008250890620585, 0.0007919448366950539, 0.000007261332439334467, 0), (-0.00012174417549478955, -0.0003205007650173264, 0.03999853069320618, 0), (124.85719777156356, 297.21725644368576, 0.14143486531961688, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0026" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014094862711829137, -0.005354019792946474, 0, 0), (0.00015290520781999009, 0.00040253454329506797, 0.0000036908342622155037, 0), (-0.00010429775455670036, -0.00027457174020264965, 0.034266583350707945, 0), (125.09351332869704, 297.83936410102444, 0.15000515964833006, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0027" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.011706382093748857, -0.004446740824334938, 0, 0), (0.00025705412336016756, 0.0006767144535071554, 0.000006204786477309598, 0), (-0.00012174417549700906, -0.00032050076502256194, 0.03999853069320612, 0), (125.09994979860191, 297.83825501536097, 0.1471496793068833, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0028" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.011699111357657443, -0.004443978990764208, 0, 0), (0.00017908091353401872, 0.0004714440715898227, 0.000004322664877126625, 0), (-0.00012174417548904316, -0.0003205007650019463, 0.03999853069320632, 0), (125.33626528191978, 298.4603624765552, 0.1528537876066732, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0029" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.016497882319086443, -0.006266821485553464, 0, 0), (0.00030082508906201374, 0.0007919448366950709, 0.000007261332439306712, 0), (-0.0001217441754943061, -0.00032050076501610833, 0.039998530693206184, 0), (125.33906442948879, 298.4605034171554, 0.15286343674818817, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0030" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.01649425506562352, -0.00626544365115933, 0, 0), (0.00010594152503829841, 0.0002788990905216263, 0.000002557222320703767, 0), (-0.00007299054942707228, -0.00019215315094364655, 0.023980734354711205, 0), (125.45705056016189, 298.7711053810538, 0.16372083521875724, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0031" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009307000984520641, -0.0035353212374502614, 0, 0), (0.00006958659751597559, 0.0001831919896642032, 0.000001679685093597394, 0), (-0.00004875541484483975, -0.00012835232316509395, 0.016018384035631474, 0), (125.46079637524805, 298.7701409664064, 0.16770597639616047, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0032" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009306991903343942, -0.00353531778793581, 0, 0), (0.00017898981915244854, 0.0004712042587281779, 0.000004320466036100701, 0), (-0.00012168643085108335, -0.0003203487478671941, 0.03997955893677057, 0), (125.46100943992202, 298.7707018616237, 0.15572965159630905, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0033" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.009303361278625744, -0.0035339386729162925, 0, 0), (0.00017908091350345994, 0.0004714440715107674, 0.000004322664876627025, 0), (-0.0001217441754951178, -0.0003205007650188853, 0.03999853069320616, 0), (125.57899542344164, 299.0813034330517, 0.15856807332095943, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0034" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014102132240140008, -0.0053567811677339705, 0, 0), (0.00030082508905947183, 0.0007919448366906385, 0.000007261332439306711, 0), (-0.00012174417549472772, -0.00032050076501813254, 0.03999853069320617, 0), (125.58179457101065, 299.08144437365183, 0.158577722462474, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0035" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.014094862711829137, -0.005354019792918052, 0, 0), (0.00015290520782871555, 0.0004025345433201752, 0.0000036908342627151036, 0), (-0.00010429775457917595, -0.0002745717402632759, 0.03426658335572714, 0), (125.81811012814411, 299.7035520309906, 0.16714801678867733, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0036" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.011107395626140715, -0.004219212151724605, 0, 0), (0.0002377797324156001, 0.0006259731591686826, 0.000006648300702738475, 0), (-0.00014101856646278155, -0.0003712420594193368, 0.03999802861513591, 0), (125.82424624316425, 299.7025570369667, 0.16429348188947515, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0037" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.011101083577216286, -0.004216814481310394, 0, 0), (0.00016751563839046847, 0.00044099760862267075, 0.0000046837227257179315, 0), (-0.00011403505963872242, -0.00030020593350573805, 0.03234451812290438, 0), (126.00140678834151, 300.16893608606836, 0.17307391960512575, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0038" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.012378164093973965, -0.004701921325136027, 0, 0), (0.0002815506980762769, 0.0007412035422477536, 0.000007872133108210999, 0), (-0.00014101856647253405, -0.00037124205944545505, 0.03999802861513564, 0), (126.00241618059232, 300.1696697819863, 0.16925715568755884, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0039" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.012371854096528523, -0.004699524434045088, 0, 0), (0.00012977648789563317, 0.00034164643591876883, 0.000003628539350097881, 0), (-0.00008887769254498753, -0.00023397725877046836, 0.02520896771679296, 0), (126.17956716196788, 300.63602365674535, 0.1816054529307799, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0040" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.00518632935748542, -0.001970058921500595, 0, 0), (0.000034188148276924605, 0.00009000289034584852, 9.558976615808845e-7, 0), (-0.00002515736710584543, -0.00006622867476405312, 0.007135550408326269, 0), (126.18330247518753, 300.6350341999014, 0.19064703810181097, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0041" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.0041414298457311816, -0.0015731474522624467, 0, 0), (0.0000342774405356897, 0.00009023795898192666, 9.583942656710143e-7, 0), (-0.000025216890393545837, -0.00006638537432849623, 0.007152433390046503, 0), (126.1828582246775, 300.6354385126727, 0.1906407821449673, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0042" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.004141417440933992, -0.0015731427402272402, 0, 0), (0.000218505364976182, 0.000575231926709519, 0.0000061093910601328636, 0), (-0.00014101856645976933, -0.000371242059412636, 0.039998028615135975, 0), (126.18307129101328, 300.6359994072586, 0.17422232277286845, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0043" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.004135105426385621, -0.001570745082887015, 0, 0), (0.00016751563837842065, 0.00044099760859342744, 0.000004683722725745687, 0), (-0.00011403505965429004, -0.0003002059335484047, 0.03234451812511909, 0), (126.36022219898962, 301.1023530857506, 0.18300249103258984, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0044" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.0030912381229484254, -0.0011742257042897108, 0, 0), (0.0002815506980711226, 0.0007412035422497115, 0.000007872133108210999, 0), (-0.00014101856646995246, -0.00037124205944643566, 0.03999802861513564, 0), (126.3600711173303, 301.10352759477956, 0.17918572711612915, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+
+                    def Cube "C_0045" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        double size = 1
+                        matrix4d xformOp:transform = ( (0.0030849386511704324, -0.0011718328114511678, 0, 0), (0.00016751563839310308, 0.00044099760862167, 0.000004683722726273043, 0), (-0.00011403505967004519, -0.0003002059335827948, 0.03234451812744651, 0), (126.5368984414795, 301.56902943322496, 0.18795684817428318, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,58 @@
+{
+  "segment_id": "base-h-west-road-001",
+  "final_relative_directory": "streets/hessstrasse/road/segments/base-h-west-road-001",
+  "source_prim": "/World/Siec/Road/H_west_road_001",
+  "standalone_prim": "/World/Network/Road/H_west_road_001",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      75.42527770996094,
+      410.1703186035156,
+      -0.17526587843894958
+    ],
+    [
+      82.71195983886719,
+      420.29766845703125,
+      -0.14235253632068634
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/H_west_road_001",
+  "main_scene_prim": "/World/Network/Road/H_west_road_001",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2
+    },
+    "composition_layers": [
+      "streets/hessstrasse/road/segments/base-h-west-road-001/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/hessstrasse/road/segments/base-h-west-road-001/elements/geometry_labels-8900065e2e.usdc",
+      "streets/hessstrasse/road/segments/base-h-west-road-001/elements/assignments-a5e0297fc8.usdc",
+      "streets/hessstrasse/road/segments/base-h-west-road-001/elements/geometry-98cfb47894.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 78,
+      "sidewalk_collision": 32,
+      "curb_collision": 24
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

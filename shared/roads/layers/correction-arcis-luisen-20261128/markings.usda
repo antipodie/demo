@@ -1,0 +1,62 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-008/elements/markings-f521c77742.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-014/elements/markings-f521c77742.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-015/elements/markings-f521c77742.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-008/elements/markings-f521c77742.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-009/elements/markings-f521c77742.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-007/elements/markings-f521c77742.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "ArcisLuisenCzyste20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/ArcisLuisenCzyste20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/ArcisLuisenCzyste20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_000_005"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-17.013811, 131.58711, 0.4282152), (-16.584103, 132.41518, 0.43312836)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "Continuous white parking edge visible across both gaps in 2024 photomesh; endpoint and elevation fitted to existing line."
+            custom string marking:source = "2024_point_cloud_photomesh"
+            point3f[] points = [(-16.883135, 131.58711, 0.431659), (-16.926695, 131.60385, 0.43214878), (-16.970253, 131.62059, 0.43263856), (-17.013811, 131.63734, 0.43312836), (-16.783459, 131.84639, 0.4305111), (-16.827017, 131.86313, 0.4309559), (-16.870575, 131.87987, 0.4314475), (-16.914135, 131.89662, 0.4319859), (-16.68378, 132.10567, 0.42936313), (-16.727339, 132.1224, 0.42980978), (-16.770897, 132.13916, 0.43030325), (-16.814457, 132.1559, 0.4308435), (-16.584103, 132.36494, 0.4282152), (-16.62766, 132.38168, 0.4287105), (-16.67122, 132.39844, 0.42920578), (-16.714779, 132.41518, 0.4297011)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

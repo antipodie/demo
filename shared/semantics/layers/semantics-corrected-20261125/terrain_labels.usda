@@ -1,0 +1,590 @@
+#usda 1.0
+
+over "World"
+{
+    over "AudimaxNowyPlac"
+    {
+        over "TrawnikBokEikon" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikDolBokEikon" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKontaktMur_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKontaktMur_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKontaktMur_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKontaktMur_6" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKontaktMur_8" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_10_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_10_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_11_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_11_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_2_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_2_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_3_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_3_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_4_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_4_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_5_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_5_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_6_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_6_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_7_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_7_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_8_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_8_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_9_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikKrawedz_9_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPasekEikon" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyPas_6" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyStyk_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyStyk_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyStyk_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPoludniowyStyk_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzedKrawedzia_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzedKrawedzia_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzedKrawedzia_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzedKrawedzia_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyLukuEikon_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyLukuEikon_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyLukuEikon_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyLukuEikon_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyLukuEikon_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikPrzyWienandsbau" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikTylEikon_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikTylEikon_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWciecieWienandsbau_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_0_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_0_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_0_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_1_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_1_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_1_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_2_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_2_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_2_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_3_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_3_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikWschodni_3_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikZachodni_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+
+        over "TrawnikZachodni_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 57
+            token[] semantics:labels:class = ["grass"]
+        }
+    }
+
+    over "PoprawioneObszary"
+    {
+        over "NeuePinakothek"
+        {
+            over "RoofSurface" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+            )
+            {
+                custom int semantic:classId = 4
+                token[] semantics:labels:class = ["roof"]
+            }
+
+            over "WallSurface" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+            )
+            {
+                custom int semantic:classId = 3
+                token[] semantics:labels:class = ["wall"]
+            }
+        }
+    }
+}
+

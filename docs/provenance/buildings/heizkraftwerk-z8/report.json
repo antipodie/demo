@@ -1,0 +1,157 @@
+{
+  "name": "Heizkraftwerk / Dieter-Thoma-Labor (Z8)",
+  "code": "0508",
+  "citygml": "DEBY_LOD2_4906967",
+  "osm": "way/31095013",
+  "scan_points_sampled": 3205696,
+  "roof_fits": [
+    {
+      "area_m2": 57.11,
+      "inliers": 91226,
+      "median_m": 0.011394110013331016
+    },
+    {
+      "area_m2": 6.15,
+      "inliers": 4149,
+      "median_m": 0.035375630309044226
+    },
+    {
+      "area_m2": 7.74,
+      "inliers": 3602,
+      "median_m": 0.024104114311239044
+    },
+    {
+      "area_m2": 29.61,
+      "inliers": 5703,
+      "median_m": 0.01887351695926398
+    },
+    {
+      "area_m2": 213.23,
+      "inliers": 39559,
+      "median_m": 0.022490054372070745
+    },
+    {
+      "area_m2": 119.62,
+      "inliers": 55271,
+      "median_m": 0.016493449142963357
+    },
+    {
+      "area_m2": 6.36,
+      "inliers": 3738,
+      "median_m": 0.0345803232996289
+    },
+    {
+      "area_m2": 493.9,
+      "inliers": 55664,
+      "median_m": 0.0391499281951031
+    },
+    {
+      "area_m2": 265.36,
+      "inliers": 254684,
+      "median_m": 0.013680333077061846
+    },
+    {
+      "area_m2": 63.7,
+      "inliers": 4891,
+      "median_m": 0.051689123377101964
+    },
+    {
+      "area_m2": 6.67,
+      "inliers": 2946,
+      "median_m": 0.020996546321988774
+    },
+    {
+      "area_m2": 399.48,
+      "inliers": 30805,
+      "median_m": 0.024573606029903772
+    },
+    {
+      "area_m2": 59.11,
+      "inliers": 37927,
+      "median_m": 0.013900918934234952
+    },
+    {
+      "area_m2": 17.28,
+      "inliers": 6323,
+      "median_m": 0.026066417047218238
+    },
+    {
+      "area_m2": 7.53,
+      "inliers": 4358,
+      "median_m": 0.027487994668376814
+    },
+    {
+      "area_m2": 85.74,
+      "inliers": 16942,
+      "median_m": 0.015032927797847151
+    },
+    {
+      "area_m2": 399.95,
+      "inliers": 256552,
+      "median_m": 0.014803048488997383
+    },
+    {
+      "area_m2": 6.36,
+      "inliers": 1005,
+      "median_m": 0.039187028989303485
+    },
+    {
+      "area_m2": 53.01,
+      "inliers": 1371,
+      "median_m": 0.01949328201248335
+    },
+    {
+      "area_m2": 6.36,
+      "inliers": 2113,
+      "median_m": 0.025670183856611573
+    },
+    {
+      "area_m2": 205.87,
+      "inliers": 98387,
+      "median_m": 0.021180892570939136
+    },
+    {
+      "area_m2": 7.83,
+      "inliers": 1677,
+      "median_m": 0.02249949009680563
+    },
+    {
+      "area_m2": 50.12,
+      "inliers": 8187,
+      "median_m": 0.01727894626895221
+    }
+  ],
+  "roof_grid_cells_using_nearest_plane": 1492,
+  "osm_lab": "way/264566973",
+  "separation_from_other_building_m": 3.0726131554584732,
+  "limitations": [
+    "The west gable and south industrial glazing are checked against the TUM photographs. Less visible service elevations, some lab windows and roof equipment are approximate.",
+    "The exterior assets preserve the measured separation. An enclosed connector could not be verified in lower scan sections. Materials use procedural textures adjusted with scan colors and available photographs."
+  ],
+  "sources": {
+    "scan": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml_tile": "690_5334.gml",
+    "osm": "https://www.openstreetmap.org/way/31095013",
+    "courtyard_photo": "https://www.arc.ed.tum.de/en/arc/about-us/",
+    "photos": "https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/ideen-fuer-das-heizkraftwerk",
+    "architecture": "https://www.arc.ed.tum.de/ud/archiv/thesis-ba-interventionsklasse/kepos-garten-aus-beton/",
+    "laboratory": "https://www.cee.ed.tum.de/en/wb/labore/dieter-thoma-labor/geschichte/",
+    "context": "https://mediatum.ub.tum.de/doc/1429667/976129001221.pdf"
+  },
+  "semantic_counts": {
+    "building": 1,
+    "university_laboratory": 1,
+    "wall": 29,
+    "window": 120,
+    "balcony": 5,
+    "industrial_glazing": 10,
+    "door": 2,
+    "loading_platform": 1,
+    "roof": 1,
+    "roof_pitch": 16,
+    "flat_roof": 7,
+    "skylight": 90,
+    "chimney": 5
+  },
+  "mesh_prims": 0
+}

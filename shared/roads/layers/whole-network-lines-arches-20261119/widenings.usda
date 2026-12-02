@@ -1,0 +1,148 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-015/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-017/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-018/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-019/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-019/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-020/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-021/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-022/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-023/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-024/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-south-road-000/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-south-road-001/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-002/elements/widenings-71dfa8eb14.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-west-road-003/elements/widenings-71dfa8eb14.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Poszerzenia"
+    {
+        def NurbsPatch "Theresien_north_entrance_west_T_main_north_014_walk"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(176.12242, 244.77916, 0.08838234), (178.05334, 248.07245, 0.08943507)]
+            point3f[] points = [(176.12242, 245.081, 0.08838234), (177.25874, 248.07245, 0.08838234), (176.18863, 245.05585, 0.08846558), (177.32495, 248.0473, 0.08846558), (176.25485, 245.03069, 0.08854959), (177.39117, 248.02214, 0.08854959), (176.32108, 245.00554, 0.0886344), (177.4574, 247.997, 0.0886344), (176.38728, 244.9804, 0.08872), (177.5236, 247.97183, 0.08872), (176.4535, 244.95523, 0.08880642), (177.58983, 247.94669, 0.08880642), (176.51971, 244.93008, 0.08889367), (177.65604, 247.92154, 0.08889367), (176.58594, 244.90492, 0.08898174), (177.72226, 247.89638, 0.08898174), (176.65216, 244.87978, 0.08907066), (177.78848, 247.87123, 0.08907066), (176.71837, 244.85461, 0.08916045), (177.85469, 247.84607, 0.08916045), (176.78459, 244.82947, 0.0892511), (177.92091, 247.82092, 0.0892511), (176.8508, 244.8043, 0.08934264), (177.98712, 247.79576, 0.08934264), (176.91702, 244.77916, 0.08943507), (178.05334, 247.77061, 0.08943507)]
+            custom string reconstruction:provenance = "Manually fitted straight frontage from reference image; height extrapolated smoothly from shared sidewalk edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Theresien_north_entrance_east_T_main_north_020_walk"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(222.60675, 226.97089, 0.46203327), (224.82845, 230.13464, 0.47383368)]
+            point3f[] points = [(222.60675, 227.42365, 0.46203327), (223.63654, 230.13464, 0.46203327), (222.70607, 227.38591, 0.46304142), (223.73587, 230.09691, 0.46304142), (222.8054, 227.34819, 0.46404526), (223.83519, 230.05919, 0.46404526), (222.90472, 227.31046, 0.46504474), (223.93452, 230.02145, 0.46504474), (223.00406, 227.27272, 0.46603975), (224.03384, 229.98373, 0.46603975), (223.10338, 227.235, 0.4670303), (224.13316, 229.946, 0.4670303), (223.2027, 227.19727, 0.4680163), (224.2325, 229.90826, 0.4680163), (223.30203, 227.15953, 0.4689977), (224.33182, 229.87054, 0.4689977), (223.40135, 227.12181, 0.4699744), (224.43115, 229.83281, 0.4699744), (223.50069, 227.08408, 0.47094643), (224.53047, 229.79507, 0.47094643), (223.6, 227.04634, 0.4719137), (224.62979, 229.75735, 0.4719137), (223.69934, 227.00862, 0.4728761), (224.72913, 229.71962, 0.4728761), (223.79866, 226.97089, 0.47383368), (224.82845, 229.68188, 0.47383368)]
+            custom string reconstruction:provenance = "Manually fitted straight frontage from reference image; height extrapolated smoothly from shared sidewalk edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Gabel_Luisen_northwest_W_GT_west_001_walk"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-65.781136, 65.027435, 0.8172565), (-53.730865, 74.85094, 0.85071695)]
+            point3f[] points = [(-56.152405, 65.027435, 0.85071695), (-65.781136, 68.68497, 0.85071695), (-55.953915, 65.54001, 0.8490819), (-65.58595, 69.1988, 0.8490819), (-55.754223, 66.052124, 0.84720075), (-65.39077, 69.71262, 0.84720075), (-55.553513, 66.56386, 0.84508467), (-65.19559, 70.226456, 0.84508467), (-55.35196, 67.075264, 0.84274465), (-65.000404, 70.74029, 0.84274465), (-55.149742, 67.586426, 0.84019166), (-64.80522, 71.25412, 0.84019166), (-54.947044, 68.097404, 0.8374366), (-64.61004, 71.76795, 0.8374366), (-54.74405, 68.60826, 0.83449024), (-64.41486, 72.28178, 0.83449024), (-54.54093, 69.11908, 0.83136314), (-64.21968, 72.79561, 0.83136314), (-54.33787, 69.62992, 0.82806593), (-64.0245, 73.30945, 0.82806593), (-54.135056, 70.140854, 0.8246089), (-63.829315, 73.82328, 0.8246089), (-53.93266, 70.65194, 0.8210024), (-63.634136, 74.337105, 0.8210024), (-53.730865, 71.16326, 0.8172565), (-63.438953, 74.85094, 0.8172565)]
+            custom string reconstruction:provenance = "Manually fitted straight frontage from reference image; height extrapolated smoothly from shared sidewalk edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Gabel_Luisen_northwest_W_GT_west_002_walk"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-63.438953, 71.16326, 0.75442827), (-50.829, 82.239975, 0.8172565)]
+            point3f[] points = [(-53.730865, 71.16326, 0.8172565), (-63.438953, 74.85094, 0.8172565), (-53.48904, 71.776, 0.8127676), (-63.205055, 75.46669, 0.8127676), (-53.247223, 72.38874, 0.80808073), (-62.971157, 76.08244, 0.80808073), (-53.005398, 73.00149, 0.8032146), (-62.73726, 76.6982, 0.8032146), (-52.763577, 73.61423, 0.79818785), (-62.50336, 77.31395, 0.79818785), (-52.521755, 74.226974, 0.7930191), (-62.269466, 77.9297, 0.7930191), (-52.279934, 74.839714, 0.7877271), (-62.03557, 78.545456, 0.7877271), (-52.03811, 75.45246, 0.7823304), (-61.80167, 79.16121, 0.7823304), (-51.796288, 76.0652, 0.77684766), (-61.567772, 79.77696, 0.77684766), (-51.554466, 76.67795, 0.7712975), (-61.333874, 80.392715, 0.7712975), (-51.31264, 77.29069, 0.7656985), (-61.099976, 81.00847, 0.7656985), (-51.07082, 77.90343, 0.7600692), (-60.86608, 81.62422, 0.7600692), (-50.829, 78.516174, 0.75442827), (-60.632183, 82.239975, 0.75442827)]
+            custom string reconstruction:provenance = "Manually fitted straight frontage from reference image; height extrapolated smoothly from shared sidewalk edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Gabel_Luisen_southwest_W_south_west_002_walk"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-72.759254, 42.965485, 0.8316391), (-62.40217, 51.699337, 0.8366117)]
+            point3f[] points = [(-64.53277, 42.965485, 0.8320371), (-72.759254, 46.090366, 0.8320371), (-64.35522, 43.4329, 0.83176357), (-72.58171, 46.55778, 0.83176357), (-64.177666, 43.900314, 0.8316391), (-72.40416, 47.025196, 0.8316391), (-64.00012, 44.36773, 0.8316547), (-72.22661, 47.49261, 0.8316547), (-63.822567, 44.835144, 0.8318014), (-72.04906, 47.960026, 0.8318014), (-63.64502, 45.302555, 0.8320702), (-71.871506, 48.427437, 0.8320702), (-63.46747, 45.76997, 0.83245194), (-71.693954, 48.89485, 0.83245194), (-63.289917, 46.237385, 0.8329377), (-71.5164, 49.362267, 0.8329377), (-63.11237, 46.7048, 0.8335185), (-71.33886, 49.82968, 0.8335185), (-62.93482, 47.172215, 0.83418536), (-71.16131, 50.297096, 0.83418536), (-62.757267, 47.639626, 0.83492917), (-70.98376, 50.764507, 0.83492917), (-62.579716, 48.10704, 0.8357409), (-70.806206, 51.231922, 0.8357409), (-62.40217, 48.574455, 0.8366117), (-70.628654, 51.699337, 0.8366117)]
+            custom string reconstruction:provenance = "Manually fitted straight frontage from reference image; height extrapolated smoothly from shared sidewalk edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Gabel_north_corner_cap"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-56.668373, 64.7612, 0.85071695), (-56.152405, 65.16947, 0.8515462)]
+            point3f[] points = [(-56.668373, 64.79554, 0.8514569), (-56.526333, 65.16947, 0.85071695), (-56.616745, 64.77593, 0.8515101), (-56.49517, 65.15764, 0.85071695), (-56.564003, 64.7646, 0.85153943), (-56.464012, 65.1458, 0.85071695), (-56.510952, 64.7612, 0.8515462), (-56.43285, 65.133965, 0.85071695), (-56.458397, 64.76536, 0.85153145), (-56.40169, 65.12212, 0.85071695), (-56.407146, 64.77672, 0.85149604), (-56.37053, 65.11029, 0.85071695), (-56.357998, 64.794914, 0.85144067), (-56.33937, 65.09845, 0.85071695), (-56.31176, 64.81958, 0.8513658), (-56.30821, 65.08662, 0.85071695), (-56.269238, 64.85037, 0.85127205), (-56.277046, 65.074776, 0.85071695), (-56.23124, 64.88691, 0.85115975), (-56.245888, 65.06294, 0.85071695), (-56.198563, 64.92884, 0.8510294), (-56.214725, 65.05111, 0.85071695), (-56.172016, 64.97581, 0.85088164), (-56.183567, 65.03927, 0.85071695), (-56.152405, 65.027435, 0.85071695), (-56.152405, 65.027435, 0.85071695)]
+            custom string reconstruction:provenance = "Analytic closure joining existing frontage and widened sidewalk; matching Bezier edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "Gabel_south_corner_cap"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-62.7761, 48.574455, 0.8366117), (-62.367825, 49.090427, 0.8376564)]
+            point3f[] points = [(-62.63406, 49.090427, 0.8376564), (-62.7761, 48.716496, 0.8366117), (-62.582428, 49.070816, 0.8376074), (-62.744938, 48.70466, 0.8366117), (-62.53547, 49.04427, 0.8375464), (-62.71378, 48.69282, 0.8366117), (-62.493538, 49.011593, 0.83747494), (-62.682617, 48.680984, 0.8366117), (-62.456997, 48.97359, 0.8373944), (-62.651455, 48.669147, 0.8366117), (-62.42621, 48.931072, 0.83730644), (-62.620296, 48.657314, 0.8366117), (-62.40154, 48.884834, 0.83721244), (-62.589134, 48.645477, 0.8366117), (-62.383343, 48.835686, 0.837114), (-62.557972, 48.63364, 0.8366117), (-62.371983, 48.78443, 0.8370127), (-62.526814, 48.621803, 0.8366117), (-62.367825, 48.731876, 0.8369101), (-62.49565, 48.609966, 0.8366117), (-62.371227, 48.678825, 0.83680797), (-62.46449, 48.59813, 0.8366117), (-62.382557, 48.626083, 0.8367079), (-62.43333, 48.586292, 0.8366117), (-62.40217, 48.574455, 0.8366117), (-62.40217, 48.574455, 0.8366117)]
+            custom string reconstruction:provenance = "Analytic closure joining existing frontage and widened sidewalk; matching Bezier edge"
+            custom token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+    }
+}
+

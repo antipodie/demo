@@ -1,0 +1,144 @@
+{
+  "address": "Heßstraße 28",
+  "architect": "Sep Ruf",
+  "monument_id": "D-1-62-000-7831",
+  "mesh_prims": 0,
+  "citygml_ids": [
+    "DEBY_LOD2_4959464",
+    "DEBY_LOD2_4959463"
+  ],
+  "semantic_counts": {
+    "building": 1,
+    "residential": 1,
+    "wall": 10,
+    "window": 45,
+    "full_height_window": 12,
+    "balcony_door": 8,
+    "balcony_access": 8,
+    "balcony": 4,
+    "railing": 43,
+    "column": 6,
+    "vent": 3,
+    "address_sign": 1,
+    "access_gallery": 14,
+    "door": 21,
+    "dwelling_access": 20,
+    "downpipe": 2,
+    "stair_tower": 1,
+    "residential_entrance": 1,
+    "building_wing": 1,
+    "roof": 2,
+    "stair": 1,
+    "roof_pitch": 4,
+    "gutter": 6,
+    "chimney": 8,
+    "skylight": 4
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm": [
+      "https://www.openstreetmap.org/way/40526209",
+      "https://www.openstreetmap.org/way/40526210"
+    ],
+    "photo_reference": {
+      "url": "https://goelker.lima-city.de/sep-ruf/images/hessstr28/hess28.htm",
+      "photographer": "Klaus Gölker",
+      "year": 2014
+    },
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "heritage_register": "https://www.geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_162000.pdf"
+  },
+  "measurements": {
+    "footprint_area_m2": 280.5595607070074,
+    "street_width_m": 21.27499999999999,
+    "points_inside": 437404,
+    "roof_fit": {
+      "planes": [
+        [
+          -4.0364945769453566e-05,
+          0.05648972291690265,
+          -5.957476772705721
+        ],
+        [
+          0.0006093920632502409,
+          -0.052271368166417795,
+          36.13185266953119
+        ],
+        [
+          0.05790005606533648,
+          -0.002236406490144092,
+          10.3435228806332
+        ],
+        [
+          -0.0515637096936402,
+          0.0008163726384532342,
+          21.93468078826385
+        ]
+      ],
+      "sample_count": 294768,
+      "median_m": 0.012003531838823633,
+      "p90_m": 0.03666857486308003
+    },
+    "street_balconies": [
+      {
+        "z_m": 4.49,
+        "points_near_estimated_slab": 4157,
+        "median_front_y_m": 381.6043701171875
+      },
+      {
+        "z_m": 7.18,
+        "points_near_estimated_slab": 3704,
+        "median_front_y_m": 381.63494873046875
+      },
+      {
+        "z_m": 9.89,
+        "points_near_estimated_slab": 2431,
+        "median_front_y_m": 381.62982177734375
+      },
+      {
+        "z_m": 12.6,
+        "points_near_estimated_slab": 0,
+        "median_front_y_m": null
+      }
+    ],
+    "south_window_bays_x_width_panes": [
+      [
+        108.54,
+        2.36,
+        4
+      ],
+      [
+        112.34,
+        1.21,
+        2
+      ],
+      [
+        117.04,
+        2.44,
+        4
+      ],
+      [
+        121.63,
+        1.2,
+        2
+      ],
+      [
+        125.13,
+        2.22,
+        4
+      ]
+    ]
+  },
+  "alignment_to_hess30": {
+    "minimum_footprint_gap_m": 11.991354812146504,
+    "footprint_overlap_m2": 0.0,
+    "street_wall_y_difference_m": 0.06999999999999318
+  },
+  "limitations": [
+    "The upper street balcony is clear on photographs but the slab return is missing from the point cloud; its height follows the floor rhythm.",
+    "Some openings in the west wing and courtyard are partly obscured. Exact leaf divisions, a few aperture positions and historic changes are approximated.",
+    "Procedural albedo based on scan and photographs. Source photos were used only as references.",
+    "The detached outbuilding DEBY_LOD2_4959753 is outside the two address-associated building volumes."
+  ]
+}

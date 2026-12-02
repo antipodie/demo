@@ -1,0 +1,59 @@
+{
+  "segment_id": "base-g-west-road-000",
+  "final_relative_directory": "streets/gabelsbergerstrasse/road/segments/base-g-west-road-000",
+  "source_prim": "/World/Siec/Road/G_west_road_000",
+  "standalone_prim": "/World/Network/Road/G_west_road_000",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      -88.11788177490234,
+      59.15671157836914,
+      0.824836790561676
+    ],
+    [
+      -76.85091400146484,
+      72.0759048461914,
+      0.9067333340644836
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/G_west_road_000",
+  "main_scene_prim": "/World/Network/Road/G_west_road_000",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2
+    },
+    "composition_layers": [
+      "streets/gabelsbergerstrasse/road/segments/base-g-west-road-000/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-west-road-000/elements/geometry_labels-8900065e2e.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-west-road-000/elements/assignments-a5e0297fc8.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-west-road-000/elements/geometry-98cfb47894.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 165,
+      "sidewalk_collision": 210,
+      "curb_collision": 44
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/collisions-supplements-plan.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

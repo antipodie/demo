@@ -1,0 +1,197 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def "Materials"
+    {
+        def Material "Podmurowka"
+        {
+            token outputs:surface.connect = </World/Materials/Podmurowka/Shader.outputs:surface>
+
+            def Shader "Shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.5, 0.48, 0.44)
+                float inputs:roughness = 0.9
+                token outputs:surface
+            }
+        }
+    }
+
+    def Xform "InterpolowanaPodmurowka"
+    {
+        def NurbsPatch "arcis32_north" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(294.03192, 342.1366, 0.3264221), (298.26755, 352.93637, 0.4)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(294.03192, 342.1366, 0.33318645), (294.03192, 342.1366, 0.4), (294.3849, 343.03656, 0.3368287), (294.3849, 343.03656, 0.4), (294.73785, 343.93655, 0.34018862), (294.73785, 343.93655, 0.4), (295.09082, 344.83655, 0.3431397), (295.09082, 344.83655, 0.4), (295.4438, 345.7365, 0.34554738), (295.4438, 345.7365, 0.4), (295.79675, 346.6365, 0.34726903), (295.79675, 346.6365, 0.4), (296.14975, 347.53647, 0.3481538), (296.14975, 347.53647, 0.4), (296.50272, 348.43646, 0.34804285), (296.50272, 348.43646, 0.4), (296.85568, 349.33643, 0.34676912), (296.85568, 349.33643, 0.4), (297.20865, 350.23642, 0.3441575), (297.20865, 350.23642, 0.4), (297.5616, 351.1364, 0.3400247), (297.5616, 351.1364, 0.4), (297.91458, 352.03638, 0.3341794), (297.91458, 352.03638, 0.4), (298.26755, 352.93637, 0.3264221), (298.26755, 352.93637, 0.4)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/facade_ne_north"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis32_corner" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(293.6935, 341.2737, 0.32958928), (294.03192, 342.1366, 0.4)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(293.6935, 341.2737, 0.32958928), (293.6935, 341.2737, 0.4), (293.7781, 341.48944, 0.33051133), (293.7781, 341.48944, 0.4), (293.8627, 341.70514, 0.3314205), (293.8627, 341.70514, 0.4), (293.94733, 341.92087, 0.3323134), (293.94733, 341.92087, 0.4), (294.03192, 342.1366, 0.33318645), (294.03192, 342.1366, 0.4)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/facade_ne_wedge"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+            int vOrder = 5
+            double2 vRange = (0, 1)
+            int vVertexCount = 5
+        }
+
+        def NurbsPatch "arcis32_hess_1" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(293.6935, 341.14755, 0.32640067), (294.01923, 341.2737, 0.4)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(293.6935, 341.2737, 0.32958928), (293.6935, 341.2737, 0.4), (293.72064, 341.26318, 0.3293252), (293.72064, 341.26318, 0.4), (293.7478, 341.2527, 0.32906085), (293.7478, 341.2527, 0.4), (293.77493, 341.24216, 0.32879615), (293.77493, 341.24216, 0.4), (293.8021, 341.23166, 0.32853118), (293.8021, 341.23166, 0.4), (293.82922, 341.22113, 0.32826588), (293.82922, 341.22113, 0.4), (293.85638, 341.21063, 0.32800028), (293.85638, 341.21063, 0.4), (293.8835, 341.20013, 0.32773438), (293.8835, 341.20013, 0.4), (293.91064, 341.1896, 0.32746822), (293.91064, 341.1896, 0.4), (293.9378, 341.1791, 0.32720175), (293.9378, 341.1791, 0.4), (293.96494, 341.16858, 0.326935), (293.96494, 341.16858, 0.4), (293.9921, 341.15808, 0.32666796), (293.9921, 341.15808, 0.4), (294.01923, 341.14755, 0.32640067), (294.01923, 341.14755, 0.4)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/east_notch_flat_walk"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis32_hess_2" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(294.01923, 340.53348, 0.31054327), (295.60446, 341.14755, 0.4)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(294.01923, 341.14755, 0.32640067), (294.01923, 341.14755, 0.4), (294.1824, 341.08432, 0.32479364), (294.1824, 341.08432, 0.4), (294.3329, 341.02603, 0.32330233), (294.3329, 341.02603, 0.4), (294.47275, 340.97186, 0.3219096), (294.47275, 340.97186, 0.4), (294.60416, 340.92096, 0.3205969), (294.60416, 340.92096, 0.4), (294.7292, 340.87253, 0.31934458), (294.7292, 340.87253, 0.4), (294.85, 340.82574, 0.3181324), (294.85, 340.82574, 0.4), (294.9687, 340.77975, 0.31693983), (294.9687, 340.77975, 0.4), (295.08737, 340.7338, 0.315746), (295.08737, 340.7338, 0.4), (295.20816, 340.687, 0.31453007), (295.20816, 340.687, 0.4), (295.3332, 340.63855, 0.31327128), (295.3332, 340.63855, 0.4), (295.4646, 340.58768, 0.31194898), (295.4646, 340.58768, 0.4), (295.60446, 340.53348, 0.31054327), (295.60446, 340.53348, 0.4)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/east_notch_return_walk"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "arcis32_hess_3" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(295.60446, 336.48773, 0.25739738), (306.0485, 340.53348, 0.4)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(295.60446, 340.53348, 0.31054327), (295.60446, 340.53348, 0.4), (296.4748, 340.19632, 0.3017964), (296.4748, 340.19632, 0.4), (297.34512, 339.8592, 0.29311806), (297.34512, 339.8592, 0.4), (298.21545, 339.52203, 0.28474823), (298.21545, 339.52203, 0.4), (299.0858, 339.1849, 0.27695036), (299.0858, 339.1849, 0.4), (299.95615, 338.84775, 0.27001128), (299.95615, 338.84775, 0.4), (300.82648, 338.51062, 0.26424113), (300.82648, 338.51062, 0.4), (301.6968, 338.17346, 0.25997353), (301.6968, 338.17346, 0.4), (302.56717, 337.83633, 0.2575655), (302.56717, 337.83633, 0.4), (303.4375, 337.49918, 0.25739738), (303.4375, 337.49918, 0.4), (304.30783, 337.16202, 0.25987294), (304.30783, 337.16202, 0.4), (305.17816, 336.8249, 0.26541936), (305.17816, 336.8249, 0.4), (306.0485, 336.48773, 0.27448708), (306.0485, 336.48773, 0.4)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/east_n_b_sidewalk"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "hess22_hess" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(259.34683, 352.70093, 0.17958318), (263.66348, 354.34747, 0.24)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(259.34683, 354.34747, 0.20747909), (259.34683, 354.34747, 0.24), (259.70654, 354.21027, 0.20169216), (259.70654, 354.21027, 0.24), (260.06628, 354.07306, 0.19666034), (260.06628, 354.07306, 0.24), (260.426, 353.93582, 0.19234903), (260.426, 353.93582, 0.24), (260.78574, 353.7986, 0.18872435), (260.78574, 353.7986, 0.24), (261.14545, 353.6614, 0.18575309), (261.14545, 353.6614, 0.24), (261.50516, 353.5242, 0.1834027), (261.50516, 353.5242, 0.24), (261.8649, 353.387, 0.18164136), (261.8649, 353.387, 0.24), (262.2246, 353.2498, 0.18043785), (262.2246, 353.2498, 0.24), (262.58432, 353.11258, 0.17976172), (262.58432, 353.11258, 0.24), (262.94403, 352.97534, 0.17958318), (262.94403, 352.97534, 0.24), (263.30377, 352.83813, 0.17987306), (263.30377, 352.83813, 0.24), (263.66348, 352.70093, 0.18060297), (263.66348, 352.70093, 0.24)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/west_n_a_sidewalk"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "hess22_setback" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(263.85452, 352.19183, 0.16935125), (266.5188, 353.20386, 0.24)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(263.85452, 353.20386, 0.16935125), (263.85452, 353.20386, 0.24), (264.07654, 353.1195, 0.17001882), (264.07654, 353.1195, 0.24), (264.29858, 353.0352, 0.17085053), (264.29858, 353.0352, 0.24), (264.5206, 352.95084, 0.17183974), (264.5206, 352.95084, 0.24), (264.7426, 352.86652, 0.17297989), (264.7426, 352.86652, 0.24), (264.96463, 352.78217, 0.17426455), (264.96463, 352.78217, 0.24), (265.18668, 352.69785, 0.17568736), (265.18668, 352.69785, 0.24), (265.4087, 352.61353, 0.17724209), (265.4087, 352.61353, 0.24), (265.6307, 352.52917, 0.17892256), (265.6307, 352.52917, 0.24), (265.85272, 352.44485, 0.18072274), (265.85272, 352.44485, 0.24), (266.07474, 352.3605, 0.18263668), (266.07474, 352.3605, 0.24), (266.29678, 352.27618, 0.18465853), (266.29678, 352.27618, 0.24), (266.5188, 352.19183, 0.18678251), (266.5188, 352.19183, 0.24)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/facade_hess22_recess"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+
+        def NurbsPatch "hess22_return" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(263.66348, 352.70093, 0.16935125), (263.85452, 353.20386, 0.24)]
+            rel material:binding = </World/Materials/Podmurowka>
+            point3f[] points = [(263.66348, 352.70093, 0.18060294), (263.66348, 352.70093, 0.24), (263.71124, 352.82666, 0.17790045), (263.71124, 352.82666, 0.24), (263.759, 352.9524, 0.17512526), (263.759, 352.9524, 0.24), (263.80676, 353.07812, 0.172276), (263.80676, 353.07812, 0.24), (263.85452, 353.20386, 0.16935125), (263.85452, 353.20386, 0.24)]
+            custom string reconstruction:provenance = "interpolation between sidewalk PCD-fit boundary and existing building-base USD; not a directly measured facade"
+            custom string reconstruction:sourceSidewalk = "/World/Intersection/facade_hess22_recess"
+            custom token[] semantics:labels:class = ["building"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+            int vOrder = 5
+            double2 vRange = (0, 1)
+            int vVertexCount = 5
+        }
+    }
+}
+

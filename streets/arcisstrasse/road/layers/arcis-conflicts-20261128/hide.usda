@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../segments/base-e-gt-road-015/elements/hide-d03a07b084.usdc@,
+        @../../segments/base-e-gt-road-005/elements/hide-d03a07b084.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+    }
+
+    over "KolejneOznakowanie"
+    {
+    }
+}
+

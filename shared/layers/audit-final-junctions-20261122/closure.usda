@@ -1,0 +1,75 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def Xform "World"
+{
+    def Xform "DomkniecieKoncoweAudimax"
+    {
+        def NurbsPatch "ChodnikPrzyZjezdzie" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.50205, 198.37979, 0.3136), (124.29935, 198.66356, 0.34)]
+            custom rel material:binding = </World/KwartalAudimaxPolnoc/Materialy/Plyty>
+            point3f[] points = [(123.50205, 198.5661, 0.34), (123.50205, 198.5661, 0.34), (123.552284, 198.66356, 0.3136), (124.29935, 198.37979, 0.3136)]
+            texCoord2f[] primvars:st = [(71.66322, 94.31552), (71.66322, 94.31552), (71.6694, 94.37), (72.06897, 94.37)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["sidewalk"]
+            custom string source:evidence = "Triangle from original endpoints of LicoPodBudynek, PasWschod_2 and LicoNaroznikZjazdu. No new guessed footprint or height."
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Xform "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "K0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.1896518778167966, -0.07204042553385893, 0, 0), (0.009672047178899162, 0.02546239692807962, -0.006599999999999995, 0), (0.002508759508749986, 0.006604499464006603, 0.029156246544388958, 0), (123.6004567288806, 198.53950533004667, 0.3221218767278055, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.3764165370848912, -0.14298412344626157, 0, 0), (0.00967204717888717, 0.025462396928052664, -0.006600000000002871, 0), (0.0025087595087531773, 0.006604499464016222, 0.029156246544386505, 0), (123.70639832424227, 198.5283991503971, 0.31552187672780807, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.5631811963529265, -0.21392782135862995, 0, 0), (0.009672047178898795, 0.025462396928086283, -0.006600000000000748, 0), (0.002508759508749065, 0.006604499464006168, 0.029156246544389135, 0), (123.81233991960396, 198.5172929707475, 0.3089218767278058, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "K3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (0.7499458556210091, -0.2848715192710575, 0, 0), (0.009672047178900472, 0.02546239692808848, -0.006600000000004667, 0), (0.002508759508750431, 0.006604499464009195, 0.02915624654438833, 0), (123.91828151496564, 198.50618679109792, 0.3023218767278035, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

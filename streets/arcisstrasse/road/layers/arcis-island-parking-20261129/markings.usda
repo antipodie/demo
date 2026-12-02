@@ -1,0 +1,106 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../segments/base-e-gt-road-016/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-017/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-018/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-019/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-020/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-021/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-022/elements/markings-4ca7b62dd2.usdc@,
+        @../../segments/base-e-gt-road-023/elements/markings-4ca7b62dd2.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "PasyWyspaParking20261129" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/PasyWyspaParking20261129/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/PasyWyspaParking20261129/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_000_011"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(212.7479, 140.44917, 0.5413067), (213.2752, 141.43361, 0.5430099)]
+            custom token marking:confidence = "observed_and_occluded"
+            custom string marking:evidence = "Continuous painted parking boundary appears in ground-level point cloud and photomesh; parts behind vehicles and shadows interpolated; connects to existing boundary."
+            custom string marking:source = "rgb_pcd_and_photomesh_2024"
+            point3f[] points = [(212.9155, 140.44917, 0.5429651), (212.85963, 140.47105, 0.54298), (212.80376, 140.49292, 0.5429949), (212.7479, 140.5148, 0.5430099), (213.0354, 140.75545, 0.5424123), (212.97954, 140.77733, 0.54255986), (212.92366, 140.7992, 0.54257053), (212.8678, 140.82108, 0.54244435), (213.1553, 141.06172, 0.5418595), (213.09944, 141.08359, 0.54200286), (213.04356, 141.10547, 0.5420093), (212.9877, 141.12733, 0.5418789), (213.2752, 141.368, 0.5413067), (213.21935, 141.38986, 0.54130894), (213.16347, 141.41174, 0.54131114), (213.1076, 141.43361, 0.5413134)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_000_021"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(216.34503, 149.63733, 0.52208865), (216.87236, 150.62177, 0.5242911)]
+            custom token marking:confidence = "observed_and_occluded"
+            custom string marking:evidence = "Continuous painted parking boundary appears in ground-level point cloud and photomesh; parts behind vehicles and shadows interpolated; connects to existing boundary."
+            custom string marking:source = "rgb_pcd_and_photomesh_2024"
+            point3f[] points = [(216.51265, 149.63733, 0.52427185), (216.45677, 149.65921, 0.5242783), (216.40091, 149.68108, 0.5242847), (216.34503, 149.70296, 0.5242911), (216.63255, 149.9436, 0.52354413), (216.57668, 149.96547, 0.52346575), (216.52081, 149.98735, 0.5234748), (216.46494, 150.00922, 0.5235713), (216.75246, 150.24988, 0.5228164), (216.69658, 150.27174, 0.5227406), (216.64072, 150.29362, 0.52275234), (216.58484, 150.31549, 0.52285147), (216.87236, 150.55615, 0.52208865), (216.8165, 150.57802, 0.522103), (216.76062, 150.5999, 0.5221173), (216.70474, 150.62177, 0.5221317)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_018_003"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(222.43532, 179.56538, 0.4303925), (222.88173, 180.41231, 0.4342997)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "Bright ground-level points in the point cloud from 203.5 to 206.9 m; gap afterwards retains observed interruption."
+            custom string marking:source = "rgb_pcd_ground_2024"
+            point3f[] points = [(222.57523, 179.56538, 0.4342997), (222.52858, 179.58342, 0.43429777), (222.48195, 179.60146, 0.43429583), (222.43532, 179.61948, 0.4342939), (222.67738, 179.82967, 0.43300384), (222.63075, 179.8477, 0.4329877), (222.58412, 179.86572, 0.4329842), (222.53748, 179.88376, 0.43299344), (222.77956, 180.09395, 0.43170798), (222.73293, 180.11197, 0.4316903), (222.6863, 180.13, 0.4316853), (222.63965, 180.14803, 0.431693), (222.88173, 180.35822, 0.43041214), (222.8351, 180.37625, 0.4304056), (222.78845, 180.39427, 0.43039906), (222.74182, 180.41231, 0.4303925)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

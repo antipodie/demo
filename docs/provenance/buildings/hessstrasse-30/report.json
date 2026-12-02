@@ -1,0 +1,146 @@
+{
+  "address": "Heßstraße 30",
+  "mesh_prims": 0,
+  "citygml_ids": [
+    "DEBY_LOD2_4906986",
+    "DEBY_LOD2_4906987"
+  ],
+  "user_pin_lon_lat": [
+    11.568158333333333,
+    48.15146111111111
+  ],
+  "semantic_counts": {
+    "building": 1,
+    "residential": 1,
+    "wall": 8,
+    "window": 72,
+    "full_height_window": 24,
+    "railing": 38,
+    "cornice": 1,
+    "vent": 6,
+    "grille": 6,
+    "door": 1,
+    "residential_entrance": 1,
+    "address_sign": 1,
+    "roof": 1,
+    "roof_pitch": 8,
+    "gutter": 8,
+    "roof_flashing": 1,
+    "skylight": 1,
+    "daylighting": 1,
+    "skylight_panel": 32,
+    "roof_vent": 11
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm": "way/40527348",
+    "street_panorama": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm"
+  },
+  "coverage": {
+    "points_in_outline": 648896,
+    "street_sample_proximity_45cm_pct": 87.3
+  },
+  "front_bay_coordinates_m": [
+    [
+      71.52,
+      73.92
+    ],
+    [
+      76.58,
+      78.94
+    ],
+    [
+      79.06,
+      81.54
+    ],
+    [
+      84.0,
+      86.5
+    ],
+    [
+      86.64,
+      89.09
+    ],
+    [
+      91.62,
+      94.18
+    ]
+  ],
+  "front_window_levels_m": [
+    [
+      4.18,
+      6.76
+    ],
+    [
+      6.88,
+      9.46
+    ],
+    [
+      9.58,
+      12.16
+    ],
+    [
+      12.28,
+      14.75
+    ]
+  ],
+  "roof_fit": {
+    "planes": [
+      [
+        -0.004043711803681687,
+        0.17033335313241466,
+        -49.93451837213225
+      ],
+      [
+        0.09170138092513906,
+        -0.0006524413539319673,
+        8.471369724556157
+      ],
+      [
+        -0.09156665443749507,
+        0.004680422820477046,
+        21.518761638376674
+      ],
+      [
+        -0.003451673970249856,
+        -0.14343307639679675,
+        73.43158005193506
+      ],
+      [
+        0.15714964912725354,
+        0.00035586139762805403,
+        3.6030627236812913
+      ],
+      [
+        -0.16055839578817527,
+        -0.0011214970209504696,
+        30.525256608289407
+      ],
+      [
+        0.0,
+        -0.014,
+        21.3304
+      ]
+    ],
+    "tested_points": 551249,
+    "median_m": 0.028913379758712665,
+    "p90_m": 0.28413113539055956,
+    "skylight_span_m": [
+      6.099999999999994,
+      7.9500000000000455
+    ]
+  },
+  "shared_boundary_hess32": {
+    "hess32_south_corners_to_hess30_north_wall_m": [
+      0.0005098517219976552,
+      0.04547487612129484
+    ]
+  },
+  "limitations": [
+    "Both CityGML parts describe a single volume under one OSM address, confirmed by the panorama and continuous roof.",
+    "The street panorama was used as visual reference. Material images are procedural.",
+    "Openings on the courtyard sides are estimated from scan coverage. Their detailed sash divisions and the side entrance design are approximate."
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "building": "Gabelsbergerstraße 51, München",
+  "osm": "way/96114112",
+  "citygml": "DEBY_LOD2_4907514",
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690851.99,
+    5335921.98,
+    560.9200000000001
+  ],
+  "crop_points": 5277770,
+  "roof_texture_scan_points": 1344559,
+  "street": {
+    "wall_length_m": 14.076575223245124,
+    "openings": [
+      {
+        "kind": "door",
+        "bounds_uz_m": [
+          0.7951441659316332,
+          -0.06,
+          3.286867948360947,
+          3.93
+        ],
+        "depth_m": 0.39,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "vent",
+        "bounds_uz_m": [
+          5.392976565590967,
+          0.47,
+          6.215884857035176,
+          0.96
+        ],
+        "depth_m": 0.22,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "vent",
+        "bounds_uz_m": [
+          10.353350669863202,
+          0.47,
+          11.225299600374004,
+          0.96
+        ],
+        "depth_m": 0.22,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          5.170711867666904,
+          2.0,
+          6.370491277383245,
+          3.91
+        ],
+        "depth_m": 0.245,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          8.273248197443138,
+          2.0,
+          9.472090501860173,
+          3.91
+        ],
+        "depth_m": 0.185,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          10.18428901774764,
+          2.0,
+          11.38400348866267,
+          3.91
+        ],
+        "depth_m": 0.245,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          12.11235286482945,
+          2.0,
+          13.312132274545792,
+          3.91
+        ],
+        "depth_m": 0.245,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          1.4278852580912524,
+          5.38,
+          2.6578852580912526,
+          7.49
+        ],
+        "depth_m": 0.24451789855957173,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          5.1823776188555595,
+          5.38,
+          6.41237761885556,
+          7.49
+        ],
+        "depth_m": 0.24117431640625142,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          8.273248197443138,
+          5.38,
+          9.472090501860173,
+          7.49
+        ],
+        "depth_m": 0.21907005310058736,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          10.18428901774764,
+          5.38,
+          11.38400348866267,
+          7.49
+        ],
+        "depth_m": 0.21783599853515767,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          12.11235286482945,
+          5.38,
+          13.312132274545792,
+          7.49
+        ],
+        "depth_m": 0.2357688903808608,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          1.4202783806012491,
+          9.14,
+          2.6502783806012493,
+          11.13
+        ],
+        "depth_m": 0.2867351531982436,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          5.212717641731324,
+          9.14,
+          6.442717641731324,
+          11.13
+        ],
+        "depth_m": 0.24971065521240376,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          8.236483916077892,
+          9.14,
+          9.466483916077893,
+          11.13
+        ],
+        "depth_m": 0.2518507003784194,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          10.118350909445128,
+          9.14,
+          11.348350909445129,
+          11.13
+        ],
+        "depth_m": 0.29569778442382955,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          12.059295669646927,
+          9.14,
+          13.289295669646927,
+          11.13
+        ],
+        "depth_m": 0.22464904785156392,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          1.4202783806012491,
+          12.79,
+          2.6502783806012493,
+          14.83
+        ],
+        "depth_m": 0.25225791931152486,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          5.212717641731324,
+          12.79,
+          6.442717641731324,
+          14.83
+        ],
+        "depth_m": 0.21966896057129048,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          8.236483916077892,
+          12.79,
+          9.466483916077893,
+          14.83
+        ],
+        "depth_m": 0.2574993133544936,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          10.118350909445128,
+          12.79,
+          11.348350909445129,
+          14.83
+        ],
+        "depth_m": 0.2465129852294936,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          12.059295669646927,
+          12.79,
+          13.289295669646927,
+          14.83
+        ],
+        "depth_m": 0.2280040740966811,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          1.2835076879143008,
+          16.07,
+          2.5522640708533375,
+          18.11
+        ],
+        "depth_m": 0.235,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          5.257810758523543,
+          16.07,
+          9.365960888218003,
+          18.11
+        ],
+        "depth_m": 0.235,
+        "source": "point_cloud_lod3_and_street_photo"
+      },
+      {
+        "kind": "window",
+        "bounds_uz_m": [
+          12.175386459876641,
+          16.07,
+          13.202623129660434,
+          18.11
+        ],
+        "depth_m": 0.235,
+        "source": "point_cloud_lod3_and_street_photo"
+      }
+    ]
+  },
+  "roof_holdout": {
+    "samples_within_32cm": 372258,
+    "max_residual_m": 0.32,
+    "median_m": 0.03039620610475602,
+    "p95_m": 0.2455083531284334
+  },
+  "party_boundary_with_49": [
+    {
+      "prim": "Side_04",
+      "slope": -0.022889494769514063,
+      "intercept": 15.523877805036141,
+      "y_min": 11.220302123125057,
+      "y_max": 22.6190883005751
+    },
+    {
+      "prim": "Side_08",
+      "slope": -0.034328063348813595,
+      "intercept": 15.361864703532065,
+      "y_min": -0.9898199998409003,
+      "y_max": 5.518838465598722
+    }
+  ],
+  "rear_photos": [
+    "DJI_20241217084641_0124_D.JPG",
+    "DJI_20241217084645_0126_D.JPG",
+    "DJI_20241217084649_0128_D.JPG"
+  ],
+  "rear_evidence": "Oblique images confirm the two roof terraces, curved dormers and the lightwell openings. Heights and widths of several lightwell openings are approximate. The lower outer rear facade is occluded; no speculative windows were added there.",
+  "textures": "Roof RGB rebalanced by pitch. Procedural lime plaster and rustication were color-matched to the street photograph.",
+  "sources": {
+    "facade": "https://commons.wikimedia.org/wiki/File:Gabelsbergerstr._51_Muenchen-1.jpg",
+    "uav": "https://zenodo.org/records/14548134",
+    "cloud": "https://zenodo.org/records/15282970",
+    "lod3": "https://zenodo.org/records/15178144",
+    "lod2": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2",
+    "osm": "https://www.openstreetmap.org/way/96114112"
+  },
+  "semantics": {
+    "building": 1,
+    "wall": 12,
+    "cornice": 14,
+    "pediment": 3,
+    "door": 2,
+    "glass_pane": 145,
+    "vent": 2,
+    "window": 31,
+    "address_sign": 1,
+    "window_guard": 3,
+    "roof": 1,
+    "roof_pitch": 9,
+    "roof_terrace": 2,
+    "railing": 2,
+    "gutter": 2,
+    "dormer": 8,
+    "skylight": 3,
+    "roof_vent": 3
+  },
+  "prim_types": {
+    "Xform": 99,
+    "Scope": 2,
+    "": 21,
+    "Cube": 2591,
+    "Material": 25,
+    "Shader": 39
+  },
+  "mesh_prims": 0,
+  "exported_party_wall_check": {
+    "street": {
+      "overlap_length_m": 11.379697677184398,
+      "max_exterior_plane_offset_m": 2.9589577543731593e-07
+    },
+    "rear": {
+      "overlap_length_m": 5.63883867023449,
+      "max_exterior_plane_offset_m": 6.65041319791726e-08
+    }
+  }
+}

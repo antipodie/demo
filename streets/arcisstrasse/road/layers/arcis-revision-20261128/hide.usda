@@ -1,0 +1,41 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../segments/base-e-gt-road-006/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-007/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-008/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-009/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-005/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-010/elements/hide-31312f14ec.usdc@,
+        @../../segments/base-e-gt-road-011/elements/hide-31312f14ec.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+    }
+
+    over "DodaneOznakowania"
+    {
+        over "Mark_0136_00"
+        {
+            token visibility = "invisible"
+        }
+
+        over "Mark_0128_01"
+        {
+            token visibility = "invisible"
+        }
+    }
+
+    over "OznakowanieDodatkowe20261127"
+    {
+    }
+
+    over "ArcisLuisenCzyste20261128"
+    {
+    }
+}
+

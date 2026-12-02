@@ -1,0 +1,67 @@
+{
+  "segment_id": "base-h-main-road-014",
+  "final_relative_directory": "streets/hessstrasse/road/segments/base-h-main-road-014",
+  "source_prim": "/World/Siec/Road/H_main_road_014",
+  "standalone_prim": "/World/Network/Road/H_main_road_014",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      210.13922119140625,
+      357.1025695800781,
+      0.04115508124232292
+    ],
+    [
+      222.41683959960938,
+      369.1257629394531,
+      0.20763400197029114
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/H_main_road_014",
+  "main_scene_prim": "/World/Network/Road/H_main_road_014",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 9,
+      "curb": 6,
+      "road": 2
+    },
+    "composition_layers": [
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/geometry_labels-8900065e2e.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/assignments-a5e0297fc8.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/sidewalk-9c5cc66091.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/geometry-98cfb47894.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/profile-243fad4716.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/assignments-new-cdfeb2e3e7.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/hess-west-51fd4be98c.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/correction-7bf5a7cda3.usdc",
+      "streets/hessstrasse/road/segments/base-h-main-road-014/elements/correction-v2-e6776468e3.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 156,
+      "sidewalk_collision": 92,
+      "curb_collision": 48
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/collisions-supplements-plan.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

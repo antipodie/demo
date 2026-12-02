@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-001/elements/markings-1458434f16.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-002/elements/markings-1458434f16.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-003/elements/markings-1458434f16.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowanieUzupelnione20261127" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowanieUzupelnione20261127/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowanieUzupelnione20261127/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_000_002"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(45.921345, 300.96432, -0.057747718), (46.40116, 301.89053, -0.054073513)]
+            custom token marking:confidence = "approximate"
+            custom string marking:evidence = "White longitudinal marking in 2024 photomesh north of Theresienstrasse; initial section partly occluded by parked vehicle; approximate endpoints and width."
+            custom string marking:source = "photomesh_2024"
+            point3f[] points = [(46.070915, 300.96432, -0.05443052), (46.021057, 300.98328, -0.054311514), (45.971203, 301.0022, -0.054192513), (45.921345, 301.02115, -0.054073513), (46.180996, 301.25412, -0.05553625), (46.131138, 301.27307, -0.05537504), (46.081284, 301.292, -0.055254348), (46.031425, 301.31094, -0.05517418), (46.291077, 301.5439, -0.056641985), (46.241222, 301.56287, -0.056479085), (46.191364, 301.58182, -0.056356706), (46.141506, 301.60074, -0.056274846), (46.40116, 301.8337, -0.057747718), (46.351303, 301.85266, -0.05762365), (46.301445, 301.8716, -0.05749958), (46.251587, 301.89053, -0.057375513)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

@@ -1,0 +1,43 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../../streets/theresienstrasse/road/segments/base-t-main-road-002/elements/upper-lane-3666af692c.usdc@,
+        @../../../../../streets/theresienstrasse/road/segments/base-t-main-road-003/elements/upper-lane-3666af692c.usdc@,
+        @../../../../../streets/theresienstrasse/road/segments/base-t-main-road-004/elements/upper-lane-3666af692c.usdc@,
+        @../../../../../streets/theresienstrasse/road/segments/base-t-main-road-005/elements/upper-lane-3666af692c.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "UTraktChodnik"
+    {
+        def NurbsPatch "T_main_north_006_walk" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(94.67551, 275.97473, 0.013199873), (94.9344, 276.39304, 0.023332931)]
+            custom rel material:binding = </World/MaterialyDrog/sidewalk>
+            point3f[] points = [(94.67551, 276.0191, 0.013199873), (94.81755, 276.39304, 0.023199873), (94.68524, 276.0154, 0.013210901), (94.827286, 276.38934, 0.023210902), (94.694984, 276.01172, 0.01322194), (94.83702, 276.38565, 0.02322194), (94.70472, 276.008, 0.01323299), (94.84676, 276.38193, 0.02323299), (94.714455, 276.0043, 0.0132440515), (94.8565, 276.37823, 0.023244051), (94.7242, 276.0006, 0.013255123), (94.866234, 276.37454, 0.023255123), (94.73393, 275.99692, 0.013266206), (94.87598, 276.37085, 0.023266206), (94.74367, 275.99323, 0.0132773), (94.88571, 276.36716, 0.0232773), (94.75341, 275.9895, 0.013288405), (94.89545, 276.36343, 0.023288405), (94.763145, 275.9858, 0.01329952), (94.90519, 276.35974, 0.02329952), (94.77289, 275.98212, 0.013310647), (94.914925, 276.35605, 0.023310646), (94.78262, 275.97842, 0.013321783), (94.92466, 276.35236, 0.023321783), (94.79236, 275.97473, 0.013332931), (94.9344, 276.34866, 0.023332931)]
+            texCoord2f[] primvars:st = [(63.117004, 184.01274), (63.2117, 184.26202), (63.123497, 184.01027), (63.21819, 184.25957), (63.12999, 184.0078), (63.22468, 184.2571), (63.13648, 184.00534), (63.231174, 184.25462), (63.14297, 184.00287), (63.237667, 184.25217), (63.149464, 184.00041), (63.24416, 184.2497), (63.155956, 183.99794), (63.25065, 184.24722), (63.16245, 183.99547), (63.25714, 184.24477), (63.168938, 183.99301), (63.263634, 184.2423), (63.17543, 183.99054), (63.270126, 184.23984), (63.181923, 183.98808), (63.27662, 184.23737), (63.188416, 183.98561), (63.283108, 184.2349), (63.19491, 183.98314), (63.2896, 184.23244)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:provenance = "Upper-level sidewalk strip supported by LAZ qY 250.8-251.2. Height interpolated from preceding edge; lower level remains unresolved."
+            custom int semantic:classId = 11
+            token[] semantics:labels:class = ["sidewalk"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+            int vOrder = 13
+            double2 vRange = (0, 1)
+            int vVertexCount = 13
+        }
+    }
+}
+

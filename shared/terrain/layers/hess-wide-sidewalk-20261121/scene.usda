@@ -1,0 +1,10 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../sidewalk-hess-level-20261121/sidewalk.usda@,
+        @../sidewalk-n5-hess-20261121/correction.usda@,
+        @../../../infrastructure/layers/hess-entrance-straight-20261121/scene.usda@
+    ]
+)
+

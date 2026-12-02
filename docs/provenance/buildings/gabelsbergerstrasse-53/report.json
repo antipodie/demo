@@ -1,0 +1,572 @@
+{
+  "address": "Gabelsbergerstraße 53, München",
+  "citygml": "DEBY_LOD2_4907507",
+  "osm": "way/96113974",
+  "CRS": "EPSG:32632+5773",
+  "survey_origin": [
+    690835.377,
+    5335938.781,
+    560.945
+  ],
+  "crop_points": 4700793,
+  "roof_texture_points": 1027667,
+  "street_length_m": 22.163747400202542,
+  "street_openings": [
+    {
+      "left": 9.785799222764146,
+      "right": 12.207197576329905,
+      "bottom": -0.1,
+      "top": 3.6,
+      "depth": 0.38,
+      "kind": "door",
+      "source": "lod3_scan_and_street_photo",
+      "profile": "arch",
+      "mullions": []
+    },
+    {
+      "left": 1.1579950365132254,
+      "right": 2.0779950365132254,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.2461767386316884,
+      "right": 4.166176738631688,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.295812958857582,
+      "right": 6.215812958857582,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 7.3292965104885,
+      "right": 8.2492965104885,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 13.695755980555376,
+      "right": 14.615755980555377,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 15.724541594027542,
+      "right": 16.644541594027544,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.773997265799252,
+      "right": 18.693997265799254,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 19.81251485492672,
+      "right": 20.732514854926723,
+      "bottom": 0.15,
+      "top": 0.64,
+      "depth": 0.221,
+      "kind": "vent",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 1.1332295832914305,
+      "right": 2.10276048973502,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.23,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.221430771172633,
+      "right": 4.190922706090744,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.271005583771055,
+      "right": 6.240620333944109,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 7.3045170831979265,
+      "right": 8.274075937779074,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 13.670948605300701,
+      "right": 14.64056335581005,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 15.699615077946156,
+      "right": 16.669468110108934,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.74918989054458,
+      "right": 18.71880464105393,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 19.787844269104326,
+      "right": 20.75718544074912,
+      "bottom": 1.6504999999999126,
+      "top": 3.255499999999941,
+      "depth": 0.19444501039515572,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 1.1332295832914305,
+      "right": 2.10276048973502,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.221430771172633,
+      "right": 4.190922706090744,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.271005583771055,
+      "right": 6.240620333944109,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 7.3045170831979265,
+      "right": 8.274075937779074,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 10.517363412266763,
+      "right": 11.486855347412611,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.19345115771699478,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 13.670948605300701,
+      "right": 14.64056335581005,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.19806537602299867,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 15.699615077946156,
+      "right": 16.669468110108934,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.22667975781794358,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.74918989054458,
+      "right": 18.71880464105393,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.2499031985856292,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 19.787844269104326,
+      "right": 20.75718544074912,
+      "bottom": 4.764499999999946,
+      "top": 6.801499999999988,
+      "depth": 0.2676234669423276,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 1.1332295832914305,
+      "right": 2.10276048973502,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.21003713745754568,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.221430771172633,
+      "right": 4.190922706090744,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.2174493156952933,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.271005583771055,
+      "right": 6.240620333944109,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.1889084558352011,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 7.3045170831979265,
+      "right": 8.274075937779074,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.19723648193707138,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 10.517363412266763,
+      "right": 11.486855347412611,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.21065713651158208,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 13.670948605300701,
+      "right": 14.64056335581005,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.20134736655144891,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 15.699615077946156,
+      "right": 16.669468110108934,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.23108514154646048,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.74918989054458,
+      "right": 18.71880464105393,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.248249832967714,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 19.787844269104326,
+      "right": 20.75718544074912,
+      "bottom": 8.000499999999935,
+      "top": 10.038499999999955,
+      "depth": 0.26877561014247553,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 1.1332295832914305,
+      "right": 2.10276048973502,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.19073332488108696,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 3.221430771172633,
+      "right": 4.190922706090744,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.185,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 5.271005583771055,
+      "right": 6.240620333944109,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.19077810232518683,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 7.3045170831979265,
+      "right": 8.274075937779074,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.20174282126534693,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 10.517363412266763,
+      "right": 11.486855347412611,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.2002556503024122,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 13.670948605300701,
+      "right": 14.640289776945492,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.22304270739600027,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 15.699615077946156,
+      "right": 16.669468110108934,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.2598279062992571,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 17.74918989054458,
+      "right": 18.71880464105393,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.2538799244938871,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    },
+    {
+      "left": 19.787844269104326,
+      "right": 20.75718544074912,
+      "bottom": 11.383499999999973,
+      "top": 13.036499999999888,
+      "depth": 0.25770822018103023,
+      "kind": "window",
+      "source": "lod3_scan_and_street_photo",
+      "profile": null,
+      "mullions": []
+    }
+  ],
+  "roof_planes": [
+    [
+      0.007761028777402111,
+      1.0022855542668558,
+      14.516782817687501
+    ],
+    [
+      -0.00922050403824919,
+      -0.9978954780201018,
+      27.561624928711908
+    ]
+  ],
+  "roof_holdout": {
+    "tested_points": 334195,
+    "points_within_32cm": 282440,
+    "median_m": 0.0204709515125181,
+    "p95_m": 0.1690111896274231
+  },
+  "rear_photos": [
+    "DJI_20241217084643_0125_D.JPG",
+    "DJI_20241217084647_0127_D.JPG"
+  ],
+  "rear_details": "Photos show two terraces with metal rails and glazed roof sections and three rounded dormers. Some upper windows and the balcony level below each terrace are partly visible. Dimensions of these openings and projections below the terraces are approximate. Trees and overhang obscure the lower elevations.",
+  "textures": "Per-pitch RGB from TUM2TWIN. Procedural plaster, stone and timber color-matched to the photographs.",
+  "neighbor_51_fit": {
+    "line": [
+      0.011134844463742464,
+      22.21125498377985
+    ],
+    "low": 0.10214160601111821,
+    "high": 12.672257334972167
+  },
+  "mesh_prims": 0,
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "cornice": 22,
+    "door": 1,
+    "address_sign": 1,
+    "vent": 8,
+    "window": 41,
+    "glass_pane": 290,
+    "downspout": 2,
+    "balcony": 5,
+    "railing": 5,
+    "roof_terrace": 2,
+    "roof": 1,
+    "roof_pitch": 2,
+    "dormer": 8,
+    "skylight": 8,
+    "chimney": 4
+  },
+  "prim_types": {
+    "Xform": 115,
+    "Scope": 2,
+    "": 82,
+    "Cube": 3145,
+    "Material": 24,
+    "Shader": 40
+  },
+  "sources": {
+    "street": "https://commons.wikimedia.org/wiki/File:Gabelsbergerstr._53_Muenchen-1.jpg",
+    "lidar_and_photogrammetry": "https://zenodo.org/records/15282970",
+    "photos": "https://zenodo.org/records/14548134",
+    "lod3": "https://zenodo.org/records/15178144",
+    "lod2": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2",
+    "osm": "https://www.openstreetmap.org/way/96113974"
+  },
+  "exported_party_wall_check": {
+    "overlap_length_m": 12.57011572896105,
+    "max_horizontal_offset_m": 9.780782050938797e-08
+  }
+}

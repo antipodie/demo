@@ -1,0 +1,14 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @utrakt.usda@,
+        @plazas-audimax.usda@,
+        @gravel.usda@,
+        @greenery.usdc@,
+        @../semantics-corrected-20261125/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

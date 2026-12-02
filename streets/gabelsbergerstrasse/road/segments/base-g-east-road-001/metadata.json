@@ -1,0 +1,66 @@
+{
+  "segment_id": "base-g-east-road-001",
+  "final_relative_directory": "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001",
+  "source_prim": "/World/Siec/Road/G_east_road_001",
+  "standalone_prim": "/World/Network/Road/G_east_road_001",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      152.03114318847656,
+      -31.1807861328125,
+      0.8731308579444885
+    ],
+    [
+      160.96939086914062,
+      -16.509361267089844,
+      0.9608034491539001
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/G_east_road_001",
+  "main_scene_prim": "/World/Network/Road/G_east_road_001",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2,
+      "road_marking": 27
+    },
+    "composition_layers": [
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/geometry_labels-8900065e2e.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/assignments-a5e0297fc8.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/geometry-98cfb47894.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/uv-correction-eac6607540.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/correction-surface-5dd337b278.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/gabel-arcis-correction-ec16535c8b.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/markings-11cf82c323.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/correction-height-v3-8df9cd7f31.usdc",
+      "streets/gabelsbergerstrasse/road/segments/base-g-east-road-001/elements/added-7859c765be.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "sidewalk_collision": 100,
+      "curb_collision": 45,
+      "road_collision": 421
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/markings-continuity-20261119/collisions-corrections.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/utrakt/gabel-collisions.usdc"
+    ]
+  }
+}

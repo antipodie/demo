@@ -1,0 +1,23 @@
+#usda 1.0
+
+over "World"
+{
+    over "HessZjazd"
+    {
+        over "AsfaltZjazdu" (
+            active = false
+        )
+        {
+        }
+        over "MurZachodni" (
+            active = false
+        )
+        {
+        }
+        over "LacznikTrawnika" (
+            active = false
+        )
+        {
+        }
+    }
+}

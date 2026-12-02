@@ -1,0 +1,79 @@
+{
+  "building": "Verfügungsgebäude N8",
+  "address": "Theresienstraße 90, München",
+  "citygml": "DEBY_LOD2_108580335",
+  "osm": "way/43035346",
+  "dimensions_m": {
+    "width": 25.94,
+    "length": 39.57,
+    "main_eave": 15.9
+  },
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    691093.5593329058,
+    5336220.828537878,
+    560.55
+  ],
+  "survey_points_in_5m_crop": 2214410,
+  "n6_connection": {
+    "shared_datum": "same planar axes and origin height as N6",
+    "n8_south_local_y": 0.0,
+    "n6_north_local_y": 70.87,
+    "wall_width_m": 25.94
+  },
+  "window_openings": {
+    "courtyard": 39,
+    "north": 19,
+    "arcisstrasse_inferred": 36,
+    "stairwell_glazing": 14
+  },
+  "roof_validation": {
+    "protocol": "held-out spatial cells, visible flat roof surfaces within 0.5 m of exported elevations; excludes roof equipment and sloping surfaces",
+    "samples": 160896,
+    "median_m": 0.03859996795654297,
+    "p95_m": 0.11369991302490234
+  },
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "window": 108,
+    "glass_pane": 228,
+    "blind": 8,
+    "door": 1,
+    "downpipe": 2,
+    "facade_grid": 1,
+    "stairwell": 2,
+    "entrance": 1,
+    "canopy": 1,
+    "stair_tread": 4,
+    "ramp": 1,
+    "railing": 2,
+    "roof": 1,
+    "roof_wall": 2,
+    "roof_volume": 1,
+    "skylight": 6,
+    "roof_plant": 1,
+    "fan": 8,
+    "roof_hatch": 9
+  },
+  "prim_types": {
+    "Xform": 157,
+    "Scope": 2,
+    "Cube": 1752,
+    "": 1,
+    "Cylinder": 8,
+    "Material": 20,
+    "Shader": 24
+  },
+  "mesh_prims": 0,
+  "sources": [
+    "https://nav.tum.de/building/n8",
+    "https://zenodo.org/records/15282970",
+    "https://www.openstreetmap.org/way/43035346"
+  ],
+  "limitations": [
+    "Arcisstraße facade openings are estimated from the observed rhythm and are not independently measured.",
+    "Glazed gables, entrance ramp and hardware have simplified details.",
+    "The shared boundary is registered to the previously authored N6; its hidden wall is closed."
+  ]
+}

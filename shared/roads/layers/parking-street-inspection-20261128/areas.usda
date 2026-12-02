@@ -1,0 +1,823 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "ParkingiUliczne20261128"
+    {
+        def Xform "Gabelsberger_01"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/KolejneOznakowanie/Mark_0090_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 97.30000000000001
+            custom double parking:roadFitShiftM = -0.2
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Gabelsbergerstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (7.226731466100162, 36.299219285012015, 0.788879152791853, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [43]
+                point3f[] points = [(-48.65, -1, 0.057707682), (-43.785, -1, 0.053799976), (-38.92, -1, 0.046884213), (-34.055, -1, 0.037024368), (-29.19, -1, 0.024014529), (-24.325, -1, 0.010112093), (-19.46, -1, -0.0033991942), (-14.595, -1, -0.013869443), (-9.73, -1, -0.019557348), (-4.865, -1, -0.017688131), (0, -1, -0.009351498), (4.865, -1, 0.0021125085), (9.73, -1, 0.012999292), (14.595, -1, 0.019801043), (19.46, -1, 0.020135563), (24.325, -1, 0.010732671), (29.19, -1, -0.0039838874), (34.055, -1, -0.020835588), (38.92, -1, -0.037671097), (43.785, -1, -0.050152928), (48.65, -1, -0.057707682), (48.65, 1, -0.057707682), (43.785, 1, -0.050152928), (38.92, 1, -0.037671097), (34.055, 1, -0.020835588), (29.19, 1, -0.0039838874), (24.325, 1, 0.010732671), (19.46, 1, 0.020135563), (14.595, 1, 0.019801043), (9.73, 1, 0.012999292), (4.865, 1, 0.0021125085), (0, 1, -0.009351498), (-4.865, 1, -0.017688131), (-9.73, 1, -0.019557348), (-14.595, 1, -0.013869443), (-19.46, 1, -0.0033991942), (-24.325, 1, 0.010112093), (-29.19, 1, 0.024014529), (-34.055, 1, 0.037024368), (-38.92, 1, 0.046884213), (-43.785, 1, 0.053799976), (-48.65, 1, 0.057707682), (-48.65, -1, 0.057707682)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Gabelsberger_02"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/KolejneOznakowanie/Mark_0105_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 27.599999999999994
+            custom double parking:roadFitShiftM = -0.2
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Gabelsbergerstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (77.01165933536222, 9.79098769024337, 0.7608018598521462, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [15]
+                point3f[] points = [(-13.8, -1, -0.026833199), (-9.2, -1, -0.020070054), (-4.6, -1, -0.011253264), (0, -1, -0.0012253264), (4.6, -1, 0.009086144), (9.2, -1, 0.018855445), (13.8, -1, 0.026833199), (13.8, 1, 0.026833199), (9.2, 1, 0.018855445), (4.6, 1, 0.009086144), (0, 1, -0.0012253264), (-4.6, 1, -0.011253264), (-9.2, 1, -0.020070054), (-13.8, 1, -0.026833199), (-13.8, -1, -0.026833199)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_01"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/OznakowanieCiaglosc20261128"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 59.80133777767851
+            custom double parking:roadFitShiftM = 0.6
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (172.26906790015815, 34.85236839244084, 0.7538014854932107, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [27]
+                point3f[] points = [(0.7999776, -29.906689, 0.03324451), (0.83331096, -24.923355, 0.01844005), (0.8666443, -19.940022, 0.015148847), (0.8999776, -14.956689, 0.020402348), (0.933311, -9.973355, 0.029081158), (0.9666443, -4.990022, 0.03630206), (0.99997765, -0.0066888137, 0.03748224), (1.033311, 4.9766445, 0.031775124), (1.0666443, 9.959978, 0.021274388), (1.0999776, 14.943311, 0.00767938), (1.1333109, 19.926645, -0.0069916407), (1.1666443, 24.909977, -0.020928895), (1.1999776, 29.89331, -0.03324451), (-0.7999776, 29.906689, -0.03324451), (-0.83331096, 24.923355, -0.020928895), (-0.8666443, 19.940022, -0.0069916407), (-0.8999776, 14.956689, 0.00767938), (-0.933311, 9.973355, 0.021274388), (-0.9666443, 4.990022, 0.031775124), (-0.99997765, 0.0066888137, 0.03748224), (-1.033311, -4.9766445, 0.03630206), (-1.0666443, -9.959978, 0.029081158), (-1.0999776, -14.943311, 0.020402348), (-1.1333109, -19.926645, 0.015148847), (-1.1666443, -24.909977, 0.01844005), (-1.1999776, -29.89331, 0.03324451), (0.7999776, -29.906689, 0.03324451)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_02"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 66.70202695570804
+            custom double parking:roadFitShiftM = 0.2
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (196.07422953732464, 95.07126795695636, 0.663948492445116, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [31]
+                point3f[] points = [(0.7399696, -33.357796, 0.04757127), (0.7771125, -28.59351, 0.03788318), (0.8142553, -23.829224, 0.029047135), (0.85139817, -19.06494, 0.02127433), (0.88854104, -14.300653, 0.014391318), (0.9256839, -9.536367, 0.00835035), (0.9628267, -4.7720814, 0.002901087), (0.9999696, -0.007795865, -0.0025088028), (1.0371125, 4.7564898, -0.008213806), (1.0742553, 9.520776, -0.014477162), (1.1113982, 14.285061, -0.021258377), (1.1485411, 19.049347, -0.028161919), (1.1856838, 23.813633, -0.03475755), (1.2228267, 28.577919, -0.041360978), (1.2599696, 33.342205, -0.04757127), (-0.7399696, 33.357796, -0.04757127), (-0.7771125, 28.59351, -0.041360978), (-0.8142553, 23.829224, -0.03475755), (-0.85139817, 19.06494, -0.028161919), (-0.88854104, 14.300653, -0.021258377), (-0.9256839, 9.536367, -0.014477162), (-0.9628267, 4.7720814, -0.008213806), (-0.9999696, 0.007795865, -0.0025088028), (-1.0371125, -4.7564898, 0.002901087), (-1.0742553, -9.520776, 0.00835035), (-1.1113982, -14.285061, 0.014391318), (-1.1485411, -19.049347, 0.02127433), (-1.1856838, -23.813633, 0.029047135), (-1.2228267, -28.577919, 0.03788318), (-1.2599696, -33.342205, 0.04757127), (0.7399696, -33.357796, 0.04757127)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_03"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 46.00148801941085
+            custom double parking:roadFitShiftM = 0.2
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (217.58414079423773, 150.38824830881265, 0.5568078084970717, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [23]
+                point3f[] points = [(0.81496763, -23.008043, 0.056110602), (0.85196763, -18.408043, 0.05030781), (0.88896763, -13.8080435, 0.044356946), (0.92596763, -9.208043, 0.037222218), (0.96296763, -4.608043, 0.02894207), (0.99996763, -0.008043218, 0.018774837), (1.0369676, 4.5919566, 0.0067876424), (1.0739677, 9.1919565, -0.007038873), (1.1109676, 13.791957, -0.022271002), (1.1479677, 18.391956, -0.038805448), (1.1849676, 22.991957, -0.056110602), (-0.81496763, 23.008043, -0.056110602), (-0.85196763, 18.408043, -0.038805448), (-0.88896763, 13.8080435, -0.022271002), (-0.92596763, 9.208043, -0.007038873), (-0.96296763, 4.608043, 0.0067876424), (-0.99996763, 0.008043218, 0.018774837), (-1.0369676, -4.5919566, 0.02894207), (-1.0739677, -9.1919565, 0.037222218), (-1.1109676, -13.791957, 0.044356946), (-1.1479677, -18.391956, 0.05030781), (-1.1849676, -22.991957, 0.056110602), (0.81496763, -23.008043, 0.056110602)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_04"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 40
+            custom double parking:roadFitShiftM = -0.9
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (243.88979823362672, 250.57483112217207, 0.48403376723391417, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [19]
+                point3f[] points = [(1, -20, 0.085320115), (1, -15, 0.10064702), (1, -10, 0.104888014), (1, -5, 0.094243504), (1, 0, 0.068450816), (1, 5, 0.031270944), (1, 10, -0.010674257), (1, 15, -0.051123332), (1, 20, -0.085320115), (-1, 20, -0.085320115), (-1, 15, -0.051123332), (-1, 10, -0.010674257), (-1, 5, 0.031270944), (-1, 0, 0.068450816), (-1, -5, 0.094243504), (-1, -10, 0.104888014), (-1, -15, 0.10064702), (-1, -20, 0.085320115), (1, -20, 0.085320115)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_05"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 40
+            custom double parking:roadFitShiftM = 1
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (252.11628671654034, 247.4499491659234, 0.4866977295150708, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [19]
+                point3f[] points = [(1, -20, 0.056431282), (1, -15, 0.058490977), (1, -10, 0.05454246), (1, -5, 0.043949705), (1, 0, 0.027481733), (1, 5, 0.006832834), (1, 10, -0.015799442), (1, 15, -0.037343025), (1, 20, -0.056431282), (-1, 20, -0.056431282), (-1, 15, -0.037343025), (-1, 10, -0.015799442), (-1, 5, 0.006832834), (-1, 0, 0.027481733), (-1, -5, 0.043949705), (-1, -10, 0.05454246), (-1, -15, 0.058490977), (-1, -20, 0.056431282), (1, -20, 0.056431282)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_01"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/KolejneOznakowanie/Mark_0078_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 23.1
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (-36.61368641173764, 103.22888580365353, 0.6238181433443435, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(1, -11.55, 0.02682022), (1, -6.93, 0.014614998), (1, -2.31, 0.005606579), (1, 2.31, -0.002533264), (1, 6.93, -0.012233201), (1, 11.55, -0.02682022), (-1, 11.55, -0.02682022), (-1, 6.93, -0.012233201), (-1, 2.31, -0.002533264), (-1, -2.31, 0.005606579), (-1, -6.93, 0.014614998), (-1, -11.55, 0.02682022), (1, -11.55, 0.02682022)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_02"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/OznakowanieMapa20261127/Mark_025_000"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 27.80220315011024
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (-23.330954109710795, 137.2814502825983, 0.5075783145588204, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [15]
+                point3f[] points = [(0.8249208, -13.912589, 0.04478934), (0.8832541, -9.279256, 0.025048202), (0.94158745, -4.645922, 0.007133939), (0.9999208, -0.01258893, -0.007895765), (1.0582541, 4.620744, -0.020620532), (1.1165874, 9.254078, -0.032496028), (1.1749208, 13.887411, -0.04478934), (-0.8249208, 13.912589, -0.04478934), (-0.8832541, 9.279256, -0.032496028), (-0.94158745, 4.645922, -0.020620532), (-0.9999208, 0.01258893, -0.007895765), (-1.0582541, -4.620744, 0.007133939), (-1.1165874, -9.254078, 0.025048202), (-1.1749208, -13.887411, 0.04478934), (0.8249208, -13.912589, 0.04478934)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_03"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/OznakowanieMapa20261127/Mark_027_000"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 20.504938429558866
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (-6.681125182781216, 178.71969586206245, 0.34139299100038867, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(0.7747592, -10.271946, 0.038798362), (0.86475915, -6.171946, 0.01961846), (0.9547592, -2.071946, 0.0015897788), (1.0447592, 2.028054, -0.014061685), (1.1347592, 6.128054, -0.027364615), (1.2247591, 10.228054, -0.038798362), (-0.7747592, 10.271946, -0.038798362), (-0.86475915, 6.171946, -0.027364615), (-0.9547592, 2.071946, -0.014061685), (-1.0447592, -2.028054, 0.0015897788), (-1.1347592, -6.128054, 0.01961846), (-1.2247591, -10.228054, 0.038798362), (0.7747592, -10.271946, 0.038798362)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Theresien_01"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/DodaneOznakowania/Mark_0277_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 94.7
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Theresienstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (95.83176935902935, 261.67359617819966, 0.03125642759654207, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [41]
+                point3f[] points = [(-47.35, -1, -0.044044748), (-42.36579, -1, -0.043872744), (-37.38158, -1, -0.042032365), (-32.39737, -1, -0.039494682), (-27.413158, -1, -0.036241606), (-22.428947, -1, -0.03201938), (-17.444736, -1, -0.02646901), (-12.460526, -1, -0.019220816), (-7.476316, -1, -0.010285435), (-2.4921052, -1, 0.000054023923), (2.4921052, -1, 0.010928246), (7.476316, -1, 0.0210412), (12.460526, -1, 0.029236749), (17.444736, -1, 0.034699675), (22.428947, -1, 0.03703375), (27.413158, -1, 0.037704892), (32.39737, -1, 0.037660897), (37.38158, -1, 0.038075287), (42.36579, -1, 0.039927837), (47.35, -1, 0.044044748), (47.35, 1, 0.044044748), (42.36579, 1, 0.039927837), (37.38158, 1, 0.038075287), (32.39737, 1, 0.037660897), (27.413158, 1, 0.037704892), (22.428947, 1, 0.03703375), (17.444736, 1, 0.034699675), (12.460526, 1, 0.029236749), (7.476316, 1, 0.0210412), (2.4921052, 1, 0.010928246), (-2.4921052, 1, 0.000054023923), (-7.476316, 1, -0.010285435), (-12.460526, 1, -0.019220816), (-17.444736, 1, -0.02646901), (-22.428947, 1, -0.03201938), (-27.413158, 1, -0.036241606), (-32.39737, 1, -0.039494682), (-37.38158, 1, -0.042032365), (-42.36579, 1, -0.043872744), (-47.35, 1, -0.044044748), (-47.35, -1, -0.044044748)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Theresien_02"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/DodaneOznakowania/Mark_0278_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 29.899999999999977
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Theresienstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (166.1308527584735, 234.97005946116548, 0.144993400764848, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [15]
+                point3f[] points = [(-14.95, -1, -0.047833066), (-9.966666, -1, -0.03462341), (-4.983333, -1, -0.018491104), (0, -1, -0.0009913931), (4.983333, -1, 0.016743952), (9.966666, -1, 0.033438988), (14.95, -1, 0.047833066), (14.95, 1, 0.047833066), (9.966666, 1, 0.033438988), (4.983333, 1, 0.016743952), (0, 1, -0.0009913931), (-4.983333, 1, -0.018491104), (-9.966666, 1, -0.03462341), (-14.95, 1, -0.047833066), (-14.95, -1, -0.047833066)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Theresien_03"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/DodaneOznakowania/Mark_0279_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 26.399999999999977
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Theresienstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (201.8880328120472, 221.38747595815272, 0.2742932187040825, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [15]
+                point3f[] points = [(-13.2, -1, -0.059672657), (-8.8, -1, -0.04987279), (-4.4, -1, -0.037237313), (0, -1, -0.021399481), (4.4, -1, 0.002431382), (8.8, -1, 0.029128183), (13.2, -1, 0.059672657), (13.2, 1, 0.059672657), (8.8, 1, 0.029128183), (4.4, 1, 0.002431382), (0, 1, -0.021399481), (-4.4, 1, -0.037237313), (-8.8, 1, -0.04987279), (-13.2, 1, -0.059672657), (-13.2, -1, -0.059672657)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_06"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 57.004298083565594
+            custom double parking:roadFitShiftM = -1
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (262.59370135213965, 298.54723750506355, 0.34033181311845323, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [27]
+                point3f[] points = [(0.6499246, -28.51228, 0.04640689), (0.7082579, -23.76228, 0.032948233), (0.76659125, -19.01228, 0.028282313), (0.8249246, -14.2622795, 0.029021742), (0.8832579, -9.5122795, 0.033488244), (0.94159126, -4.76228, 0.008826166), (0.9999246, -0.012279776, 0.047914352), (1.0582579, 4.73772, 0.09052251), (1.1165912, 9.4877205, 0.114739485), (1.1749246, 14.2377205, 0.09283758), (1.2332579, 18.98772, 0.029472962), (1.2915913, 23.73772, -0.03819646), (1.3499246, 28.48772, -0.04640689), (-0.6499246, 28.51228, -0.04640689), (-0.7082579, 23.76228, -0.03819646), (-0.76659125, 19.01228, 0.029472962), (-0.8249246, 14.2622795, 0.09283758), (-0.8832579, 9.5122795, 0.114739485), (-0.94159126, 4.76228, 0.09052251), (-0.9999246, 0.012279776, 0.047914352), (-1.0582579, -4.73772, 0.008826166), (-1.1165912, -9.4877205, 0.033488244), (-1.1749246, -14.2377205, 0.029021742), (-1.2332579, -18.98772, 0.028282313), (-1.2915913, -23.73772, 0.032948233), (-1.3499246, -28.48772, 0.04640689), (0.6499246, -28.51228, 0.04640689)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Arcis_07"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 57
+            custom double parking:roadFitShiftM = 0.4
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Arcisstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (270.96484510705807, 295.38054322232176, 0.38093702474851815, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [27]
+                point3f[] points = [(1, -28.5, 0.039556265), (1, -23.75, 0.029040527), (1, -19, 0.021921894), (1, -14.25, 0.017094675), (1, -9.5, 0.014205698), (1, -4.75, -0.033274904), (1, 0, 0.016794005), (1, 4.75, 0.077437215), (1, 9.5, 0.13247275), (1, 14.25, 0.13516979), (1, 19, 0.07183687), (1, 23.75, -0.0036912765), (1, 28.5, -0.039556265), (-1, 28.5, -0.039556265), (-1, 23.75, -0.0036912765), (-1, 19, 0.07183687), (-1, 14.25, 0.13516979), (-1, 9.5, 0.13247275), (-1, 4.75, 0.077437215), (-1, 0, 0.016794005), (-1, -4.75, -0.033274904), (-1, -9.5, 0.014205698), (-1, -14.25, 0.017094675), (-1, -19, 0.021921894), (-1, -23.75, 0.029040527), (-1, -28.5, 0.039556265), (1, -28.5, 0.039556265)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_04"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/Oznakowanie/Mark_0840_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 38.91416837091601
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (-25.55853546672879, 107.48026941173572, 0.5843665838789529, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [19]
+                point3f[] points = [(0.4746359, -19.476982, 0.07905324), (0.6058859, -14.614483, 0.06533668), (0.7371359, -9.751983, 0.053935513), (0.8683859, -4.8894825, 0.041831847), (0.99963593, -0.02698246, 0.025528248), (1.130886, 4.8355174, 0.0038368758), (1.2621359, 9.698017, -0.02242393), (1.3933859, 14.560517, -0.050846975), (1.5246359, 19.423018, -0.07905324), (-0.4746359, 19.476982, -0.07905324), (-0.6058859, 14.614483, -0.050846975), (-0.7371359, 9.751983, -0.02242393), (-0.8683859, 4.8894825, 0.0038368758), (-0.99963593, 0.02698246, 0.025528248), (-1.130886, -4.8355174, 0.041831847), (-1.2621359, -9.698017, 0.053935513), (-1.3933859, -14.560517, 0.06533668), (-1.5246359, -19.423018, 0.07905324), (0.4746359, -19.476982, 0.07905324)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_05"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/Oznakowanie/Mark_0843_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 56.00180800652779
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (-5.522207184919026, 158.11534173303838, 0.38138047910337114, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [27]
+                point3f[] points = [(0.77496773, -28.008036, 0.09049192), (0.8124677, -23.34137, 0.07237171), (0.8499677, -18.674702, 0.057369884), (0.88746774, -14.008036, 0.04376565), (0.9249677, -9.341369, 0.03056726), (0.96246773, -4.674702, 0.016553393), (0.9999677, -0.008035455, 0.00095520733), (1.0374677, 4.6586313, -0.015772842), (1.0749677, 9.325298, -0.03281871), (1.1124678, 13.991964, -0.04937228), (1.1499677, 18.65863, -0.06489925), (1.1874677, 23.325298, -0.078433484), (1.2249677, 27.991964, -0.09049192), (-0.77496773, 28.008036, -0.09049192), (-0.8124677, 23.34137, -0.078433484), (-0.8499677, 18.674702, -0.06489925), (-0.88746774, 14.008036, -0.04937228), (-0.9249677, 9.341369, -0.03281871), (-0.96246773, 4.674702, -0.015772842), (-0.9999677, 0.008035455, 0.00095520733), (-1.0374677, -4.6586313, 0.016553393), (-1.0749677, -9.325298, 0.03056726), (-1.1124678, -13.991964, 0.04376565), (-1.1499677, -18.65863, 0.057369884), (-1.1874677, -23.325298, 0.07237171), (-1.2249677, -27.991964, 0.09049192), (0.77496773, -28.008036, 0.09049192)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_06"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/Oznakowanie/Mark_0845_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 49.00367333170035
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (15.835423467622917, 212.58085594074234, 0.19751455924716463, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [23]
+                point3f[] points = [(0.69992507, -24.512243, 0.078816764), (0.75992507, -19.612244, 0.06723944), (0.819925, -14.712244, 0.05494296), (0.879925, -9.812244, 0.0414728), (0.939925, -4.912244, 0.026765324), (0.999925, -0.012243981, 0.0109098395), (1.0599251, 4.887756, -0.005762563), (1.119925, 9.787756, -0.023032406), (1.1799251, 14.687756, -0.040858116), (1.239925, 19.587755, -0.059326608), (1.2999251, 24.487757, -0.078816764), (-0.69992507, 24.512243, -0.078816764), (-0.75992507, 19.612244, -0.059326608), (-0.819925, 14.712244, -0.040858116), (-0.879925, 9.812244, -0.023032406), (-0.939925, 4.912244, -0.005762563), (-0.999925, 0.012243981, 0.0109098395), (-1.0599251, -4.887756, 0.026765324), (-1.119925, -9.787756, 0.0414728), (-1.1799251, -14.687756, 0.05494296), (-1.239925, -19.587755, 0.06723944), (-1.2999251, -24.487757, 0.078816764), (0.69992507, -24.512243, 0.078816764)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_07"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 20.00399960007998
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (3.4694617493322255, 202.83698654600138, 0.25299533350796, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(0.79980004, -10.019996, 0.035541587), (0.8798001, -6.019996, 0.024640929), (0.95980006, -2.019996, 0.012504624), (1.0398, 1.980004, -0.0017292761), (1.1198001, 5.980004, -0.018119453), (1.1998, 9.980004, -0.035541587), (-0.79980004, 10.019996, -0.035541587), (-0.8798001, 6.019996, -0.018119453), (-0.95980006, 2.019996, -0.0017292761), (-1.0398, -1.980004, 0.012504624), (-1.1198001, -5.980004, 0.024640929), (-1.1998, -9.980004, 0.035541587), (0.79980004, -10.019996, 0.035541587)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_08"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 103.00699005407351
+            custom double parking:roadFitShiftM = -0.8
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (60.77779784706897, 350.60795872432163, -0.03481452311609136, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [45]
+                point3f[] points = [(0.39993215, -51.51165, 0.037515204), (0.457075, -46.606888, 0.020090373), (0.51421785, -41.702126, 0.0010193979), (0.5713607, -36.797363, -0.016153567), (0.62850356, -31.892603, -0.027263138), (0.6856464, -26.98784, -0.031834796), (0.74278927, -22.083078, -0.031577457), (0.7999321, -17.178316, -0.02960852), (0.857075, -12.273555, -0.028470945), (0.9142178, -7.3687925, -0.030831125), (0.9713607, -2.4640307, -0.0383707), (1.0285035, 2.4407313, -0.048537157), (1.0856464, 7.3454933, -0.059321743), (1.1427892, 12.250255, -0.068456836), (1.1999321, 17.155018, -0.07359776), (1.257075, 22.059778, -0.07344772), (1.3142178, 26.96454, -0.06921399), (1.3713607, 31.869303, -0.062433418), (1.4285035, 36.774063, -0.054678503), (1.4856464, 41.678825, -0.04735943), (1.5427893, 46.583588, -0.041634753), (1.5999322, 51.48835, -0.037515204), (-0.39993215, 51.51165, -0.037515204), (-0.457075, 46.606888, -0.041634753), (-0.51421785, 41.702126, -0.04735943), (-0.5713607, 36.797363, -0.054678503), (-0.62850356, 31.892603, -0.062433418), (-0.6856464, 26.98784, -0.06921399), (-0.74278927, 22.083078, -0.07344772), (-0.7999321, 17.178316, -0.07359776), (-0.857075, 12.273555, -0.068456836), (-0.9142178, 7.3687925, -0.059321743), (-0.9713607, 2.4640307, -0.048537157), (-1.0285035, -2.4407313, -0.0383707), (-1.0856464, -7.3454933, -0.030831125), (-1.1427892, -12.250255, -0.028470945), (-1.1999321, -17.155018, -0.02960852), (-1.257075, -22.059778, -0.031577457), (-1.3142178, -26.96454, -0.031834796), (-1.3713607, -31.869303, -0.027263138), (-1.4285035, -36.774063, -0.016153567), (-1.4856464, -41.678825, 0.0010193979), (-1.5427893, -46.583588, 0.020090373), (-1.5999322, -51.48835, 0.037515204), (0.39993215, -51.51165, 0.037515204)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_09"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 23
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (57.326328797922685, 319.83753300502633, -0.08318426302240353, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(1, -11.5, 0.020633688), (1, -6.9, 0.00042898505), (1, -2.3, -0.013584862), (1, 2.3, -0.0208185), (1, 6.9, -0.02216954), (1, 11.5, -0.020633688), (-1, 11.5, -0.020633688), (-1, 6.9, -0.02216954), (-1, 2.3, -0.0208185), (-1, -2.3, -0.013584862), (-1, -6.9, 0.00042898505), (-1, -11.5, 0.020633688), (1, -11.5, 0.020633688)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Luisen_10"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 63
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Luisenstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (75.08133991297203, 366.57894483976315, -0.08622118782941707, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [29]
+                point3f[] points = [(1, -31.5, -0.014075114), (1, -26.653847, -0.013886144), (1, -21.807692, -0.017913105), (1, -16.961538, -0.023825837), (1, -12.115385, -0.030303802), (1, -7.269231, -0.035863217), (1, -2.4230769, -0.03893017), (1, 2.4230769, -0.03850138), (1, 7.269231, -0.034973234), (1, 12.115385, -0.028705284), (1, 16.961538, -0.020281672), (1, 21.807692, -0.010030837), (1, 26.653847, 0.001532395), (1, 31.5, 0.014075114), (-1, 31.5, 0.014075114), (-1, 26.653847, 0.001532395), (-1, 21.807692, -0.010030837), (-1, 16.961538, -0.020281672), (-1, 12.115385, -0.028705284), (-1, 7.269231, -0.034973234), (-1, 2.4230769, -0.03850138), (-1, -2.4230769, -0.03893017), (-1, -7.269231, -0.035863217), (-1, -12.115385, -0.030303802), (-1, -16.961538, -0.023825837), (-1, -21.807692, -0.017913105), (-1, -26.653847, -0.013886144), (-1, -31.5, -0.014075114), (1, -31.5, -0.014075114)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Theresien_04"
+        {
+            custom token parking:confidence = "marked_edge"
+            custom string parking:edgeReference = "/World/DodaneOznakowania/Mark_0282_00"
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 21
+            custom double parking:roadFitShiftM = -0.2
+            custom string parking:source = "2024 photomesh and reconstructed marked edge; approximate zone, no verified legal designation"
+            custom string parking:street = "Theresienstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (206.95359128614558, 229.0907296438034, 0.290374039744472, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(-10.5, -1, -0.08624154), (-6.3, -1, -0.05859985), (-2.1, -1, -0.027800946), (2.1, -1, 0.009143512), (6.3, -1, 0.04710834), (10.5, -1, 0.08624154), (10.5, 1, 0.08624154), (6.3, 1, 0.04710834), (2.1, 1, 0.009143512), (-2.1, 1, -0.027800946), (-6.3, 1, -0.05859985), (-10.5, 1, -0.08624154), (-10.5, -1, -0.08624154)]
+                color3f[] primvars:displayColor = [(0.1, 0.9, 0.25)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_03"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 21.5
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (164.57137095132157, 385.7504561196607, 0.07855060274588087, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [13]
+                point3f[] points = [(-10.75, -1, -0.0030225157), (-6.45, -1, 0.006989463), (-2.15, -1, 0.011534701), (2.15, -1, 0.0105532), (6.45, -1, 0.0069143116), (10.75, -1, 0.0030225157), (10.75, 1, 0.0030225157), (6.45, 1, 0.0069143116), (2.15, 1, 0.0105532), (-2.15, 1, 0.011534701), (-6.45, 1, 0.006989463), (-10.75, 1, -0.0030225157), (-10.75, -1, -0.0030225157)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_04"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 14
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (200.79596512324258, 371.9903225054975, 0.14579487667431396, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [9]
+                point3f[] points = [(-7, -1, -0.023355277), (-2.3333333, -1, -0.004119959), (2.3333333, -1, 0.012617267), (7, -1, 0.023355277), (7, 1, 0.023355277), (2.3333333, 1, 0.012617267), (-2.3333333, 1, -0.004119959), (-7, 1, -0.023355277), (-7, -1, -0.023355277)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_06"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 34
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (183.60158193563058, 371.7825081711364, 0.11720312122116774, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [17]
+                point3f[] points = [(-17, -1, -0.021949133), (-12.142858, -1, -0.03298847), (-7.285714, -1, -0.04107734), (-2.4285715, -1, -0.042248882), (2.4285715, -1, -0.035005964), (7.285714, -1, -0.019566393), (12.142858, -1, 0.00034171922), (17, -1, 0.021949133), (17, 1, 0.021949133), (12.142858, 1, 0.00034171922), (7.285714, 1, -0.019566393), (2.4285715, 1, -0.035005964), (-2.4285715, 1, -0.042248882), (-7.285714, 1, -0.04107734), (-12.142858, 1, -0.03298847), (-17, 1, -0.021949133), (-17, -1, -0.021949133)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_07"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 8
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (215.3857419832516, 359.7091006129029, 0.19662439605832285, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [7]
+                point3f[] points = [(-4, -1, -0.012538327), (0, -1, -0.003487733), (4, -1, 0.012538327), (4, 1, 0.012538327), (0, 1, -0.003487733), (-4, 1, -0.012538327), (-4, -1, -0.012538327)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_08"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 14
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (253.7136996877358, 345.14999149856243, 0.3038320882614116, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [9]
+                point3f[] points = [(-7, -1, 0.03624096), (-2.3333333, -1, 0.0734672), (2.3333333, -1, 0.09406797), (7, -1, -0.03624096), (7, 1, -0.03624096), (2.3333333, 1, 0.09406797), (-2.3333333, 1, 0.0734672), (-7, 1, 0.03624096), (-7, -1, 0.03624096)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_01"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 43
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (125.54229206931632, 400.5758904007269, 0.04021978320458032, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [21]
+                point3f[] points = [(-21.5, -1, -0.0030174449), (-16.722221, -1, 0.008459281), (-11.944445, -1, 0.011409083), (-7.1666665, -1, 0.006889794), (-2.3888888, -1, -0.0021222394), (2.3888888, -1, -0.0121168345), (7.1666665, -1, -0.01857023), (11.944445, -1, -0.017963715), (16.722221, -1, -0.010896624), (21.5, -1, 0.0030174449), (21.5, 1, 0.0030174449), (16.722221, 1, -0.010896624), (11.944445, 1, -0.017963715), (7.1666665, 1, -0.01857023), (2.3888888, 1, -0.0121168345), (-2.3888888, 1, -0.0021222394), (-7.1666665, 1, 0.006889794), (-11.944445, 1, 0.011409083), (-16.722221, 1, 0.008459281), (-21.5, 1, -0.0030174449), (-21.5, -1, -0.0030174449)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+
+        def Xform "Hess_02"
+        {
+            custom token parking:confidence = "vehicles_observed_unmarked"
+            custom string parking:edgeReference = ""
+            custom token parking:kind = "longitudinal_area"
+            custom double parking:lengthM = 57
+            custom double parking:roadFitShiftM = 0
+            custom string parking:source = "2024 photomesh: observed parked vehicles; approximate zone, no verified legal designation"
+            custom string parking:street = "Heßstraße"
+            custom double parking:widthM = 2
+            matrix4d xformOp:transform = ( (0.9348282366947364, -0.3551002223009867, 0, 0), (0.3551002223009867, 0.9348282366947364, 0, 0), (0, 0, 1, 0), (132.65344303576745, 391.13547028654017, 0.0546894777568724, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+
+            def BasisCurves "Obrys"
+            {
+                int[] curveVertexCounts = [27]
+                point3f[] points = [(-28.5, -1, -0.05341733), (-23.75, -1, -0.048591286), (-19, -1, -0.04697222), (-14.25, -1, -0.047318213), (-9.5, -1, -0.04714399), (-4.75, -1, -0.044606604), (0, -1, -0.038101546), (4.75, -1, -0.023689978), (9.5, -1, -0.004415901), (14.25, -1, 0.016266597), (19, -1, 0.035132222), (23.75, -1, 0.048563328), (28.5, -1, 0.05341733), (28.5, 1, 0.05341733), (23.75, 1, 0.048563328), (19, 1, 0.035132222), (14.25, 1, 0.016266597), (9.5, 1, -0.004415901), (4.75, 1, -0.023689978), (0, 1, -0.038101546), (-4.75, 1, -0.044606604), (-9.5, 1, -0.04714399), (-14.25, 1, -0.047318213), (-19, 1, -0.04697222), (-23.75, 1, -0.048591286), (-28.5, 1, -0.05341733), (-28.5, -1, -0.05341733)]
+                color3f[] primvars:displayColor = [(1, 0.6, 0.05)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                uniform token type = "linear"
+                float[] widths = [0.1]
+                uniform token wrap = "nonperiodic"
+            }
+        }
+    }
+}
+

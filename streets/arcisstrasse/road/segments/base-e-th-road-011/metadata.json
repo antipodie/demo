@@ -1,0 +1,65 @@
+{
+  "segment_id": "base-e-th-road-011",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-th-road-011",
+  "source_prim": "/World/Siec/Road/E_TH_road_011",
+  "standalone_prim": "/World/Network/Road/E_TH_road_011",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      264.96820068359375,
+      303.43255615234375,
+      0.29068946838378906
+    ],
+    [
+      279.1234130859375,
+      316.15484619140625,
+      0.47860977053642273
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_TH_road_011",
+  "main_scene_prim": "/World/Network/Road/E_TH_road_011",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2,
+      "road_marking": 6
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/geometry-98cfb47894.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/correction-older-v5-91fedaa926.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-011/elements/added-fc934e6e80.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 2377,
+      "curb_collision": 274,
+      "sidewalk_collision": 1024
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "intersections/arcisstrasse-hessstrasse/layers/hess-arcis-center-facades-20261119/collisions.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_ids": [
+    "jct-0002"
+  ]
+}

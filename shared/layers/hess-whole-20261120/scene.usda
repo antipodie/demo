@@ -1,0 +1,18 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../hess-continuity-20261120/gaps/closure-n8.usda@,
+        @../hess-continuity-20261120/gaps/facade-east.usda@,
+        @../hess-continuity-20261120/contacts/garden-west.usda@,
+        @trees-street/tree-from-pcd.usda@,
+        @../hess-continuity-20261120/gaps/lane-greenery-east.usda@,
+        @../hess-continuity-20261120/contacts/plinths-north.usda@,
+        @../hess-continuity-20261120/contacts/contacts.usda@,
+        @../hess-continuity-20261120/gaps/terrain-descent.usda@,
+        @../hess-complete-20261120/north/crossing-west.usda@,
+        @../hess-complete-20261120/north/crossing-north.usda@,
+        @../../terrain/layers/hess-terrain-20261120/scene.usda@
+    ]
+)
+

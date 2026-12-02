@@ -1,0 +1,126 @@
+{
+  "address": "Arcisstraße 32",
+  "citygml_id": "DEBY_LOD2_4959298",
+  "mesh_prims": 0,
+  "footprint_m2": 321.734299995686,
+  "facade_lengths_m": {
+    "Arcisstraße": 21.583794846926995,
+    "Heßstraße": 18.85291754591175
+  },
+  "semantic_counts": {
+    "building": 1,
+    "apartment_building": 1,
+    "wall": 6,
+    "window": 79,
+    "vent": 6,
+    "door": 1,
+    "address_plate": 1,
+    "balcony_door": 15,
+    "balcony": 15,
+    "downpipe": 2,
+    "party_wall": 2,
+    "roof": 1,
+    "roof_pitch": 5,
+    "flat_roof": 3,
+    "gutter": 4,
+    "dormer": 2,
+    "roof_panel": 14,
+    "roof_vent": 4
+  },
+  "scan": {
+    "points_in_crop": 731404,
+    "points_inside": 310321,
+    "facade_points": {
+      "Arcisstraße": 109668,
+      "Heßstraße": 28032,
+      "Dziedziniec": 0
+    }
+  },
+  "roof": [
+    {
+      "plane": [
+        -0.014510523564606444,
+        0.15966349780146427,
+        -33.81462796608962
+      ],
+      "inliers": 7107,
+      "median_m": 0.040796806186271795
+    },
+    {
+      "plane": [
+        -0.006137395944560892,
+        0.0053827758191741255,
+        23.61810045647001
+      ],
+      "inliers": 21789,
+      "median_m": 0.05025343488389922
+    },
+    {
+      "plane": [
+        0.04634691990782587,
+        0.005024491145477998,
+        10.189647154230684
+      ],
+      "inliers": 29094,
+      "median_m": 0.035861329302143474
+    },
+    {
+      "plane": [
+        0.012114703023141708,
+        2.0764553246916306,
+        -778.9168993916373
+      ],
+      "inliers": 8329,
+      "median_m": 0.04800850128071943
+    },
+    {
+      "plane": [
+        -0.0005435963378170437,
+        -0.08336467481606591,
+        56.59896372652171
+      ],
+      "inliers": 2209,
+      "median_m": 0.03157295981946362
+    },
+    {
+      "plane": [
+        1.7929283064699826,
+        -0.0174685216934029,
+        -426.28263143660286
+      ],
+      "inliers": 37348,
+      "median_m": 0.04398764732158611
+    },
+    {
+      "plane": [
+        -0.3631351179075739,
+        -0.005496412622211801,
+        120.80600700399059
+      ],
+      "inliers": 498,
+      "median_m": 0.048245111763812076
+    },
+    {
+      "plane": [
+        -0.0022199421316301104,
+        -0.33374385134085816,
+        154.99196020825514
+      ],
+      "inliers": 387,
+      "median_m": 0.044689258845210134
+    }
+  ],
+  "source": {
+    "citygml": "690_5336.gml",
+    "osm": "https://www.openstreetmap.org/way/79518355",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "street": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "side": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+  },
+  "limitations": [
+    "Public street openings and balconies are based on surveyed dimensions and observed bay patterns, with roller shades lifted.",
+    "The courtyard windows are inferred from incomplete photogrammetry and the cadastral envelope.",
+    "The rear roof beyond the survey and the details of roof panels are approximate. Albedo is procedural."
+  ]
+}

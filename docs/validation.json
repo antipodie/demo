@@ -1,0 +1,133 @@
+{
+  "validation_environment": "OpenUSD Python on macOS arm64",
+  "static_collision": {
+    "unchanged_prims": 335843,
+    "usd_layers_before": 2398,
+    "usd_layers_after": 2100,
+    "assets_unchanged": 479,
+    "removed_static_cube_prims": 88372,
+    "added_static_surface_meshes": 891,
+    "max_visible_surface_probe_delta_m": 0.003346,
+    "tested_surface_probe_count": 441260,
+    "unchanged_authored_cube_specs": 53600,
+    "collision_files_before": 325,
+    "collision_files_after": 27,
+    "kit_tested": false
+  },
+  "runtime_physics_verified": {
+    "omniverse_kit": false,
+    "unreal_engine": false
+  },
+  "authoring": {
+    "entry_point": "scene.usda",
+    "active_prims": 336735,
+    "local_usd_entry_points_checked": 272,
+    "missing_dependencies": 0,
+    "representation": "authoring"
+  },
+  "tiled": {
+    "tile_count": 42,
+    "tile_size_m": 100,
+    "payload_count": 84,
+    "empty_stage_prims": 45,
+    "visual_stage_prims": 298379,
+    "building_modules": 76,
+    "collision_shapes": 39512,
+    "semantic_classes": {
+      "sidewalk": 1304,
+      "curb": 1210,
+      "road": 2140,
+      "road_marking": 3464,
+      "vegetation": 218,
+      "retaining_wall": 616,
+      "stairs": 261,
+      "ground": 466,
+      "plaza": 57,
+      "grass": 299,
+      "unknown": 3,
+      "ramp": 54,
+      "floor": 1,
+      "building": 104,
+      "tree": 132,
+      "railing": 645,
+      "barrier": 69,
+      "wall": 153,
+      "gravel": 827,
+      "fence": 1209,
+      "bridge": 35,
+      "bench": 34,
+      "soil": 1,
+      "garage_door": 1,
+      "shrub": 2,
+      "roof": 1,
+      "lightwell": 1
+    },
+    "source_nurbs_converted": 10334,
+    "missing_assets": 0,
+    "matching_nurbs_tile_seams": 507,
+    "opening_without_payloads_seconds": 0.011,
+    "single_render_payload_seconds": 0.072,
+    "single_collision_payload_seconds": 0.008,
+    "all_visual_payloads_seconds": 1.43,
+    "switch_from_all_visual_to_all_collision_seconds": 1.054,
+    "junction_tests": {
+      "jct-0001": {
+        "direct_tiles": [
+          "X01_Yn1"
+        ],
+        "render_payload_count": 3,
+        "render_seconds": 0.134
+      },
+      "jct-0002": {
+        "direct_tiles": [
+          "X02_Y03",
+          "X03_Y03"
+        ],
+        "render_payload_count": 7,
+        "render_seconds": 0.442
+      },
+      "jct-0003": {
+        "direct_tiles": [
+          "X02_Y02"
+        ],
+        "render_payload_count": 5,
+        "render_seconds": 0.383
+      },
+      "jct-0004": {
+        "direct_tiles": [
+          "Xn1_Y00"
+        ],
+        "render_payload_count": 3,
+        "render_seconds": 0.263
+      },
+      "jct-0005": {
+        "direct_tiles": [
+          "X00_Y04"
+        ],
+        "render_payload_count": 3,
+        "render_seconds": 0.251
+      },
+      "jct-0006": {
+        "direct_tiles": [
+          "X00_Y02"
+        ],
+        "render_payload_count": 5,
+        "render_seconds": 0.454
+      }
+    },
+    "junction_0003_with_25_m_margin_and_collision": {
+      "direct_tiles": [
+        "X01_Y01",
+        "X01_Y02",
+        "X02_Y01",
+        "X02_Y02"
+      ],
+      "payloads_including_boundary_dependencies": 24,
+      "open_seconds": 0.014,
+      "load_seconds": 1.267
+    },
+    "entry_point": "scene.usda",
+    "representation": "tiled",
+    "timing_method": "Medians of three local processes using OpenUSD Python on macOS arm64 with filesystem cache. Measures opening and payload composition without a viewport."
+  }
+}

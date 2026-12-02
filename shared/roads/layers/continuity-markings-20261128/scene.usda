@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @../markings-opencv-20261127/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

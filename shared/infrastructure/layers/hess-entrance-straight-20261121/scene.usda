@@ -1,0 +1,10 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../triangle-n8-20261121/without-wedge.usda@,
+        @../../../layers/hess-profile-straight-20261121/profile.usda@,
+        @../../../terrain/layers/n8-gravel-greenery-20261120/scene.usda@
+    ]
+)
+

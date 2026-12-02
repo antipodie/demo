@@ -1,0 +1,211 @@
+{
+  "name": "Bestelmeyer Nord (TUM Z7)",
+  "citygml_ids": [
+    "DEBY_LOD2_4959322",
+    "DEBY_LOD2_4959323",
+    "DEBY_LOD2_4959458",
+    "DEBY_LOD2_4959459"
+  ],
+  "footprint_m2": 2724.45,
+  "points_in_padded_crop": 13801708,
+  "parts": [
+    {
+      "name": "NorthEastWing",
+      "area_m2": 391.51,
+      "id": "DEBY_LOD2_4959322"
+    },
+    {
+      "name": "ArcisWing",
+      "area_m2": 1358.63,
+      "id": "DEBY_LOD2_4959323"
+    },
+    {
+      "name": "NorthWestWing",
+      "area_m2": 601.39,
+      "id": "DEBY_LOD2_4959458"
+    },
+    {
+      "name": "CourtyardHall",
+      "area_m2": 372.99,
+      "id": "DEBY_LOD2_4959459"
+    }
+  ],
+  "semantic_counts": {
+    "building": 1,
+    "university_building": 1,
+    "building_volume": 4,
+    "wall": 15,
+    "window": 266,
+    "roof": 4,
+    "roof_pitch": 14,
+    "roof_flashing": 1,
+    "door": 6,
+    "skylight": 10,
+    "passage": 2,
+    "skybridge_connection": 1,
+    "roof_equipment": 1,
+    "roof_vent": 8
+  },
+  "mesh_prims": 0,
+  "roof_fit": {
+    "NorthEastWing": {
+      "planes": [
+        {
+          "surface": 0,
+          "area_m2": 267.49,
+          "inliers": 544651,
+          "median_m": 0.014109989030743009
+        },
+        {
+          "surface": 1,
+          "area_m2": 124.02,
+          "inliers": 107610,
+          "median_m": 0.022464103802711577
+        }
+      ],
+      "nearest_plane_edge_cells": 391
+    },
+    "ArcisWing": {
+      "planes": [
+        {
+          "surface": 0,
+          "area_m2": 501.51,
+          "inliers": 362959,
+          "median_m": 0.017745018013741287
+        },
+        {
+          "surface": 1,
+          "area_m2": 59.05,
+          "inliers": 33075,
+          "median_m": 0.022161736680793354
+        },
+        {
+          "surface": 2,
+          "area_m2": 544.13,
+          "inliers": 597670,
+          "median_m": 0.01974193321315454
+        },
+        {
+          "surface": 3,
+          "area_m2": 59.38,
+          "inliers": 27808,
+          "median_m": 0.04087666638388043
+        },
+        {
+          "surface": 4,
+          "area_m2": 97.46,
+          "inliers": 139832,
+          "median_m": 0.012767805197292148
+        },
+        {
+          "surface": 5,
+          "area_m2": 97.25,
+          "inliers": 96039,
+          "median_m": 0.015319682165632287
+        }
+      ],
+      "nearest_plane_edge_cells": 763
+    },
+    "NorthWestWing": {
+      "planes": [
+        {
+          "surface": 0,
+          "area_m2": 189.79,
+          "inliers": 220556,
+          "median_m": 0.019592380201274295
+        },
+        {
+          "surface": 1,
+          "area_m2": 411.58,
+          "inliers": 1175851,
+          "median_m": 0.016868162376255214
+        }
+      ],
+      "nearest_plane_edge_cells": 495
+    },
+    "CourtyardHall": {
+      "planes": [
+        {
+          "surface": 0,
+          "area_m2": 186.43,
+          "inliers": 126641,
+          "median_m": 0.015152737861823695
+        },
+        {
+          "surface": 1,
+          "area_m2": 186.57,
+          "inliers": 158192,
+          "median_m": 0.015657582660423053
+        }
+      ],
+      "nearest_plane_edge_cells": 415
+    }
+  },
+  "roof_revision": {
+    "north_ridge": "matched planes over both wings; blended in height by a shared fit",
+    "arcis_joint": "northern roof slopes continue into Arcis until the fitted valley",
+    "cladding": "separate north and courtyard tile albedos, metal hips and valleys",
+    "hall": "standing seam, vent platform, and roof ridge",
+    "exported_height_comparison": {
+      "region": "NorthWest-to-Arcis roof valley, matched exported samples",
+      "cell_spacing_m": 0.2,
+      "paired_cells": 1497,
+      "previous": {
+        "median_vertical_error_m": 0.08,
+        "p90_vertical_error_m": 1.262
+      },
+      "revised": {
+        "median_vertical_error_m": 0.031,
+        "p90_vertical_error_m": 0.093
+      }
+    }
+  },
+  "blind_contacts": [
+    {
+      "neighbor": "Theresianum",
+      "parts": [
+        "NorthWestWing/TheresianumJoint",
+        "NorthWestWing/TheresianumClosure"
+      ]
+    },
+    {
+      "neighbor": "U-Trakt",
+      "parts": [
+        "NorthWestWing/UTraktConnection"
+      ]
+    },
+    {
+      "neighbor": "Hauptgebäude",
+      "parts": [
+        "ArcisWing/Return_1",
+        "CourtyardHall/South"
+      ]
+    },
+    {
+      "neighbor": "CityGML DEBY_LOD2_4959324",
+      "parts": [
+        "ArcisWing/Return_2",
+        "ArcisWing/Return_3"
+      ],
+      "blind_to_height_m": 7.6
+    }
+  ],
+  "sources": {
+    "citygml": "690_5336.gml",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "navigatum": "https://nav.tum.de/building/z7",
+    "photo": "https://nav.tum.de/cdn/lg/0507_0.webp",
+    "photo_credit": "Alexander Pach, CC BY 4.0",
+    "street_photos": [
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+      "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance."
+    ],
+    "history": "https://www.arc.ed.tum.de/arc/ueber-uns/geschichte/",
+    "osm": "https://www.openstreetmap.org/way/31095009"
+  },
+  "limitations": [
+    "Exterior only. Trees and adjoining assets occlude the south return and parts of the hall east facade.",
+    "The profiles of the tuff relief, cornices and ironwork are simplified from street photography.",
+    "Roof equipment housings use simplified shapes. Hidden walls inside the covered passage are approximate."
+  ]
+}

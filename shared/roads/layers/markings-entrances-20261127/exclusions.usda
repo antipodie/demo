@@ -1,0 +1,23 @@
+#usda 1.0
+
+over "World"
+{
+    over "KolejneOznakowanie"
+    {
+        over "Mark_0038_00" (
+            active = false
+        )
+        {
+        }
+    }
+
+    over "OznakowanieMapa20261127"
+    {
+        over "Mark_025_000" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

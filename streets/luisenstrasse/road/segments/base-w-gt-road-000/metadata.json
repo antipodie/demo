@@ -1,0 +1,58 @@
+{
+  "segment_id": "base-w-gt-road-000",
+  "final_relative_directory": "streets/luisenstrasse/road/segments/base-w-gt-road-000",
+  "source_prim": "/World/Siec/Road/W_GT_road_000",
+  "standalone_prim": "/World/Network/Road/W_GT_road_000",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      -54.555259704589844,
+      56.664554595947266,
+      0.7741451263427734
+    ],
+    [
+      -42.503910064697266,
+      63.96213150024414,
+      0.7865845561027527
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/W_GT_road_000",
+  "main_scene_prim": "/World/Network/Road/W_GT_road_000",
+  "assigned_components": {
+    "counts": {
+      "road_marking": 17
+    },
+    "composition_layers": [
+      "streets/luisenstrasse/road/segments/base-w-gt-road-000/elements/geometry_labels-8900065e2e.usdc",
+      "streets/luisenstrasse/road/segments/base-w-gt-road-000/elements/markings-11cf82c323.usdc",
+      "streets/luisenstrasse/road/segments/base-w-gt-road-000/elements/correction-height-v3-8df9cd7f31.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 80
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_ids": [
+    "jct-0004"
+  ]
+}

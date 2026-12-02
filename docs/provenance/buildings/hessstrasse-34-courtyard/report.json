@@ -1,0 +1,54 @@
+{
+  "building": "Heßstraße 34 · oficyna dziedzińcowa",
+  "citygml_id": "DEBY_LOD2_4906991",
+  "mesh_prims": 0,
+  "area_m2": 167.6293089429155,
+  "scan_points_inside": 132157,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 18.570493800043412,
+      "near_wall_returns": 1723,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 9.03335410038018,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 18.541554908141517,
+      "near_wall_returns": 576,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 9.034788320647072,
+      "near_wall_returns": 398,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 108924,
+      "median_m": 0.017560411383822583
+    }
+  ],
+  "roof_cells_using_nearest_plane": 1160,
+  "semantic_counts": {
+    "building": 1,
+    "courtyard_building": 1,
+    "wall": 4,
+    "window": 2,
+    "roof": 1,
+    "roof_pitch": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

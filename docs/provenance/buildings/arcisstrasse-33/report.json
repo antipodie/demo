@@ -1,0 +1,71 @@
+{
+  "address": "Arcisstraße 33",
+  "citygml_id": "DEBY_LOD2_8573847",
+  "source_scope": "Arcisstraße 33 frontage only, split at the roof break with Arcisstraße 35",
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "building_wing": 1,
+    "wall": 5,
+    "window": 32,
+    "downpipe": 1,
+    "address_plate": 1,
+    "sign": 1,
+    "party_wall": 3,
+    "passage": 1,
+    "light_fixture": 3,
+    "roof": 1,
+    "roof_pitch": 2,
+    "roof_terrace": 2,
+    "roof_flashing": 2
+  },
+  "street_windows": 20,
+  "street_front_length_m": 13.32742202909509,
+  "scan": {
+    "crop_points": 981493,
+    "inside_points": 156437,
+    "street_wall_returns_45cm": 0
+  },
+  "alignment_to_arcis31": {
+    "outline_gap_m": 0.0,
+    "overlap_m2": 0.0,
+    "shared_wall_length_within_12mm_m": 11.642402673626481
+  },
+  "roof": {
+    "street_pitch": {
+      "inliers": 44842,
+      "median_m": 0.04931495807513642,
+      "p90_m": 0.09406680846529128
+    },
+    "court_pitch": {
+      "inliers": 15097,
+      "median_m": 0.026022061818778752,
+      "p90_m": 0.0688652025521307
+    },
+    "raised_roof": {
+      "inliers": 11942,
+      "median_m": 0.020406218682030186,
+      "p90_m": 0.07149054931772375
+    },
+    "contact_max_height_delta_m": 0.14956107554593956,
+    "contact_median_height_delta_m": 0.04527464525221703
+  },
+  "passage": {
+    "width_m": 3.3,
+    "height_m": 3.6100000000000003,
+    "continuity": "clear from street to courtyard"
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "street_panorama": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "compound_osm": "https://www.openstreetmap.org/way/79538092"
+  },
+  "limitations": [
+    "Street opening locations are perspective-derived from the 2022 panorama and scaled to the metric survey frame.",
+    "Precise ownership lines within the shared property and rear wing boundaries are not observed; the asset ends at the street frontage and roof break with No. 35.",
+    "The three by four rear windows are derived from partially observed scan returns. Passage interior finishes and light fixtures are approximations.",
+    "Albedo is procedural, color-matched to the panoramic and aerial references. Upper glazing is exposed throughout."
+  ]
+}

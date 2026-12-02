@@ -1,0 +1,25 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-011/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-012/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-013/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-014/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-016/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-017/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-018/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-019/elements/ther-widening-988a9d4653.usdc@,
+        @../../../../streets/theresienstrasse/road/segments/base-t-main-road-020/elements/ther-widening-988a9d4653.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "TherPoszerzenie"
+    {
+    }
+}
+

@@ -1,0 +1,223 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def Xform "World"
+{
+    def "AudimaxNowyPlac"
+    {
+        over "DolnyPasDoZieleni" (
+            active = false
+        )
+        {
+        }
+
+        over "PrzejscieDoZieleni_1" (
+            active = false
+        )
+        {
+        }
+
+        over "LicoMiedzyPlacemAChodnikiem_0" (
+            active = false
+        )
+        {
+        }
+
+        over "LicoMiedzyPlacemAChodnikiem_1" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "KorektaKoncaSchodow"
+        {
+            custom string reconstruction:source = "Proste platy domykaja styki schodow i istniejacego podwyzszonego placu; przekroje PCD 2024. Krawedz wysokiego placu zachowana. Polozenie spadku orientacyjne."
+
+            def NurbsPatch "Nawierzchnia_0_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(103.93727, 150.11888, 1.2810273), (105.47926, 153.50443, 1.5265)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(103.93727, 150.23251, 1.5265), (104.23641, 150.11888, 1.3565), (105.18012, 153.50443, 1.396541), (105.47926, 153.3908, 1.2810273)]
+                texCoord2f[] primvars:st = [(71.1, 68.25), (71.26, 68.25), (71.1, 70), (71.26, 70)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_0_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(104.23641, 150.00525, 1.1655136), (105.77841, 153.3908, 1.3565)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(104.23641, 150.11888, 1.3565), (104.53556, 150.00525, 1.2065), (105.47926, 153.3908, 1.2810273), (105.77841, 153.27716, 1.1655136)]
+                texCoord2f[] primvars:st = [(71.26, 68.25), (71.42, 68.25), (71.26, 70), (71.42, 70)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_0_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(104.53556, 149.89162, 1.043), (106.07755, 153.27716, 1.2065)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(104.53556, 150.00525, 1.2065), (104.8347, 149.89162, 1.043), (105.77841, 153.27716, 1.1655136), (106.07755, 153.16353, 1.05)]
+                texCoord2f[] primvars:st = [(71.42, 68.25), (71.58, 68.25), (71.42, 70), (71.58, 70)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_0_3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(104.8347, 149.23824, 1.043), (107.79764, 153.16353, 1.05)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(104.8347, 149.89162, 1.043), (106.55479, 149.23824, 1.043), (106.07755, 153.16353, 1.05), (107.79764, 152.51013, 1.05)]
+                texCoord2f[] primvars:st = [(71.58, 68.25), (72.5, 68.25), (71.58, 70), (72.5, 70)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_1_0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(105.18012, 153.3908, 1.2810273), (106.418755, 155.93497, 1.396541)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(105.18012, 153.50443, 1.396541), (105.47926, 153.3908, 1.2810273), (106.10338, 155.93497, 1.3), (106.418755, 155.86407, 1.3)]
+                texCoord2f[] primvars:st = [(71.1, 70), (71.26, 70), (71.1, 71.3), (71.26, 71.32286)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_1_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(105.47926, 153.27716, 1.1655136), (106.73414, 155.86407, 1.3)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(105.47926, 153.3908, 1.2810273), (105.77841, 153.27716, 1.1655136), (106.418755, 155.86407, 1.3), (106.73414, 155.79318, 1.3)]
+                texCoord2f[] primvars:st = [(71.26, 70), (71.42, 70), (71.26, 71.32286), (71.42, 71.34571)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_1_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(105.77841, 153.16353, 1.05), (107.049515, 155.79318, 1.3)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(105.77841, 153.27716, 1.1655136), (106.07755, 153.16353, 1.05), (106.73414, 155.79318, 1.3), (107.049515, 155.72227, 1.3)]
+                texCoord2f[] primvars:st = [(71.42, 70), (71.58, 70), (71.42, 71.34571), (71.58, 71.36857)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Nawierzchnia_1_3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(106.07755, 152.51013, 1.05), (108.86294, 155.72227, 1.3)]
+                rel material:binding = </World/AudimaxNowyPlac/Materialy/Plyty>
+                point3f[] points = [(106.07755, 153.16353, 1.05), (107.79764, 152.51013, 1.05), (107.049515, 155.72227, 1.3), (108.86294, 155.31462, 1.3)]
+                texCoord2f[] primvars:st = [(71.58, 70), (72.5, 70), (71.58, 71.36857), (72.5, 71.5)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        over "Materialy"
+        {
+            over "Plyty"
+            {
+            }
+        }
+    }
+}
+

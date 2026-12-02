@@ -1,0 +1,162 @@
+{
+  "id": "str-0005",
+  "name": "Luisenstraße",
+  "osm_ways_in_source_extract": [
+    "way/27222779",
+    "way/392103887",
+    "way/40317921",
+    "way/40317922",
+    "way/4645398",
+    "way/943542797"
+  ],
+  "notes": "OSM ways are source references; they are not asserted to be one-to-one geometry segments in this scene.",
+  "road_segments": [
+    "road/segments/base-w-gt-road-000/metadata.json",
+    "road/segments/base-w-gt-road-001/metadata.json",
+    "road/segments/base-w-gt-road-002/metadata.json",
+    "road/segments/base-w-gt-road-003/metadata.json",
+    "road/segments/base-w-gt-road-004/metadata.json",
+    "road/segments/base-w-gt-road-005/metadata.json",
+    "road/segments/base-w-gt-road-006/metadata.json",
+    "road/segments/base-w-gt-road-007/metadata.json",
+    "road/segments/base-w-gt-road-008/metadata.json",
+    "road/segments/base-w-gt-road-009/metadata.json",
+    "road/segments/base-w-gt-road-010/metadata.json",
+    "road/segments/base-w-gt-road-011/metadata.json",
+    "road/segments/base-w-gt-road-012/metadata.json",
+    "road/segments/base-w-gt-road-013/metadata.json",
+    "road/segments/base-w-gt-road-014/metadata.json",
+    "road/segments/base-w-gt-road-015/metadata.json",
+    "road/segments/base-w-gt-road-016/metadata.json",
+    "road/segments/base-w-gt-road-017/metadata.json",
+    "road/segments/base-w-gt-road-018/metadata.json",
+    "road/segments/base-w-gt-road-019/metadata.json",
+    "road/segments/base-w-gt-road-020/metadata.json",
+    "road/segments/base-w-gt-road-021/metadata.json",
+    "road/segments/base-w-gt-road-022/metadata.json",
+    "road/segments/base-w-gt-road-023/metadata.json",
+    "road/segments/base-w-gt-road-024/metadata.json",
+    "road/segments/base-w-gt-road-025/metadata.json",
+    "road/segments/base-w-gt-road-026/metadata.json",
+    "road/segments/base-w-gt-road-027/metadata.json",
+    "road/segments/base-w-gt-road-028/metadata.json",
+    "road/segments/base-w-north-road-000/metadata.json",
+    "road/segments/base-w-north-road-001/metadata.json",
+    "road/segments/base-w-north-road-002/metadata.json",
+    "road/segments/base-w-south-road-000/metadata.json",
+    "road/segments/base-w-south-road-001/metadata.json",
+    "road/segments/base-w-south-road-002/metadata.json",
+    "road/segments/base-w-south-road-003/metadata.json",
+    "road/segments/base-w-th-road-000/metadata.json",
+    "road/segments/base-w-th-road-001/metadata.json",
+    "road/segments/base-w-th-road-002/metadata.json",
+    "road/segments/base-w-th-road-003/metadata.json",
+    "road/segments/base-w-th-road-004/metadata.json",
+    "road/segments/base-w-th-road-005/metadata.json",
+    "road/segments/base-w-th-road-006/metadata.json",
+    "road/segments/base-w-th-road-007/metadata.json",
+    "road/segments/base-w-th-road-008/metadata.json",
+    "road/segments/base-w-th-road-009/metadata.json",
+    "road/segments/base-w-th-road-010/metadata.json",
+    "road/segments/base-w-th-road-011/metadata.json",
+    "road/segments/base-w-th-road-012/metadata.json",
+    "road/segments/base-w-th-road-013/metadata.json",
+    "road/segments/base-w-th-road-014/metadata.json"
+  ],
+  "buildings": [
+    {
+      "id": "building-musiklabor-luisenstrasse-37a",
+      "house_number": "37a",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/37a/musiklabor-luisenstrasse-37a/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-39",
+      "house_number": "39",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/39/luisenstrasse-39/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-41",
+      "house_number": "41",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/41/luisenstrasse-41/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-43",
+      "house_number": "43",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/43/luisenstrasse-43/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-45",
+      "house_number": "45",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/45/luisenstrasse-45/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-47",
+      "house_number": "47",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/47/luisenstrasse-47/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-49",
+      "house_number": "49",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/49/luisenstrasse-49/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-51",
+      "house_number": "51",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/51/luisenstrasse-51/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-53",
+      "house_number": "53",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/53/luisenstrasse-53/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-55",
+      "house_number": "55",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/55/luisenstrasse-55/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-61",
+      "house_number": "61",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/61/luisenstrasse-61/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-63",
+      "house_number": "63",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/63/luisenstrasse-63/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-67",
+      "house_number": "67",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/67/luisenstrasse-67/metadata.json"
+    },
+    {
+      "id": "building-luisenstrasse-67bc",
+      "house_number": "67b",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/67b/luisenstrasse-67bc/metadata.json"
+    }
+  ],
+  "intersections": [
+    "../../intersections/luisenstrasse-gabelsbergerstrasse",
+    "../../intersections/luisenstrasse-hessstrasse",
+    "../../intersections/luisenstrasse-theresienstrasse"
+  ],
+  "junction_ids": [
+    "jct-0004",
+    "jct-0005",
+    "jct-0006"
+  ]
+}

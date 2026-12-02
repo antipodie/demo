@@ -1,0 +1,248 @@
+#usda 1.0
+
+over "World"
+{
+    over "AudimaxWschodNowy"
+    {
+        over "PlacPolnocWschod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_6" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_7" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_8" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PlacPolnocWschod_9" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+    }
+
+    over "KwartalAudimaxPolnoc"
+    {
+        over "Plac" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+    }
+
+    over "KwartalAudimaxZachod"
+    {
+        over "DolnyDziedziniecZachod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_6" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_7" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_8" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_9" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecZachod_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecSrodek_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecSrodek_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecSrodek_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "DolnyDziedziniecSrodek_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:classificationEvidence = "authored_courtyard_or_plaza_description; function is a reconstruction interpretation"
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+    }
+}
+

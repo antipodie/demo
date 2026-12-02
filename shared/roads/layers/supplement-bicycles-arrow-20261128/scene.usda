@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @../../../../streets/luisenstrasse/road/layers/markings-luisen-intersections-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

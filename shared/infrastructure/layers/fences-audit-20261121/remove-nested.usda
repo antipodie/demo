@@ -1,0 +1,245 @@
+#usda 1.0
+
+over "World"
+{
+    over "BarierkiBezDuplikatow"
+    {
+        over "N6"
+        {
+            over "Pret_0072" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0082" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0092" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0102" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0122" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0142" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0182" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0222" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0240" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0425" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0112" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0132" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0152" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0162" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0172" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0192" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0300" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0397" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0443" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+
+    over "KolizjeBarierkiBezDuplikatow"
+    {
+        over "N6"
+        {
+            over "Pret_0072" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0082" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0092" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0102" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0122" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0142" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0182" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0222" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0240" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0425" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0112" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0132" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0152" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0162" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0172" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0192" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0300" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0397" (
+                active = false
+            )
+            {
+            }
+
+            over "Pret_0443" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+

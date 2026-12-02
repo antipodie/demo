@@ -1,0 +1,62 @@
+{
+  "segment_id": "base-e-th-road-009",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-th-road-009",
+  "source_prim": "/World/Siec/Road/E_TH_road_009",
+  "standalone_prim": "/World/Network/Road/E_TH_road_009",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      258.1588134765625,
+      286.1552429199219,
+      0.2828839123249054
+    ],
+    [
+      272.27886962890625,
+      298.86419677734375,
+      0.39527779817581177
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_TH_road_009",
+  "main_scene_prim": "/World/Network/Road/E_TH_road_009",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 3,
+      "road_marking": 4
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/geometry-98cfb47894.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/correction-older-v5-91fedaa926.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/added-fc934e6e80.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-009/elements/terrain-590580efb5.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 208,
+      "sidewalk_collision": 89,
+      "curb_collision": 52
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

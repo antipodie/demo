@@ -1,0 +1,14 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../../../intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/zebra-aa657091d4.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+    }
+}
+

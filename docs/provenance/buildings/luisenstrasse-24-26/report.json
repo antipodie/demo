@@ -1,0 +1,450 @@
+{
+  "addresses": [
+    "Luisenstraße 24",
+    "Luisenstraße 26"
+  ],
+  "CRS": "EPSG:32632+5773",
+  "survey_origin": [
+    690808.9318996782,
+    5335931.076934541,
+    560.85
+  ],
+  "citygml_id": "DEBY_LOD2_4907505",
+  "osm_parent": "way/217617656",
+  "crop_points": 1065835,
+  "roof_rgb_points": 203657,
+  "street_length_m": 16.620714063617267,
+  "street_openings": [
+    {
+      "left": 12.735714063617268,
+      "right": 14.49571406361727,
+      "bottom": 3.23,
+      "top": 5.37,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 2.3357140636172664,
+      "right": 4.555714063617267,
+      "bottom": 3.23,
+      "top": 5.37,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 0.8707140636172674,
+      "right": 1.6207140636172674,
+      "bottom": 3.34,
+      "top": 5.29,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 12.735714063617268,
+      "right": 14.49571406361727,
+      "bottom": 6.25,
+      "top": 8.39,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 2.3357140636172664,
+      "right": 4.555714063617267,
+      "bottom": 6.25,
+      "top": 8.39,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 0.8707140636172674,
+      "right": 1.6207140636172674,
+      "bottom": 6.36,
+      "top": 8.31,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "slatted",
+      "mullions": []
+    },
+    {
+      "left": 12.735714063617268,
+      "right": 14.49571406361727,
+      "bottom": 9.24,
+      "top": 11.38,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 2.3357140636172664,
+      "right": 4.555714063617267,
+      "bottom": 9.24,
+      "top": 11.38,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 0.8707140636172674,
+      "right": 1.6207140636172674,
+      "bottom": 9.35,
+      "top": 11.299999999999999,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 12.735714063617268,
+      "right": 14.49571406361727,
+      "bottom": 12.15,
+      "top": 14.290000000000001,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 2.3357140636172664,
+      "right": 4.555714063617267,
+      "bottom": 12.15,
+      "top": 14.290000000000001,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 13.050714063617267,
+      "right": 14.480714063617267,
+      "bottom": 0.5,
+      "top": 2.2199999999999998,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 1.9157140636172678,
+      "right": 3.035714063617268,
+      "bottom": 0.65,
+      "top": 2.2,
+      "depth": 0.194,
+      "kind": "window",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "standard",
+      "mullions": []
+    },
+    {
+      "left": 4.2807140636172685,
+      "right": 5.310714063617268,
+      "bottom": 0.015,
+      "top": 2.295,
+      "depth": 0.194,
+      "kind": "door",
+      "source": "measured_scan_and_partial_street_balcony_photograph",
+      "profile": "entry",
+      "mullions": []
+    }
+  ],
+  "courtyard_openings": [
+    {
+      "left": 0.3400000000000001,
+      "right": 1.76,
+      "bottom": 3.278,
+      "top": 5.45,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 2.79,
+      "right": 4.99,
+      "bottom": 3.278,
+      "top": 5.45,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 9.975,
+      "right": 12.325000000000001,
+      "bottom": 3.278,
+      "top": 5.45,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 0.2900000000000001,
+      "right": 1.71,
+      "bottom": 6.268,
+      "top": 8.440000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 2.85,
+      "right": 5.05,
+      "bottom": 6.268,
+      "top": 8.440000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 6.0,
+      "right": 8.6,
+      "bottom": 6.268,
+      "top": 8.440000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 10.035,
+      "right": 12.385000000000002,
+      "bottom": 6.268,
+      "top": 8.440000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 12.915,
+      "right": 14.285,
+      "bottom": 6.268,
+      "top": 8.440000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 0.3400000000000001,
+      "right": 1.76,
+      "bottom": 9.278,
+      "top": 11.450000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 2.79,
+      "right": 4.99,
+      "bottom": 9.278,
+      "top": 11.450000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 6.05,
+      "right": 8.65,
+      "bottom": 9.278,
+      "top": 11.450000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 9.975,
+      "right": 12.325000000000001,
+      "bottom": 9.278,
+      "top": 11.450000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 12.965,
+      "right": 14.335,
+      "bottom": 9.278,
+      "top": 11.450000000000001,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 0.2900000000000001,
+      "right": 1.71,
+      "bottom": 11.908,
+      "top": 14.08,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 2.85,
+      "right": 5.05,
+      "bottom": 11.908,
+      "top": 14.08,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 6.0,
+      "right": 8.6,
+      "bottom": 11.908,
+      "top": 14.08,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 10.035,
+      "right": 12.385000000000002,
+      "bottom": 11.908,
+      "top": 14.08,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    },
+    {
+      "left": 12.915,
+      "right": 14.285,
+      "bottom": 11.908,
+      "top": 14.08,
+      "depth": 0.214,
+      "kind": "window",
+      "source": "measured_scan_and_oblique_uav_and_balcony_photographs",
+      "profile": "gallery",
+      "mullions": []
+    }
+  ],
+  "street_detail_evidence": "UAV cloud coverage below the eaves is sparse, especially the middle of the facade. Two balcony stacks, the divisions of supported apertures and the observed entrance were modeled. Uncertain opening widths and sash divisions are approximate.",
+  "photo_review": {
+    "uav": [
+      "DJI_20241217102026_0012_D.JPG",
+      "DJI_20241217084647_0127_D.JPG"
+    ],
+    "balcony_photos": [
+      4,
+      5,
+      19
+    ],
+    "details": "Four balcony tiers with frosted infill, alternating wood screens, two roof loggias and three glazed bands. The lowest wall and some glazing divisions are occluded."
+  },
+  "address_review": "The source enumerates 24 and 26 in one building. The street doorway for 26 is aligned to the public OSM node and scan. The map node for 24 lies east of the CityGML envelope. The exact doorway for 24 remains unconfirmed.",
+  "roof_holdout": {
+    "tested_points": 77023,
+    "within_32cm": 65109,
+    "median_m": 0.04180873682284414,
+    "p95_m": 0.22130242297990035,
+    "planes": [
+      [
+        -0.001825307841377667,
+        0.9762715963459432,
+        15.113746587567023
+      ],
+      [
+        0.9515517116151082,
+        0.0010603163202120534,
+        15.16606632147854
+      ],
+      [
+        -0.9805406237376806,
+        -0.0031539995522372475,
+        27.967094369736284
+      ]
+    ]
+  },
+  "textures": "Roof RGB normalized per pitch. Other textures are procedural, color-matched to imagery and point returns.",
+  "semantics": {
+    "building": 1,
+    "wall": 4,
+    "window": 35,
+    "glass_pane": 125,
+    "roller_shutter": 1,
+    "door": 1,
+    "address_sign": 1,
+    "balcony": 12,
+    "balcony_guard_panel": 56,
+    "roof_edge": 1,
+    "roof": 1,
+    "roof_pitch": 3,
+    "dormer": 2,
+    "skylight": 3,
+    "roof_vent": 3,
+    "roof_terrace": 2
+  },
+  "types": {
+    "Xform": 70,
+    "Scope": 2,
+    "": 7,
+    "Cube": 1655,
+    "Material": 22,
+    "Shader": 40
+  },
+  "mesh_prims": 0,
+  "sources": {
+    "lod2": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2",
+    "point_cloud": "https://zenodo.org/records/15282970",
+    "uav_photos": "https://zenodo.org/records/14548134",
+    "balcony_reference": "https://mapio.net/expose/20669306/",
+    "address_26": "https://www.openstreetmap.org/node/2830356229",
+    "address_24": "https://www.openstreetmap.org/node/2830356272"
+  },
+  "exported_party_wall_check": {
+    "overlap_length_m": 13.099890891779745,
+    "max_horizontal_offset_m": 6.60419168241333e-08
+  }
+}

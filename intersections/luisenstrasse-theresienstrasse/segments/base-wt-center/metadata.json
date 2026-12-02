@@ -1,0 +1,56 @@
+{
+  "segment_id": "base-wt-center",
+  "final_relative_directory": "intersections/luisenstrasse-theresienstrasse/segments/base-wt-center",
+  "source_prim": "/World/Siec/Road/WT_center",
+  "standalone_prim": "/World/Network/Road/WT_center",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      33.437767028808594,
+      280.006591796875,
+      -0.07174867391586304
+    ],
+    [
+      47.92047882080078,
+      294.5472717285156,
+      -0.03760022670030594
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/WT_center",
+  "main_scene_prim": "/World/Network/Road/WT_center",
+  "assigned_components": {
+    "counts": {
+      "road_marking": 73
+    },
+    "composition_layers": [
+      "intersections/luisenstrasse-theresienstrasse/segments/base-wt-center/elements/geometry_labels-8900065e2e.usdc",
+      "intersections/luisenstrasse-theresienstrasse/segments/base-wt-center/elements/markings-11cf82c323.usdc",
+      "intersections/luisenstrasse-theresienstrasse/segments/base-wt-center/elements/correction-height-v3-8df9cd7f31.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 240
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_id": "jct-0006"
+}

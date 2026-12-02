@@ -1,0 +1,84 @@
+{
+  "name": "TUM · Małe obiekty na dziedzińcu",
+  "citygml_ids": [
+    "DEBY_LOD2_4908023",
+    "DEBY_LOD2_4908024",
+    "DEBY_LOD2_4908025",
+    "DEBY_LOD2_4908026",
+    "DEBY_LOD2_4908027",
+    "DEBY_LOD2_4908028"
+  ],
+  "mesh_prims": 0,
+  "footprint_m2": 130.02,
+  "roof_fit": [
+    {
+      "citygml": "DEBY_LOD2_4908023",
+      "ground_model_m": 1.02999999999993,
+      "roof_at_centre_m": 4.861892852804472,
+      "inliers": 33272,
+      "median_abs_m": 0.0094
+    },
+    {
+      "citygml": "DEBY_LOD2_4908024",
+      "ground_model_m": 1.053999999999931,
+      "roof_at_centre_m": 4.853666044529662,
+      "inliers": 27593,
+      "median_abs_m": 0.0112
+    },
+    {
+      "citygml": "DEBY_LOD2_4908025",
+      "ground_model_m": 1.0319999999999965,
+      "roof_at_centre_m": 4.844024084124781,
+      "inliers": 32010,
+      "median_abs_m": 0.0091
+    },
+    {
+      "citygml": "DEBY_LOD2_4908026",
+      "ground_model_m": 1.0460000000000065,
+      "roof_at_centre_m": 4.848095440352926,
+      "inliers": 26979,
+      "median_abs_m": 0.0104
+    },
+    {
+      "citygml": "DEBY_LOD2_4908027",
+      "ground_model_m": 1.0220000000000056,
+      "roof_at_centre_m": 4.856149272947208,
+      "inliers": 23283,
+      "median_abs_m": 0.0115
+    },
+    {
+      "citygml": "DEBY_LOD2_4908028",
+      "ground_model_m": 1.08,
+      "roof_at_centre_m": 4.8761298506399715,
+      "inliers": 19411,
+      "median_abs_m": 0.0132
+    }
+  ],
+  "semantics": {
+    "building": 1,
+    "campus_structure": 1,
+    "building_volume": 6,
+    "roof": 6,
+    "flat_roof": 6,
+    "wall": 24,
+    "roof_vent": 5
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": [
+      "690_5334.gml",
+      "690_5336.gml"
+    ],
+    "osm": null
+  },
+  "limitations": [
+    "Wall surfaces are partly occluded. Windows or doors without corroborating geometry are omitted.",
+    "The group ground level follows the courtyard scan on the northmost module.",
+    "Roof and trim textures are procedural, with colours estimated from the point cloud."
+  ],
+  "exported_roof": {
+    "uncovered_projected_area_m2": 0.0,
+    "panels": 35,
+    "disconnected_roofs": 6
+  }
+}

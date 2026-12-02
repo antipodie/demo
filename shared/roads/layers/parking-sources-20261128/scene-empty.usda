@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @empty-segments.usda@,
+        @scene-continuous.usda@
+    ]
+    upAxis = "Z"
+)
+

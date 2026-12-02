@@ -1,0 +1,213 @@
+#usda 1.0
+
+def "World"
+{
+    def Xform "PoprawionePoreczeN5"
+    {
+        custom string reconstruction:evidence = "Przebieg prosty; poziom mostka PCD oraz próg. Wysokości poręczy i łączniki do istniejącego ogrodzenia oszacowane; szczegóły zasłonięte."
+
+        def Cube "S0_Lacznik_50" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.0021963981996578, 0.6248418835478446, 0.06700000000000017, 0), (0.0222207934194516, -0.035640375135652776, 0, 0), (0.0020186428120514974, 0.001258568259832533, -0.04193257787368546, 0), (205.13573035126706, 315.23010761852197, 1.044, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Mostek_50" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.013991170233453, 2.669408573025123, 0.2398963186770433, 0), (0.039262785941178976, -0.014914209336641305, 0, 0), (0.0012485713075327627, 0.0032869585556586202, -0.04185256232470587, 0), (206.1438241354836, 316.8772328468085, 1.1974481593385218, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Lacznik_95" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.0021963981996578, 0.6248418835478446, 0.2569999999999999, 0), (0.0222207934194516, -0.035640375135652776, 0, 0), (0.0075782514284247855, 0.004724831285606693, -0.04103956718351365, 0), (205.13573035126706, 315.23010761852197, 1.399, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Mostek_95" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.013991170233453, 2.669408573025123, 0.2398963186770433, 0), (0.039262785941178976, -0.014914209336641305, 0, 0), (0.0012485713075327627, 0.0032869585556586202, -0.04185256232470587, 0), (206.1438241354836, 316.8772328468085, 1.6474481593385215, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Slupek_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.9649999999999999, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (205.6368285503669, 315.5425285602959, 1.045, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Slupek_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.9650000000000001, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (205.97417376155283, 316.430615385156, 1.12481122189477, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Slupek_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.965, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (206.32217197940776, 317.3467470571168, 1.2071427981651568, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S0_Slupek_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.9649999999999999, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (206.65081972060034, 318.21193713332104, 1.2848963186770432, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Lacznik_50" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.44579201202469676, 0.7934068830145407, 0.037000000000000144, 0), (0.03661601576402291, -0.020573463237112646, 0, 0), (0.0008357498893303931, 0.0014874418939490543, -0.041965331390739775, 0), (209.39630083267414, 313.6330981717864, 1.0590000000000002, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Mostek_50" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.0038846415005196, 2.6428023704909265, 0.23977582628321348, 0), (0.03926278594117916, -0.014914209336640824, 0, 0), (0.0012604229163344772, 0.003318158813676919, -0.041849744995151365, 0), (210.12113915943675, 315.35120279853913, 1.1973879131416068, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Lacznik_95" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.44579201202469676, 0.7934068830145407, 0.22699999999999987, 0), (0.036616015764022916, -0.020573463237112653, 0, 0), (0.004979120502473724, 0.00886168520624505, -0.04075142812622968, 0), (209.39630083267414, 313.6330981717864, 1.414, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Mostek_95" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (1.0038846415005196, 2.6428023704909265, 0.23977582628321367, 0), (0.03926278594117916, -0.014914209336640824, 0, 0), (0.0012604229163344783, 0.003318158813676922, -0.041849744995151365, 0), (210.12113915943675, 315.35120279853913, 1.6473879131416067, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Slupek_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.9649999999999999, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (209.6191968386865, 314.02980161329367, 1.045, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Slupek_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.9650000000000001, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (209.95654204987244, 314.91788843815374, 1.125574224777353, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Slupek_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.965, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (210.30454026772736, 315.8340201101146, 1.208692898758194, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "S1_Slupek_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Steel>
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0, 0, 0.965, 0), (0, 0.045, 0, 0), (-0.045, 0, 0, 0), (210.623081480187, 316.6726039837846, 1.2847758262832136, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    over "WnekiOdNowa"
+    {
+        over "N5_PodparciePoreczy_0_0" (
+            active = false
+        )
+        {
+        }
+
+        over "N5_PodparciePoreczy_0_1" (
+            active = false
+        )
+        {
+        }
+
+        over "N5_PodparciePoreczy_1_0" (
+            active = false
+        )
+        {
+        }
+
+        over "N5_PodparciePoreczy_1_1" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

@@ -1,0 +1,181 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltPolnocnyMurHipoteza20261123"
+    {
+        def NurbsPatch "Lico" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(104.181335, 304.03012, -1.94), (107.52372, 302.7605, -1.94), (104.181335, 304.03012, 0.34), (107.52372, 302.7605, 0.34)]
+            texCoord2f[] primvars:st = [(58.543068, -1.2933333), (60.926666, -1.2933333), (58.543068, 0.22666667), (60.926666, 0.22666667)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(104.20974, 304.1049, -1.94), (107.552124, 302.83527, -1.94), (104.20974, 304.1049, 0.34), (107.552124, 302.83527, 0.34)]
+            texCoord2f[] primvars:st = [(58.543068, -1.2933333), (60.926666, -1.2933333), (58.543068, 0.22666667), (60.926666, 0.22666667)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Korona" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(104.181335, 304.03012, 0.34), (107.52372, 302.7605, 0.34), (104.20974, 304.1049, 0.34), (107.552124, 302.83527, 0.34)]
+            texCoord2f[] primvars:st = [(58.543068, 0.22666667), (60.926666, 0.22666667), (58.543068, 0.22666667), (60.926666, 0.22666667)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "DolaczenieLico" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(107.52372, 302.7605, -1.94), (107.551765, 302.74985, -1.94), (107.52372, 302.7605, 0.12), (107.551765, 302.74985, 0.12)]
+            texCoord2f[] primvars:st = [(60.926666, -1.2933333), (60.946667, -1.2933333), (60.926666, 0.08), (60.946667, 0.08)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "DolaczenieTyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(107.552124, 302.83527, -1.94), (107.58017, 302.82462, -1.94), (107.552124, 302.83527, 0.12), (107.58017, 302.82462, 0.12)]
+            texCoord2f[] primvars:st = [(60.926666, -1.2933333), (60.946667, -1.2933333), (60.926666, 0.08), (60.946667, 0.08)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "DolaczenieKorona" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            custom rel material:binding = </World/HochvoltTeren/Materialy/Beton>
+            point3f[] points = [(107.52372, 302.7605, 0.12), (107.551765, 302.74985, 0.12), (107.552124, 302.83527, 0.12), (107.58017, 302.82462, 0.12)]
+            texCoord2f[] primvars:st = [(60.926666, 0.08), (60.946667, 0.08), (60.926666, 0.08), (60.946667, 0.08)] (
+                interpolation = "vertex"
+            )
+            custom token reconstruction:confidence = "low"
+            custom string reconstruction:evidence = "Hipoteza zamkniecia konca wykopu przy koncu odtworzonego dna, miedzy fundamentem a murem jezdni. Wewnetrzna pionowa sciana i ewentualne dalsze przejscie sa zasloniete w PCD; brak bezposredniego potwierdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Kolizja" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (3.342384877478362, -1.2696253348149484, 0, 0), (0.028408017784073283, 0.07478625893556402, 0, 0), (0, 0, 2.28, 0), (105.86673014423175, 303.4326933706611, -0.7999999999999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaDolaczenia" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token purpose = "guide"
+            double size = 1
+            matrix4d xformOp:transform = ( (0.028044847100843154, -0.010653006669030005, 0, 0), (0.028408017784073283, 0.07478625893556402, 0, 0), (0, 0, 2.06, 0), (107.55194500652135, 302.7925541999192, -0.9099999999999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+
+    def "HochvoltTeren"
+    {
+        def "Materialy"
+        {
+            def Material "Beton"
+            {
+            }
+        }
+    }
+}
+

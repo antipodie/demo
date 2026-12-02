@@ -1,0 +1,79 @@
+{
+  "building": "Diakoniewerk · oficyna zachodnia",
+  "citygml_id": "DEBY_LOD2_4906993",
+  "mesh_prims": 0,
+  "area_m2": 191.6735091698375,
+  "scan_points_inside": 137201,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 0.10000000002325007,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 8.498499867773203,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 0.4110960963887935,
+      "near_wall_returns": 2,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 18.436192664783757,
+      "near_wall_returns": 1287,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 5.215178997615017,
+      "near_wall_returns": 2212,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 4.95976308626328,
+      "near_wall_returns": 37,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 13.148039430262067,
+      "near_wall_returns": 5058,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 5.826328174953794,
+      "near_wall_returns": 6952,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_08": {
+      "edge_m": 1.5766420014067417,
+      "near_wall_returns": 86,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 86690,
+      "median_m": 0.05194258283089681
+    }
+  ],
+  "roof_cells_using_nearest_plane": 1297,
+  "semantic_counts": {
+    "building": 1,
+    "courtyard_building": 1,
+    "wall": 9,
+    "window": 14,
+    "roof": 1,
+    "flat_roof": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

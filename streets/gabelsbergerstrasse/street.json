@@ -1,0 +1,102 @@
+{
+  "id": "str-0003",
+  "name": "Gabelsbergerstraße",
+  "osm_ways_in_source_extract": [
+    "way/134941607",
+    "way/362368395",
+    "way/40317927",
+    "way/943540702",
+    "way/943540703"
+  ],
+  "notes": "OSM ways are source references; they are not asserted to be one-to-one geometry segments in this scene.",
+  "road_segments": [
+    "road/segments/base-g-east-road-000/metadata.json",
+    "road/segments/base-g-east-road-001/metadata.json",
+    "road/segments/base-g-east-road-002/metadata.json",
+    "road/segments/base-g-main-road-000/metadata.json",
+    "road/segments/base-g-main-road-001/metadata.json",
+    "road/segments/base-g-main-road-002/metadata.json",
+    "road/segments/base-g-main-road-003/metadata.json",
+    "road/segments/base-g-main-road-004/metadata.json",
+    "road/segments/base-g-main-road-005/metadata.json",
+    "road/segments/base-g-main-road-006/metadata.json",
+    "road/segments/base-g-main-road-007/metadata.json",
+    "road/segments/base-g-main-road-008/metadata.json",
+    "road/segments/base-g-main-road-009/metadata.json",
+    "road/segments/base-g-main-road-010/metadata.json",
+    "road/segments/base-g-main-road-011/metadata.json",
+    "road/segments/base-g-main-road-012/metadata.json",
+    "road/segments/base-g-main-road-013/metadata.json",
+    "road/segments/base-g-main-road-014/metadata.json",
+    "road/segments/base-g-main-road-015/metadata.json",
+    "road/segments/base-g-main-road-016/metadata.json",
+    "road/segments/base-g-main-road-017/metadata.json",
+    "road/segments/base-g-main-road-018/metadata.json",
+    "road/segments/base-g-main-road-019/metadata.json",
+    "road/segments/base-g-main-road-020/metadata.json",
+    "road/segments/base-g-main-road-021/metadata.json",
+    "road/segments/base-g-west-road-000/metadata.json",
+    "road/segments/base-g-west-road-001/metadata.json",
+    "road/segments/base-g-west-road-002/metadata.json",
+    "road/segments/base-g-west-road-003/metadata.json",
+    "road/segments/base-g-west-road-004/metadata.json"
+  ],
+  "buildings": [
+    {
+      "id": "building-gabelsbergerstrasse-22",
+      "house_number": "22",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/22/gabelsbergerstrasse-22/metadata.json"
+    },
+    {
+      "id": "building-s2-gabelsbergerstrasse-39",
+      "house_number": "39",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/39/s2-gabelsbergerstrasse-39/metadata.json"
+    },
+    {
+      "id": "building-studitum-gabelsbergerstrasse-43",
+      "house_number": "43",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/43/studitum-gabelsbergerstrasse-43/metadata.json"
+    },
+    {
+      "id": "building-gabelsbergerstrasse-45",
+      "house_number": "45",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/45/gabelsbergerstrasse-45/metadata.json"
+    },
+    {
+      "id": "building-gabelsbergerstrasse-47",
+      "house_number": "47",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/47/gabelsbergerstrasse-47/metadata.json"
+    },
+    {
+      "id": "building-gabelsbergerstrasse-49",
+      "house_number": "49",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/49/gabelsbergerstrasse-49/metadata.json"
+    },
+    {
+      "id": "building-gabelsbergerstrasse-51",
+      "house_number": "51",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/51/gabelsbergerstrasse-51/metadata.json"
+    },
+    {
+      "id": "building-gabelsbergerstrasse-53",
+      "house_number": "53",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/53/gabelsbergerstrasse-53/metadata.json"
+    }
+  ],
+  "intersections": [
+    "../../intersections/arcisstrasse-gabelsbergerstrasse",
+    "../../intersections/luisenstrasse-gabelsbergerstrasse"
+  ],
+  "junction_ids": [
+    "jct-0001",
+    "jct-0004"
+  ]
+}

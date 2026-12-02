@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../../intersections/arcisstrasse-gabelsbergerstrasse/segments/base-eg-center/elements/markings-6ccb8a030a.usdc@,
+        @../../segments/base-e-south-road-003/elements/markings-6ccb8a030a.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "PasyArcisSkrzyzowania20261129" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/PasyArcisSkrzyzowania20261129/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/PasyArcisSkrzyzowania20261129/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_005_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(145.81956, -27.410797, 0.9823833), (146.31282, -26.770342, 0.98328674)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "OpenCV on ground-level point cloud; white painted dash also visible in 2024 photomesh; manually reviewed."
+            custom string marking:source = "rgb_pcd_and_photomesh_2024"
+            point3f[] points = [(146.02069, -26.770342, 0.98319966), (146.11807, -26.807331, 0.98292756), (146.21545, -26.84432, 0.9826554), (146.31282, -26.881311, 0.9823833), (145.95364, -26.946838, 0.9832287), (146.05103, -26.983828, 0.9829183), (146.1484, -27.020817, 0.9826499), (146.24579, -27.057806, 0.9824234), (145.88661, -27.123333, 0.9832577), (145.98398, -27.160322, 0.98295105), (146.08136, -27.197311, 0.9826863), (146.17874, -27.234303, 0.9824635), (145.81956, -27.29983, 0.98328674), (145.91695, -27.336819, 0.98302567), (146.01433, -27.373808, 0.9827646), (146.1117, -27.410797, 0.9825036)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

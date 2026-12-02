@@ -1,0 +1,143 @@
+{
+  "source_laz_crop_points": 42628550,
+  "sampled_points": 6089808,
+  "roof_raster_resolution_m": 0.19,
+  "roof_holdout_protocol": "Spatial holdout by 0.95 m blocks. Observed height is the 88th percentile in each 0.19 m cell. Fit metric compares independent cells from the same scan to the topmost authored roof primitive at XY.",
+  "roof_all": {
+    "samples": 16813,
+    "matched": 16813,
+    "median_m": 0.0464,
+    "p95_m": 1.1888,
+    "within_10cm": 0.7096
+  },
+  "roof_wings": {
+    "samples": 16370,
+    "matched": 16370,
+    "median_m": 0.0464,
+    "p95_m": 1.1048,
+    "within_10cm": 0.7134
+  },
+  "tower_roof": {
+    "samples": 311,
+    "matched": 311,
+    "median_m": 0.0155,
+    "p95_m": 0.8074,
+    "within_10cm": 0.7814
+  },
+  "roof_on_common_lod2_cells": {
+    "samples": 14457,
+    "matched": 14457,
+    "median_m": 0.0428,
+    "p95_m": 1.1614,
+    "within_10cm": 0.7381
+  },
+  "original_lod2_on_common_cells": {
+    "samples": 14457,
+    "median_m": 0.20781866377456026,
+    "p95_m": 1.553161215252575
+  },
+  "native_usd": {
+    "Xform": 565,
+    "Scope": 3,
+    "": 60,
+    "Cube": 15066,
+    "Cylinder": 153,
+    "Material": 38,
+    "Shader": 72,
+    "Camera": 6,
+    "DistantLight": 1,
+    "Mesh": 0
+  },
+  "semantic_labels": {
+    "building": 1,
+    "wall": 32,
+    "cornice": 11,
+    "window": 275,
+    "basement_window": 52,
+    "pilaster": 52,
+    "stone_relief": 9,
+    "door": 4,
+    "party_wall": 1,
+    "glazed_stair_tower": 1,
+    "tower": 1,
+    "balcony": 1,
+    "balustrade": 4,
+    "oculus": 12,
+    "clock": 4,
+    "clock_hand": 8,
+    "railing": 4,
+    "roof": 1,
+    "roof_dormers": 1,
+    "dormer": 40,
+    "dormer_window": 40,
+    "roof_windows": 1,
+    "skylight": 7,
+    "foundation": 1
+  },
+  "textures": {
+    "gabelsbergerwing.jpg": {
+      "raw_atlas_coverage": 0.226,
+      "points_near_plane": 175680
+    },
+    "southwestpavilionsouth.jpg": {
+      "raw_atlas_coverage": 0.0584,
+      "points_near_plane": 32573
+    },
+    "southwestpavilionwest.jpg": {
+      "raw_atlas_coverage": 0.1032,
+      "points_near_plane": 58597
+    },
+    "luisenwing.jpg": {
+      "raw_atlas_coverage": 0.1014,
+      "points_near_plane": 97176
+    },
+    "luisennorthpavilion.jpg": {
+      "raw_atlas_coverage": 0.0941,
+      "points_near_plane": 44672
+    },
+    "southeastpavilionsouth.jpg": {
+      "raw_atlas_coverage": 0.1183,
+      "points_near_plane": 72782
+    },
+    "southeastpavilioneast.jpg": {
+      "raw_atlas_coverage": 0.0207,
+      "points_near_plane": 15328
+    },
+    "courtsouth.jpg": {
+      "raw_atlas_coverage": 0.1562,
+      "points_near_plane": 119618
+    },
+    "courteastpavilion.jpg": {
+      "raw_atlas_coverage": 0.0775,
+      "points_near_plane": 52389
+    },
+    "courtwest.jpg": {
+      "raw_atlas_coverage": 0.0644,
+      "points_near_plane": 73954
+    },
+    "courtnorthpavilion.jpg": {
+      "raw_atlas_coverage": 0.068,
+      "points_near_plane": 33865
+    },
+    "towerstone.jpg": {
+      "raw_atlas_coverage": 0.1962,
+      "points_near_plane": 94341
+    },
+    "towercoppersouth.jpg": {
+      "raw_atlas_coverage": 0.0245,
+      "points_near_plane": 11960
+    },
+    "towercoppereast.jpg": {
+      "raw_atlas_coverage": 0.019,
+      "points_near_plane": 9309
+    },
+    "towercoppernorth.jpg": {
+      "raw_atlas_coverage": 0.0027,
+      "points_near_plane": 1180
+    },
+    "towercopperwest.jpg": {
+      "raw_atlas_coverage": 0.0125,
+      "points_near_plane": 6193
+    }
+  }
+}

@@ -1,0 +1,18 @@
+#usda 1.0
+(
+    subLayers = [
+        @../../../../gabelsbergerstrasse/road/segments/base-g-west-road-001/elements/hide-873930bc17.usdc@
+    ]
+)
+
+over "World"
+{
+    over "Oznakowanie"
+    {
+        over "Mark_0631_00"
+        {
+            token visibility = "invisible"
+        }
+    }
+}
+

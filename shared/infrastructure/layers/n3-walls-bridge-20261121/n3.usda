@@ -1,0 +1,672 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def "World"
+{
+    def Xform "N3MurkiMostek"
+    {
+        def Scope "Kolizje"
+        {
+            uniform token purpose = "guide"
+
+            def Cube "Zachod_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.346951300630529, -1.6512160336995902, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.23558590804597712, 0), (108.17905469000434, 351.55692761376395, 0.7822070459770114, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Zachod_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.804484710084209, -1.06530066690296, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.24230390804597712, 0), (111.75477269536171, 350.19866926346265, 0.7788480459770115, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Zachod_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.253468476961047, -1.6157060114694886, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.2524928747126437, 0), (115.28374928888434, 348.8581659242764, 0.7737535626436782, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Wschod_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (3.3373368050002026, -1.26770779361452, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.30610724137931045, 0), (125.51077019832476, 344.9733694923037, 0.7469463793103448, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Wschod_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (4.674141183473682, -1.7755011115049335, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.3475172413793104, 0), (129.5165091925617, 343.4517650397439, 0.7262413793103448, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Wschod_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (2.524036239075791, -0.9587706002126651, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.36101724137931046, 0), (133.11559790383643, 342.0846291838851, 0.7194913793103448, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Wschod_3" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                matrix4d xformOp:transform = ( (1.682690826050523, -0.639180400141775, 0, 0), (0.05681603556816675, 0.1495725178711812, 0, 0), (0, 0, 0.37001724137931036, 0), (135.21896143639958, 341.2856536837079, 0.7149913793103448, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def NurbsPatch "Zachod_Przod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(105.97717, 350.65652, 0.6744141), (110.32412, 352.30774, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(105.97717, 352.30774, 0.68482697), (110.32412, 350.65652, 0.6744141), (105.97717, 352.30774, 0.9), (110.32412, 350.65652, 0.9)]
+            texCoord2f[] primvars:st = [(72.35, 0.68482697), (77, 0.6744141), (72.35, 0.9), (77, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Tyl_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(106.03399, 350.8061, 0.6744141), (110.380936, 352.45734, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(106.03399, 352.45734, 0.68482697), (110.380936, 350.8061, 0.6744141), (106.03399, 352.45734, 0.9), (110.380936, 350.8061, 0.9)]
+            texCoord2f[] primvars:st = [(72.35, 0.68482697), (77, 0.6744141), (72.35, 0.9), (77, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Korona_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(105.97717, 350.65652, 0.9), (110.380936, 352.45734, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(105.97717, 352.30774, 0.9), (110.32412, 350.65652, 0.9), (106.03399, 352.45734, 0.9), (110.380936, 350.8061, 0.9)]
+            texCoord2f[] primvars:st = [(72.35, 326.13), (77, 326.13), (72.35, 326.29), (77, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Przod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(110.32412, 349.59125, 0.6676961), (113.12861, 350.65652, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(110.32412, 350.65652, 0.6744141), (113.12861, 349.59125, 0.6676961), (110.32412, 350.65652, 0.9), (113.12861, 349.59125, 0.9)]
+            texCoord2f[] primvars:st = [(77, 0.6744141), (80, 0.6676961), (77, 0.9), (80, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Tyl_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(110.380936, 349.7408, 0.6676961), (113.185425, 350.8061, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(110.380936, 350.8061, 0.6744141), (113.185425, 349.7408, 0.6676961), (110.380936, 350.8061, 0.9), (113.185425, 349.7408, 0.9)]
+            texCoord2f[] primvars:st = [(77, 0.6744141), (80, 0.6676961), (77, 0.9), (80, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Korona_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(110.32412, 349.59125, 0.9), (113.185425, 350.8061, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(110.32412, 350.65652, 0.9), (113.12861, 349.59125, 0.9), (110.380936, 350.8061, 0.9), (113.185425, 349.7408, 0.9)]
+            texCoord2f[] primvars:st = [(77, 326.13), (80, 326.13), (77, 326.29), (80, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Przod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(113.12861, 347.97552, 0.6575071), (117.38207, 349.59125, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(113.12861, 349.59125, 0.6676961), (117.38207, 347.97552, 0.6575071), (113.12861, 349.59125, 0.9), (117.38207, 347.97552, 0.9)]
+            texCoord2f[] primvars:st = [(80, 0.6676961), (84.55, 0.6575071), (80, 0.9), (84.55, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Tyl_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(113.185425, 348.1251, 0.6575071), (117.43889, 349.7408, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(113.185425, 349.7408, 0.6676961), (117.43889, 348.1251, 0.6575071), (113.185425, 349.7408, 0.9), (117.43889, 348.1251, 0.9)]
+            texCoord2f[] primvars:st = [(80, 0.6676961), (84.55, 0.6575071), (80, 0.9), (84.55, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Korona_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(113.12861, 347.97552, 0.9), (117.43889, 349.7408, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(113.12861, 349.59125, 0.9), (117.38207, 347.97552, 0.9), (113.185425, 349.7408, 0.9), (117.43889, 348.1251, 0.9)]
+            texCoord2f[] primvars:st = [(80, 326.13), (84.55, 326.13), (80, 326.29), (84.55, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Koniec_7234" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(105.97717, 352.30774, 0.68482697), (106.03399, 352.45734, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(105.97717, 352.30774, 0.68482697), (106.03399, 352.45734, 0.68482697), (105.97717, 352.30774, 0.9), (106.03399, 352.45734, 0.9)]
+            texCoord2f[] primvars:st = [(326.13, 0.68482697), (326.29, 0.68482697), (326.13, 0.9), (326.29, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Zachod_Koniec_8455" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(117.38207, 347.97552, 0.6575071), (117.43889, 348.1251, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(117.38207, 347.97552, 0.6575071), (117.43889, 348.1251, 0.6575071), (117.38207, 347.97552, 0.9), (117.43889, 348.1251, 0.9)]
+            texCoord2f[] primvars:st = [(326.13, 0.6575071), (326.29, 0.6575071), (326.13, 0.9), (326.29, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Przod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.81369, 344.26474, 0.60389274), (127.15103, 345.53244, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(123.81369, 345.53244, 0.6334595), (127.15103, 344.26474, 0.60389274), (123.81369, 345.53244, 0.9), (127.15103, 344.26474, 0.9)]
+            texCoord2f[] primvars:st = [(91.43, 0.6334595), (95, 0.60389274), (91.43, 0.9), (95, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Tyl_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.87051, 344.4143, 0.60389274), (127.20785, 345.682, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(123.87051, 345.682, 0.6334595), (127.20785, 344.4143, 0.60389274), (123.87051, 345.682, 0.9), (127.20785, 344.4143, 0.9)]
+            texCoord2f[] primvars:st = [(91.43, 0.6334595), (95, 0.60389274), (91.43, 0.9), (95, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Korona_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.81369, 344.26474, 0.9), (127.20785, 345.682, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(123.81369, 345.53244, 0.9), (127.15103, 344.26474, 0.9), (123.87051, 345.682, 0.9), (127.20785, 344.4143, 0.9)]
+            texCoord2f[] primvars:st = [(91.43, 326.13), (95, 326.13), (91.43, 326.29), (95, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Przod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(127.15103, 342.48923, 0.5624828), (131.82516, 344.26474, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(127.15103, 344.26474, 0.60389274), (131.82516, 342.48923, 0.5624828), (127.15103, 344.26474, 0.9), (131.82516, 342.48923, 0.9)]
+            texCoord2f[] primvars:st = [(95, 0.60389274), (100, 0.5624828), (95, 0.9), (100, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Tyl_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(127.20785, 342.6388, 0.5624828), (131.88199, 344.4143, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(127.20785, 344.4143, 0.60389274), (131.88199, 342.6388, 0.5624828), (127.20785, 344.4143, 0.9), (131.88199, 342.6388, 0.9)]
+            texCoord2f[] primvars:st = [(95, 0.60389274), (100, 0.5624828), (95, 0.9), (100, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Korona_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(127.15103, 342.48923, 0.9), (131.88199, 344.4143, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(127.15103, 344.26474, 0.9), (131.82516, 342.48923, 0.9), (127.20785, 344.4143, 0.9), (131.88199, 342.6388, 0.9)]
+            texCoord2f[] primvars:st = [(95, 326.13), (100, 326.13), (95, 326.29), (100, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Przod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(131.82516, 341.53046, 0.54898274), (134.34921, 342.48923, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(131.82516, 342.48923, 0.5624828), (134.34921, 341.53046, 0.54898274), (131.82516, 342.48923, 0.9), (134.34921, 341.53046, 0.9)]
+            texCoord2f[] primvars:st = [(100, 0.5624828), (102.7, 0.54898274), (100, 0.9), (102.7, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Tyl_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(131.88199, 341.68002, 0.54898274), (134.40602, 342.6388, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(131.88199, 342.6388, 0.5624828), (134.40602, 341.68002, 0.54898274), (131.88199, 342.6388, 0.9), (134.40602, 341.68002, 0.9)]
+            texCoord2f[] primvars:st = [(100, 0.5624828), (102.7, 0.54898274), (100, 0.9), (102.7, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Korona_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(131.82516, 341.53046, 0.9), (134.40602, 342.6388, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(131.82516, 342.48923, 0.9), (134.34921, 341.53046, 0.9), (131.88199, 342.6388, 0.9), (134.40602, 341.68002, 0.9)]
+            texCoord2f[] primvars:st = [(100, 326.13), (102.7, 326.13), (100, 326.29), (102.7, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Przod_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(134.34921, 340.89127, 0.53998274), (136.0319, 341.53046, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(134.34921, 341.53046, 0.54898274), (136.0319, 340.89127, 0.53998274), (134.34921, 341.53046, 0.9), (136.0319, 340.89127, 0.9)]
+            texCoord2f[] primvars:st = [(102.7, 0.54898274), (104.5, 0.53998274), (102.7, 0.9), (104.5, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Tyl_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(134.40602, 341.04086, 0.53998274), (136.08871, 341.68002, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(134.40602, 341.68002, 0.54898274), (136.08871, 341.04086, 0.53998274), (134.40602, 341.68002, 0.9), (136.08871, 341.04086, 0.9)]
+            texCoord2f[] primvars:st = [(102.7, 0.54898274), (104.5, 0.53998274), (102.7, 0.9), (104.5, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Korona_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(134.34921, 340.89127, 0.9), (136.08871, 341.68002, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(134.34921, 341.53046, 0.9), (136.0319, 340.89127, 0.9), (134.40602, 341.68002, 0.9), (136.08871, 341.04086, 0.9)]
+            texCoord2f[] primvars:st = [(102.7, 326.13), (104.5, 326.13), (102.7, 326.29), (104.5, 326.29)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Koniec_9143" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.81369, 345.53244, 0.6334595), (123.87051, 345.682, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(123.81369, 345.53244, 0.6334595), (123.87051, 345.682, 0.6334595), (123.81369, 345.53244, 0.9), (123.87051, 345.682, 0.9)]
+            texCoord2f[] primvars:st = [(326.13, 0.6334595), (326.29, 0.6334595), (326.13, 0.9), (326.29, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Wschod_Koniec_10450" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(136.0319, 340.89127, 0.53998274), (136.08871, 341.04086, 0.9)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(136.0319, 340.89127, 0.53998274), (136.08871, 341.04086, 0.53998274), (136.0319, 340.89127, 0.9), (136.08871, 341.04086, 0.9)]
+            texCoord2f[] primvars:st = [(326.13, 0.53998274), (326.29, 0.53998274), (326.13, 0.9), (326.29, 0.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Interpretacja: prosta betonowa korona na istniejącej ścianie czołowej. Chmura nie potwierdza jednoznacznie jej wysokości; ciągła wnęka i przerwa w murze na mostek zachowane."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+
+    over "WnekiOdNowa"
+    {
+        over "N3_Mostek" (
+            active = false
+        )
+        {
+        }
+
+        over "Kolizje"
+        {
+            over "N3_Mostek_000" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+

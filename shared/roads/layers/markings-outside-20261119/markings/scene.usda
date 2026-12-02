@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @added.usda@,
+        @../edges/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

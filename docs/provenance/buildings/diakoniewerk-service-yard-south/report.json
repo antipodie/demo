@@ -1,0 +1,58 @@
+{
+  "building": "Diakoniewerk · budynek techniczny B",
+  "citygml_id": "DEBY_LOD2_8568363",
+  "mesh_prims": 0,
+  "area_m2": 48.16043950291147,
+  "scan_points_inside": 28107,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 3.6797934730056223,
+      "near_wall_returns": 1224,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 13.094532484699238,
+      "near_wall_returns": 2201,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 3.6862905474063594,
+      "near_wall_returns": 293,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 13.058798757908407,
+      "near_wall_returns": 4758,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 5910,
+      "median_m": 0.04979816457505759
+    },
+    {
+      "inliers": 2535,
+      "median_m": 0.05440813046446813
+    }
+  ],
+  "roof_cells_using_nearest_plane": 790,
+  "semantic_counts": {
+    "building": 1,
+    "outbuilding": 1,
+    "wall": 4,
+    "roof": 1,
+    "flat_roof": 1,
+    "roof_pitch": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

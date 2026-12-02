@@ -1,0 +1,2245 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def "World"
+{
+    def Xform "N3WariantWejscie"
+    {
+        def "Materialy"
+        {
+            def Material "CiemnyMetal"
+            {
+                token outputs:surface.connect = </World/N3WariantWejscie/Materialy/CiemnyMetal/Shader.outputs:surface>
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.035, 0.04, 0.043)
+                    float inputs:metallic = 0.65
+                    float inputs:roughness = 0.55
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Cube "Podest" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (1.4633680161023797, 3.8524271634190437, 0, 0), (0, 0, 0.17999999999999994, 0), (120.89279537843166, 347.53035674546567, 1.1600000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Podest_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.945305, 344.3826, 1.25), (124.84029, 350.6781, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.945305, 346.82568, 1.25), (123.37692, 344.3826, 1.25), (118.40867, 350.6781, 1.25), (124.84029, 348.23502, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 324.9), (91.43, 324.9), (84.55, 329.021), (91.43, 329.021)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.945305, 344.3826, 1.07), (124.84029, 350.6781, 1.07)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.945305, 346.82568, 1.07), (123.37692, 344.3826, 1.07), (118.40867, 350.6781, 1.07), (124.84029, 348.23502, 1.07)]
+            texCoord2f[] primvars:st = [(84.55, 324.9), (91.43, 324.9), (84.55, 329.021), (91.43, 329.021)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.945305, 344.3826, 1.07), (123.37692, 346.82568, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.945305, 346.82568, 1.07), (123.37692, 344.3826, 1.07), (116.945305, 346.82568, 1.25), (123.37692, 344.3826, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 1.07), (91.43, 1.07), (84.55, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.40867, 348.23502, 1.07), (124.84029, 350.6781, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.40867, 350.6781, 1.07), (124.84029, 348.23502, 1.07), (118.40867, 350.6781, 1.25), (124.84029, 348.23502, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 1.07), (91.43, 1.07), (84.55, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.945305, 346.82568, 1.07), (118.40867, 350.6781, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.945305, 346.82568, 1.07), (118.40867, 350.6781, 1.07), (116.945305, 346.82568, 1.25), (118.40867, 350.6781, 1.25)]
+            texCoord2f[] primvars:st = [(324.9, 1.07), (329.021, 1.07), (324.9, 1.25), (329.021, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.37692, 344.3826, 1.07), (124.84029, 348.23502, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(123.37692, 344.3826, 1.07), (124.84029, 348.23502, 1.07), (123.37692, 344.3826, 1.25), (124.84029, 348.23502, 1.25)]
+            texCoord2f[] primvars:st = [(324.9, 1.07), (329.021, 1.07), (324.9, 1.25), (329.021, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Stopien_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (0.10653006669030005, 0.2804484710084315, 0, 0), (0, 0, 0.18000000000000005, 0), (119.78825613696443, 344.6225735152267, 0.69, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Stopien_00_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.51918, 343.2608, 0.78), (123.05733, 345.98434, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.51918, 345.7039, 0.78), (122.9508, 343.2608, 0.78), (116.62571, 345.98434, 0.78), (123.05733, 343.54126, 0.78)]
+            texCoord2f[] primvars:st = [(84.55, 323.7), (91.43, 323.7), (84.55, 324), (91.43, 324)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_00_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.51918, 343.2608, 0.6), (123.05733, 345.98434, 0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.51918, 345.7039, 0.6), (122.9508, 343.2608, 0.6), (116.62571, 345.98434, 0.6), (123.05733, 343.54126, 0.6)]
+            texCoord2f[] primvars:st = [(84.55, 323.7), (91.43, 323.7), (84.55, 324), (91.43, 324)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_00_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.51918, 343.2608, 0.6), (122.9508, 345.7039, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.51918, 345.7039, 0.6), (122.9508, 343.2608, 0.6), (116.51918, 345.7039, 0.78), (122.9508, 343.2608, 0.78)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 0.78), (91.43, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_00_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.62571, 343.54126, 0.6), (123.05733, 345.98434, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.62571, 345.98434, 0.6), (123.05733, 343.54126, 0.6), (116.62571, 345.98434, 0.78), (123.05733, 343.54126, 0.78)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 0.78), (91.43, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_00_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.51918, 345.7039, 0.6), (116.62571, 345.98434, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.51918, 345.7039, 0.6), (116.62571, 345.98434, 0.6), (116.51918, 345.7039, 0.78), (116.62571, 345.98434, 0.78)]
+            texCoord2f[] primvars:st = [(323.7, 0.6), (324, 0.6), (323.7, 0.78), (324, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_00_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(122.9508, 343.2608, 0.6), (123.05733, 343.54126, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(122.9508, 343.2608, 0.6), (123.05733, 343.54126, 0.6), (122.9508, 343.2608, 0.78), (123.05733, 343.54126, 0.78)]
+            texCoord2f[] primvars:st = [(323.7, 0.6), (324, 0.6), (323.7, 0.78), (324, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Stopien_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (0.10653006669030005, 0.2804484710084315, 0, 0), (0, 0, 0.33999999999999997, 0), (119.89478620365472, 344.9030219862351, 0.77, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Stopien_01_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.62571, 343.54126, 0.94), (123.163864, 346.2648, 0.94)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.62571, 345.98434, 0.94), (123.05733, 343.54126, 0.94), (116.73224, 346.2648, 0.94), (123.163864, 343.82172, 0.94)]
+            texCoord2f[] primvars:st = [(84.55, 324), (91.43, 324), (84.55, 324.3), (91.43, 324.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_01_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.62571, 343.54126, 0.6), (123.163864, 346.2648, 0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.62571, 345.98434, 0.6), (123.05733, 343.54126, 0.6), (116.73224, 346.2648, 0.6), (123.163864, 343.82172, 0.6)]
+            texCoord2f[] primvars:st = [(84.55, 324), (91.43, 324), (84.55, 324.3), (91.43, 324.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_01_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.62571, 343.54126, 0.6), (123.05733, 345.98434, 0.94)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.62571, 345.98434, 0.6), (123.05733, 343.54126, 0.6), (116.62571, 345.98434, 0.94), (123.05733, 343.54126, 0.94)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 0.94), (91.43, 0.94)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_01_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.73224, 343.82172, 0.6), (123.163864, 346.2648, 0.94)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.73224, 346.2648, 0.6), (123.163864, 343.82172, 0.6), (116.73224, 346.2648, 0.94), (123.163864, 343.82172, 0.94)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 0.94), (91.43, 0.94)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_01_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.62571, 345.98434, 0.6), (116.73224, 346.2648, 0.94)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.62571, 345.98434, 0.6), (116.73224, 346.2648, 0.6), (116.62571, 345.98434, 0.94), (116.73224, 346.2648, 0.94)]
+            texCoord2f[] primvars:st = [(324, 0.6), (324.3, 0.6), (324, 0.94), (324.3, 0.94)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_01_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.05733, 343.54126, 0.6), (123.163864, 343.82172, 0.94)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(123.05733, 343.54126, 0.6), (123.163864, 343.82172, 0.6), (123.05733, 343.54126, 0.94), (123.163864, 343.82172, 0.94)]
+            texCoord2f[] primvars:st = [(324, 0.6), (324.3, 0.6), (324, 0.94), (324.3, 0.94)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Stopien_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (0.10653006669030005, 0.2804484710084315, 0, 0), (0, 0, 0.495, 0), (120.00131627034503, 345.1834704572436, 0.8474999999999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Stopien_02_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.73224, 343.82172, 1.095), (123.27039, 346.54523, 1.095)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.73224, 346.2648, 1.095), (123.163864, 343.82172, 1.095), (116.838776, 346.54523, 1.095), (123.27039, 344.10214, 1.095)]
+            texCoord2f[] primvars:st = [(84.55, 324.3), (91.43, 324.3), (84.55, 324.6), (91.43, 324.6)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_02_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.73224, 343.82172, 0.6), (123.27039, 346.54523, 0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.73224, 346.2648, 0.6), (123.163864, 343.82172, 0.6), (116.838776, 346.54523, 0.6), (123.27039, 344.10214, 0.6)]
+            texCoord2f[] primvars:st = [(84.55, 324.3), (91.43, 324.3), (84.55, 324.6), (91.43, 324.6)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_02_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.73224, 343.82172, 0.6), (123.163864, 346.2648, 1.095)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.73224, 346.2648, 0.6), (123.163864, 343.82172, 0.6), (116.73224, 346.2648, 1.095), (123.163864, 343.82172, 1.095)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 1.095), (91.43, 1.095)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_02_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.838776, 344.10214, 0.6), (123.27039, 346.54523, 1.095)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.838776, 346.54523, 0.6), (123.27039, 344.10214, 0.6), (116.838776, 346.54523, 1.095), (123.27039, 344.10214, 1.095)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 1.095), (91.43, 1.095)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_02_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.73224, 346.2648, 0.6), (116.838776, 346.54523, 1.095)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.73224, 346.2648, 0.6), (116.838776, 346.54523, 0.6), (116.73224, 346.2648, 1.095), (116.838776, 346.54523, 1.095)]
+            texCoord2f[] primvars:st = [(324.3, 0.6), (324.6, 0.6), (324.3, 1.095), (324.6, 1.095)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_02_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.163864, 343.82172, 0.6), (123.27039, 344.10214, 1.095)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(123.163864, 343.82172, 0.6), (123.27039, 344.10214, 0.6), (123.163864, 343.82172, 1.095), (123.27039, 344.10214, 1.095)]
+            texCoord2f[] primvars:st = [(324.3, 0.6), (324.6, 0.6), (324.3, 1.095), (324.6, 1.095)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Stopien_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (0.10653006669027987, 0.2804484710083784, 0, 0), (0, 0, 0.65, 0), (120.10784633703531, 345.4639189282519, 0.925, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Stopien_03_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.838776, 344.10214, 1.25), (123.37692, 346.82568, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.838776, 346.54523, 1.25), (123.27039, 344.10214, 1.25), (116.945305, 346.82568, 1.25), (123.37692, 344.3826, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 324.6), (91.43, 324.6), (84.55, 324.9), (91.43, 324.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_03_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.838776, 344.10214, 0.6), (123.37692, 346.82568, 0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.838776, 346.54523, 0.6), (123.27039, 344.10214, 0.6), (116.945305, 346.82568, 0.6), (123.37692, 344.3826, 0.6)]
+            texCoord2f[] primvars:st = [(84.55, 324.6), (91.43, 324.6), (84.55, 324.9), (91.43, 324.9)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_03_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.838776, 344.10214, 0.6), (123.27039, 346.54523, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.838776, 346.54523, 0.6), (123.27039, 344.10214, 0.6), (116.838776, 346.54523, 1.25), (123.27039, 344.10214, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_03_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.945305, 344.3826, 0.6), (123.37692, 346.82568, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.945305, 346.82568, 0.6), (123.37692, 344.3826, 0.6), (116.945305, 346.82568, 1.25), (123.37692, 344.3826, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 0.6), (91.43, 0.6), (84.55, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_03_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(116.838776, 346.54523, 0.6), (116.945305, 346.82568, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(116.838776, 346.54523, 0.6), (116.945305, 346.82568, 0.6), (116.838776, 346.54523, 1.25), (116.945305, 346.82568, 1.25)]
+            texCoord2f[] primvars:st = [(324.6, 0.6), (324.9, 0.6), (324.6, 1.25), (324.9, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Stopien_03_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(123.27039, 344.10214, 0.6), (123.37692, 344.3826, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(123.27039, 344.10214, 0.6), (123.37692, 344.3826, 0.6), (123.27039, 344.10214, 1.25), (123.37692, 344.3826, 1.25)]
+            texCoord2f[] primvars:st = [(324.6, 0.6), (324.9, 0.6), (324.6, 1.25), (324.9, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia. Cztery proste stopnie przyjęto orientacyjnie; ich liczba nie jest rozdzielona w chmurze."
+            token[] semantics:labels:class = ["stairs"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Lewa_Poręcz" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.04674141183474745, -0.01775501111505337, 0, 0), (1.4470334058765169, 3.80942506453104, 0, 0), (0, 0, 0.04499999999999993, 0), (117.71508957411413, 348.7395671577624, 2.1825, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Dolna" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.033653816521011785, -0.012783608002836006, 0, 0), (1.4470334058765169, 3.80942506453104, 0, 0), (0, 0, 0.03499999999999992, 0), (117.71508957411413, 348.7395671577624, 1.3375, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.00400137895642, 346.8675736137812, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.05660881929728, 347.0060666858841, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.10921625963817, 347.14455975798705, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.16182369997907, 347.28305283008996, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.21443114031996, 347.4215459021929, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.26703858066085, 347.5600389742958, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.31964602100174, 347.6985320463987, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.37225346134261, 347.83702511850163, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.4248609016835, 347.97551819060453, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.47746834202437, 348.1140112627075, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.53007578236526, 348.2525043348104, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.58268322270615, 348.39099740691336, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_12" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.63529066304704, 348.52949047901626, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_13" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.68789810338794, 348.66798355111916, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_14" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.74050554372883, 348.8064766232221, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_15" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.79311298406972, 348.944969695325, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_16" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.84572042441059, 349.083462767428, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_17" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.89832786475148, 349.2219558395309, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_18" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (117.95093530509237, 349.36044891163385, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_19" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.00354274543326, 349.49894198373676, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_20" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.05615018577416, 349.63743505583966, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_21" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.10875762611502, 349.77592812794256, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_22" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.16136506645591, 349.91442120004547, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_23" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.21397250679681, 350.0529142721484, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_24" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.26657994713767, 350.19140734425133, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_25" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.31918738747856, 350.3299004163543, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_26" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.37179482781946, 350.4683934884572, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Lewa_Szc_27" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (118.42440226816035, 350.6068865605601, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Poręcz" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.04674141183474745, -0.01775501111505337, 0, 0), (1.4470334058765169, 3.80942506453104, 0, 0), (0, 0, 0.04499999999999993, 0), (124.07192158363833, 346.32488564611566, 2.1825, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Dolna" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.033653816521011785, -0.012783608002836006, 0, 0), (1.4470334058765169, 3.80942506453104, 0, 0), (0, 0, 0.03499999999999992, 0), (124.07192158363833, 346.32488564611566, 1.3375, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.36083338848061, 344.45289210213446, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.4134408288215, 344.5913851742374, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.4660482691624, 344.7298782463403, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.51865570950329, 344.8683713184433, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.57126314984416, 345.0068643905462, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.62387059018505, 345.1453574626491, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.67647803052594, 345.28385053475205, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.7290854708668, 345.4223436068549, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.7816929112077, 345.56083667895786, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.83430035154859, 345.69932975106076, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.88690779188948, 345.8378228231637, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.93951523223038, 345.9763158952666, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_12" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (123.99212267257127, 346.1148089673695, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_13" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.04473011291213, 346.2533020394725, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_14" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.09733755325303, 346.3917951115754, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_15" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.14994499359392, 346.53028818367835, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_16" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.20255243393481, 346.66878125578125, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_17" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.2551598742757, 346.8072743278842, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_18" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.3077673146166, 346.9457673999871, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_19" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.36037475495746, 347.08426047209, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_20" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.41298219529835, 347.222753544193, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_21" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.46558963563922, 347.36124661629583, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_22" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.51819707598011, 347.4997396883988, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_23" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.570804516321, 347.6382327605017, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_24" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.6234119566619, 347.77672583260465, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_25" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.67601939700279, 347.91521890470756, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_26" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.72862683734368, 348.05371197681046, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "Prawa_Szc_27" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/N3WariantWejscie/Materialy/CiemnyMetal>
+            custom string reconstruction:evidence = "Fotografia: ciemne metalowe balustrady po obu bokach płaskiego podestu. Przekrój, wysokość i odstęp szczebli są przybliżeniem; platforma jest wariantem."
+            token[] semantics:labels:class = ["fence"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.026175190627444753, -0.00994280622442464, 0, 0), (0.009942806224434733, 0.026175190627471322, 0, 0), (0, 0, 0.9300000000000002, 0), (124.78123427768458, 348.1922050489134, 1.715, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Podest_LaczeProgu" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.574486, 348.29987, 1.25), (124.66974, 350.62967, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.574486, 350.61514, 1.25), (124.66956, 348.29987, 1.25), (118.58, 350.62967, 1.25), (124.66974, 348.30035, 1.25)]
+            texCoord2f[] primvars:st = [(84.72737, 1.25), (91.247375, 1.25), (84.72737, 1.25), (91.247375, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Podest_SkrzydloLewe" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.16581235399902383, -0.06298483662997253, 0, 0), (0.38847964319727735, 1.022702090944036, 0, 0), (0, 0, 0.17999999999999994, 0), (118.68581625085108, 351.15797371904756, 1.1600000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.40867, 350.61514, 1.25), (118.96296, 351.7008, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.40867, 350.6781, 1.25), (118.574486, 350.61514, 1.25), (118.79715, 351.7008, 1.25), (118.96296, 351.63782, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 329.021), (84.72737, 329.021), (84.55, 330.115), (84.72737, 330.115)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.40867, 350.61514, 1.07), (118.96296, 351.7008, 1.07)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.40867, 350.6781, 1.07), (118.574486, 350.61514, 1.07), (118.79715, 351.7008, 1.07), (118.96296, 351.63782, 1.07)]
+            texCoord2f[] primvars:st = [(84.55, 329.021), (84.72737, 329.021), (84.55, 330.115), (84.72737, 330.115)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.40867, 350.61514, 1.07), (118.574486, 350.6781, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.40867, 350.6781, 1.07), (118.574486, 350.61514, 1.07), (118.40867, 350.6781, 1.25), (118.574486, 350.61514, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 1.07), (84.72737, 1.07), (84.55, 1.25), (84.72737, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.79715, 351.63782, 1.07), (118.96296, 351.7008, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.79715, 351.7008, 1.07), (118.96296, 351.63782, 1.07), (118.79715, 351.7008, 1.25), (118.96296, 351.63782, 1.25)]
+            texCoord2f[] primvars:st = [(84.55, 1.07), (84.72737, 1.07), (84.55, 1.25), (84.72737, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.40867, 350.6781, 1.07), (118.79715, 351.7008, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.40867, 350.6781, 1.07), (118.79715, 351.7008, 1.07), (118.40867, 350.6781, 1.25), (118.79715, 351.7008, 1.25)]
+            texCoord2f[] primvars:st = [(329.021, 1.07), (330.115, 1.07), (329.021, 1.25), (330.115, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloLewe_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.574486, 350.61514, 1.07), (118.96296, 351.63782, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.574486, 350.61514, 1.07), (118.96296, 351.63782, 1.07), (118.574486, 350.61514, 1.25), (118.96296, 351.63782, 1.25)]
+            texCoord2f[] primvars:st = [(329.021, 1.07), (330.115, 1.07), (329.021, 1.25), (330.115, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "Podest_SkrzydloPrawe" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.16785775818091553, -0.06376179591636846, 0, 0), (0.3849286409742707, 1.0133538085770972, 0, 0), (0, 0, 0.17999999999999994, 0), (124.9488239621094, 348.7735833647065, 1.1600000000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Gora" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(124.67243, 348.23502, 1.25), (125.22522, 349.31213, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(124.67243, 348.2988, 1.25), (124.84029, 348.23502, 1.25), (125.05736, 349.31213, 1.25), (125.22522, 349.24838, 1.25)]
+            texCoord2f[] primvars:st = [(91.25044, 329.021), (91.43, 329.021), (91.25044, 330.105), (91.43, 330.105)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Spod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(124.67243, 348.23502, 1.07), (125.22522, 349.31213, 1.07)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(124.67243, 348.2988, 1.07), (124.84029, 348.23502, 1.07), (125.05736, 349.31213, 1.07), (125.22522, 349.24838, 1.07)]
+            texCoord2f[] primvars:st = [(91.25044, 329.021), (91.43, 329.021), (91.25044, 330.105), (91.43, 330.105)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Przod" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(124.67243, 348.23502, 1.07), (124.84029, 348.2988, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(124.67243, 348.2988, 1.07), (124.84029, 348.23502, 1.07), (124.67243, 348.2988, 1.25), (124.84029, 348.23502, 1.25)]
+            texCoord2f[] primvars:st = [(91.25044, 1.07), (91.43, 1.07), (91.25044, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Tyl" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(125.05736, 349.24838, 1.07), (125.22522, 349.31213, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(125.05736, 349.31213, 1.07), (125.22522, 349.24838, 1.07), (125.05736, 349.31213, 1.25), (125.22522, 349.24838, 1.25)]
+            texCoord2f[] primvars:st = [(91.25044, 1.07), (91.43, 1.07), (91.25044, 1.25), (91.43, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Lewo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(124.67243, 348.2988, 1.07), (125.05736, 349.31213, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(124.67243, 348.2988, 1.07), (125.05736, 349.31213, 1.07), (124.67243, 348.2988, 1.25), (125.05736, 349.31213, 1.25)]
+            texCoord2f[] primvars:st = [(329.021, 1.07), (330.105, 1.07), (329.021, 1.25), (330.105, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "Podest_SkrzydloPrawe_Prawo" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(124.84029, 348.23502, 1.07), (125.22522, 349.24838, 1.25)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(124.84029, 348.23502, 1.07), (125.22522, 349.24838, 1.07), (124.84029, 348.23502, 1.25), (125.22522, 349.24838, 1.25)]
+            texCoord2f[] primvars:st = [(329.021, 1.07), (330.105, 1.07), (329.021, 1.25), (330.105, 1.25)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaLaczeProgu_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.005517902354331395, 0.014526295969989932, 0, 0), (0, 0, 0.18500000000000005, 0), (118.88199556259158, 350.5066307307755, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.0049837961099766775, 0.013120220819198959, 0, 0), (0, 0, 0.18500000000000005, 0), (119.4912365197944, 350.2744023482598, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.004449689865601776, 0.011714145668354846, 0, 0), (0, 0, 0.18500000000000005, 0), (120.10047747699718, 350.0421739657442, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.003915583621247059, 0.010308070517563874, 0, 0), (0, 0, 0.18500000000000005, 0), (120.70971843419997, 349.8099455832285, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.6095080103249558, -0.23152534494023866, 0, 0), (0.003381477376872157, 0.008901995366719762, 0, 0), (0, 0, 0.18500000000000005, 0), (121.31895939140276, 349.57771720071287, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.00284737113251744, 0.007495920215928788, 0, 0), (0, 0, 0.18500000000000005, 0), (121.92820034860554, 349.3454888181973, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.0023132648881627233, 0.006089845065137816, 0, 0), (0, 0, 0.18500000000000005, 0), (122.53744130580833, 349.1132604356816, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.0017791586437878215, 0.004683769914293704, 0, 0), (0, 0, 0.18500000000000005, 0), (123.14668226301109, 348.88103205316594, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.0012450523994331046, 0.003277694763502731, 0, 0), (0, 0, 0.18500000000000005, 0), (123.7559232202139, 348.6488036706503, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaLaczeProgu_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["bridge"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.609508010324969, -0.23152534494024368, 0, 0), (0.0007109461550582028, 0.0018716196126586193, 0, 0), (0, 0, 0.18500000000000005, 0), (124.36516417741666, 348.4165752881346, 1.1575, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "ScianaTylPodProgiem" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.96835, 349.33633, -0.6925067), (125.076775, 351.6728, 0.925)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.96835, 351.6728, -0.68814665), (125.076775, 349.33633, -0.6925067), (118.96835, 351.6728, 0.925), (125.076775, 349.33633, 0.925)]
+            texCoord2f[] primvars:st = [(84.72, -0.68814665), (91.26, -0.6925067), (84.72, 0.925), (91.26, 0.925)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "CokolLacznikLewy" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(118.80957, 351.6728, -0.68814665), (118.96835, 351.73352, -0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(118.80957, 351.73352, -0.68803334), (118.96835, 351.6728, -0.68814665), (118.80957, 351.73352, -0.6), (118.96835, 351.6728, -0.6)]
+            texCoord2f[] primvars:st = [(84.55, -0.68803334), (84.72, -0.68814665), (84.55, -0.6), (84.72, -0.6)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaCokolLewy" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.15892080023810679, -0.060367037791168345, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 0.0881466666666667, 0), (118.88889147987777, 351.70296481202234, -0.6440733333333333, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "CokolLacznikPrawy" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(125.076775, 349.27557, -0.69262), (125.23555, 349.33633, -0.6)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(125.076775, 349.33633, -0.6925067), (125.23555, 349.27557, -0.69262), (125.076775, 349.33633, -0.6), (125.23555, 349.27557, -0.6)]
+            texCoord2f[] primvars:st = [(91.26, -0.6925067), (91.43, -0.69262), (91.26, -0.6), (91.43, -0.6)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaCokolPrawy" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.15892080023810679, -0.060367037791168345, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 0.09262000000000004, 0), (125.15609198266125, 349.3057711424306, -0.6463099999999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6135100000000002, 0), (119.222646099658, 351.57484110371456, 0.11824499999999999, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6138733333333333, 0), (119.7316810138185, 351.3801361037254, 0.11806333333333335, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6142366666666668, 0), (120.24071592797901, 351.18543110373616, 0.11788166666666666, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6146, 0), (120.74975084213952, 350.990726103747, 0.11770000000000003, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6149633333333333, 0), (121.25878575630003, 350.79602110375777, 0.11751833333333334, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6153266666666668, 0), (121.76782067046054, 350.6013161037686, 0.1173366666666667, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986196, -0.1935296211540333, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.61569, 0), (122.27685558462105, 350.4066111037794, 0.11715500000000001, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6160533333333333, 0), (122.78589049878155, 350.2119061037902, 0.11697333333333337, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6164166666666668, 0), (123.29492541294206, 350.0172011038011, 0.11679166666666668, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6167799999999999, 0), (123.80396032710257, 349.82249610381183, 0.11661000000000005, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6171433333333334, 0), (124.31299524126308, 349.6277911038227, 0.11642833333333336, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def Cube "KolizjaTyl_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (0.5094813889986329, -0.19352962115403835, 0, 0), (0.028408017784093468, 0.07478625893561718, 0, 0), (0, 0, 1.6175066666666666, 0), (124.82203015542359, 349.43308610383343, 0.11624666666666672, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+
+        def NurbsPatch "ScianaCzolowaPodPodestem" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(117.38207, 345.53244, -0.6876), (123.81369, 347.97552, 1.07)]
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            point3f[] points = [(117.38207, 347.97552, -0.683), (123.81369, 345.53244, -0.6876), (117.38207, 347.97552, 1.07), (123.81369, 345.53244, 1.07)]
+            texCoord2f[] primvars:st = [(84.55, -0.683), (91.43, -0.6876), (84.55, 1.07), (91.43, 1.07)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def Cube "KolizjaScianaPodPodestem" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/Buildings/Building_Elektrische_Maschinen_N3/Looks/Concrete>
+            uniform token purpose = "guide"
+            custom string reconstruction:evidence = "WARIANT: dopasowanie podestu z≈1,25 do powierzchni PCD; interpretacja wymaga przesunięcia drzwi, które nie są widoczne poniżej +1,0 w skanie. Może występować zasłona. Hipoteza do sprawdzenia."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (6.431618268459795, -2.4430895294307917, 0, 0), (0.02130601333806001, 0.05608969420168631, 0, 0), (0, 0, 1.76, 0), (120.60853765047969, 346.7820267419915, 0.19000000000000006, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

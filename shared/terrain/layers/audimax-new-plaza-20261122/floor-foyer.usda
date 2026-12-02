@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "AudimaxPodlogaFoyer"
+    {
+        custom string reconstruction:description = "Plaska podloga wewnatrz istniejacej sciany FoyerReturn. Wysokosc pomierzona w chmurze PCD; bez nowej geometrii skanowanego mesha."
+
+        def "Material"
+        {
+            def Material "Plyty" (
+                prepend references = @terrain.usda@</World/AudimaxNowyPlac/Materialy/Plyty>
+            )
+            {
+            }
+        }
+
+        def NurbsPatch "Podloga" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(73.89344, 162.776, 2.36), (77.94185, 166.82208, 2.36)]
+            rel material:binding = </World/AudimaxPodlogaFoyer/Material/Plyty>
+            point3f[] points = [(73.89344, 166.74667, 2.36), (76.98493, 162.776, 2.36), (73.92209, 166.82208, 2.36), (77.94185, 165.29517, 2.36)]
+            texCoord2f[] primvars:st = [(54.125, 70.63467), (56.275, 69.32761), (54.125, 70.675), (56.275, 70.675)] (
+                interpolation = "vertex"
+            )
+            token[] semantics:labels:class = ["floor"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+}
+

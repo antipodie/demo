@@ -1,0 +1,38 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "TerenUTrakt"
+    {
+        def Mesh "ScianaSchodow" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 0, 3, 2, 4, 5, 6, 4, 6, 7, 0, 1, 5, 0, 5, 4, 1, 2, 6, 1, 6, 5, 2, 3, 7, 2, 7, 6, 3, 0, 4, 3, 4, 7]
+            rel material:binding = </World/Buildings/Building_U_Trakt/Looks/LightConcrete>
+            point3f[] points = [(117.33083, 278.28186, 0.16), (117.49674, 278.21738, 0.16), (120.53571, 286.03543, 0.16), (120.36981, 286.0999, 0.16), (117.33083, 278.28186, 1.73), (117.49674, 278.21738, 1.73), (120.53571, 286.03543, 4.79), (120.36981, 286.0999, 4.79)]
+            token[] semantics:labels:class = ["retaining_wall"]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+
+    def Xform "KolizjeScianaUTrakt"
+    {
+        def Mesh "ScianaSchodow" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 0, 3, 2, 4, 5, 6, 4, 6, 7, 0, 1, 5, 0, 5, 4, 1, 2, 6, 1, 6, 5, 2, 3, 7, 2, 7, 6, 3, 0, 4, 3, 4, 7]
+            uniform token physics:approximation = "none"
+            point3f[] points = [(117.33083, 278.28186, 0.16), (117.49674, 278.21738, 0.16), (120.53571, 286.03543, 0.16), (120.36981, 286.0999, 0.16), (117.33083, 278.28186, 1.73), (117.49674, 278.21738, 1.73), (120.53571, 286.03543, 4.79), (120.36981, 286.0999, 4.79)]
+            uniform token purpose = "guide"
+            token[] semantics:labels:class = ["retaining_wall"]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

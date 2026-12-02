@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../../materials/layers/texture-sidewalk-hess-20261121/sidewalk.usda@,
+        @../uniform-asphalt-cobblestone-20261121/uv.usda@,
+        @../../terrain/layers/grass-uniform-20261121/grass.usda@,
+        @../../terrain/layers/hess-wide-sidewalk-20261121/scene.usda@
+    ]
+)
+

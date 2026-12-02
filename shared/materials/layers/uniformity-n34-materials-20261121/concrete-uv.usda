@@ -1,0 +1,1329 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "BetonUVN34N5"
+    {
+        def NurbsPatch "N4_00_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.70166, 338.77902, 0.46), (139.03748, 340.19016, 0.4775)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(135.70166, 340.02188, 0.4775), (138.97356, 338.77902, 0.46), (135.76558, 340.19016, 0.4775), (139.03748, 338.9473, 0.46)]
+            texCoord2f[] primvars:st = [(104.5, 325.2), (108, 325.2), (104.5, 325.38), (108, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_00_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.70166, 338.77902, 0.8), (139.03748, 340.19016, 0.8175)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(135.70166, 340.02188, 0.8175), (138.97356, 338.77902, 0.8), (135.76558, 340.19016, 0.8175), (139.03748, 338.9473, 0.8)]
+            texCoord2f[] primvars:st = [(104.5, 325.2), (108, 325.2), (104.5, 325.38), (108, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_00_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.70166, 338.77902, 0.46), (138.97356, 340.02188, 0.8175)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(135.70166, 340.02188, 0.4775), (138.97356, 338.77902, 0.46), (135.70166, 340.02188, 0.8175), (138.97356, 338.77902, 0.8)]
+            texCoord2f[] primvars:st = [(104.5, 0.4775), (108, 0.46), (104.5, 0.8175), (108, 0.8)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_00_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.76558, 338.9473, 0.46), (139.03748, 340.19016, 0.8175)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(135.76558, 340.19016, 0.4775), (139.03748, 338.9473, 0.46), (135.76558, 340.19016, 0.8175), (139.03748, 338.9473, 0.8)]
+            texCoord2f[] primvars:st = [(104.5, 0.4775), (108, 0.46), (104.5, 0.8175), (108, 0.8)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_00_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(135.70166, 340.02188, 0.4775), (135.76558, 340.19016, 0.8175)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(135.70166, 340.02188, 0.4775), (135.76558, 340.19016, 0.4775), (135.70166, 340.02188, 0.8175), (135.76558, 340.19016, 0.8175)]
+            texCoord2f[] primvars:st = [(325.2, 0.4775), (325.38, 0.4775), (325.2, 0.8175), (325.38, 0.8175)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_00_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.97356, 338.77902, 0.46), (139.03748, 338.9473, 0.8)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(138.97356, 338.77902, 0.46), (139.03748, 338.9473, 0.46), (138.97356, 338.77902, 0.8), (139.03748, 338.9473, 0.8)]
+            texCoord2f[] primvars:st = [(325.2, 0.46), (325.38, 0.46), (325.2, 0.8), (325.38, 0.8)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.97356, 338.06885, 0.45), (140.90714, 338.9473, 0.46)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(138.97356, 338.77902, 0.46), (140.84322, 338.06885, 0.45), (139.03748, 338.9473, 0.46), (140.90714, 338.2371, 0.45)]
+            texCoord2f[] primvars:st = [(108, 325.2), (110, 325.2), (108, 325.38), (110, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.97356, 338.06885, 0.79), (140.90714, 338.9473, 0.8)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(138.97356, 338.77902, 0.8), (140.84322, 338.06885, 0.79), (139.03748, 338.9473, 0.8), (140.90714, 338.2371, 0.79)]
+            texCoord2f[] primvars:st = [(108, 325.2), (110, 325.2), (108, 325.38), (110, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.97356, 338.06885, 0.45), (140.84322, 338.77902, 0.8)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(138.97356, 338.77902, 0.46), (140.84322, 338.06885, 0.45), (138.97356, 338.77902, 0.8), (140.84322, 338.06885, 0.79)]
+            texCoord2f[] primvars:st = [(108, 0.46), (110, 0.45), (108, 0.8), (110, 0.79)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(139.03748, 338.2371, 0.45), (140.90714, 338.9473, 0.8)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(139.03748, 338.9473, 0.46), (140.90714, 338.2371, 0.45), (139.03748, 338.9473, 0.8), (140.90714, 338.2371, 0.79)]
+            texCoord2f[] primvars:st = [(108, 0.46), (110, 0.45), (108, 0.8), (110, 0.79)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(138.97356, 338.77902, 0.46), (139.03748, 338.9473, 0.8)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(138.97356, 338.77902, 0.46), (139.03748, 338.9473, 0.46), (138.97356, 338.77902, 0.8), (139.03748, 338.9473, 0.8)]
+            texCoord2f[] primvars:st = [(325.2, 0.46), (325.38, 0.46), (325.2, 0.8), (325.38, 0.8)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_01_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.84322, 338.06885, 0.45), (140.90714, 338.2371, 0.79)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.84322, 338.06885, 0.45), (140.90714, 338.2371, 0.45), (140.84322, 338.06885, 0.79), (140.90714, 338.2371, 0.79)]
+            texCoord2f[] primvars:st = [(325.2, 0.45), (325.38, 0.45), (325.2, 0.79), (325.38, 0.79)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.84322, 334.51782, 0.41), (150.25542, 338.2371, 0.45)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.84322, 338.06885, 0.45), (150.1915, 334.51782, 0.41), (140.90714, 338.2371, 0.45), (150.25542, 334.6861, 0.41)]
+            texCoord2f[] primvars:st = [(110, 325.2), (120, 325.2), (110, 325.38), (120, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.84322, 334.51782, 0.75), (150.25542, 338.2371, 0.79)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.84322, 338.06885, 0.79), (150.1915, 334.51782, 0.75), (140.90714, 338.2371, 0.79), (150.25542, 334.6861, 0.75)]
+            texCoord2f[] primvars:st = [(110, 325.2), (120, 325.2), (110, 325.38), (120, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.84322, 334.51782, 0.41), (150.1915, 338.06885, 0.79)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.84322, 338.06885, 0.45), (150.1915, 334.51782, 0.41), (140.84322, 338.06885, 0.79), (150.1915, 334.51782, 0.75)]
+            texCoord2f[] primvars:st = [(110, 0.45), (120, 0.41), (110, 0.79), (120, 0.75)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.90714, 334.6861, 0.41), (150.25542, 338.2371, 0.79)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.90714, 338.2371, 0.45), (150.25542, 334.6861, 0.41), (140.90714, 338.2371, 0.79), (150.25542, 334.6861, 0.75)]
+            texCoord2f[] primvars:st = [(110, 0.45), (120, 0.41), (110, 0.79), (120, 0.75)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(140.84322, 338.06885, 0.45), (140.90714, 338.2371, 0.79)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(140.84322, 338.06885, 0.45), (140.90714, 338.2371, 0.45), (140.84322, 338.06885, 0.79), (140.90714, 338.2371, 0.79)]
+            texCoord2f[] primvars:st = [(325.2, 0.45), (325.38, 0.45), (325.2, 0.79), (325.38, 0.79)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_02_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.1915, 334.51782, 0.41), (150.25542, 334.6861, 0.75)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.1915, 334.51782, 0.41), (150.25542, 334.6861, 0.41), (150.1915, 334.51782, 0.75), (150.25542, 334.6861, 0.75)]
+            texCoord2f[] primvars:st = [(325.2, 0.41), (325.38, 0.41), (325.2, 0.75), (325.38, 0.75)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.1915, 332.74234, 0.41), (154.92955, 334.6861, 0.425)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.1915, 334.51782, 0.41), (154.86563, 332.74234, 0.425), (150.25542, 334.6861, 0.41), (154.92955, 332.9106, 0.425)]
+            texCoord2f[] primvars:st = [(120, 325.2), (125, 325.2), (120, 325.38), (125, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.1915, 332.74234, 0.75), (154.92955, 334.6861, 0.765)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.1915, 334.51782, 0.75), (154.86563, 332.74234, 0.765), (150.25542, 334.6861, 0.75), (154.92955, 332.9106, 0.765)]
+            texCoord2f[] primvars:st = [(120, 325.2), (125, 325.2), (120, 325.38), (125, 325.38)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.1915, 332.74234, 0.41), (154.86563, 334.51782, 0.765)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.1915, 334.51782, 0.41), (154.86563, 332.74234, 0.425), (150.1915, 334.51782, 0.75), (154.86563, 332.74234, 0.765)]
+            texCoord2f[] primvars:st = [(120, 0.41), (125, 0.425), (120, 0.75), (125, 0.765)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.25542, 332.9106, 0.41), (154.92955, 334.6861, 0.765)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.25542, 334.6861, 0.41), (154.92955, 332.9106, 0.425), (150.25542, 334.6861, 0.75), (154.92955, 332.9106, 0.765)]
+            texCoord2f[] primvars:st = [(120, 0.41), (125, 0.425), (120, 0.75), (125, 0.765)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(150.1915, 334.51782, 0.41), (150.25542, 334.6861, 0.75)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(150.1915, 334.51782, 0.41), (150.25542, 334.6861, 0.41), (150.1915, 334.51782, 0.75), (150.25542, 334.6861, 0.75)]
+            texCoord2f[] primvars:st = [(325.2, 0.41), (325.38, 0.41), (325.2, 0.75), (325.38, 0.75)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_03_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(154.86563, 332.74234, 0.425), (154.92955, 332.9106, 0.765)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(154.86563, 332.74234, 0.425), (154.92955, 332.9106, 0.425), (154.86563, 332.74234, 0.765), (154.92955, 332.9106, 0.765)]
+            texCoord2f[] primvars:st = [(325.2, 0.425), (325.38, 0.425), (325.2, 0.765), (325.38, 0.765)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(158.78479, 331.0925, 0.43745), (159.65143, 331.54126, 0.44)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(158.78479, 331.373, 0.43745), (159.58751, 331.0925, 0.44), (158.84871, 331.54126, 0.43745), (159.65143, 331.26077, 0.44)]
+            texCoord2f[] primvars:st = [(129.15, 325.31158), (130, 325.33444), (129.15, 325.49158), (130, 325.51443)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(158.78479, 331.0925, 0.77745), (159.65143, 331.54126, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(158.78479, 331.373, 0.77745), (159.58751, 331.0925, 0.78), (158.84871, 331.54126, 0.77745), (159.65143, 331.26077, 0.78)]
+            texCoord2f[] primvars:st = [(129.15, 325.31158), (130, 325.33444), (129.15, 325.49158), (130, 325.51443)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(158.78479, 331.0925, 0.43745), (159.58751, 331.373, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(158.78479, 331.373, 0.43745), (159.58751, 331.0925, 0.44), (158.78479, 331.373, 0.77745), (159.58751, 331.0925, 0.78)]
+            texCoord2f[] primvars:st = [(129.15, 0.43745), (130, 0.44), (129.15, 0.77745), (130, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(158.84871, 331.26077, 0.43745), (159.65143, 331.54126, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(158.84871, 331.54126, 0.43745), (159.65143, 331.26077, 0.44), (158.84871, 331.54126, 0.77745), (159.65143, 331.26077, 0.78)]
+            texCoord2f[] primvars:st = [(129.15, 0.43745), (130, 0.44), (129.15, 0.77745), (130, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(158.78479, 331.373, 0.43745), (158.84871, 331.54126, 0.77745)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(158.78479, 331.373, 0.43745), (158.84871, 331.54126, 0.43745), (158.78479, 331.373, 0.77745), (158.84871, 331.54126, 0.77745)]
+            texCoord2f[] primvars:st = [(325.31158, 0.43745), (325.49158, 0.43745), (325.31158, 0.77745), (325.49158, 0.77745)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_04_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.58751, 331.0925, 0.44), (159.65143, 331.26077, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.58751, 331.0925, 0.44), (159.65143, 331.26077, 0.44), (159.58751, 331.0925, 0.78), (159.65143, 331.26077, 0.78)]
+            texCoord2f[] primvars:st = [(325.33444, 0.44), (325.51443, 0.44), (325.33444, 0.78), (325.51443, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.58751, 327.79288, 0.44), (169.0952, 331.26077, 0.44)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.58751, 331.0925, 0.44), (169.03128, 327.79288, 0.44), (159.65143, 331.26077, 0.44), (169.0952, 327.96115, 0.44)]
+            texCoord2f[] primvars:st = [(130, 325.33444), (140, 325.60333), (130, 325.51443), (140, 325.78333)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.58751, 327.79288, 0.78), (169.0952, 331.26077, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.58751, 331.0925, 0.78), (169.03128, 327.79288, 0.78), (159.65143, 331.26077, 0.78), (169.0952, 327.96115, 0.78)]
+            texCoord2f[] primvars:st = [(130, 325.33444), (140, 325.60333), (130, 325.51443), (140, 325.78333)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.58751, 327.79288, 0.44), (169.03128, 331.0925, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.58751, 331.0925, 0.44), (169.03128, 327.79288, 0.44), (159.58751, 331.0925, 0.78), (169.03128, 327.79288, 0.78)]
+            texCoord2f[] primvars:st = [(130, 0.44), (140, 0.44), (130, 0.78), (140, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.65143, 327.96115, 0.44), (169.0952, 331.26077, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.65143, 331.26077, 0.44), (169.0952, 327.96115, 0.44), (159.65143, 331.26077, 0.78), (169.0952, 327.96115, 0.78)]
+            texCoord2f[] primvars:st = [(130, 0.44), (140, 0.44), (130, 0.78), (140, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(159.58751, 331.0925, 0.44), (159.65143, 331.26077, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(159.58751, 331.0925, 0.44), (159.65143, 331.26077, 0.44), (159.58751, 331.0925, 0.78), (159.65143, 331.26077, 0.78)]
+            texCoord2f[] primvars:st = [(325.33444, 0.44), (325.51443, 0.44), (325.33444, 0.78), (325.51443, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_05_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.03128, 327.79288, 0.44), (169.0952, 327.96115, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.03128, 327.79288, 0.44), (169.0952, 327.96115, 0.44), (169.03128, 327.79288, 0.78), (169.0952, 327.96115, 0.78)]
+            texCoord2f[] primvars:st = [(325.60333, 0.44), (325.78333, 0.44), (325.60333, 0.78), (325.78333, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.03128, 324.49323, 0.43), (178.53896, 327.96115, 0.44)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.03128, 327.79288, 0.44), (178.47504, 324.49323, 0.43), (169.0952, 327.96115, 0.44), (178.53896, 324.6615, 0.43)]
+            texCoord2f[] primvars:st = [(140, 325.60333), (150, 325.8722), (140, 325.78333), (150, 326.05222)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.03128, 324.49323, 0.77), (178.53896, 327.96115, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.03128, 327.79288, 0.78), (178.47504, 324.49323, 0.77), (169.0952, 327.96115, 0.78), (178.53896, 324.6615, 0.77)]
+            texCoord2f[] primvars:st = [(140, 325.60333), (150, 325.8722), (140, 325.78333), (150, 326.05222)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.03128, 324.49323, 0.43), (178.47504, 327.79288, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.03128, 327.79288, 0.44), (178.47504, 324.49323, 0.43), (169.03128, 327.79288, 0.78), (178.47504, 324.49323, 0.77)]
+            texCoord2f[] primvars:st = [(140, 0.44), (150, 0.43), (140, 0.78), (150, 0.77)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.0952, 324.6615, 0.43), (178.53896, 327.96115, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.0952, 327.96115, 0.44), (178.53896, 324.6615, 0.43), (169.0952, 327.96115, 0.78), (178.53896, 324.6615, 0.77)]
+            texCoord2f[] primvars:st = [(140, 0.44), (150, 0.43), (140, 0.78), (150, 0.77)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(169.03128, 327.79288, 0.44), (169.0952, 327.96115, 0.78)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(169.03128, 327.79288, 0.44), (169.0952, 327.96115, 0.44), (169.03128, 327.79288, 0.78), (169.0952, 327.96115, 0.78)]
+            texCoord2f[] primvars:st = [(325.60333, 0.44), (325.78333, 0.44), (325.60333, 0.78), (325.78333, 0.78)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N4_06_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(178.47504, 324.49323, 0.43), (178.53896, 324.6615, 0.77)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(178.47504, 324.49323, 0.43), (178.53896, 324.6615, 0.43), (178.47504, 324.49323, 0.77), (178.53896, 324.6615, 0.77)]
+            texCoord2f[] primvars:st = [(325.8722, 0.43), (326.05222, 0.43), (325.8722, 0.77), (326.05222, 0.77)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.30173, 314.81534, 0.66), (204.68996, 319.2932, 0.66)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.30173, 319.1156, 0.66), (204.6225, 314.81534, 0.66), (193.36919, 319.2932, 0.66), (204.68996, 314.99295, 0.66)]
+            texCoord2f[] primvars:st = [(165.77, 326.11), (177.88, 326.11), (165.77, 326.3), (177.88, 326.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.30173, 314.81534, 0.82), (204.68996, 319.2932, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.30173, 319.1156, 0.82), (204.6225, 314.81534, 0.82), (193.36919, 319.2932, 0.82), (204.68996, 314.99295, 0.82)]
+            texCoord2f[] primvars:st = [(165.77, 326.11), (177.88, 326.11), (165.77, 326.3), (177.88, 326.3)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.30173, 314.81534, 0.66), (204.6225, 319.1156, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.30173, 319.1156, 0.66), (204.6225, 314.81534, 0.66), (193.30173, 319.1156, 0.82), (204.6225, 314.81534, 0.82)]
+            texCoord2f[] primvars:st = [(165.77, 0.66), (177.88, 0.66), (165.77, 0.82), (177.88, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.36919, 314.99295, 0.66), (204.68996, 319.2932, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.36919, 319.2932, 0.66), (204.68996, 314.99295, 0.66), (193.36919, 319.2932, 0.82), (204.68996, 314.99295, 0.82)]
+            texCoord2f[] primvars:st = [(165.77, 0.66), (177.88, 0.66), (165.77, 0.82), (177.88, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(193.30173, 319.1156, 0.66), (193.36919, 319.2932, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(193.30173, 319.1156, 0.66), (193.36919, 319.2932, 0.66), (193.30173, 319.1156, 0.82), (193.36919, 319.2932, 0.82)]
+            texCoord2f[] primvars:st = [(326.11, 0.66), (326.3, 0.66), (326.11, 0.82), (326.3, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Zachod_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(204.6225, 314.81534, 0.66), (204.68996, 314.99295, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(204.6225, 314.81534, 0.66), (204.68996, 314.99295, 0.66), (204.6225, 314.81534, 0.82), (204.68996, 314.99295, 0.82)]
+            texCoord2f[] primvars:st = [(326.11, 0.66), (326.3, 0.66), (326.11, 0.82), (326.3, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.32953, 310.35004, 0.66), (216.55779, 313.24774, 0.66)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.32953, 313.07013, 0.66), (216.49033, 310.35004, 0.66), (209.397, 313.24774, 0.66), (216.55779, 310.52768, 0.66)]
+            texCoord2f[] primvars:st = [(182.9, 326.15), (190.56, 326.15), (182.9, 326.34), (190.56, 326.34)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.32953, 310.35004, 0.82), (216.55779, 313.24774, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.32953, 313.07013, 0.82), (216.49033, 310.35004, 0.82), (209.397, 313.24774, 0.82), (216.55779, 310.52768, 0.82)]
+            texCoord2f[] primvars:st = [(182.9, 326.15), (190.56, 326.15), (182.9, 326.34), (190.56, 326.34)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.32953, 310.35004, 0.66), (216.49033, 313.07013, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.32953, 313.07013, 0.66), (216.49033, 310.35004, 0.66), (209.32953, 313.07013, 0.82), (216.49033, 310.35004, 0.82)]
+            texCoord2f[] primvars:st = [(182.9, 0.66), (190.56, 0.66), (182.9, 0.82), (190.56, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.397, 310.52768, 0.66), (216.55779, 313.24774, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.397, 313.24774, 0.66), (216.55779, 310.52768, 0.66), (209.397, 313.24774, 0.82), (216.55779, 310.52768, 0.82)]
+            texCoord2f[] primvars:st = [(182.9, 0.66), (190.56, 0.66), (182.9, 0.82), (190.56, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(209.32953, 313.07013, 0.66), (209.397, 313.24774, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(209.32953, 313.07013, 0.66), (209.397, 313.24774, 0.66), (209.32953, 313.07013, 0.82), (209.397, 313.24774, 0.82)]
+            texCoord2f[] primvars:st = [(326.15, 0.66), (326.34, 0.66), (326.15, 0.82), (326.34, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+
+        def NurbsPatch "N5_Wschod_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(216.49033, 310.35004, 0.66), (216.55779, 310.52768, 0.82)]
+            custom rel material:binding = </World/Buildings/Building_Elektrotechnik_N5/Looks/Concrete>
+            point3f[] points = [(216.49033, 310.35004, 0.66), (216.55779, 310.52768, 0.66), (216.49033, 310.35004, 0.82), (216.55779, 310.52768, 0.82)]
+            texCoord2f[] primvars:st = [(326.15, 0.66), (326.34, 0.66), (326.15, 0.82), (326.34, 0.82)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:evidence = "Identyczne lico istniejacej kostki; metryczne UV betonu. Oryginalna bryla pozostaje w guide dla kolizji."
+            token[] semantics:labels:class = ["retaining_wall"]
+            double[] uKnots = [0, 0, 1, 1]
+            int uOrder = 2
+            double2 uRange = (0, 1)
+            int uVertexCount = 2
+            double[] vKnots = [0, 0, 1, 1]
+            int vOrder = 2
+            double2 vRange = (0, 1)
+            int vVertexCount = 2
+        }
+    }
+
+    over "N5MuryWnek"
+    {
+        over "SciankaZachodCzolo"
+        {
+            texCoord2f[] primvars:st = [(326.296, -3.1553044), (327.09998, -3.1432552), (326.296, 0.52651536), (327.09998, 0.5698077)] (
+                interpolation = "vertex"
+            )
+        }
+
+        over "SciankaZachodFasada"
+        {
+            texCoord2f[] primvars:st = [(329.65, -3.1050396), (330.03003, -3.0993445), (329.65, 0.78249687), (330.03003, 0.81441635)] (
+                interpolation = "vertex"
+            )
+        }
+
+        over "SciankaWschodCzolo"
+        {
+            texCoord2f[] primvars:st = [(326.34, -3.1143768), (327.09998, -3.102987), (326.34, 0.54459137), (327.09998, 0.57077724)] (
+                interpolation = "vertex"
+            )
+        }
+
+        over "SciankaWschodFasada"
+        {
+            texCoord2f[] primvars:st = [(329.65, -3.0647712), (330.03, -3.0590763), (329.65, 0.78457075), (330.03, 0.8168055)] (
+                interpolation = "vertex"
+            )
+        }
+
+        over "MurekZachod"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "MurekWschod"
+        {
+            uniform token purpose = "guide"
+        }
+    }
+
+    over "N4MurkiMostek"
+    {
+        over "Murek_00"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_01"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_02"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_03"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_04"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_05"
+        {
+            uniform token purpose = "guide"
+        }
+
+        over "Murek_06"
+        {
+            uniform token purpose = "guide"
+        }
+    }
+}
+

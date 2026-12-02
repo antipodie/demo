@@ -1,0 +1,85 @@
+{
+  "building": "Mensa Arcisstraße 17 (S6)",
+  "address": "Arcisstraße 17, München",
+  "sources": {
+    "cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "osm": "https://www.openstreetmap.org/way/19183732",
+    "citygml": "DEBY_LOD2_4907519",
+    "navigatum": "https://nav.tum.de/building/s6",
+    "street_photo": "https://commons.wikimedia.org/wiki/File:Munich_%E2%80%94_Arcisstra%C3%9Fe_17_%E2%80%94_Mensa.JPG",
+    "entrance_photo": "https://commons.wikimedia.org/wiki/File:Entrance_Mensa_Arcisstrasse,_Munich.jpg"
+  },
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690884.1384600145,
+    5335860.557230638,
+    561.13
+  ],
+  "survey_points_in_5m_crop": 5088634,
+  "dimensions_m": {
+    "long_axis": 93.02,
+    "max_width": 46.7,
+    "arcisstrasse_front": 35.34,
+    "eave": 11.14,
+    "entrance_recess_estimated": 4.94
+  },
+  "export_evaluation": {
+    "footprint_iou_against_citygml": 0.9995,
+    "wall_extents": {
+      "arcisstrasse": {
+        "length_m": 35.34,
+        "evidence": "CityGML ends and scanned roof edge; curtain-wall bay divisions from photo"
+      },
+      "gabelsbergerstrasse": {
+        "total_longitudinal_length_m": 84.67,
+        "evidence": "CityGML and multiple scan sections"
+      }
+    },
+    "roof_vertical_fit": {
+      "samples": 622201,
+      "median_m": 0.033,
+      "p95_m": 0.194,
+      "protocol": "held-out cells within 0.32 m of predicted roof height; equipment and high vegetation excluded by this filter"
+    }
+  },
+  "arcisstrasse_upper_glass_panes": 120,
+  "entry_door_assemblies": 4,
+  "semantics": {
+    "building": 1,
+    "curtain_wall": 5,
+    "column": 24,
+    "facade_bay": 19,
+    "window": 542,
+    "glass_pane": 558,
+    "arcade": 1,
+    "entrance": 2,
+    "door": 4,
+    "sign": 1,
+    "ground_floor_wall": 2,
+    "wall": 7,
+    "structure": 1,
+    "roof": 1,
+    "roof_volume": 9,
+    "roof_pitch": 1,
+    "skylight": 1,
+    "roof_equipment": 16
+  },
+  "prim_types": {
+    "Xform": 638,
+    "Scope": 2,
+    "Cube": 4008,
+    "Material": 33,
+    "Shader": 43
+  },
+  "mesh_prims": 0,
+  "textures": {
+    "roof-scan.jpg": "registered RGB from 2458502 scan returns, gaps filled locally",
+    "facade_and_paving": "procedural albedo with colors from street reference",
+    "mensa-sign.png": "redrawn from the entrance photographs"
+  },
+  "limitations": [
+    "East glass distribution and door assemblies are reconstructed from street photos. The alcove depth is estimated.",
+    "South and west service-side openings have sparse scan coverage and are approximated.",
+    "Opaque shaded glazing approximates reflection and privacy from outside. Interior, temporary posters and vehicles are outside scope."
+  ]
+}

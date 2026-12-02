@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    subLayers = [
+        @arches.usda@,
+        @surfaces.usda@,
+        @disable-collisions.usda@,
+        @collisions.usdc@,
+        @../../../../../streets/theresienstrasse/road/layers/markings-further-20261119/scene.usda@
+    ]
+)
+

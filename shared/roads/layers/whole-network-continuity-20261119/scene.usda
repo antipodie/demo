@@ -1,0 +1,26 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @utrakt/gabel-arcis-correction.usda@,
+        @utrakt/gabel-collisions-exclusions.usda@,
+        @disable-changed-collisions.usda@,
+        @materials/assignments-arcis.usda@,
+        @materials/assignments-new.usda@,
+        @utrakt/gabel-collisions.usdc@,
+        @collisions-supplements-plan.usdc@,
+        @utrakt/upper-lane-collisions.usda@,
+        @junction-ther-luisen.usda@,
+        @correction-arcis.usda@,
+        @exit-luisen.usda@,
+        @ther-widening.usda@,
+        @hess-west.usda@,
+        @hess-widening.usda@,
+        @supplements-plan.usda@,
+        @utrakt/upper-lane.usda@,
+        @../whole-network-lines-arches-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

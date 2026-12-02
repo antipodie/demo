@@ -1,0 +1,840 @@
+{
+  "building": "StudiTUM · Gabelsbergerstraße 43, München",
+  "citygml": "DEBY_LOD2_4907518",
+  "osm": "way/96113963",
+  "crs": "EPSG:32632+5773",
+  "survey_origin": [
+    690916.7303364051,
+    5335901.908790565,
+    560.99
+  ],
+  "crop_points": 2865282,
+  "dimensions_m": {
+    "width": 14.82,
+    "depth_including_bay": 18.46,
+    "bay_projection": 1.87,
+    "main_eave": 14.99
+  },
+  "export_evaluation": {
+    "plan_iou_citygml": 0.99774,
+    "wall_extents": {
+      "SouthWest": {
+        "length_m": 5.5,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "BayWestReturn": {
+        "length_m": 0.47,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "BayWest": {
+        "length_m": 1.698,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "BaySouth": {
+        "length_m": 1.88,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "BayEast": {
+        "length_m": 1.709,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "BayEastReturn": {
+        "length_m": 0.47,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "SouthEast": {
+        "length_m": 5.5,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "East": {
+        "length_m": 16.58,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "North": {
+        "length_m": 14.82,
+        "method": "CityGML, checked against scan silhouette"
+      },
+      "West": {
+        "length_m": 16.58,
+        "method": "CityGML, checked against scan silhouette"
+      }
+    },
+    "roof_fit": {
+      "samples": 218031,
+      "median_m": 0.041,
+      "p95_m": 0.133,
+      "protocol": "held-out scan points within 0.4 m of nominal exported pitch. Excludes fixtures and isolated points."
+    },
+    "coverage_45cm": {
+      "roof_percent": 100.0,
+      "wall_percent": 83.1,
+      "south_percent": 27.4
+    }
+  },
+  "south_photo_review": {
+    "side_of_bay": "Five openings visible on the east-facing cheek in construction photograph IMG_0866. Dimensions and recess approximate.",
+    "east_wing": "Partial view of narrow window stack in IMG_0866 and a low opening from the Mensa loading bay.",
+    "unobserved": "West wing, front and west faces of the bay lack usable photographic or scan evidence for additional openings.",
+    "sources": [
+      "https://kinderoase.team/wp-content/uploads/2025/03/IMG_0866-768x1024.jpg",
+      "https://kinderoase.team/wp-content/uploads/2026/07/260629_Mensa_Laderampe_Ladehof-1024x768.jpg"
+    ]
+  },
+  "openings": {
+    "SouthWest": [],
+    "BayWestReturn": [],
+    "BayWest": [],
+    "BaySouth": [],
+    "BayEast": [
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.58,
+          1.06,
+          1.14,
+          1.99
+        ],
+        "depth_m": 0.21
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.575,
+          3.34,
+          1.145,
+          4.95
+        ],
+        "depth_m": 0.21
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.575,
+          6.77,
+          1.145,
+          8.39
+        ],
+        "depth_m": 0.21
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.575,
+          10.18,
+          1.145,
+          11.8
+        ],
+        "depth_m": 0.21
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.58,
+          13.76,
+          1.14,
+          14.37
+        ],
+        "depth_m": 0.21
+      }
+    ],
+    "BayEastReturn": [],
+    "SouthEast": [
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.44,
+          1.58,
+          1.16,
+          3.27
+        ],
+        "depth_m": 0.26
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.44,
+          5.06,
+          1.16,
+          6.75
+        ],
+        "depth_m": 0.26
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.44,
+          8.48,
+          1.16,
+          10.02
+        ],
+        "depth_m": 0.26
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          0.44,
+          11.73,
+          1.16,
+          13.0
+        ],
+        "depth_m": 0.26
+      },
+      {
+        "kind": "window",
+        "source": "oblique_construction_photo_approximate_dimensions",
+        "bounds_uz_m": [
+          3.72,
+          1.04,
+          4.58,
+          2.72
+        ],
+        "depth_m": 0.27
+      }
+    ],
+    "East": [
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          3.03,
+          5.06,
+          3.89,
+          6.75
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          5.535,
+          5.06,
+          6.465,
+          6.75
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.035,
+          5.06,
+          8.965,
+          6.75
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.39,
+          5.06,
+          11.25,
+          6.75
+        ],
+        "depth_m": 0.16
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.725,
+          5.06,
+          13.655,
+          6.75
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          3.03,
+          8.48,
+          3.89,
+          10.02
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          5.535,
+          8.48,
+          6.465,
+          10.02
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.035,
+          8.48,
+          8.965,
+          10.02
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.39,
+          8.48,
+          11.25,
+          10.02
+        ],
+        "depth_m": 0.16
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.725,
+          8.48,
+          13.655,
+          10.02
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          3.03,
+          11.73,
+          3.89,
+          13.0
+        ],
+        "depth_m": 0.16
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          5.535,
+          11.73,
+          6.465,
+          13.0
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.035,
+          11.73,
+          8.965,
+          13.0
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.39,
+          11.73,
+          11.25,
+          13.0
+        ],
+        "depth_m": 0.16
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.725,
+          11.73,
+          13.655,
+          13.0
+        ],
+        "depth_m": 0.29
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          3.055,
+          1.56,
+          3.925,
+          3.23
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "door",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          8.0,
+          0.69,
+          9.7,
+          3.28
+        ],
+        "depth_m": 0.31
+      },
+      {
+        "kind": "door",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          12.79,
+          0.7,
+          13.69,
+          3.27
+        ],
+        "depth_m": 0.32
+      }
+    ],
+    "North": [
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          1.47,
+          1.6,
+          2.41,
+          3.27
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          1.47,
+          5.08,
+          2.41,
+          6.76
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          1.47,
+          8.48,
+          2.41,
+          10.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          1.47,
+          11.71,
+          2.41,
+          13.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          5.885,
+          1.6,
+          6.895,
+          3.27
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          5.885,
+          5.08,
+          6.895,
+          6.76
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          5.885,
+          8.48,
+          6.895,
+          10.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          5.885,
+          11.71,
+          6.895,
+          13.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.655,
+          1.6,
+          8.665,
+          3.27
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.655,
+          5.08,
+          8.665,
+          6.76
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.655,
+          8.48,
+          8.665,
+          10.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.655,
+          11.71,
+          8.665,
+          13.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.115,
+          1.6,
+          13.045,
+          3.27
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.115,
+          5.08,
+          13.045,
+          6.76
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.115,
+          8.48,
+          13.045,
+          10.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.15,
+          11.71,
+          13.08,
+          13.04
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          1.765,
+          0.1,
+          2.555,
+          0.48
+        ],
+        "depth_m": 0.07
+      }
+    ],
+    "West": [
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          2.92,
+          5.06,
+          3.84,
+          6.75
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.57,
+          5.06,
+          8.49,
+          6.75
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.22,
+          5.06,
+          11.14,
+          6.75
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.92,
+          5.06,
+          13.94,
+          6.75
+        ],
+        "depth_m": 0.135
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          2.92,
+          8.48,
+          3.84,
+          10.02
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.57,
+          8.48,
+          8.49,
+          10.02
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.22,
+          8.48,
+          11.14,
+          10.02
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.92,
+          8.48,
+          13.94,
+          10.02
+        ],
+        "depth_m": 0.135
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          2.92,
+          11.73,
+          3.84,
+          13.0
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          7.57,
+          11.73,
+          8.49,
+          13.0
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.22,
+          11.73,
+          11.14,
+          13.0
+        ],
+        "depth_m": 0.28
+      },
+      {
+        "kind": "blind_window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          12.92,
+          11.73,
+          13.94,
+          13.0
+        ],
+        "depth_m": 0.135
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          2.95,
+          1.51,
+          3.89,
+          3.22
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "door",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          5.825,
+          0.015,
+          7.755,
+          3.23
+        ],
+        "depth_m": 0.38
+      },
+      {
+        "kind": "window",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.19,
+          1.54,
+          11.09,
+          3.25
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "window",
+        "source": "photogrammetric_point_cloud",
+        "bounds_uz_m": [
+          12.97,
+          1.54,
+          13.85,
+          3.21
+        ],
+        "depth_m": 0.285
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          3.28,
+          14.17,
+          3.62,
+          14.54
+        ],
+        "depth_m": 0.13
+      },
+      {
+        "kind": "vent",
+        "source": "scan_and_facade_photo",
+        "bounds_uz_m": [
+          10.69,
+          14.17,
+          11.03,
+          14.54
+        ],
+        "depth_m": 0.13
+      }
+    ]
+  },
+  "textures": {
+    "plaster.jpg": "procedural mineral plaster, daylight photo palette",
+    "limestone.jpg": "procedural stone surround",
+    "plinth.jpg": "procedural rough stone",
+    "address.png": "recreated address plaque",
+    "zinc-survey.jpg": "920455 registered roof scan colors with shadow normalization"
+  },
+  "semantics": {
+    "building": 1,
+    "bay_window": 1,
+    "wall": 10,
+    "window": 50,
+    "glass_pane": 58,
+    "blind_window": 7,
+    "door": 3,
+    "entrance_landing": 1,
+    "vent": 3,
+    "address_sign": 1,
+    "entrance": 1,
+    "downspout": 3,
+    "roof": 1,
+    "roof_pitch": 7,
+    "chimney": 1,
+    "skylight": 3
+  },
+  "prim_types": {
+    "Xform": 94,
+    "Scope": 2,
+    "": 20,
+    "Cube": 2323,
+    "Cylinder": 50,
+    "Material": 22,
+    "Shader": 32
+  },
+  "mesh_prims": 0,
+  "sources": [
+    "https://zenodo.org/records/14548134",
+    "https://nav.tum.de/building/0201",
+    "https://www.openstreetmap.org/way/96113963",
+    "https://kinderoase.team/",
+    "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2"
+  ],
+  "limitations": [
+    "South placement and profiles measured indirectly from partial photographs.",
+    "Window glazings use opaque preview glass. Model describes the exterior.",
+    "Hardware and vents are represented at architectural scale."
+  ]
+}

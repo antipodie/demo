@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @materials.usda@,
+        @../fix-railing-n5-20261120/railing.usda@,
+        @../../../terrain/layers/n8-footbridge-gravel-20261120/footbridge.usda@,
+        @entrance.usda@,
+        @../fix-passage-n5-n8-20261120/scene.usda@
+    ]
+)
+

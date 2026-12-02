@@ -1,0 +1,230 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "UTraktStykSlupa"
+    {
+        def Xform "Widok"
+        {
+            def NurbsPatch "Lico00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/KladkaN8/Materialy/Beton>
+                point3f[] points = [(186.0397, 243.03075, 0.1114), (186.17996, 243.40001, 0.1114), (186.0397, 243.03075, 0.16384), (186.17996, 243.40001, 0.17971304)]
+                texCoord2f[] primvars:st = [(0, 0), (0.395, 0), (0, 0.05244), (0.395, 0.06831303)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Korona00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenN5N8/Materialy/Kostka>
+                point3f[] points = [(186.0397, 243.03075, 0.16384), (186.0578, 243.02388, 0.16384), (186.17996, 243.40001, 0.17971304), (186.2016, 243.3918, 0.17971304)]
+                texCoord2f[] primvars:st = [(-4.001, -72.595), (-3.9846435, -72.595), (-4.001, -72.2), (-3.980864, -72.2)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Lico01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/KladkaN8/Materialy/Beton>
+                point3f[] points = [(186.17996, 243.40001, 0.1114), (186.322, 243.77394, 0.1114), (186.17996, 243.40001, 0.17971304), (186.322, 243.77394, 0.1993483)]
+                texCoord2f[] primvars:st = [(0, 0), (0.4, 0), (0, 0.06831303), (0.4, 0.0879483)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Korona01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenN5N8/Materialy/Kostka>
+                point3f[] points = [(186.17996, 243.40001, 0.17971304), (186.2016, 243.3918, 0.17971304), (186.322, 243.77394, 0.1993483), (186.34721, 243.76437, 0.1993483)]
+                texCoord2f[] primvars:st = [(-4.001, -72.2), (-3.980864, -72.2), (-4.001, -71.8), (-3.9770367, -71.8)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Lico02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/KladkaN8/Materialy/Beton>
+                point3f[] points = [(186.322, 243.77394, 0.1114), (186.46405, 244.14787, 0.1114), (186.322, 243.77394, 0.1993483), (186.46405, 244.14787, 0.22071595)]
+                texCoord2f[] primvars:st = [(0, 0), (0.4, 0), (0, 0.0879483), (0.4, 0.109315954)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Korona02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenN5N8/Materialy/Kostka>
+                point3f[] points = [(186.322, 243.77394, 0.1993483), (186.34721, 243.76437, 0.1993483), (186.46405, 244.14787, 0.22071595), (186.49283, 244.13693, 0.22071595)]
+                texCoord2f[] primvars:st = [(-4.001, -71.8), (-3.9770367, -71.8), (-4.001, -71.4), (-3.9732096, -71.4)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Lico03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/KladkaN8/Materialy/Beton>
+                point3f[] points = [(186.46405, 244.14787, 0.1114), (186.63379, 244.59473, 0.1114), (186.46405, 244.14787, 0.22071595), (186.63379, 244.59473, 0.24820553)]
+                texCoord2f[] primvars:st = [(0, 0), (0.478, 0), (0, 0.109315954), (0.478, 0.13680553)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "Korona03" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                custom rel material:binding = </World/TerenN5N8/Materialy/Kostka>
+                point3f[] points = [(186.46405, 244.14787, 0.22071595), (186.49283, 244.13693, 0.22071595), (186.63379, 244.59473, 0.24820553), (186.66684, 244.58217, 0.24820553)]
+                texCoord2f[] primvars:st = [(-4.001, -71.4), (-3.9732096, -71.4), (-4.001, -70.922), (-3.968636, -70.922)] (
+                    interpolation = "vertex"
+                )
+                custom string reconstruction:evidence = "Domkniecie szczeliny miedzy istniejacymi poziomami; chmura w otoczeniu wyzsza, potrzebuje oddzielnego sprawdzenia."
+                token[] semantics:labels:class = ["curb"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+        }
+
+        def Xform "Kolizje"
+        {
+            def Cube "C00" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.026302327267633083, -0.009991099854656755, 0, 0), (0.1487869931441174, 0.39169303117510496, 0.016837471669422566, 0), (-0.0011955576335107878, -0.0031473960426149704, 0.08378315636443376, 0), (186.12171298476653, 243.21266938235965, 0.12988493889346564, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C01" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.029880101895101138, -0.011350139425443278, 0, 0), (0.1505624942556106, 0.3963671723585478, 0.020813385129866774, 0), (-0.0018044681655417945, -0.004750399147695871, 0.10351932144203195, 0), (186.26495866571085, 243.58438558821297, 0.13777100792556915, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C02" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.03345787652259576, -0.012709178996239894, 0, 0), (0.1505624942556207, 0.3963671723585744, 0.022649711668269068, 0), (-0.0023699221099769074, -0.006238999493770312, 0.12493562890366973, 0), (186.4090703689172, 243.95838166327843, 0.14756431494858793, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "C03" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token purpose = "guide"
+                double size = 1
+                matrix4d xformOp:transform = ( (0.037733317202411853, -0.01433323128332666, 0, 0), (0.17826031159509872, 0.46928377482076655, 0.028869807655352325, 0), (-0.0031137095194926335, -0.008197076196758057, 0.15247090461489038, 0), (186.56746898055204, 244.36893827139542, 0.15822529225523893, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

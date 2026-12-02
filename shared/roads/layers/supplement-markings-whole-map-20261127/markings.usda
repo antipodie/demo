@@ -1,0 +1,93 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-009/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-010/elements/markings-da8f97690c.usdc@,
+        @../../../../intersections/arcisstrasse-hessstrasse/segments/arcis-hess-supplement/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-002/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-003/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-007/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-008/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-009/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-010/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-012/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-013/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-gt-road-014/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/luisenstrasse/road/segments/base-w-th-road-014/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-004/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-005/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-006/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/gabelsbergerstrasse/road/segments/base-g-main-road-012/elements/markings-da8f97690c.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-004/elements/markings-da8f97690c.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowanieMapa20261127" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowanieMapa20261127/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowanieMapa20261127/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_025_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-27.72892, 123.49059, 0.5055918), (-27.21938, 124.46121, 0.5102219)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "south-parking-evidence.png; ten 3-m blocks of original PCD are brighter along the marking axis than in adjacent asphalt; pcd-wyniki.json. Start disagrees with existing Mark_0038 by about 0.65 m in qX and 0.7 m in qY; do not add speculative connector."
+            custom string marking:source = "2024 photomesh (user-provided), registered to PCD"
+            point3f[] points = [(-27.580015, 123.49059, 0.5102219), (-27.62965, 123.51011, 0.51013744), (-27.679285, 123.529625, 0.5100529), (-27.72892, 123.54913, 0.50996846), (-27.459803, 123.79635, 0.50874597), (-27.509665, 123.815285, 0.5086705), (-27.559526, 123.83422, 0.5085917), (-27.609388, 123.85316, 0.5085096), (-27.33959, 124.102104, 0.50727004), (-27.389679, 124.12046, 0.50720024), (-27.439768, 124.138824, 0.5071271), (-27.489857, 124.15718, 0.5070507), (-27.21938, 124.40786, 0.5057941), (-27.269693, 124.425644, 0.5057267), (-27.32001, 124.44343, 0.5056593), (-27.370325, 124.46121, 0.5055918)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_032_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(-9.720485, 36.133255, 0.7760723), (-9.363405, 37.051865, 0.779416)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "out/audyt-pasow-cala-mapa-20261127/pozostale/gabel-detale-siatka.png"
+            custom string marking:source = "2024 photomesh and 2026 street-level panorama"
+            point3f[] points = [(-9.704632, 36.755665, 0.7775569), (-9.709916, 36.854397, 0.777062), (-9.7152, 36.95313, 0.77656716), (-9.720485, 37.051865, 0.7760723), (-9.599255, 36.548195, 0.7781766), (-9.599989, 36.63797, 0.77775997), (-9.600723, 36.727745, 0.7773018), (-9.601458, 36.81752, 0.776802), (-9.493877, 36.340725, 0.7787963), (-9.490062, 36.421543, 0.77841634), (-9.486247, 36.50236, 0.7779948), (-9.482431, 36.58318, 0.77753174), (-9.3885, 36.133255, 0.779416), (-9.380135, 36.205116, 0.77903116), (-9.37177, 36.276974, 0.7786463), (-9.363405, 36.348835, 0.7782614)]
+            custom token[] semantics:labels:class = ["lane_marking"]
+            custom token[] semantics:labels:marking_type = ["bus_stop_marking"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

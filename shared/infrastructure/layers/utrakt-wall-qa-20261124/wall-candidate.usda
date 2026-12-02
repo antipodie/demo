@@ -1,0 +1,21 @@
+#usda 1.0
+
+def Xform "World"
+{
+    def Xform "UTraktScianaPodPodestemKandydat20261124"
+    {
+        def Cube "Sciana" (
+            prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "SemanticsLabelsAPI:class"]
+        )
+        {
+            float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+            rel material:binding = </World/Buildings/Building_U_Trakt/Looks/LightConcrete>
+            bool physics:collisionEnabled = 1
+            token[] semantics:labels:class = ["wall"]
+            double size = 1
+            matrix4d xformOp:transform = ( (3.3466850873671548, -1.2712587958375319, 0, 0), (0.05326503334516012, 0.14022423550424234, 0, 0), (0, 0, 4.81, 0), (119.55805972682592, 288.53926842705664, 2.565, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+

@@ -1,0 +1,168 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../segments/base-e-gt-road-006/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-007/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-008/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-009/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-010/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-011/elements/markings-a10d586696.usdc@,
+        @../../segments/base-e-gt-road-005/elements/markings-a10d586696.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "ArcisRewizja20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/ArcisRewizja20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/ArcisRewizja20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_033_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(166.78877, 40.663433, 0.8086043), (167.05948, 40.902252, 0.8113697)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "Turn branch visible in original point cloud."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(166.78877, 40.743332, 0.8090383), (166.8089, 40.796307, 0.8088936), (166.82903, 40.849277, 0.80874896), (166.84914, 40.902252, 0.8086043), (166.85889, 40.7167, 0.8098154), (166.87901, 40.769672, 0.80967355), (166.89914, 40.822647, 0.8095289), (166.91925, 40.87562, 0.8093815), (166.929, 40.690067, 0.8105926), (166.94913, 40.743042, 0.81045073), (166.96924, 40.796013, 0.8103061), (166.98936, 40.848988, 0.8101586), (166.99911, 40.663433, 0.8113697), (167.01924, 40.716408, 0.81122506), (167.03935, 40.769382, 0.8110804), (167.05948, 40.822357, 0.8109358)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_034_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(166.72746, 39.94829, 0.8089868), (167.33113, 41.5375, 0.8140557)]
+            custom token marking:confidence = "observed_approximate"
+            custom string marking:evidence = "Side-turn head visible in original RGB point cloud; outline approximate."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(166.72746, 39.94829, 0.81330943), (166.92868, 40.478027, 0.81186855), (167.12991, 41.007763, 0.81042767), (167.33113, 41.5375, 0.8089868), (166.91533, 40.180016, 0.81355816), (167.04947, 40.533173, 0.8126031), (167.18362, 40.88633, 0.8116425), (167.31776, 41.239487, 0.8106764), (167.10318, 40.411743, 0.8138069), (167.17026, 40.58832, 0.81333214), (167.23734, 40.7649, 0.81285185), (167.30441, 40.94148, 0.81236607), (167.29105, 40.643467, 0.8140557), (167.29105, 40.643467, 0.8140557), (167.29105, 40.643467, 0.8140557), (167.29105, 40.643467, 0.8140557)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["direction_arrow"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_044_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(174.53304, 48.272003, 0.7575062), (174.86386, 48.835228, 0.7604427)]
+            custom token marking:confidence = "observed_partly_occluded_approximate"
+            custom string marking:evidence = "Observed repeated dash pattern in RGB point cloud; centerline and cadence fitted along neighbouring visible markings."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(174.6634, 48.272003, 0.7594053), (174.61995, 48.289013, 0.7597511), (174.57649, 48.30602, 0.7600969), (174.53304, 48.323025, 0.7604427), (174.73022, 48.442738, 0.75877225), (174.68677, 48.459747, 0.7591313), (174.64331, 48.476753, 0.7594755), (174.59985, 48.49376, 0.7598048), (174.79704, 48.613472, 0.7581392), (174.75359, 48.63048, 0.7584967), (174.71013, 48.647488, 0.75883925), (174.66667, 48.664494, 0.7591669), (174.86386, 48.784206, 0.7575062), (174.8204, 48.801212, 0.75784713), (174.77695, 48.818222, 0.75818807), (174.73349, 48.835228, 0.758529)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_049_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(178.1593, 57.53821, 0.7218765), (178.49011, 58.101437, 0.72464925)]
+            custom token marking:confidence = "observed_partly_occluded_approximate"
+            custom string marking:evidence = "Observed repeated dash pattern in RGB point cloud; centerline and cadence fitted along neighbouring visible markings."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(178.28967, 57.53821, 0.72378516), (178.24622, 57.55522, 0.72407323), (178.20276, 57.572227, 0.72436124), (178.1593, 57.589233, 0.72464925), (178.35649, 57.708946, 0.72314894), (178.31303, 57.725956, 0.72344935), (178.26958, 57.74296, 0.72373587), (178.22612, 57.759968, 0.7240085), (178.42331, 57.87968, 0.7225127), (178.37985, 57.89669, 0.7228116), (178.3364, 57.913696, 0.72309655), (178.29294, 57.930702, 0.7233677), (178.49011, 58.050415, 0.7218765), (178.44666, 58.06742, 0.72216), (178.4032, 58.08443, 0.72244346), (178.35974, 58.101437, 0.7227269)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_061_001"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(175.83244, 47.778416, 0.7330978), (176.16327, 48.341637, 0.73737556)]
+            custom token marking:confidence = "observed_partly_occluded_approximate"
+            custom string marking:evidence = "Observed repeated dash pattern in RGB point cloud; centerline and cadence fitted along neighbouring visible markings."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(175.96281, 47.778416, 0.73475266), (175.91936, 47.79542, 0.73562694), (175.8759, 47.812428, 0.7365012), (175.83244, 47.829437, 0.73737556), (176.02963, 47.94915, 0.7342011), (175.98618, 47.966156, 0.7352635), (175.94272, 47.983162, 0.7361356), (175.89926, 48.00017, 0.7368173), (176.09645, 48.119884, 0.73364943), (176.053, 48.13689, 0.7347097), (176.00954, 48.153896, 0.73557955), (175.96608, 48.170906, 0.73625904), (176.16327, 48.29062, 0.7330978), (176.11981, 48.307625, 0.73396546), (176.07635, 48.32463, 0.7348331), (176.0329, 48.341637, 0.7357008)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_066_000"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(179.45871, 57.044624, 0.7007191), (179.78954, 57.607845, 0.7046027)]
+            custom token marking:confidence = "observed_partly_occluded_approximate"
+            custom string marking:evidence = "Observed repeated dash pattern in RGB point cloud; centerline and cadence fitted along neighbouring visible markings."
+            custom string marking:source = "2024_RGB_point_cloud_and_photomesh"
+            point3f[] points = [(179.58908, 57.044624, 0.70232975), (179.54562, 57.06163, 0.7030874), (179.50217, 57.078636, 0.7038451), (179.45871, 57.095646, 0.7046027), (179.6559, 57.21536, 0.7017929), (179.61244, 57.232365, 0.7027186), (179.56898, 57.24937, 0.70347255), (179.52553, 57.26638, 0.70405465), (179.72272, 57.386093, 0.701256), (179.67926, 57.4031, 0.702178), (179.6358, 57.420105, 0.7029282), (179.59235, 57.43711, 0.7035065), (179.78954, 57.556828, 0.7007191), (179.74608, 57.573833, 0.7014656), (179.70262, 57.59084, 0.70221204), (179.65916, 57.607845, 0.70295846)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["lane_dashed"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

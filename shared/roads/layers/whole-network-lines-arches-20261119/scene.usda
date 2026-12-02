@@ -1,0 +1,17 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @materials/assignments.usda@,
+        @materials/buildings-semantics.usda@,
+        @materials/materials.usda@,
+        @disable-collisions-removed.usda@,
+        @collisions-network-accurate.usdc@,
+        @widenings.usda@,
+        @geometry.usda@,
+        @../../../../intersections/arcisstrasse-hessstrasse/layers/hess-arcis-closure-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

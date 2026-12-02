@@ -1,0 +1,211 @@
+#usda 1.0
+
+over "World"
+{
+    over "TerenUTrakt"
+    {
+        over "NawierzchniaDziedzinca" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "PoludniowePolaczenie" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "WschodniPasPoludniowy" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "WschodniPasPolnocny" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+    }
+
+    over "UTraktPasFasady"
+    {
+        over "Pas_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_12" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_13" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_14" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_15" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_16" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_17" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_18" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_19" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+
+        over "Pas_20" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom int semantic:classId = 17
+            token[] semantics:labels:class = ["plaza"]
+        }
+    }
+}
+

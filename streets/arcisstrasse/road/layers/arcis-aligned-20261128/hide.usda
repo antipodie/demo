@@ -1,0 +1,10 @@
+#usda 1.0
+
+over "World"
+{
+    over "ArcisKorekta20261128"
+    {
+        custom token visibility = "invisible"
+    }
+}
+

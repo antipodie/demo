@@ -1,0 +1,69 @@
+{
+  "building": "Diakoniewerk · oficyna południowo-zachodnia",
+  "citygml_id": "DEBY_LOD2_4908034",
+  "mesh_prims": 0,
+  "area_m2": 124.42320000388534,
+  "scan_points_inside": 41152,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 8.498499867773203,
+      "near_wall_returns": 111,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 0.10000000002325007,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 8.309957881529678,
+      "near_wall_returns": 3918,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 6.202225407736169,
+      "near_wall_returns": 3772,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 8.558130637015696,
+      "near_wall_returns": 83,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 14.059338533378707,
+      "near_wall_returns": 506,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 0.537121960319964,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 16737,
+      "median_m": 0.05077306227308753
+    }
+  ],
+  "roof_cells_using_nearest_plane": 1054,
+  "semantic_counts": {
+    "building": 1,
+    "courtyard_building": 1,
+    "wall": 7,
+    "window": 2,
+    "roof": 1,
+    "roof_pitch": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

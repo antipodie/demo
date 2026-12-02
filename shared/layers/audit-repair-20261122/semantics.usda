@@ -1,0 +1,106 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "DojazdParkingPolnoc20261122"
+    {
+        over "PasParking" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PowierzchniaParkingu" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "ParkowanieLacznik_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_0" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_1" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_2" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_3" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_4" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+
+        over "PasDoSzlabanuPrzySlupie_5" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            token[] semantics:labels:class = ["road"]
+        }
+    }
+}
+

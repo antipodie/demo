@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../independent-audit-n8-crossing-20261120/collision-n5-precise.usda@,
+        @../../../terrain/layers/sidewalk-wall-n5-20261120/correction-v2.usda@,
+        @../path-pedestrian-n8-20261120/path.usda@,
+        @../barrier-hess-line-n5-20261120/barrier-shifted.usda@,
+        @../bridge-n8-profile-hess-20261120/scene.usda@
+    ]
+)
+

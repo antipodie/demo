@@ -1,0 +1,142 @@
+{
+  "id": "building-luisenstrasse-49",
+  "original_asset_name": "luisenstrasse-49",
+  "usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+  "address": {
+    "street": "Luisenstraße",
+    "house_number": "49",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "address_present_in_osm_geometry_match_unverified",
+  "osm_candidates": [
+    {
+      "osm_id": "node/1302751028",
+      "name": null
+    },
+    {
+      "osm_id": "node/1567316487",
+      "name": "Luise"
+    },
+    {
+      "osm_id": "node/4217578505",
+      "name": "Kobeira"
+    },
+    {
+      "osm_id": "node/7160669066",
+      "name": "Printy"
+    }
+  ],
+  "address_group": "luisenstrasse-49",
+  "notes": "OSM address text match does not by itself verify that the scene geometry matches the OSM feature.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "node/1302751028",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": null
+      },
+      {
+        "osm_id": "node/1567316487",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Luise"
+      },
+      {
+        "osm_id": "node/4217578505",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Kobeira"
+      },
+      {
+        "osm_id": "node/7160669066",
+        "distance_to_scene_bbox_m": 10.68,
+        "intersects_scene_bbox": false,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Printy"
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Luisenstrasse_49",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "node/1302751028",
+        "status": "address_matches",
+        "street": "Luisenstraße",
+        "house_number": "49",
+        "name": null
+      },
+      {
+        "osm_id": "node/1567316487",
+        "status": "address_matches",
+        "street": "Luisenstraße",
+        "house_number": "49",
+        "name": "Luise"
+      },
+      {
+        "osm_id": "node/4217578505",
+        "status": "address_matches",
+        "street": "Luisenstraße",
+        "house_number": "49",
+        "name": "Kobeira"
+      },
+      {
+        "osm_id": "node/7160669066",
+        "status": "address_matches",
+        "street": "Luisenstraße",
+        "house_number": "49",
+        "name": "Printy"
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "node/1302751028",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": null
+      },
+      {
+        "osm_id": "node/1567316487",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Luise"
+      },
+      {
+        "osm_id": "node/4217578505",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Kobeira"
+      },
+      {
+        "osm_id": "node/7160669066",
+        "distance_to_scene_bbox_m": 10.68,
+        "intersects_scene_bbox": false,
+        "live_street": "Luisenstraße",
+        "live_house_number": "49",
+        "live_name": "Printy"
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

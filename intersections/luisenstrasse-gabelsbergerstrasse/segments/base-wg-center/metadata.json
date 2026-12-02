@@ -1,0 +1,56 @@
+{
+  "segment_id": "base-wg-center",
+  "final_relative_directory": "intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-center",
+  "source_prim": "/World/Siec/Road/WG_center",
+  "standalone_prim": "/World/Network/Road/WG_center",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      -58.390342712402344,
+      46.56840896606445,
+      0.7628985047340393
+    ],
+    [
+      -43.71125030517578,
+      60.783714294433594,
+      0.7894103527069092
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/WG_center",
+  "main_scene_prim": "/World/Network/Road/WG_center",
+  "assigned_components": {
+    "counts": {
+      "road_marking": 41
+    },
+    "composition_layers": [
+      "intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-center/elements/geometry_labels-8900065e2e.usdc",
+      "intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-center/elements/markings-11cf82c323.usdc",
+      "intersections/luisenstrasse-gabelsbergerstrasse/segments/base-wg-center/elements/correction-height-v3-8df9cd7f31.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 240
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  },
+  "junction_id": "jct-0004"
+}

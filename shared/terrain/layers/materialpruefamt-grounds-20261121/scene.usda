@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../../../infrastructure/layers/material-n6-n8-seam-20261121/junction.usda@,
+        @../../../infrastructure/layers/material-n6-front-20261121/front.usda@,
+        @../material-terrain-20261121/terrain.usda@,
+        @../../../layers/hess-textures-uniform-20261121/scene.usda@
+    ]
+)
+

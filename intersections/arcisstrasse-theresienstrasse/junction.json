@@ -1,0 +1,69 @@
+{
+  "id": "jct-0003",
+  "label": "Arcisstraße – Theresienstraße",
+  "kind": "at_grade",
+  "center_xy_m": [
+    233.686,
+    214.673
+  ],
+  "bounds_xy_m": [
+    223.488,
+    202.435,
+    246.945,
+    223.774
+  ],
+  "source": {
+    "osm_node_ids": [
+      967091764
+    ],
+    "center_lon_lat": [
+      11.5693512,
+      48.1496887
+    ],
+    "osm_extract": "Official OpenStreetMap API map extract; retrieved UTC 2026-11-29T10:28:33.998508+00:00"
+  },
+  "junction_segment_ids": [
+    "base-et-center",
+    "base-et-ne-road",
+    "base-et-nw-road",
+    "base-et-se-road",
+    "base-et-sw-road"
+  ],
+  "approaches": [
+    {
+      "street_id": "str-0001",
+      "segment_ids": [
+        "base-e-gt-road-025",
+        "base-e-th-road-000"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 51476080,
+          "adjacent_node_id": 10824610463
+        },
+        {
+          "way_id": 51508352,
+          "adjacent_node_id": 12715535132
+        }
+      ]
+    },
+    {
+      "street_id": "str-0006",
+      "segment_ids": [
+        "base-t-east-road-000",
+        "base-t-main-road-021"
+      ],
+      "osm_approaches": [
+        {
+          "way_id": 149935566,
+          "adjacent_node_id": 8748721317
+        },
+        {
+          "way_id": 376401312,
+          "adjacent_node_id": 8748721324
+        }
+      ]
+    }
+  ],
+  "approach_scope": "Segment IDs identify the mapped road surfaces nearest the junction on each represented approach. OSM approaches identify adjacent source nodes independently of scene coverage. Turn restrictions are not encoded."
+}

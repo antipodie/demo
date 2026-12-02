@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @markings.usda@,
+        @../../../semantics/layers/semantics-surface-20261126/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

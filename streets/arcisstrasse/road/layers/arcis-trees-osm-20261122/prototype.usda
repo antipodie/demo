@@ -1,0 +1,1421 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "DrzewaAudimax"
+    {
+        def Scope "Materialy"
+        {
+            def Material "Kora"
+            {
+                token outputs:surface.connect = </World/DrzewaAudimax/Materialy/Kora/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.25, 0.19, 0.13)
+                    float inputs:roughness = 0.9
+                    token outputs:surface
+                }
+            }
+
+            def Material "Lisc0"
+            {
+                token outputs:surface.connect = </World/DrzewaAudimax/Materialy/Lisc0/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.25, 0.39, 0.12)
+                    float inputs:roughness = 0.9
+                    token outputs:surface
+                }
+            }
+
+            def Material "Lisc1"
+            {
+                token outputs:surface.connect = </World/DrzewaAudimax/Materialy/Lisc1/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.34, 0.48, 0.16)
+                    float inputs:roughness = 0.9
+                    token outputs:surface
+                }
+            }
+
+            def Material "Lisc2"
+            {
+                token outputs:surface.connect = </World/DrzewaAudimax/Materialy/Lisc2/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.4, 0.49, 0.18)
+                    float inputs:roughness = 0.9
+                    token outputs:surface
+                }
+            }
+
+            def Material "Lisc3"
+            {
+                token outputs:surface.connect = </World/DrzewaAudimax/Materialy/Lisc3/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.2, 0.32, 0.1)
+                    float inputs:roughness = 0.9
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Xform "Tree_Prototyp" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+        )
+        {
+            custom int semantic:classId = 21
+            token[] semantics:labels:class = ["tree"]
+            token[] semantics:labels:group = ["vegetation"]
+            custom string source:osmNode = "Prototyp"
+            custom float vegetation:crownDiameterM = 4
+            custom float vegetation:heightM = 6
+            custom string vegetation:method = "Procedural crown; position from OSM; dimensions inferred approximately from nearby green PCD returns"
+            custom string vegetation:species = ""
+            custom float vegetation:trunkDiameterM = 0.25
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+
+            def Xform "Galezie"
+            {
+                def Cylinder "Galaz_0000" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6975210833137855
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.11739413113956113
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.99999243, 0.0029137076, -0.0025735847, 0)
+                    double3 xformOp:translate = (-0.001795115990718498, -0.002032357101764944, 0.34875)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0004" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6977132191136334
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.05746514690036324
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9999236, 0.009264667, -0.008183183, 0)
+                    double3 xformOp:translate = (-0.034430934839465195, -0.03898129998462391, 3.13875)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0008" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8849359558135499
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.025936510208545947
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8558967, -0.033942766, 0.5160317, 0)
+                    double3 xformOp:translate = (0.3722369521486515, 0.004636350274969992, 2.2950951043232894)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0012" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3546043196277689
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005848643450300367
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8905647, -0.42488074, 0.1623911, 0)
+                    double3 xformOp:translate = (1.0634347271062348, 0.18090425723634124, 2.872527576432182)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0016" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.7649168320745192
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02550535164145845
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8769543, -0.34031892, -0.33931425, 0)
+                    double3 xformOp:translate = (-0.2474665845803014, 0.20580530169806166, 2.3871095084949436)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0020" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3448638129630637
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005784665082280932
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.92714095, 0.121983275, -0.35430178, 0)
+                    double3 xformOp:translate = (-0.7334042906837795, 0.5405602688976825, 2.9846151993962082)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0024" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.7416827026790763
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02485321441128068
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.88174665, 0.46215194, 0.094543256, -0)
+                    double3 xformOp:translate = (0.040043221189576046, -0.3269014094320187, 2.5262834070406788)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0028" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3272538725854658
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005687896331996488
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.93074864, 0.079054356, 0.35701174, -0)
+                    double3 xformOp:translate = (0.25001488176407055, -0.8458145926133895, 3.1196502182647103)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0032" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.7340615782868095
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02458774317642502
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8833787, -0.3979086, 0.24761017, 0)
+                    double3 xformOp:translate = (0.13797536965463567, 0.23245176987028385, 2.582938149320216)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0036" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.40267216289210406
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005648503826179196
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9070422, -0.32435095, -0.26846027, 0)
+                    double3 xformOp:translate = (0.3028046140618119, 0.7733680681293724, 3.186386738261227)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0040" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8525037755355404
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02414682242581644
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8610497, -0.012183121, -0.50837487, 0)
+                    double3 xformOp:translate = (-0.3971145570635464, -0.018164224508217842, 2.6770359204215226)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0044" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3037362709428539
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005583076876088892
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.86131424, 0.44977367, -0.23630786, 0)
+                    double3 xformOp:translate = (-1.0699076304229354, -0.12118874013261369, 3.2239942528709458)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0048" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8940094470520616
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.023561531280542995
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.85451674, 0.3376885, 0.394674, -0)
+                    double3 xformOp:translate = (0.2757286786718834, -0.28716396473780476, 2.8019440635278414)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0052" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.36768752560863616
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005496227222274122
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8730124, -0.22388004, 0.4332748, 0)
+                    double3 xformOp:translate = (0.9084521458071454, -0.6376680654115867, 3.37182959564516)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0056" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9828003504186724
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.023377431576746287
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8422598, -0.5108853, -0.17203067, 0)
+                    double3 xformOp:translate = (-0.16877082079013173, 0.39304395392334307, 2.841233146120962)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0060" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4028993045506649
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005468909201710739
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8883006, -0.058616646, -0.45550644, 0)
+                    double3 xformOp:translate = (-0.5649417119198648, 1.1064074097591763, 3.4311984572347507)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0064" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8782930721111784
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.022648866180610468
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.85692364, 0.41517752, -0.30546603, 0)
+                    double3 xformOp:translate = (-0.2586389470909345, -0.3450088593545414, 2.9967177310113238)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0068" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.38972964153161965
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005360799497768005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8266595, 0.46233627, 0.32074794, -0)
+                    double3 xformOp:translate = (-0.5317089674069784, -1.0055586185885457, 3.5416768673946124)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0072" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 1.0118972244598707
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02250241649171543
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8386777, -0.266381, 0.47503772, 0)
+                    double3 xformOp:translate = (0.3739233687355895, 0.19298396015610114, 3.0279718493182575)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0076" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.35519567798534907
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005339068253609387
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.89618057, -0.44354653, 0.011262109, 0)
+                    double3 xformOp:translate = (1.0375514506511996, 0.7042976410335344, 3.6091417411960873)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0080" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9946134827713637
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.021966975853188138
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8407821, -0.18853731, -0.5074831, 0)
+                    double3 xformOp:translate = (-0.45539700268822847, 0.12255374085216857, 3.1422412969977698)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0084" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4752128976267362
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005259615771763401
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.78945404, 0.4773964, -0.38581732, 0)
+                    double3 xformOp:translate = (-1.294959442284858, 0.2015898735599812, 3.674301433291103)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0088" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9926274550545081
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02144369463561777
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8410283, 0.45773807, 0.2883528, -0)
+                    double3 xformOp:translate = (0.2079264497186543, -0.41926550577012983, 3.253915778556161)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0092" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4635000863325187
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0051819675910916695
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8669263, -0.11025866, 0.48608828, 0)
+                    double3 xformOp:translate = (0.7973714214676245, -1.0006043575449732, 3.8440104177241032)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0096" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9281265375878314
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0210877142692337
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8495511, -0.5274717, 0.00604555, 0)
+                    double3 xformOp:translate = (-0.029265393168616816, 0.3773767354900907, 3.3298862539450678)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0100" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.5226425441363798
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005129144698015323
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.85020906, -0.15924671, -0.5017819, 0)
+                    double3 xformOp:translate = (-0.24443039649422363, 1.1290784792906736, 3.919855968716381)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0104" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 1.0226663597074017
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.020318344300992296
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.83739996, 0.3638221, -0.40791523, 0)
+                    double3 xformOp:translate = (-0.386080904359413, -0.35317725883226, 3.494079023425468)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0108" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3924305382339653
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.005014980122082728
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.84354293, 0.51096725, 0.16537161, -0)
+                    double3 xformOp:translate = (-0.9032763655485179, -1.0324394531949215, 4.050599468876527)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0112" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 1.0201696445730946
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.020014538188644994
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8376939, 0.23007156, 0.49531397, -0)
+                    double3 xformOp:translate = (0.3854479171316054, -0.23946047580748134, 3.558914887873616)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0116" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4562517883252384
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.004969899215089257
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.88491696, -0.31918967, 0.33917528, 0)
+                    double3 xformOp:translate = (1.2154166767723718, -0.43249847777945977, 4.161565768448298)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0120" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9192929703301047
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.019547227499624308
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.85080415, -0.46145666, -0.25137636, 0)
+                    double3 xformOp:translate = (-0.23615425795372788, 0.31615371053988117, 3.658644588024878)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0124" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4474731522121584
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.00490055633865393
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8603447, 0.07451282, -0.5042368, 0)
+                    double3 xformOp:translate = (-0.7521757132021877, 0.8783855882895912, 4.239620532901819)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0128" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 1.139481282436715
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.01915195793925956
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.82499, 0.5582934, -0.08774942, 0)
+                    double3 xformOp:translate = (-0.1234908898778875, -0.5712494627262491, 3.742999848155365)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0132" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4602647311061238
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.004841903436148193
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.79407036, 0.303242, 0.5267794, -0)
+                    double3 xformOp:translate = (-0.0660178700267732, -1.5413520025205407, 4.276582352992804)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0136" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8121748080310347
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.018671715723050993
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.86798257, -0.3129947, 0.38553935, 0)
+                    double3 xformOp:translate = (0.22899139368736804, 0.17219490392610018, 3.8454892911484766)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0140" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.4427815820209284
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.004770641687936599
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8674829, -0.46002135, -0.18935104, 0)
+                    double3 xformOp:translate = (0.6012421113328335, 0.7101435673031313, 4.430799390138889)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0144" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9057093364085458
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.018298570799523618
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.85277504, 0.14648166, -0.5013162, 0)
+                    double3 xformOp:translate = (-0.43140782827386126, -0.16318812792797754, 3.925122888690053)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0148" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.30355606465265683
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0047152717960583426
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8506882, 0.5154802, -0.10300354, 0)
+                    double3 xformOp:translate = (-1.0919459830375995, -0.4815347891786188, 4.466515398109909)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0152" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8414470798033662
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.017922984615894755
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8628897, 0.40039468, 0.30839172, -0)
+                    double3 xformOp:translate = (0.1782709578085273, -0.3423942353284006, 4.005277480387408)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0156" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3859003187000967
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.004659539652681158
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9196493, -0.10110604, 0.3795032, 0)
+                    double3 xformOp:translate = (0.6795582389766774, -0.7824862693756245, 4.612200403388796)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0160" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8225674948179251
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.01735364560322336
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8661364, -0.49712467, -0.05171876, 0)
+                    double3 xformOp:translate = (-0.08469912801950186, 0.30000340686948523, 4.126781247264907)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0164" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.272882665228468
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045750570895105635
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.84939796, -0.20120572, -0.48789284, 0)
+                    double3 xformOp:translate = (-0.2581138014962012, 0.9265170257171197, 4.66071443841558)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0168" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8196288921263825
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.016839102584070214
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.86665404, 0.41580725, -0.27570835, 0)
+                    double3 xformOp:translate = (-0.24572119495391043, -0.3518298881892941, 4.236590892583755)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0172" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.39776638998448827
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.87136847, 0.38521153, 0.30385703, -0)
+                    double3 xformOp:translate = (-0.46104987782081924, -0.9689240268047182, 4.813220952116781)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0176" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.9795785406284472
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.016290063997609364
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8426686, -0.15697272, 0.5150429, 0)
+                    double3 xformOp:translate = (0.373080864688811, 0.07062714530530016, 4.3537623052770105)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0180" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.35633679123280837
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.82114625, -0.56609565, 0.07248819, 0)
+                    double3 xformOp:translate = (1.0903601033005907, 0.44841442897729905, 4.889361112404631)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0184" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.7852671023345554
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.01595711700198548
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.87296987, -0.16391675, -0.4594071, 0)
+                    double3 xformOp:translate = (-0.3683403020250308, 0.05189861412662876, 4.424817183369823)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0188" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3879827584560075
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9100487, 0.3098031, -0.2753786, 0)
+                    double3 xformOp:translate = (-0.981188677103747, 0.12648476147388982, 5.025644726160258)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0192" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.779400695134847
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.015410568241835423
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.87409896, 0.48289403, 0.052576665, -0)
+                    double3 xformOp:translate = (-0.019821110341871007, -0.39197640183998883, 4.541457237296335)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0196" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3900724240513834
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.88810664, 0.08816275, 0.45110303, -0)
+                    double3 xformOp:translate = (0.19509714285236907, -0.961142595067136, 5.1275801718063665)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0200" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8137073147876391
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.015162905044458991
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8677076, -0.46985683, 0.16222848, 0)
+                    double3 xformOp:translate = (0.057882329780129915, 0.26759816471653036, 4.594311531009614)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0204" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.29967371605817394
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9010339, -0.3225505, -0.2899984, 0)
+                    double3 xformOp:translate = (0.1671126800509899, 0.8978421226693899, 5.1612644046799785)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0208" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.7271188983390098
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.01447254774409764
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8848926, 0.18946399, -0.4255215, 0)
+                    double3 xformOp:translate = (-0.33332777111336404, -0.18931163391025835, 4.741642050468851)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0212" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.32386069311202087
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.84049684, 0.5394152, 0.050953858, -0)
+                    double3 xformOp:translate = (-0.7677181357961285, -0.5357309784573049, 5.281994226419263)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0216" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.8439954318729511
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.014314240071193106
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.8624617, 0.3082196, 0.40144798, -0)
+                    double3 xformOp:translate = (0.23201523228294427, -0.2925181113896244, 4.77542680464064)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0220" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.3224556137008486
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.86190397, -0.2530837, 0.43939748, 0)
+                    double3 xformOp:translate = (0.8325689809933212, -0.5895066700269135, 5.327240338843323)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0224" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6873877696780215
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.013665201081941927
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.89408857, -0.42345074, -0.14592858, 0)
+                    double3 xformOp:translate = (-0.15264783514775893, 0.18896341098070407, 4.91393950145086)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0228" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.2926598629353535
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.95776826, -0.07582572, -0.2773634, 0)
+                    double3 xformOp:translate = (-0.37722984653473945, 0.6363040378758602, 5.50956831990136)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0232" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6948779940182197
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0133360379684547
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.89228195, 0.38355187, -0.23816141, 0)
+                    double3 xformOp:translate = (-0.21204314619220646, -0.31069713873635246, 4.984186853758873)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0236" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.30460164046253857
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.873124, 0.37560433, 0.31076664, -0)
+                    double3 xformOp:translate = (-0.37115895462858983, -0.7999475477964706, 5.537593716271264)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0240" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.5468376478696504
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.012816925636508825
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9361334, -0.1610041, 0.31262115, 0)
+                    double3 xformOp:translate = (0.09340645671796621, 0.006986177191279051, 5.094971645175216)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0244" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.1791601516578492
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.0045000000000000005
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9282364, -0.37199074, -0.00006162929, 0)
+                    double3 xformOp:translate = (0.35541183071995286, 0.203790924871027, 5.6332560560249725)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0001" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6975704820950629
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.10223239441639867
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9999747, 0.005327219, -0.004705362, 0)
+                    double3 xformOp:translate = (-0.006872470750932327, -0.007780731055567465, 1.0462500000000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0002" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6976181874254086
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.08717787897470736
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9999576, 0.0068981387, -0.0060929055, 0)
+                    double3 xformOp:translate = (-0.014405051064425169, -0.016308811231943464, 1.7437500000000001)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0003" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.697665730578087
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.07224756034996382
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.99994063, 0.008168321, -0.0072148168, 0)
+                    double3 xformOp:translate = (-0.023688624229959324, -0.0268192940922605, 2.44125)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0005" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6977606812998942
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.04286628964903061
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9999066, 0.010243701, -0.009047933, 0)
+                    double3 xformOp:translate = (-0.04645271615194335, -0.052591870417179026, 3.83625)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0006" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6978081278692084
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.02851148577990184
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9998896, 0.011136602, -0.009836604, 0)
+                    double3 xformOp:translate = (-0.05962872263992149, -0.0675092075124969, 4.53375)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+
+                def Cylinder "Galaz_0007" (
+                    prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                )
+                {
+                    uniform token axis = "Z"
+                    double height = 0.6978555637990642
+                    rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora>
+                    double radius = 0.015702398379140448
+                    custom int semantic:classId = 21
+                    token[] semantics:labels:class = ["tree"]
+                    token[] semantics:labels:group = ["vegetation"]
+                    custom token vegetation:part = "trunk_and_branches"
+                    quatf xformOp:orient = (0.9998726, 0.011962755, -0.010566318, 0)
+                    double3 xformOp:translate = (-0.07386485148340599, -0.0836267718962424, 5.23125)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                }
+            }
+
+            def PointInstancer "Liscie" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            )
+            {
+                float3[] extent = [(-2.1106982, -2.2837696, 2.2111232), (2.0457754, 2.1526027, 6.2)]
+                quath[] orientations = [(0.984375, -0.0603027, 0.0489807, -0.157349), (0.505371, 0.82373, -0.119019, -0.228027), (0.987305, 0.0524597, -0.0776978, -0.127686), (0.839844, -0.0500793, -0.0628662, -0.537109), (0.915527, 0.255371, -0.307861, -0.0375061), (0.928223, 0.235107, -0.287109, 0.0270081), (0.702637, -0.00858307, 0.599609, 0.382568), (0.529785, -0.729492, -0.288818, 0.322998), (1, -0.00100422, -0.00878906, 0.00733566), (0.713379, -0.0293427, -0.0487976, -0.698242), (0.887207, 0.327881, -0.201904, 0.253662), (0.37793, -0.394043, -0.631836, 0.550293), (0.231812, -0.818359, -0.106812, -0.514648), (0.541016, 0.53418, -0.355713, 0.543945), (0.98877, -0.0054512, -0.140869, -0.0506897), (0.2771, 0.251709, 0.924805, 0.0671387), (0.821777, -0.350098, -0.250488, -0.373535), (0.643066, 0.0308838, 0.110779, 0.756836), (0.994141, 0.0822754, -0.0655518, -0.019165), (0.0284882, 0.440186, -0.751465, -0.490479), (0.947266, 0.135254, -0.0499268, 0.286133), (0.308594, -0.110901, -0.86084, 0.38916), (0.844238, -0.208496, -0.381348, 0.313232), (0.936523, -0.0742798, 0.303223, -0.158691), (0.908691, -0.0671997, 0.373047, -0.175049), (0.753418, 0.623535, -0.198486, -0.0620117), (0.414062, 0.877441, -0.0574646, 0.235718), (0.544922, -0.530273, 0.648438, -0.0344849), (0.988281, -0.00439835, 0.101318, -0.112244), (0.0377808, 0.616699, 0.566895, 0.544434), (0.086731, -0.829102, -0.432617, 0.343994), (0.682617, 0.0439453, -0.345215, 0.642578), (0.972656, 0.141968, 0.181396, 0.0277252), (0.679688, -0.463135, 0.1875, -0.537109), (0.466797, -0.415039, 0.466797, -0.625977), (0.368164, -0.53418, -0.201294, 0.733887), (0.750977, -0.148438, -0.567871, 0.301514), (0.632812, -0.74707, 0.204102, -0.00427246), (0.127563, -0.0698242, -0.0198364, -0.989258), (0.418945, -0.70166, -0.570312, 0.0847168), (0.0975952, 0.625488, -0.39917, -0.663086), (0.092041, -0.0505371, -0.700684, -0.705566), (0.0772705, -0.750488, -0.47583, -0.452148), (0.270264, -0.741699, 0.308594, 0.530762), (0.354736, 0.750977, -0.145996, -0.537598), (0.332275, -0.739746, 0.457031, 0.365234), (0.103455, 0.401855, -0.636719, -0.649902), (0.737305, -0.333008, 0.114746, 0.57666), (0.867676, -0.0215912, -0.195679, 0.456787), (0.174683, -0.117798, -0.461426, 0.861816), (0.494629, -0.277832, -0.226685, -0.791504), (0.216919, 0.385254, -0.494385, -0.748535), (0.977539, 0.0621643, 0.143188, 0.141846), (0.0908813, -0.693359, -0.587402, 0.407715), (0.655762, -0.260254, -0.645508, -0.291748), (0.744629, -0.473633, -0.466064, 0.0652466), (0.988281, -0.146729, -0.00959015, -0.0431213), (1, -0.00941467, -0.0105438, -0.00594711), (0.869629, 0.0550842, -0.48877, 0.0391846), (0.482422, 0.79541, 0.0697632, -0.360596), (0.584473, 0.150879, -0.276367, 0.748047), (0.467773, 0.63916, -0.353027, -0.498047), (0.706055, 0.178589, -0.29834, -0.617188), (0.774902, -0.257324, -0.489502, -0.306885), (1, 0.0055275, -0.000308752, 0.00895691), (0.998047, -0.0107269, 0.00860596, -0.0624084), (0.992676, -0.0207214, 0.108643, 0.0434875), (0.605469, -0.328613, -0.651855, -0.317139), (0.639648, -0.227661, -0.683105, -0.269043), (0.998047, -0.0173492, -0.0583496, 0.000567913), (0.998535, 0.0485535, 0.0197449, 0.0140381), (0.946777, -0.0324097, 0.232056, 0.219604), (0.976074, -0.0641479, -0.197144, 0.062561), (0.116211, 0.814941, 0.45459, -0.339844), (0.346436, 0.178833, -0.711914, 0.583984), (0.659668, -0.0899048, -0.710449, -0.227905), (0.63916, -0.145752, -0.262695, 0.708008), (0.123596, 0.0793457, 0.830566, 0.537598), (0.973145, -0.0800781, -0.215942, 0.0150299), (0.86084, 0.162598, -0.338867, -0.343018), (0.805664, 0.257812, -0.499756, -0.187012), (0.730469, 0.285156, 0.017868, -0.620117), (0.98877, 0.143433, -0.0021286, 0.0444336), (0.675293, -0.271973, -0.145386, 0.669922), (0.999512, -0.0281677, 0.0128632, -0.013916), (0.673828, -0.377441, -0.600098, 0.207764), (0.540039, 0.264893, 0.798828, -0.0212402), (1, -0.000598431, -0.0161896, -0.0144653), (0.575684, -0.100342, -0.809082, 0.0640869), (0.418213, 0.170166, -0.673828, -0.584961), (0.499268, -0.746582, 0.0945435, -0.428955), (0.343262, 0.105347, -0.469971, -0.806152), (0.926758, 0.353271, 0.0756836, -0.101501), (0.313477, -0.159058, 0.0968628, -0.931152), (0.993164, 0.0847168, -0.00351906, 0.0822144), (0.0910034, -0.645996, 0.756836, -0.0328674), (0.939453, -0.0653076, 0.335449, 0.0230103), (0.996582, 0.0373535, -0.0526123, -0.0514221), (0.861816, -0.44873, -0.224243, 0.078064), (0.939941, 0.203125, 0.229736, -0.151245), (0.0248108, -0.272949, 0.304443, 0.912109), (0.854492, 0.497803, 0.102356, -0.107849), (0.97168, -0.210327, 0.0326843, -0.101013), (0.779785, 0.0245972, 0.413574, -0.468994), (0.997559, 0.0201111, -0.0635376, 0.0128403), (0.668945, 0.280518, 0.177124, -0.665039), (0.766113, 0.410889, -0.306152, -0.388428), (0.117188, 0.237915, 0.473389, -0.839844), (0.362793, 0.750488, -0.0292206, 0.551758), (0.694824, 0.0891113, 0.635254, -0.325439), (0.414551, 0.435791, -0.365479, 0.710449), (0.255615, -0.566895, -0.677734, -0.392578), (0.856934, 0.353516, -0.0136948, -0.374512), (0.302979, 0.689453, -0.0720825, 0.654297), (0.843262, 0.395264, -0.172607, -0.321045), (0.0603333, 0.127563, 0.386719, 0.911133), (0.638184, 0.0520935, -0.766602, 0.0480347), (0.506348, -0.0240021, 0.302246, -0.807129), (0.846191, -0.304443, 0.345459, 0.267822), (0.749023, -0.492188, -0.190796, -0.400146), (0.938477, 0.201782, 0.27832, 0.0371399), (0.198486, 0.370605, -0.731445, -0.536621), (0.717773, -0.261963, -0.591797, -0.257324), (0.937988, 0.127686, 0.105774, -0.304932), (0.877441, -0.0585632, -0.180542, 0.440674), (0.708984, -0.479492, -0.420166, -0.301514), (0.958496, -0.21582, -0.157715, -0.0968628), (0.35791, -0.849121, -0.386963, -0.035675), (0.751465, 0.267578, 0.393799, -0.456299), (0.0389404, 0.937012, -0.0966187, 0.333496), (0.378174, -0.278564, 0.637695, -0.61084), (0.606445, 0.318115, 0.0872803, 0.723633), (0.998535, -0.00170898, 0.053009, 0.0118103), (0.161133, -0.204956, 0.902344, -0.343262), (0.262695, 0.0768433, -0.386719, -0.880371), (0.587891, -0.00954437, -0.00796509, -0.808594), (0.813965, 0.574219, 0.0403442, 0.0778198), (0.341064, 0.646484, -0.673828, -0.109436), (0.186401, 0.44165, -0.389893, -0.786133), (0.641602, -0.0038147, 0.33667, 0.689453), (0.949707, -0.11084, 0.237793, -0.169678), (0.728516, 0.546875, 0.409424, -0.04776), (0.198242, 0.23938, 0.420166, 0.852539), (0.623047, 0.0596924, -0.363281, 0.69043), (0.700195, 0.41626, 0.491699, 0.307373), (0.70459, 0.0191956, 0.468262, -0.533203), (0.691406, -0.157959, -0.356934, -0.608398), (0.904785, 0.209473, -0.297363, 0.22229), (0.158203, -0.37793, -0.144409, -0.900879), (0.999512, 0.015625, -0.000553131, 0.015686), (0.488037, -0.0582275, -0.869141, 0.056488), (0.284912, -0.702148, -0.625977, 0.182983), (0.783691, -0.561523, 0.24939, -0.0941162), (0.447754, 0.503906, 0.394043, -0.625), (0.206787, -0.151489, 0.157349, -0.953613), (0.102539, -0.67041, -0.686035, 0.263184), (0.660156, -0.119568, -0.711426, 0.209351), (0.937988, -0.213623, -0.195312, 0.190063), (0.258789, -0.557129, -0.774414, 0.151611), (0.442871, 0.278076, -0.633789, 0.569824), (0.998047, 0.0611267, -0.0154648, 0.0104065), (0.350586, -0.115662, -0.0665894, 0.926758), (0.226196, 0.750488, 0.116577, 0.609863), (0.848145, -0.0204163, -0.516113, -0.116028), (0.816895, 0.352051, 0.456299, -0.0180817), (0.335938, -0.547852, -0.272461, 0.716309), (0.999023, -0.00843811, -0.0226746, 0.0397339), (0.472656, -0.759766, -0.328125, 0.302979), (0.472412, 0.857422, -0.184082, 0.0884399), (0.999512, 0.0230255, 0.0130157, 0.0168304), (0.38501, -0.866211, -0.265625, -0.176758), (0.855957, 0.462158, -0.180664, -0.145996), (0.77832, 0.479004, 0.328857, -0.237549), (0.992188, -0.0771484, 0.0447998, -0.0859375), (0.995605, 0.0904541, -0.0140762, 0.0260468), (0.963379, 0.144409, 0.057251, -0.218384), (0.994629, -0.00607681, -0.0895996, 0.0528259), (0.0186157, 0.391846, -0.330078, -0.858398), (0.98291, 0.0739136, -0.168335, 0.0157776), (0.139282, 0.928223, 0.167603, -0.300781), (0.307617, -0.28125, 0.90918, 0.00462723), (0.294678, 0.564453, 0.183228, -0.749023), (0.745117, -0.129761, 0.418701, -0.502441), (0.89502, 0.42041, 0.0455627, 0.143433), (1, 0.000343084, -0.00110626, -0.00218773), (0.486572, -0.566895, 0.65918, -0.0856323), (0.721191, 0.642578, -0.203125, -0.1604), (0.152954, 0.584473, -0.770508, 0.202881), (0.374756, -0.859863, 0.277344, 0.20813), (0.972656, 0.127563, -0.116638, 0.154785), (0.269531, -0.158203, 0.49585, -0.810059), (0.92334, 0.0404358, 0.298096, 0.23877), (0.980957, -0.0864868, 0.13269, 0.113281), (0.927246, -0.252197, 0.258789, 0.0984497), (0.999512, 0.0121613, -0.001544, -0.0259399), (0.997559, -0.0218964, -0.0697021, 0.00196075), (0.625977, 0.434814, 0.107605, 0.638184), (0.993652, 0.0471802, -0.0632324, 0.0778809), (0.661133, -0.419189, -0.314697, 0.537109), (0.0896606, 0.369873, 0.11084, -0.917969), (0.782227, -0.417969, -0.222778, 0.404785), (0.999023, -0.00880432, -0.0306244, 0.0272522), (0.881348, -0.326904, -0.306885, -0.14917), (0.0174255, -0.554688, 0.745605, 0.368408), (0.549805, 0.325195, 0.0684204, -0.766113), (0.98291, -0.121155, -0.130005, 0.0518494), (0.572266, 0.711426, -0.379883, 0.14917), (0.283447, 0.949707, -0.130737, -0.0165558), (0.935547, -0.329834, -0.0250549, -0.122864), (0.46167, 0.675293, 0.528809, -0.226318), (0.291016, 0.744629, -0.139526, -0.583984), (0.61084, 0.571289, 0.418945, -0.354248), (0.999023, 0.0196075, 0.031189, -0.02948), (0.362305, 0.0342102, -0.771484, -0.521973), (0.999512, 0.013092, -0.0149002, 0.0207062), (0.84375, 0.486816, -0.159668, -0.160767), (0.999512, 0.00188637, 0.0218506, -0.0226135), (0.851074, -0.189819, 0.44751, 0.198364), (0.813965, 0.42041, 0.133911, -0.377197), (0.997559, -0.0473022, -0.0531006, 0.0160065), (0.55957, 0.637695, 0.0863647, -0.522461), (0.899414, 0.392578, -0.104675, -0.160889), (0.879395, 0.269775, 0.00904846, 0.392334), (0.986328, 0.0736084, -0.0768433, -0.125366), (0.553711, -0.220947, 0.448975, 0.665527), (0.481445, -0.500488, 0.184082, -0.695801), (0.930176, 0.185181, -0.302734, -0.0939941), (0.111938, -0.731445, 0.562012, 0.369141), (0.98584, -0.0551453, -0.153687, -0.0356445), (0.807617, 0.187622, -0.549316, -0.102234), (0.537109, -0.385254, 0.288818, 0.692383), (0.538574, 0.224365, -0.76123, 0.283447), (0.609375, -0.243042, 0.457764, 0.600098), (0.875977, 0.434326, 0.15979, -0.136475), (0.900879, -0.427246, -0.0428467, -0.0618896), (0.867188, 0.0600586, -0.464844, 0.168701), (0.566406, 0.650879, -0.316406, 0.394287), (0.0580444, -0.88916, 0.438477, -0.119446), (0.598633, 0.467285, -0.38916, -0.521484), (0.873047, 0.39209, 0.260498, 0.126099), (0.532227, -0.00499725, 0.555176, -0.63916), (0.891602, 0.0846558, 0.12915, 0.425781), (0.670898, -0.471436, -0.267334, 0.506348), (0.923828, 0.0958862, 0.363525, -0.0700073), (0.454834, -0.130005, 0.875, 0.104187), (0.751953, -0.372803, 0.371338, -0.397461), (0.674805, -0.0500488, -0.545898, -0.494141), (0.685059, 0.367432, 0.19397, 0.598145), (0.948242, -0.0983887, 0.0959473, 0.286133), (0.970703, 0.0509338, -0.147461, 0.182373), (0.600098, 0.699707, -0.0074501, -0.387939), (0.820312, 0.450928, -0.158325, -0.313721), (0.489014, 0.130371, -0.328125, -0.797852), (0.595215, -0.317139, -0.487305, 0.555176), (0.497559, 0.543945, 0.0855713, -0.67041), (0.088562, -0.524902, 0.213501, -0.819336), (0.98877, -0.097168, 0.0507507, -0.100159), (0.994141, 0.0784302, -0.067627, -0.0334167), (0.556641, -0.438721, 0.511719, -0.48584), (0.577637, 0.467773, -0.668945, 0.00899506), (0.593262, 0.388916, 0.515137, 0.480713), (0.212036, 0.470459, -0.147095, -0.84375), (0.734863, -0.0653076, 0.0843506, -0.669922), (0.644531, 0.0462952, -0.14563, 0.749023), (0.540039, 0.108582, 0.827637, -0.108765), (0.247437, -0.67627, -0.568359, 0.398193), (0.0649414, -0.134521, -0.160889, -0.975586), (0.234253, -0.575684, 0.682129, -0.384766), (0.862305, -0.359863, 0.326904, -0.140625), (0.717773, -0.413818, -0.527832, -0.186768), (0.505859, 0.21582, -0.82959, -0.0979614), (0.445801, 0.530273, 0.211304, 0.689453), (0.335938, -0.82373, -0.433594, -0.142944), (0.590332, -0.1875, -0.684082, -0.38501), (0.38208, -0.859863, 0.289551, -0.175171), (0.974121, 0.0748901, 0.14978, -0.152344), (0.508301, -0.797852, 0.0158691, -0.323486), (0.258545, 0.814453, -0.511719, -0.0877075), (0.923828, -0.232422, -0.261475, -0.154053), (0.996582, -0.00494003, -0.0736084, -0.041748), (0.550781, 0.186035, 0.164673, 0.796875), (0.618164, 0.690918, -0.118347, -0.355469), (0.628906, 0.00782013, 0.560547, -0.539062), (0.852539, 0.391113, 0.294922, -0.183105), (0.75293, -0.407959, -0.0274506, 0.515625), (0.99707, -0.011673, -0.0780029, -0.00984192), (0.271729, 0.496094, 0.606445, -0.559082), (0.949707, -0.112915, -0.290771, 0.0219421), (0.0831909, 0.44165, -0.735352, 0.506836), (0.927734, 0.0680542, 0.256348, 0.262451), (0.919434, -0.332764, -0.204224, 0.0445862), (0.471436, 0.214233, 0.854004, -0.0522766), (0.978027, 0.191162, -0.0412903, -0.0701294), (0.104004, 0.79834, -0.577637, -0.13562), (0.311035, -0.572266, 0.713867, -0.256348), (0.38916, -0.27124, 0.165039, 0.864746), (0.924316, 0.116516, -0.281494, -0.230713), (0.349609, -0.755859, 0.524902, -0.175659), (0.339844, 0.667969, -0.620117, -0.232178), (0.992676, -0.067627, 0.0799561, -0.0629883), (0.0612183, 0.629883, -0.702637, -0.325684), (0.983398, -0.0418091, -0.0388184, 0.173096), (0.956543, -0.0400085, -0.210083, -0.19873), (0.544434, 0.810547, 0.192017, -0.101624), (0.760254, 0.0396729, 0.360596, 0.538574), (0.13916, -0.700684, -0.258545, -0.649902), (0.786133, -0.0410461, 0.348877, -0.508301), (0.696777, -0.647949, 0.285645, 0.115234), (0.726074, -0.141968, 0.309082, -0.597656), (0.383789, 0.0585022, -0.76709, -0.510742), (0.95166, 0.0823975, 0.295166, -0.0014286), (0.681152, 0.468018, -0.1073, -0.553223), (0.517578, -0.218872, -0.626465, -0.540039), (0.182861, 0.648926, 0.648926, -0.353516), (0.278076, -0.526367, 0.777832, 0.201904), (0.861816, 0.313721, 0.040863, 0.396484), (0.324707, 0.939453, 0.109131, 0.00598526), (0.43335, -0.480713, -0.716309, -0.260986), (0.851074, -0.1521, -0.500488, 0.0454407), (0.84668, -0.339111, 0.252197, 0.323242)]
+                point3f[] positions = [(0.9589184, 0.22816557, 2.7948606), (0.84004927, -0.26541686, 2.7422953), (0.94907653, 0.2408507, 2.9094355), (0.8781579, 0.5281682, 2.8133335), (1.2484512, -0.06392863, 2.926037), (1.1682681, 0.14962025, 2.9652803), (1.3963636, -0.26260015, 3.1273887), (0.9315811, -0.39578804, 3.1188405), (1.070023, -0.20581308, 2.927508), (1.2636571, 0.19571742, 3.2262046), (0.9828925, 0.18545195, 2.992416), (1.267182, 0.25180352, 3.112664), (1.414835, -0.15808259, 3.203982), (-0.5432928, 0.28853777, 3.0773904), (-0.6883195, 0.28033274, 3.009088), (-1.0564789, 0.5659975, 2.931169), (-0.7304259, 0.690229, 2.9259853), (-1.1360706, 0.7854041, 3.117993), (-0.7218577, 0.816359, 3.256824), (-0.47114217, 0.71521664, 3.1652563), (-0.68794465, 0.59092027, 3.2207038), (-0.11726893, -0.6041672, 2.9394033), (0.53730565, -0.6483299, 2.8888974), (0.18753614, -0.78929734, 3.225441), (-0.011853486, -0.83594555, 2.8947678), (-0.05230447, -0.9088305, 3.118288), (-0.102902815, -0.96250886, 3.0710557), (0.13800585, -1.032233, 2.85536), (0.4172582, -0.97440165, 3.2609062), (0.14292134, -0.6726439, 3.1308818), (0.49812225, -0.8865308, 3.212524), (0.17530318, -0.8203895, 2.9479568), (0.047576353, -0.9982802, 3.0576024), (0.19362013, -0.854913, 3.1851504), (0.03828049, -0.77955174, 3.2830923), (0.04304436, -1.1854376, 3.4788272), (0.05239939, -1.0667505, 3.5417547), (0.1139651, -1.2968382, 3.3388448), (0.14658576, 0.49843505, 2.8035374), (0.54774696, 0.35105148, 3.1993403), (0.60614145, 0.42902926, 3.1570957), (0.5216089, 0.762198, 3.0253553), (0.869664, 0.5415348, 3.0857956), (0.38823062, 0.83699894, 3.4663599), (0.3300005, 0.7402759, 3.3733325), (0.59225017, 0.7151884, 3.423416), (-0.9955709, -0.25657693, 3.0768988), (-1.1853952, -0.25576097, 3.3816094), (-0.88312423, 0.06376257, 3.2879727), (-1.3339041, 0.12752582, 3.0625117), (-1.3885062, -0.11328831, 3.3733552), (-1.2376071, 0.4788755, 3.591774), (-1.1731801, 0.18812281, 3.5404103), (0.69028693, -0.43451086, 3.1798337), (0.5436045, -0.7856193, 3.3146374), (0.5315632, -1.0005414, 3.248297), (1.0809506, -0.65228206, 3.3932416), (1.0016012, -0.90112054, 3.5476708), (0.8241, -0.8417318, 3.4933908), (0.9980724, -0.73552066, 3.594407), (1.1816591, -0.75658923, 3.6269016), (0.93318003, -0.8710246, 3.47343), (0.861962, -1.2160393, 3.7724648), (0.7840965, -1.0315722, 3.62153), (0.8854734, -1.1801541, 3.7573867), (-0.70627606, 0.7385854, 3.1983287), (-0.8107884, 0.64519024, 3.1341276), (-0.047211643, 1.2496811, 3.3663738), (-0.6006301, 1.3601238, 3.5595891), (-0.27927566, 1.1508875, 3.3946047), (-0.23404692, 1.4128699, 3.5417192), (-0.63793695, 1.2738955, 3.5357003), (-1.0644355, 0.93370014, 3.4803164), (-0.17891848, 1.2976598, 3.6336105), (-0.29893708, 1.6400429, 3.541731), (-0.82191813, -0.7225667, 3.495167), (-0.9498438, -1.001164, 3.7166486), (-0.84649694, -0.5405029, 3.4387803), (-0.54773474, -1.0405208, 3.7330706), (-0.40277025, -1.25002, 3.5688546), (-0.94526696, -1.3568437, 3.9671786), (-1.04619, -0.8082719, 3.7783487), (-1.1674252, -1.1772107, 4.012064), (0.7542886, 0.56071496, 3.5321648), (0.7366353, 0.732863, 3.3488533), (1.1345061, 0.16412772, 3.5226066), (0.88482964, 0.8980957, 3.66034), (1.5051392, 0.35183203, 3.806358), (1.144435, 0.9910538, 3.9421678), (1.6289637, 0.45412293, 3.8800087), (1.4238534, 0.70378387, 3.6418726), (-1.2512779, 0.33275324, 3.497862), (-1.1574782, 0.21580671, 3.7013004), (-1.1385138, 0.08876877, 3.858312), (-1.1639009, 0.5212687, 3.8451192), (-1.1366069, 0.68904996, 3.704586), (-1.1793617, 1.0561632, 3.8248034), (-1.3422664, -0.24894384, 3.6611543), (-0.97636646, 0.34441173, 3.5786204), (-1.403689, 0.7232912, 3.863854), (-1.6463995, 0.36186236, 4.171962), (-1.7736338, -0.0054390454, 4.156034), (-1.6860893, 0.03566611, 4.152445), (-1.3435639, 0.96643394, 3.995125), (-1.448574, 0.79469436, 3.9126794), (-1.3747067, 0.21188824, 4.0742683), (-1.2438577, 0.6225042, 3.9050834), (0.8851441, -1.0432303, 3.7548904), (0.47356868, -1.0839474, 3.788025), (0.58629996, -1.2468486, 3.7704372), (0.77537453, -0.8291869, 3.7771015), (0.90516156, -0.99173516, 4.04161), (0.7484756, -0.8806606, 3.7205887), (1.2164606, -0.85625273, 3.8116045), (0.6858658, -1.696943, 3.8604069), (1.2136422, -1.0029174, 4.162505), (0.28324702, -1.7093273, 4.2590404), (-0.2714312, 1.0761797, 3.7421858), (0.35303628, 1.2023218, 3.8315039), (0.63204694, 1.3731006, 4.132742), (0.03750966, 1.347508, 4.0087447), (0.14776091, 1.279273, 4.262441), (-0.902519, -0.97238785, 3.7551284), (-0.6677383, -1.0935374, 3.8480551), (-0.9737214, -1.1719989, 4.117728), (-1.1961069, -0.6588648, 3.9282), (-0.7038567, -1.063442, 4.151272), (-0.86277664, -1.2788169, 4.078932), (-0.86905575, -1.0598474, 4.175401), (-1.0679773, -0.72325873, 4.2073617), (-1.2622628, -0.84961236, 4.1040206), (-1.0739415, -1.1003015, 4.5869904), (-1.192979, -1.125982, 4.2295365), (-1.3621268, -1.085075, 4.2845154), (0.8366068, -0.44991153, 3.9220345), (1.0652949, -0.4864569, 3.9918132), (0.8646323, -0.9000765, 3.9930046), (1.3484815, -0.4238486, 4.088471), (1.1566862, -0.41199055, 4.059713), (1.1988529, -1.287867, 4.510343), (1.156059, -1.1324683, 4.275405), (0.89944637, -0.9678637, 4.3266997), (1.3442546, -1.175891, 4.440467), (1.1324291, -0.2827302, 4.211629), (1.354699, -0.43869838, 4.1543355), (1.4194133, -1.2229687, 4.375555), (1.3439754, -0.9882816, 4.2721157), (-0.56821305, 0.7666443, 4.0559363), (-0.61136574, 0.64131224, 4.239043), (-0.4969593, 1.2474346, 4.13374), (-0.45188883, 0.96995205, 4.3571086), (-0.0011151156, 0.83938444, 4.2725215), (-1.098897, 0.7734406, 4.0780907), (-0.5503091, 1.1962382, 4.3261666), (-0.7464953, 1.2120042, 4.4194264), (0.32106543, -1.2529006, 4.186764), (-0.09500563, -1.2329795, 4.0709243), (-0.34441817, -1.1975513, 4.1856256), (-0.4691175, -1.3516759, 4.1175075), (-0.2260342, -1.3633908, 4.2394285), (-0.43226027, -1.2618756, 4.118148), (0.015807185, -1.6252427, 4.3696337), (0.12572691, -1.5743387, 4.284993), (-0.19176404, -1.5221204, 4.2388587), (-0.6448332, -1.7915988, 4.5211916), (-0.34884444, -1.7967311, 4.34975), (0.2673663, -1.8825254, 4.7878036), (-0.18140377, -1.7411776, 4.6262126), (0.15413494, -2.005131, 4.6743865), (-0.04734052, -1.9210951, 4.424395), (-0.6156931, -1.8409408, 4.759036), (0.39851534, 0.712188, 4.2970686), (1.0302511, 0.19466765, 4.45858), (0.5272965, 0.95015067, 4.401987), (0.7565254, 0.43759733, 4.50684), (0.7614168, 0.91097075, 4.4074955), (0.77185017, 0.946219, 4.8236766), (0.61007786, 0.6818185, 4.5436363), (0.805876, 0.46225828, 4.750898), (0.89224905, 0.68468696, 4.6912603), (-0.7275569, -0.3747925, 4.0762672), (-0.86856306, -0.3588262, 4.3947325), (-0.7982626, -0.4504236, 4.190746), (-0.9048358, -0.79380995, 4.5240397), (-1.1491982, -0.7657851, 4.3284583), (-1.2496786, -0.79581946, 4.516815), (-1.770196, 0.39045462, 4.693736), (-1.3729072, -0.17687586, 4.552736), (-1.3198675, -0.03247047, 4.6392093), (-1.3817683, -0.035839077, 4.5682344), (-1.1893941, -0.6913057, 4.5842814), (-1.2081357, -0.9054817, 4.6457844), (-1.2879431, -0.63387084, 4.592543), (-1.4273474, -0.18014476, 4.698994), (-1.3745283, -0.13798954, 4.529338), (-1.4142004, -0.23546445, 4.700502), (-1.360187, -0.44917843, 4.6666203), (-1.262355, -0.32450205, 4.5753484), (0.3272749, -0.6446914, 4.5334535), (0.491114, -0.87748533, 4.4947424), (0.44104153, -1.0242807, 4.4657836), (0.45295838, -0.743528, 4.531828), (0.42304358, -0.8268234, 4.581593), (0.5763955, -1.0108438, 4.457268), (0.6937469, -0.86573833, 4.46623), (0.72986585, -1.0614982, 4.6991744), (0.42321256, -1.080239, 4.580347), (0.4648068, -0.7792947, 4.471402), (0.42112926, -1.1449124, 4.7493844), (0.6812124, -0.7513546, 4.8656673), (0.8060953, -1.2555827, 4.9183836), (0.38545263, -1.1698663, 4.976312), (0.8553627, -1.3751158, 4.89053), (-0.20079722, 0.5190201, 4.5204835), (-0.06227878, 0.71911603, 4.789435), (0.006983186, 1.176486, 4.5660596), (0.09828467, 1.4714125, 4.8391743), (0.077572264, 0.8613214, 4.8969507), (0.24662748, 1.0182656, 4.668402), (-0.2025354, 1.169064, 4.894642), (-0.08605684, 0.91128826, 4.8268766), (-0.22979347, 1.1879876, 5.0602927), (-0.24737278, 1.0697855, 5.1214094), (-0.23807754, 1.0690011, 5.070291), (-0.25429502, -0.7884529, 4.6829934), (-0.5269393, -1.166547, 4.871007), (-0.8468429, -1.0311885, 4.9272127), (-0.42647257, -1.189524, 4.855106), (-0.847923, -0.78604823, 4.999318), (-0.92170846, -1.2559072, 5.075652), (-0.8652197, -0.8584262, 5.210114), (-0.9700914, -0.87268597, 5.0261297), (0.8291919, 0.283325, 4.722082), (0.6360957, 0.5362096, 4.747373), (1.2685239, -0.04640568, 4.9735613), (1.224167, 0.60871905, 4.8800564), (1.518404, 0.17280191, 4.951602), (1.1363665, 0.78002745, 5.10923), (1.1799213, 0.4423205, 5.1363835), (1.2720438, 0.052382473, 5.2772927), (-0.8327169, -0.057057705, 5.0365167), (-1.1499245, 0.005014393, 4.971285), (-0.9711956, -0.012555352, 4.9225726), (-1.2311503, 0.053758595, 4.9100547), (-0.76660085, 0.34465176, 4.895329), (-0.8229328, 0.55898046, 5.108325), (-1.1559798, 0.12608904, 5.1283402), (-1.3051392, 0.13096152, 5.0330057), (-1.1823598, 0.38866374, 5.3854604), (-1.2873175, 0.45008278, 5.280417), (-1.109584, 0.47002512, 5.2938437), (-0.9166795, 0.5994726, 5.248332), (0.07235425, -1.0219338, 4.748516), (-0.18485932, -1.1011708, 5.129741), (-0.11845972, -0.72498655, 5.2762833), (0.044258986, -1.1720176, 4.97327), (0.5375922, -0.80436003, 5.255037), (-0.39008972, -1.127883, 5.339781), (0.29531237, -1.4212856, 5.4194984), (0.12233648, -1.0128876, 5.248047), (0.19901118, -1.0341854, 5.111459), (0.18900515, -0.74821067, 5.299216), (0.2938501, -1.3380451, 5.1927514), (0.062041394, -1.0601684, 5.2552004), (0.056223292, 0.97955227, 4.8939686), (0.07900872, 0.80927837, 4.940339), (0.50564724, 0.73428184, 5.228122), (0.5244986, 0.6009331, 5.0477796), (0.39172956, 0.8489927, 5.2917037), (0.51342803, 0.78051275, 5.225183), (0.30291972, 0.9508202, 5.401727), (0.5976426, 1.0447226, 5.433976), (-0.7177435, -0.487722, 5.2638907), (-0.75896347, -0.31552345, 5.118259), (-1.0161741, -0.38399282, 5.364117), (-0.8369103, -0.45371586, 5.3171525), (-1.1060548, -0.7721854, 5.403749), (-0.74008393, -0.742581, 5.6105714), (-0.9352453, -0.037993535, 5.7327247), (0.99758977, -0.32513443, 5.4646983), (0.8553081, -0.55624884, 5.127841), (0.75091505, -0.53874046, 5.274615), (0.80272317, -0.652372, 5.2787447), (0.8102835, -0.80490375, 5.3702683), (1.2048358, -0.6939924, 5.4372435), (1.1455965, -0.6397408, 5.868715), (1.2126255, -0.6135327, 5.6928964), (0.9184519, -1.0798881, 5.7180233), (-0.45040154, 0.59385717, 5.2494936), (-0.22747785, 0.7845724, 5.039939), (-0.13019381, 0.6916957, 5.4677224), (-0.0776789, 0.51362455, 5.355457), (0.11950664, 0.50440747, 5.4313188), (-0.52362615, 0.8491287, 5.580822), (-0.035695337, 0.8871328, 5.7930145), (-0.04191466, 0.5536153, 5.475378), (-0.4183404, 0.84995687, 5.641655), (-0.23362006, 0.97334117, 5.7463), (-0.015297477, 0.7285496, 5.7654166), (-0.39989972, -0.86493176, 5.528334), (-0.34531206, -0.48419955, 5.6163626), (-0.2143185, -0.85607505, 5.8114853), (-0.22526623, -0.7178448, 5.5806837), (-0.5467657, -0.92336947, 5.801594), (-0.519657, -0.59098876, 5.5576954), (-0.54763037, -0.73286754, 5.791756), (-0.6193536, -0.708076, 5.6106286), (-0.26119465, -0.85050493, 5.865654), (-0.4892197, -0.8575622, 5.8482714), (-0.5603123, -0.5454502, 5.979838), (-0.5786885, -0.7960176, 5.7521334), (0.17789094, 0.31419536, 5.4826293), (0.40900278, 0.18407139, 5.5282836), (0.34295064, -0.14146766, 5.592824), (0.19186236, 0.2709781, 5.6791267), (0.2286061, 0.17845482, 5.871936), (0.3452265, 0.61951697, 5.735734), (0.53966844, 0.34412715, 6), (0.24616091, 0.34670013, 5.750542), (0.052735463, 0.42339364, 5.844845)]
+                int[] protoIndices = [2, 1, 1, 0, 2, 1, 0, 0, 3, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 1, 1, 0, 0, 0, 3, 3, 2, 0, 0, 3, 1, 1, 1, 1, 1, 1, 0, 3, 1, 3, 0, 3, 1, 3, 1, 0, 2, 0, 1, 2, 3, 0, 1, 3, 0, 1, 1, 0, 0, 3, 0, 0, 3, 3, 0, 0, 0, 2, 1, 3, 1, 1, 2, 0, 0, 3, 0, 2, 0, 0, 0, 1, 3, 0, 2, 1, 3, 0, 1, 1, 1, 1, 3, 0, 3, 0, 0, 1, 3, 0, 3, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 0, 3, 1, 3, 0, 3, 0, 3, 1, 0, 2, 1, 0, 0, 1, 1, 1, 1, 0, 1, 0, 1, 3, 0, 1, 3, 1, 1, 1, 3, 0, 1, 3, 0, 3, 0, 0, 0, 0, 1, 3, 3, 1, 1, 0, 1, 3, 0, 3, 0, 0, 0, 3, 1, 2, 1, 3, 2, 2, 1, 0, 1, 0, 3, 0, 1, 0, 0, 0, 1, 1, 3, 1, 2, 0, 0, 0, 0, 1, 0, 3, 1, 1, 0, 3, 0, 0, 3, 3, 1, 1, 3, 1, 3, 0, 1, 0, 0, 1, 3, 2, 3, 0, 1, 1, 3, 0, 0, 1, 0, 0, 0, 2, 0, 3, 3, 3, 0, 0, 0, 0, 0, 0, 1, 3, 0, 3, 2, 2, 1, 0, 0, 0, 1, 1, 0, 1, 1, 1, 2, 2, 1, 3, 1, 2, 3, 0, 3, 1, 0, 0, 3, 0, 2, 2, 3, 1, 1, 0, 2, 2, 0, 0, 3, 1, 0, 1, 1, 2, 1, 0, 0, 0, 3, 2, 0, 0, 1, 1, 0, 1, 3, 1, 1, 2, 0, 0, 3, 1, 1, 0, 1, 0, 0, 2, 1, 0, 0, 0, 2, 1, 2, 1, 0, 0]
+                rel prototypes = [
+                    </World/DrzewaAudimax/Tree_Prototyp/Liscie/Prototypy/Lisc0>,
+                    </World/DrzewaAudimax/Tree_Prototyp/Liscie/Prototypy/Lisc1>,
+                    </World/DrzewaAudimax/Tree_Prototyp/Liscie/Prototypy/Lisc2>,
+                    </World/DrzewaAudimax/Tree_Prototyp/Liscie/Prototypy/Lisc3>,
+                ]
+                float3[] scales = [(0.15944983, 0.15944983, 0.15944983), (0.14675097, 0.14675097, 0.14675097), (0.18880613, 0.18880613, 0.18880613), (0.18557575, 0.18557575, 0.18557575), (0.16935188, 0.16935188, 0.16935188), (0.20402606, 0.20402606, 0.20402606), (0.19242215, 0.19242215, 0.19242215), (0.17474122, 0.17474122, 0.17474122), (0.1425406, 0.1425406, 0.1425406), (0.18111293, 0.18111293, 0.18111293), (0.18518756, 0.18518756, 0.18518756), (0.18489407, 0.18489407, 0.18489407), (0.15524186, 0.15524186, 0.15524186), (0.16063462, 0.16063462, 0.16063462), (0.1313259, 0.1313259, 0.1313259), (0.16340233, 0.16340233, 0.16340233), (0.16726272, 0.16726272, 0.16726272), (0.19971935, 0.19971935, 0.19971935), (0.13961089, 0.13961089, 0.13961089), (0.19043428, 0.19043428, 0.19043428), (0.18054232, 0.18054232, 0.18054232), (0.2010685, 0.2010685, 0.2010685), (0.14621936, 0.14621936, 0.14621936), (0.18608084, 0.18608084, 0.18608084), (0.1838373, 0.1838373, 0.1838373), (0.14735962, 0.14735962, 0.14735962), (0.1993552, 0.1993552, 0.1993552), (0.1598119, 0.1598119, 0.1598119), (0.20585947, 0.20585947, 0.20585947), (0.14195393, 0.14195393, 0.14195393), (0.17601229, 0.17601229, 0.17601229), (0.19028968, 0.19028968, 0.19028968), (0.13630262, 0.13630262, 0.13630262), (0.1250391, 0.1250391, 0.1250391), (0.18860227, 0.18860227, 0.18860227), (0.18717313, 0.18717313, 0.18717313), (0.19433977, 0.19433977, 0.19433977), (0.1474097, 0.1474097, 0.1474097), (0.13733508, 0.13733508, 0.13733508), (0.1796822, 0.1796822, 0.1796822), (0.14824148, 0.14824148, 0.14824148), (0.16103135, 0.16103135, 0.16103135), (0.15357268, 0.15357268, 0.15357268), (0.16854942, 0.16854942, 0.16854942), (0.16625507, 0.16625507, 0.16625507), (0.1349324, 0.1349324, 0.1349324), (0.16654626, 0.16654626, 0.16654626), (0.19856478, 0.19856478, 0.19856478), (0.18715295, 0.18715295, 0.18715295), (0.20446533, 0.20446533, 0.20446533), (0.17027798, 0.17027798, 0.17027798), (0.16844639, 0.16844639, 0.16844639), (0.12411725, 0.12411725, 0.12411725), (0.14991415, 0.14991415, 0.14991415), (0.17468593, 0.17468593, 0.17468593), (0.20624742, 0.20624742, 0.20624742), (0.1891078, 0.1891078, 0.1891078), (0.15224746, 0.15224746, 0.15224746), (0.20273635, 0.20273635, 0.20273635), (0.16023353, 0.16023353, 0.16023353), (0.18290903, 0.18290903, 0.18290903), (0.13172123, 0.13172123, 0.13172123), (0.13761047, 0.13761047, 0.13761047), (0.17149681, 0.17149681, 0.17149681), (0.16427146, 0.16427146, 0.16427146), (0.16033427, 0.16033427, 0.16033427), (0.13411884, 0.13411884, 0.13411884), (0.16053209, 0.16053209, 0.16053209), (0.15347072, 0.15347072, 0.15347072), (0.14332885, 0.14332885, 0.14332885), (0.13920143, 0.13920143, 0.13920143), (0.13230626, 0.13230626, 0.13230626), (0.19932047, 0.19932047, 0.19932047), (0.19137931, 0.19137931, 0.19137931), (0.15568489, 0.15568489, 0.15568489), (0.17237201, 0.17237201, 0.17237201), (0.14422604, 0.14422604, 0.14422604), (0.17281647, 0.17281647, 0.17281647), (0.15053327, 0.15053327, 0.15053327), (0.16126564, 0.16126564, 0.16126564), (0.19320986, 0.19320986, 0.19320986), (0.14152779, 0.14152779, 0.14152779), (0.20206414, 0.20206414, 0.20206414), (0.1530349, 0.1530349, 0.1530349), (0.12844168, 0.12844168, 0.12844168), (0.1997023, 0.1997023, 0.1997023), (0.15789497, 0.15789497, 0.15789497), (0.1672335, 0.1672335, 0.1672335), (0.20447622, 0.20447622, 0.20447622), (0.13279355, 0.13279355, 0.13279355), (0.1242774, 0.1242774, 0.1242774), (0.16044535, 0.16044535, 0.16044535), (0.17893599, 0.17893599, 0.17893599), (0.1439607, 0.1439607, 0.1439607), (0.12731783, 0.12731783, 0.12731783), (0.155973, 0.155973, 0.155973), (0.16766433, 0.16766433, 0.16766433), (0.20285355, 0.20285355, 0.20285355), (0.1861051, 0.1861051, 0.1861051), (0.16549404, 0.16549404, 0.16549404), (0.1350606, 0.1350606, 0.1350606), (0.14829352, 0.14829352, 0.14829352), (0.1661502, 0.1661502, 0.1661502), (0.12825726, 0.12825726, 0.12825726), (0.15913281, 0.15913281, 0.15913281), (0.1405492, 0.1405492, 0.1405492), (0.16526386, 0.16526386, 0.16526386), (0.15103577, 0.15103577, 0.15103577), (0.13498294, 0.13498294, 0.13498294), (0.15596752, 0.15596752, 0.15596752), (0.16287531, 0.16287531, 0.16287531), (0.18804784, 0.18804784, 0.18804784), (0.16748475, 0.16748475, 0.16748475), (0.13945799, 0.13945799, 0.13945799), (0.1917928, 0.1917928, 0.1917928), (0.13400626, 0.13400626, 0.13400626), (0.15822503, 0.15822503, 0.15822503), (0.17144611, 0.17144611, 0.17144611), (0.17740463, 0.17740463, 0.17740463), (0.15955222, 0.15955222, 0.15955222), (0.17901705, 0.17901705, 0.17901705), (0.14952795, 0.14952795, 0.14952795), (0.16136529, 0.16136529, 0.16136529), (0.14998625, 0.14998625, 0.14998625), (0.15798613, 0.15798613, 0.15798613), (0.14702474, 0.14702474, 0.14702474), (0.12419207, 0.12419207, 0.12419207), (0.12579104, 0.12579104, 0.12579104), (0.14650376, 0.14650376, 0.14650376), (0.17594646, 0.17594646, 0.17594646), (0.18311657, 0.18311657, 0.18311657), (0.18868417, 0.18868417, 0.18868417), (0.13623594, 0.13623594, 0.13623594), (0.15749468, 0.15749468, 0.15749468), (0.15317439, 0.15317439, 0.15317439), (0.15598248, 0.15598248, 0.15598248), (0.1418392, 0.1418392, 0.1418392), (0.1844753, 0.1844753, 0.1844753), (0.201506, 0.201506, 0.201506), (0.14370874, 0.14370874, 0.14370874), (0.18072848, 0.18072848, 0.18072848), (0.20503932, 0.20503932, 0.20503932), (0.16560449, 0.16560449, 0.16560449), (0.18015324, 0.18015324, 0.18015324), (0.15641953, 0.15641953, 0.15641953), (0.17247719, 0.17247719, 0.17247719), (0.14287134, 0.14287134, 0.14287134), (0.1900902, 0.1900902, 0.1900902), (0.16465159, 0.16465159, 0.16465159), (0.17037937, 0.17037937, 0.17037937), (0.14292184, 0.14292184, 0.14292184), (0.14151451, 0.14151451, 0.14151451), (0.19435692, 0.19435692, 0.19435692), (0.16763692, 0.16763692, 0.16763692), (0.18852183, 0.18852183, 0.18852183), (0.13314486, 0.13314486, 0.13314486), (0.12905678, 0.12905678, 0.12905678), (0.14749993, 0.14749993, 0.14749993), (0.13383745, 0.13383745, 0.13383745), (0.1367191, 0.1367191, 0.1367191), (0.19157957, 0.19157957, 0.19157957), (0.20317483, 0.20317483, 0.20317483), (0.16807576, 0.16807576, 0.16807576), (0.1500689, 0.1500689, 0.1500689), (0.20280322, 0.20280322, 0.20280322), (0.19867888, 0.19867888, 0.19867888), (0.19897857, 0.19897857, 0.19897857), (0.19314775, 0.19314775, 0.19314775), (0.18644227, 0.18644227, 0.18644227), (0.13399449, 0.13399449, 0.13399449), (0.1862439, 0.1862439, 0.1862439), (0.1656822, 0.1656822, 0.1656822), (0.13048856, 0.13048856, 0.13048856), (0.18130565, 0.18130565, 0.18130565), (0.19710003, 0.19710003, 0.19710003), (0.20428681, 0.20428681, 0.20428681), (0.15829027, 0.15829027, 0.15829027), (0.18402001, 0.18402001, 0.18402001), (0.16363993, 0.16363993, 0.16363993), (0.14146443, 0.14146443, 0.14146443), (0.12720789, 0.12720789, 0.12720789), (0.1853747, 0.1853747, 0.1853747), (0.14639488, 0.14639488, 0.14639488), (0.17558776, 0.17558776, 0.17558776), (0.20601681, 0.20601681, 0.20601681), (0.13343926, 0.13343926, 0.13343926), (0.13679275, 0.13679275, 0.13679275), (0.1784983, 0.1784983, 0.1784983), (0.14555456, 0.14555456, 0.14555456), (0.19284707, 0.19284707, 0.19284707), (0.15241615, 0.15241615, 0.15241615), (0.15893686, 0.15893686, 0.15893686), (0.19694172, 0.19694172, 0.19694172), (0.16145463, 0.16145463, 0.16145463), (0.13735463, 0.13735463, 0.13735463), (0.15941302, 0.15941302, 0.15941302), (0.17182827, 0.17182827, 0.17182827), (0.14189053, 0.14189053, 0.14189053), (0.15239757, 0.15239757, 0.15239757), (0.12432583, 0.12432583, 0.12432583), (0.15506996, 0.15506996, 0.15506996), (0.19923505, 0.19923505, 0.19923505), (0.19221713, 0.19221713, 0.19221713), (0.12987372, 0.12987372, 0.12987372), (0.12987293, 0.12987293, 0.12987293), (0.1496688, 0.1496688, 0.1496688), (0.1950903, 0.1950903, 0.1950903), (0.14997482, 0.14997482, 0.14997482), (0.19081655, 0.19081655, 0.19081655), (0.17752723, 0.17752723, 0.17752723), (0.17515941, 0.17515941, 0.17515941), (0.1397196, 0.1397196, 0.1397196), (0.20418248, 0.20418248, 0.20418248), (0.13245052, 0.13245052, 0.13245052), (0.18862844, 0.18862844, 0.18862844), (0.14963512, 0.14963512, 0.14963512), (0.19001393, 0.19001393, 0.19001393), (0.13794732, 0.13794732, 0.13794732), (0.1259152, 0.1259152, 0.1259152), (0.19381627, 0.19381627, 0.19381627), (0.1435579, 0.1435579, 0.1435579), (0.18101542, 0.18101542, 0.18101542), (0.14351237, 0.14351237, 0.14351237), (0.20553532, 0.20553532, 0.20553532), (0.17987265, 0.17987265, 0.17987265), (0.19004667, 0.19004667, 0.19004667), (0.13252024, 0.13252024, 0.13252024), (0.12488131, 0.12488131, 0.12488131), (0.15755776, 0.15755776, 0.15755776), (0.12484409, 0.12484409, 0.12484409), (0.1868784, 0.1868784, 0.1868784), (0.13502418, 0.13502418, 0.13502418), (0.19092003, 0.19092003, 0.19092003), (0.19125111, 0.19125111, 0.19125111), (0.17724639, 0.17724639, 0.17724639), (0.16519989, 0.16519989, 0.16519989), (0.1588099, 0.1588099, 0.1588099), (0.19304368, 0.19304368, 0.19304368), (0.13383296, 0.13383296, 0.13383296), (0.19690679, 0.19690679, 0.19690679), (0.17331855, 0.17331855, 0.17331855), (0.16443574, 0.16443574, 0.16443574), (0.20371579, 0.20371579, 0.20371579), (0.13584891, 0.13584891, 0.13584891), (0.12469091, 0.12469091, 0.12469091), (0.12985988, 0.12985988, 0.12985988), (0.15631723, 0.15631723, 0.15631723), (0.14390251, 0.14390251, 0.14390251), (0.16359691, 0.16359691, 0.16359691), (0.13445297, 0.13445297, 0.13445297), (0.15182056, 0.15182056, 0.15182056), (0.12886925, 0.12886925, 0.12886925), (0.12542835, 0.12542835, 0.12542835), (0.18085556, 0.18085556, 0.18085556), (0.17394394, 0.17394394, 0.17394394), (0.1605933, 0.1605933, 0.1605933), (0.14101744, 0.14101744, 0.14101744), (0.17164177, 0.17164177, 0.17164177), (0.17342903, 0.17342903, 0.17342903), (0.13450761, 0.13450761, 0.13450761), (0.16770495, 0.16770495, 0.16770495), (0.18158174, 0.18158174, 0.18158174), (0.16154647, 0.16154647, 0.16154647), (0.13578501, 0.13578501, 0.13578501), (0.13465929, 0.13465929, 0.13465929), (0.19932637, 0.19932637, 0.19932637), (0.15780988, 0.15780988, 0.15780988), (0.12718633, 0.12718633, 0.12718633), (0.1566152, 0.1566152, 0.1566152), (0.19141029, 0.19141029, 0.19141029), (0.18519425, 0.18519425, 0.18519425), (0.1644524, 0.1644524, 0.1644524), (0.1804434, 0.1804434, 0.1804434), (0.16880997, 0.16880997, 0.16880997), (0.15946189, 0.15946189, 0.15946189), (0.18024278, 0.18024278, 0.18024278), (0.12538345, 0.12538345, 0.12538345), (0.16920039, 0.16920039, 0.16920039), (0.16670439, 0.16670439, 0.16670439), (0.13640164, 0.13640164, 0.13640164), (0.1778469, 0.1778469, 0.1778469), (0.13097382, 0.13097382, 0.13097382), (0.177237, 0.177237, 0.177237), (0.1971236, 0.1971236, 0.1971236), (0.13521159, 0.13521159, 0.13521159), (0.14855854, 0.14855854, 0.14855854), (0.14245284, 0.14245284, 0.14245284), (0.19616406, 0.19616406, 0.19616406), (0.14581372, 0.14581372, 0.14581372), (0.1579213, 0.1579213, 0.1579213), (0.20548719, 0.20548719, 0.20548719), (0.13221484, 0.13221484, 0.13221484), (0.1830146, 0.1830146, 0.1830146), (0.16534853, 0.16534853, 0.16534853), (0.13715999, 0.13715999, 0.13715999), (0.19958182, 0.19958182, 0.19958182), (0.15141763, 0.15141763, 0.15141763), (0.19250065, 0.19250065, 0.19250065), (0.19913493, 0.19913493, 0.19913493), (0.19136949, 0.19136949, 0.19136949), (0.20317143, 0.20317143, 0.20317143), (0.18694475, 0.18694475, 0.18694475), (0.19323163, 0.19323163, 0.19323163), (0.18706925, 0.18706925, 0.18706925), (0.14966558, 0.14966558, 0.14966558), (0.14361712, 0.14361712, 0.14361712), (0.13319348, 0.13319348, 0.13319348), (0.15454711, 0.15454711, 0.15454711), (0.14627084, 0.14627084, 0.14627084), (0.1700801, 0.1700801, 0.1700801), (0.1625605, 0.1625605, 0.1625605), (0.15292257, 0.15292257, 0.15292257), (0.1757695, 0.1757695, 0.1757695), (0.18259707, 0.18259707, 0.18259707), (0.16856037, 0.16856037, 0.16856037), (0.15968317, 0.15968317, 0.15968317), (0.12664682, 0.12664682, 0.12664682), (0.13762881, 0.13762881, 0.13762881), (0.15327355, 0.15327355, 0.15327355), (0.16981152, 0.16981152, 0.16981152)]
+                custom int semantic:classId = 21
+                token[] semantics:labels:class = ["tree"]
+                token[] semantics:labels:group = ["vegetation"]
+                custom token vegetation:part = "leaves"
+
+                def "Prototypy"
+                {
+                    def Sphere "Lisc0" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                    )
+                    {
+                        rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc0>
+                        double radius = 1
+                        custom int semantic:classId = 21
+                        token[] semantics:labels:class = ["tree"]
+                        token[] semantics:labels:group = ["vegetation"]
+                        float3 xformOp:scale = (0.6, 0.55, 0.09)
+                        double3 xformOp:translate = (0, 0.55, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+                    }
+
+                    def Sphere "Lisc1" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                    )
+                    {
+                        rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc1>
+                        double radius = 1
+                        custom int semantic:classId = 21
+                        token[] semantics:labels:class = ["tree"]
+                        token[] semantics:labels:group = ["vegetation"]
+                        float3 xformOp:scale = (0.6, 0.55, 0.09)
+                        double3 xformOp:translate = (0, 0.55, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+                    }
+
+                    def Sphere "Lisc2" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                    )
+                    {
+                        rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc2>
+                        double radius = 1
+                        custom int semantic:classId = 21
+                        token[] semantics:labels:class = ["tree"]
+                        token[] semantics:labels:group = ["vegetation"]
+                        float3 xformOp:scale = (0.6, 0.55, 0.09)
+                        double3 xformOp:translate = (0, 0.55, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+                    }
+
+                    def Sphere "Lisc3" (
+                        prepend apiSchemas = ["MaterialBindingAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+                    )
+                    {
+                        rel material:binding = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc3>
+                        double radius = 1
+                        custom int semantic:classId = 21
+                        token[] semantics:labels:class = ["tree"]
+                        token[] semantics:labels:group = ["vegetation"]
+                        float3 xformOp:scale = (0.6, 0.55, 0.09)
+                        double3 xformOp:translate = (0, 0.55, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+                    }
+                }
+            }
+
+            def Cylinder "KolizjaPnia" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "SemanticsLabelsAPI:class", "SemanticsLabelsAPI:group"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2.2800000000000002
+                uniform token purpose = "guide"
+                double radius = 0.125
+                custom int semantic:classId = 21
+                token[] semantics:labels:class = ["tree"]
+                token[] semantics:labels:group = ["vegetation"]
+                custom token vegetation:part = "trunk_collision"
+                double3 xformOp:translate = (0, 0, 1.1400000000000001)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            def Scope "Materialy"
+            {
+                def Material "Kora"
+                {
+                    token outputs:surface.connect = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Kora/Surface.outputs:surface>
+
+                    def Shader "Surface"
+                    {
+                        uniform token info:id = "UsdPreviewSurface"
+                        color3f inputs:diffuseColor = (0.25, 0.19, 0.13)
+                        float inputs:roughness = 0.9
+                        token outputs:surface
+                    }
+                }
+
+                def Material "Lisc0"
+                {
+                    token outputs:surface.connect = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc0/Surface.outputs:surface>
+
+                    def Shader "Surface"
+                    {
+                        uniform token info:id = "UsdPreviewSurface"
+                        color3f inputs:diffuseColor = (0.25, 0.39, 0.12)
+                        float inputs:roughness = 0.9
+                        token outputs:surface
+                    }
+                }
+
+                def Material "Lisc1"
+                {
+                    token outputs:surface.connect = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc1/Surface.outputs:surface>
+
+                    def Shader "Surface"
+                    {
+                        uniform token info:id = "UsdPreviewSurface"
+                        color3f inputs:diffuseColor = (0.34, 0.48, 0.16)
+                        float inputs:roughness = 0.9
+                        token outputs:surface
+                    }
+                }
+
+                def Material "Lisc2"
+                {
+                    token outputs:surface.connect = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc2/Surface.outputs:surface>
+
+                    def Shader "Surface"
+                    {
+                        uniform token info:id = "UsdPreviewSurface"
+                        color3f inputs:diffuseColor = (0.4, 0.49, 0.18)
+                        float inputs:roughness = 0.9
+                        token outputs:surface
+                    }
+                }
+
+                def Material "Lisc3"
+                {
+                    token outputs:surface.connect = </World/DrzewaAudimax/Tree_Prototyp/Materialy/Lisc3/Surface.outputs:surface>
+
+                    def Shader "Surface"
+                    {
+                        uniform token info:id = "UsdPreviewSurface"
+                        color3f inputs:diffuseColor = (0.2, 0.32, 0.1)
+                        float inputs:roughness = 0.9
+                        token outputs:surface
+                    }
+                }
+            }
+        }
+    }
+}
+

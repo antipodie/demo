@@ -1,0 +1,10 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../../../infrastructure/layers/material-n6-ramp-to-boundary-20261121/ramp.usda@,
+        @../material-n6-courtyard-gravel-20261121/recesses.usda@,
+        @../materialpruefamt-grounds-20261121/scene.usda@
+    ]
+)
+

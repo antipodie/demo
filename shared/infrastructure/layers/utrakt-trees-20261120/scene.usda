@@ -1,0 +1,9 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @asset/trees.usda@,
+        @../utrakt-wall-20261120/scene.usda@
+    ]
+)
+

@@ -1,0 +1,138 @@
+{
+  "building": "Audimax",
+  "osm": "way/50299848",
+  "citygml": "DEBY_LOD2_4906975",
+  "crop_points_in_joint_buffer": 34987407,
+  "sampled_points_in_joint_buffer": 4373515,
+  "roof_fit": {
+    "size_m": 0.16,
+    "observed_fraction": 0.9083,
+    "fit_cells": [
+      1372,
+      1425,
+      5579,
+      1470,
+      1381,
+      3119,
+      644,
+      1101,
+      645,
+      3458,
+      3181,
+      3251,
+      2950,
+      3162,
+      1195,
+      1907
+    ],
+    "planar_regions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "barrel_profile": null
+  },
+  "metrics": {
+    "protocol": "Compare held-out 0.93 m XY blocks from the source point cloud with the top of authored roof primitives. Sample height is the 88th percentile per raster cell.",
+    "main_roof": {
+      "samples": 7853,
+      "matched": 7853,
+      "median_m": 0.0311,
+      "p95_m": 0.4606,
+      "within_10cm": 0.8049
+    },
+    "main_roof_selection": "Interior of the upper auditorium roof and annular upper roof, excluding the outer glazed canopy and inclined curtain wall.",
+    "curved_cladding": {
+      "samples": 2600,
+      "matched": 2600,
+      "median_m": 0.0152,
+      "p95_m": 0.2038,
+      "within_10cm": 0.8888
+    },
+    "curved_cladding_selection": "Held-out spatial blocks of points in the visible tapered cladding band, within 0.59 m of the initial radial profile.",
+    "all_observed_roof_columns": {
+      "samples": 13243,
+      "matched": 12004,
+      "median_m": 0.0699,
+      "p95_m": 3.2359,
+      "within_10cm": 0.4954
+    },
+    "common_lod2_columns": {
+      "samples": 12938,
+      "matched": 11788,
+      "median_m": 0.0668,
+      "p95_m": 3.095,
+      "within_10cm": 0.5046
+    },
+    "original_lod2_common_columns": {
+      "samples": 12938,
+      "median_m": 0.2816383059342442,
+      "p95_m": 4.008214842224137
+    }
+  },
+  "prim_counts": {
+    "Xform": 124,
+    "Scope": 2,
+    "Cube": 4503,
+    "Material": 33,
+    "Shader": 45,
+    "Mesh": 0
+  },
+  "semantic_labels": {
+    "building": 1,
+    "wall": 5,
+    "roof": 1,
+    "roof_edge": 2,
+    "canopy": 1,
+    "auditorium_shell": 1,
+    "metal_cladding": 53,
+    "curtain_wall": 1,
+    "window": 50,
+    "foyer": 1,
+    "brise_soleil": 1,
+    "door": 6
+  },
+  "textures": {
+    "roof_dop20.jpg": {
+      "source": "DOP20 orthophoto, reprojected and exposure corrected"
+    },
+    "northend.jpg": {
+      "scan_plane_points": 61123,
+      "atlas_pixel_coverage": 0.0815,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "westconnector.jpg": {
+      "scan_plane_points": 985,
+      "atlas_pixel_coverage": 0.0014,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "southreturn.jpg": {
+      "scan_plane_points": 549,
+      "atlas_pixel_coverage": 0.0035,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "foyerreturn.jpg": {
+      "scan_plane_points": 501,
+      "atlas_pixel_coverage": 0.0057,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "eastreturn.jpg": {
+      "scan_plane_points": 104,
+      "atlas_pixel_coverage": 0.0029,
+      "source": "scan_wall_color_and_material_grain"
+    }
+  }
+}

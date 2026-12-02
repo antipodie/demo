@@ -1,0 +1,16 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @landing/face-foundation.usda@,
+        @landing/completion-steps.usda@,
+        @landing/landing-stairs.usda@,
+        @geometry/upper-terrain.usda@,
+        @geometry/terrain-corrected8.usda@,
+        @ramp/ramp.usda@,
+        @../sidewalks-buildings-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

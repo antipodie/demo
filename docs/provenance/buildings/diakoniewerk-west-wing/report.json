@@ -1,0 +1,159 @@
+{
+  "building": "Diakoniewerk · skrzydło zachodnie",
+  "citygml_id": "DEBY_LOD2_8573848",
+  "mesh_prims": 0,
+  "area_m2": 1780.9493999947942,
+  "scan_points_inside": 1535065,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 8.507843440184558,
+      "near_wall_returns": 13,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 8.49849986797503,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 12.732273952471873,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 1.5227934855756073,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_04": {
+      "edge_m": 4.329364849516868,
+      "near_wall_returns": 11,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_05": {
+      "edge_m": 4.834014894262497,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_06": {
+      "edge_m": 38.94856223285345,
+      "near_wall_returns": 90,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_07": {
+      "edge_m": 9.415327928646244,
+      "near_wall_returns": 135,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_08": {
+      "edge_m": 11.699440157650754,
+      "near_wall_returns": 1,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_09": {
+      "edge_m": 14.887232784772625,
+      "near_wall_returns": 2840,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_10": {
+      "edge_m": 11.892976919325923,
+      "near_wall_returns": 16815,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_11": {
+      "edge_m": 8.323322653639446,
+      "near_wall_returns": 2833,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_12": {
+      "edge_m": 12.916075255455375,
+      "near_wall_returns": 5703,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_13": {
+      "edge_m": 8.21562535672828,
+      "near_wall_returns": 2893,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_14": {
+      "edge_m": 52.58331484382582,
+      "near_wall_returns": 101245,
+      "source": "projected_tum2twin_facade"
+    },
+    "Side_15": {
+      "edge_m": 2.01315672507316,
+      "near_wall_returns": 4525,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_16": {
+      "edge_m": 0.9879271226401064,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_17": {
+      "edge_m": 24.68989469423527,
+      "near_wall_returns": 11,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 109260,
+      "median_m": 0.015104715603662555
+    },
+    {
+      "inliers": 115825,
+      "median_m": 0.023623998071034435
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "inliers": 60628,
+      "median_m": 0.01066724047773171
+    },
+    {
+      "inliers": 0,
+      "median_m": null
+    },
+    {
+      "inliers": 9940,
+      "median_m": 0.05079555210780207
+    },
+    {
+      "inliers": 48475,
+      "median_m": 0.02619831500805958
+    },
+    {
+      "inliers": 15577,
+      "median_m": 0.019605776057622037
+    },
+    {
+      "inliers": 764256,
+      "median_m": 0.03158553164222866
+    }
+  ],
+  "roof_cells_using_nearest_plane": 1635,
+  "semantic_counts": {
+    "building": 1,
+    "former_hospital": 1,
+    "wall": 18,
+    "window": 64,
+    "gallery": 44,
+    "cornice": 1,
+    "roof": 1,
+    "flat_roof": 9,
+    "roof_vent": 7
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

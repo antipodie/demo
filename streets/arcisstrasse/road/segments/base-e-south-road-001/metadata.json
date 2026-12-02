@@ -1,0 +1,60 @@
+{
+  "segment_id": "base-e-south-road-001",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-south-road-001",
+  "source_prim": "/World/Siec/Road/E_south_road_001",
+  "standalone_prim": "/World/Network/Road/E_south_road_001",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      129.9145965576172,
+      -40.00682067871094,
+      0.8493321537971497
+    ],
+    [
+      143.78152465820312,
+      -29.1931209564209,
+      0.9671785831451416
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_south_road_001",
+  "main_scene_prim": "/World/Network/Road/E_south_road_001",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-south-road-001/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-south-road-001/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-south-road-001/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-south-road-001/elements/geometry-98cfb47894.usdc",
+      "streets/arcisstrasse/road/segments/base-e-south-road-001/elements/gabel-arcis-correction-ec16535c8b.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "sidewalk_collision": 88,
+      "curb_collision": 40,
+      "road_collision": 170
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-continuity-20261119/utrakt/gabel-collisions.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

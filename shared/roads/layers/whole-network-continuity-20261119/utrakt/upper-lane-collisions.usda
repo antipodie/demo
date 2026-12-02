@@ -1,0 +1,906 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "KolizjeUTraktChodnik"
+    {
+        uniform token purpose = "guide"
+
+        def Cube "P_0000" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750176, 0.42000043, 0.08)
+            double3 xformOp:translate = (58.62827281960037, 289.9258126074882, -0.016867258989505533)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0001" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750063, 0.4200022, 0.08)
+            double3 xformOp:translate = (59.0746540983298, 289.7562510132359, -0.016814960323257987)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0002" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750012, 0.4200029, 0.08)
+            double3 xformOp:translate = (59.5210348069007, 289.58669019965475, -0.016758404611990123)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0003" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749982, 0.4200029, 0.08)
+            double3 xformOp:translate = (59.96741526360802, 289.4171298535018, -0.016698887784328854)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0004" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4974996, 0.42000282, 0.08)
+            double3 xformOp:translate = (60.41379548264723, 289.2475696336683, -0.0166377058311174)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0005" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749947, 0.42000216, 0.08)
+            double3 xformOp:translate = (60.860175647964525, 289.0780097498832, -0.016576154756920945)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0006" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4974995, 0.42000118, 0.08)
+            double3 xformOp:translate = (61.30655582162882, 288.9084500438312, -0.016515530565311715)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0007" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4974996, 0.42000014, 0.08)
+            double3 xformOp:translate = (61.75293605501207, 288.73889033471403, -0.016457129258431544)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0008" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749976, 0.41999933, 0.08)
+            double3 xformOp:translate = (62.19931637472274, 288.569330471219, -0.016402246840318737)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0009" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4974999, 0.41999894, 0.08)
+            double3 xformOp:translate = (62.645696771060244, 288.399770353181, -0.016352179319093232)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0010" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750003, 0.4199994, 0.08)
+            double3 xformOp:translate = (63.092077151450155, 288.23020980611807, -0.0163082227065548)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0011" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750006, 0.4200001, 0.08)
+            double3 xformOp:translate = (63.53845755263819, 288.0606490916704, -0.01627167301582242)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0012" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49750006, 0.420001, 0.08)
+            double3 xformOp:translate = (63.984837936532216, 287.89108829818053, -0.01624382625873299)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0013" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4975, 0.42000186, 0.08)
+            double3 xformOp:translate = (64.43121828620201, 287.72152752444913, -0.016225978445006537)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0014" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749994, 0.4200025, 0.08)
+            double3 xformOp:translate = (64.87759862214625, 287.5519668867822, -0.016219425584754067)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0015" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749985, 0.42000255, 0.08)
+            double3 xformOp:translate = (65.3239790010652, 287.3824065435185, -0.01622546369486401)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0016" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749976, 0.42000255, 0.08)
+            double3 xformOp:translate = (65.77035930716409, 287.2128462545751, -0.016245388808418526)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0017" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.4974995, 0.42000154, 0.08)
+            double3 xformOp:translate = (66.21673961802256, 287.0432865074033, -0.016280496985108764)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0018" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749896, 0.41999882, 0.08)
+            double3 xformOp:translate = (66.6631198600191, 286.87372769040684, -0.016332084320592917)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0019" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.49749833, 0.41999388, 0.08)
+            double3 xformOp:translate = (67.10949995933026, 286.70417013533694, -0.016401446955362532)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0020" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.41999394, 0.08)
+            double3 xformOp:translate = (67.56113816914248, 286.5326125616881, -0.016491145685118284)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0021" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.41999695, 0.08)
+            double3 xformOp:translate = (68.01803518143433, 286.3590558283465, -0.016602761487952755)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0022" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875056, 0.41999853, 0.08)
+            double3 xformOp:translate = (68.47493260464157, 286.18549970076367, -0.016735495804727794)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0023" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087507, 0.41999963, 0.08)
+            double3 xformOp:translate = (68.93183030676957, 286.01194371976317, -0.016888323048902053)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0024" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087506, 0.42000052, 0.08)
+            double3 xformOp:translate = (69.38872806055423, 285.8383878404219, -0.017060106052775047)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0025" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087504, 0.42000115, 0.08)
+            double3 xformOp:translate = (69.84562569557653, 285.66483214301496, -0.01724968698394314)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0026" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875, 0.42000142, 0.08)
+            double3 xformOp:translate = (70.30252313200816, 285.4912767133302, -0.017455907925020483)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0027" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087497, 0.42000142, 0.08)
+            double3 xformOp:translate = (70.75942033533681, 285.3177215166619, -0.01767761198487048)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0028" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874954, 0.42000127, 0.08)
+            double3 xformOp:translate = (71.216317326758, 285.1441664823536, -0.01791364218489725)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0029" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087494, 0.42000073, 0.08)
+            double3 xformOp:translate = (71.67321422846669, 284.9706116869475, -0.018162841368701665)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0030" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087494, 0.42, 0.08)
+            double3 xformOp:translate = (72.13011111586908, 284.7970570190408, -0.018424052457120102)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0031" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874954, 0.4199992, 0.08)
+            double3 xformOp:translate = (72.58700805809832, 284.62350233030804, -0.018696118437761703)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0032" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087497, 0.41999868, 0.08)
+            double3 xformOp:translate = (73.04390511751242, 284.4499474749962, -0.018977882226959748)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0033" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875, 0.4199988, 0.08)
+            double3 xformOp:translate = (73.50080230005887, 284.2763922236171, -0.01926818670374351)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0034" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087504, 0.41999942, 0.08)
+            double3 xformOp:translate = (73.95769967265966, 284.1028366258928, -0.019565874843051976)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0035" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087506, 0.4200003, 0.08)
+            double3 xformOp:translate = (74.4145972622629, 283.92928080891693, -0.019869789622805323)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0036" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087507, 0.42000142, 0.08)
+            double3 xformOp:translate = (74.87149497578724, 283.75572482358723, -0.020178773780276753)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0037" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875056, 0.420003, 0.08)
+            double3 xformOp:translate = (75.32839259408533, 283.58216862189806, -0.020491670239892523)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0038" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.420006, 0.08)
+            double3 xformOp:translate = (75.78528976439131, 283.4086118285336, -0.020807323257307997)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0039" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.42001316, 0.08)
+            double3 xformOp:translate = (76.24218604328385, 283.23505316446267, -0.02112457387026368)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0040" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874853, 0.42001316, 0.08)
+            double3 xformOp:translate = (76.69908276608942, 283.0614981503239, -0.021442264539487874)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0041" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087492, 0.42000595, 0.08)
+            double3 xformOp:translate = (77.15598027995071, 282.88794669374437, -0.021759240064895064)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0042" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087497, 0.42000094, 0.08)
+            double3 xformOp:translate = (77.61287796418145, 282.71439398601274, -0.02207434268725353)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0043" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875, 0.4199983, 0.08)
+            double3 xformOp:translate = (78.06977560920123, 282.5408400398874, -0.022386415349420333)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0044" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875014, 0.41999748, 0.08)
+            double3 xformOp:translate = (78.52667310933509, 282.36728516191374, -0.02269430097263843)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0045" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087502, 0.41999817, 0.08)
+            double3 xformOp:translate = (78.98357044387882, 282.19372955303385, -0.022996842468426194)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0046" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087503, 0.41999903, 0.08)
+            double3 xformOp:translate = (79.44046782348079, 282.02017381514963, -0.0232928827469993)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0047" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087504, 0.41999993, 0.08)
+            double3 xformOp:translate = (79.89736527776137, 281.84661806076997, -0.023581264722521374)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0048" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087504, 0.42000058, 0.08)
+            double3 xformOp:translate = (80.35426279116794, 281.6730623856305, -0.023860831315549873)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0049" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.42000094, 0.08)
+            double3 xformOp:translate = (80.81116030659007, 281.4995068813499, -0.02413042545319863)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0050" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875, 0.42000094, 0.08)
+            double3 xformOp:translate = (81.26805774235751, 281.3259515963882, -0.024388890067669537)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0051" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874984, 0.42000088, 0.08)
+            double3 xformOp:translate = (81.7249549923321, 281.15239641380913, -0.024635068093868652)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0052" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874966, 0.42000037, 0.08)
+            double3 xformOp:translate = (82.18185213885073, 280.9788415065723, -0.02486780246680408)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0053" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874966, 0.4199995, 0.08)
+            double3 xformOp:translate = (82.6387492641314, 280.8052868063716, -0.025085936119358974)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0054" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087498, 0.41999844, 0.08)
+            double3 xformOp:translate = (83.09564648488069, 280.63173216930795, -0.02528831198081123)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0055" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087501, 0.41999748, 0.08)
+            double3 xformOp:translate = (83.552543893045, 280.45817740903306, -0.025473772976048255)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0056" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087503, 0.4199971, 0.08)
+            double3 xformOp:translate = (84.00944145822538, 280.2846222909873, -0.025641162024633526)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0057" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875044, 0.41999823, 0.08)
+            double3 xformOp:translate = (84.46633890671293, 280.11106639028515, -0.02578932203744371)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0058" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.42000112, 0.08)
+            double3 xformOp:translate = (84.923235998769, 279.9375096818137, -0.02591709590609193)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0059" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.42000827, 0.08)
+            double3 xformOp:translate = (85.38013225936001, 279.76395102733204, -0.026023326476195832)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0060" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087496, 0.42000827, 0.08)
+            double3 xformOp:translate = (85.83702948169494, 279.59039582344406, -0.026108108595334308)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0061" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087506, 0.42000386, 0.08)
+            double3 xformOp:translate = (86.2939276606545, 279.4168426067821, -0.02616754345654008)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0062" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087504, 0.4200026, 0.08)
+            double3 xformOp:translate = (86.75082565810393, 279.2432877759719, -0.02620085639133953)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0063" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087499, 0.42000175, 0.08)
+            double3 xformOp:translate = (87.2077232471708, 279.06973290065616, -0.026209655846723794)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0064" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087495, 0.42000058, 0.08)
+            double3 xformOp:translate = (87.66462047427027, 278.89617832429036, -0.026190908996189116)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0065" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087494, 0.41999927, 0.08)
+            double3 xformOp:translate = (88.12151749593201, 278.7226238941794, -0.026143480749802793)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0066" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087495, 0.4199982, 0.08)
+            double3 xformOp:translate = (88.57841446310934, 278.54906936624207, -0.026066524417074566)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0067" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874966, 0.41999757, 0.08)
+            double3 xformOp:translate = (89.0353114697698, 278.3755145758621, -0.025958794550897956)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0068" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874984, 0.41999787, 0.08)
+            double3 xformOp:translate = (89.49220848347531, 278.2019592909966, -0.025819036750015567)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0069" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875, 0.4199986, 0.08)
+            double3 xformOp:translate = (89.94910558486507, 278.0284037505859, -0.0256461852466333)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0070" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875014, 0.41999945, 0.08)
+            double3 xformOp:translate = (90.40600278997033, 277.85484808908797, -0.025439117968676973)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0071" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087502, 0.42000028, 0.08)
+            double3 xformOp:translate = (90.86290009924139, 277.6812924084992, -0.02519656539881896)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0072" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875026, 0.42000088, 0.08)
+            double3 xformOp:translate = (91.31979750737369, 277.5077368166945, -0.024917627002296213)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0073" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087502, 0.42000103, 0.08)
+            double3 xformOp:translate = (91.77669498228391, 277.33418143133633, -0.024602562550701774)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0074" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874996, 0.42000103, 0.08)
+            double3 xformOp:translate = (92.23359236489907, 277.1606261665649, -0.024252967006957428)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0075" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087496, 0.42000058, 0.08)
+            double3 xformOp:translate = (92.69048956317329, 276.98707120719405, -0.023870868973836216)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0076" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087492, 0.4199995, 0.08)
+            double3 xformOp:translate = (93.14738651259927, 276.8135166922331, -0.02345773094872565)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0077" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50874907, 0.41999796, 0.08)
+            double3 xformOp:translate = (93.60428326583133, 276.63996248088336, -0.02301541051166585)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0078" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.5087498, 0.41999766, 0.08)
+            double3 xformOp:translate = (94.06118007515553, 276.4664075982166, -0.02254848382883821)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0079" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.50875247, 0.42000338, 0.08)
+            double3 xformOp:translate = (94.51807742405717, 276.2928492895742, -0.022054902341393998)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+
+        def Cube "P_0080" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double size = 1
+            float xformOp:rotateZ = -20.799587
+            float3 xformOp:scale = (0.14499979, 0.42000338, 0.08)
+            double3 xformOp:translate = (94.80495390171046, 276.18387750525176, -0.02173359759214445)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+        }
+    }
+}
+

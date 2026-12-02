@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @disable-old.usda@,
+        @added.usda@,
+        @../../../../../shared/roads/layers/markings-complete-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

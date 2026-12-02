@@ -1,0 +1,61 @@
+{
+  "id": "building-elektrische-maschinen-n3",
+  "original_asset_name": "elektrische-maschinen-n3",
+  "usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+  "address": {
+    "street": "Theresienstraße",
+    "house_number": "90",
+    "city": "München",
+    "country": "DE"
+  },
+  "address_status": "osm_way_address_matched",
+  "osm_candidates": [
+    {
+      "osm_id": "way/22744230",
+      "name": "N3"
+    }
+  ],
+  "address_group": "theresienstrasse-90",
+  "notes": "Address on the cited OSM way matches the original project inventory; the mapping to the scene asset is based on that inventory.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [
+      {
+        "osm_id": "way/22744230",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "90",
+        "live_name": "N3"
+      }
+    ],
+    "nearby_address_features": []
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Elektrische_Maschinen_N3",
+  "osm_live_verification": {
+    "candidate_tag_checks": [
+      {
+        "osm_id": "way/22744230",
+        "status": "address_matches",
+        "street": "Theresienstraße",
+        "house_number": "90",
+        "name": "N3"
+      }
+    ],
+    "bounding_box_checks": [
+      {
+        "osm_id": "way/22744230",
+        "distance_to_scene_bbox_m": 0.0,
+        "intersects_scene_bbox": true,
+        "live_street": "Theresienstraße",
+        "live_house_number": "90",
+        "live_name": "N3"
+      }
+    ],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

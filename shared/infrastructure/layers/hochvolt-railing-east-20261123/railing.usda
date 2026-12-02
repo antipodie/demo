@@ -1,0 +1,422 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "HochvoltBarierkaWschod20261123"
+    {
+        def "Slupki"
+        {
+            def Cube "P_000" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.144, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (95.43674726350127, 276.40386628923443, 0.568, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_001" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.1212174969623319, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (96.55854114753498, 275.9777460224733, 0.579391251518834, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_002" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.069, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (96.87993509531063, 275.8556625660462, 0.6054999999999999, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_003" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0673295519345747, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (97.21729431307872, 276.6425978862517, 0.6074095215487819, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_004" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.065035936906706, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (97.69011732326527, 277.7455205494689, 0.6100620018252523, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_005" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0629868822371735, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (98.16294033345181, 278.8484432126861, 0.6125922019225543, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_006" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0609401331309878, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (98.63576334363836, 279.95136587590326, 0.6151212492381831, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_007" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0605882550058896, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (98.72202153371805, 280.15257459603185, 0.6155718716485189, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_008" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0591235212023427, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (99.03346697737186, 281.0829090149007, 0.6175353288356495, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_009" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0573319567341233, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (99.41440845087837, 282.220838535461, 0.6199369072112008, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_010" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.045296219839866, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (99.79534992438488, 283.35876805602135, 0.6274605717997709, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_011" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0503043311183646, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (100.17629139789136, 284.4966975765817, 0.6264623123019631, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_012" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.035009532966231, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (100.55723287139787, 285.634627097142, 0.6356155075194717, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_013" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0314402658078248, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (100.93817434490438, 286.77255661770243, 0.6389059372401164, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_014" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0383965277837797, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (101.31911581841092, 287.91048613826274, 0.6369336023935807, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_015" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0629406984011271, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (101.7000572919174, 289.04841565882305, 0.6261673132263484, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_016" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0837549694186455, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (102.08099876542391, 290.18634517938347, 0.6172659738590308, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_017" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.086428563937591, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (102.4619402389304, 291.32427469994377, 0.6174349727409996, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_018" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0934399021365337, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (102.8428817124369, 292.4622042205041, 0.61543509978297, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_019" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.095861049460987, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (103.22382318594342, 293.6001337410645, 0.6157303222621848, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_020" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.078275258266194, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (103.6047646594499, 294.7380632616248, 0.6260290140010228, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_021" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0598978205013139, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (103.98570613295641, 295.8759927821851, 0.6367235290249047, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_022" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.0585667428181078, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (104.36664760646292, 297.0139223027454, 0.6388948640079493, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "P_023" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 1.068972485880441, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (104.72633048804317, 298.0883492093852, 0.6351137570597795, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+
+        def "Rygle"
+        {
+            def Cube "R_00_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.4431878318093538, -0.5482037231882373, 0, 0), (0.012428507780533872, 0.032718988284316027, -0, 0), (0, 0, 0.035, 0), (96.15834117940595, 276.12976442764034, 1.14, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_00_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.4431878318093538, -0.5482037231882373, 0, 0), (0.012428507780533872, 0.032718988284316027, -0, 0), (0, 0, 0.035, 0), (96.15834117940595, 276.12976442764034, 0.72, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_00_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.4431878318093538, -0.5482037231882373, 0, 0), (0.012428507780533872, 0.032718988284316027, -0, 0), (0, 0, 0.035, 0), (96.15834117940595, 276.12976442764034, 0.29999999999999993, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_01_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.8420864384074207, 4.296912029985663, 0.005865999151463797, 0), (-0.032168577677168485, 0.013790671130440963, 0, 0), (-0.00001730351796101935, -0.000040362760909340355, 0.03499997244907199, 0), (97.80097831451434, 278.00411858103905, 1.1429329995757318, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_01_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.8420864384074207, 4.296912029985663, 0.005865999151463797, 0), (-0.032168577677168485, 0.013790671130440963, 0, 0), (-0.00001730351796101935, -0.000040362760909340355, 0.03499997244907199, 0), (97.80097831451434, 278.00411858103905, 0.7229329995757319, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_01_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.8420864384074207, 4.296912029985663, 0.005865999151463797, 0), (-0.032168577677168485, 0.013790671130440963, 0, 0), (-0.00001730351796101935, -0.000040362760909340355, 0.03499997244907199, 0), (97.80097831451434, 278.00411858103905, 0.30293299957573183, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_02_00" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (6.004308954325125, 17.935774613353374, 0.023734000848536274, 0), (-0.033189611016343365, 0.011110792977273014, 0, 0), (-0.000013942146684640249, -0.00004164729071476073, 0.03499997244455662, 0), (101.72417601088061, 289.12046190270854, 1.1577329995757317, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_02_01" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (6.004308954325125, 17.935774613353374, 0.023734000848536274, 0), (-0.033189611016343365, 0.011110792977273014, 0, 0), (-0.000013942146684640249, -0.00004164729071476073, 0.03499997244455662, 0), (101.72417601088061, 289.12046190270854, 0.7377329995757319, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "R_02_02" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI"]
+            )
+            {
+                custom rel material:binding = </World/MaterialyPochylni/rails_outer>
+                custom string reconstruction:evidence = "Horizontal outer guard at east edge of Hochvolthaus trench; separate from ramp rails. 2019 street-level imagery and local ref-01.jpg confirm guard; nearby PCD gives location and upper levels. North termination, small part sizes and lowest rail are approximate."
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (6.004308954325125, 17.935774613353374, 0.023734000848536274, 0), (-0.033189611016343365, 0.011110792977273014, 0, 0), (-0.000013942146684640249, -0.00004164729071476073, 0.03499997244455662, 0), (101.72417601088061, 289.12046190270854, 0.31773299957573187, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+
+    def "MaterialyPochylni"
+    {
+        def Material "rails_outer"
+        {
+        }
+    }
+}
+

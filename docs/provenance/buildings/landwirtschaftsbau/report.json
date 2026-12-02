@@ -1,0 +1,154 @@
+{
+  "building": "Landwirtschaftsbau",
+  "osm": "way/50299720",
+  "citygml": "DEBY_LOD2_4906966",
+  "crop_points_in_joint_buffer": 34987407,
+  "sampled_points_in_joint_buffer": 4373515,
+  "roof_fit": {
+    "size_m": 0.18,
+    "observed_fraction": 0.963,
+    "fit_cells": [
+      1357,
+      13438,
+      366,
+      8172,
+      3076
+    ],
+    "planar_regions": [
+      0,
+      2,
+      3,
+      4,
+      8
+    ],
+    "barrel_profile": null
+  },
+  "metrics": {
+    "protocol": "Compare held-out 0.93 m XY blocks from the source point cloud with the top of authored roof primitives. Sample height is the 88th percentile per raster cell.",
+    "main_roof": {
+      "samples": 7453,
+      "matched": 7453,
+      "median_m": 0.0262,
+      "p95_m": 0.5914,
+      "within_10cm": 0.801
+    },
+    "all_observed_roof_columns": {
+      "samples": 7453,
+      "matched": 7453,
+      "median_m": 0.0262,
+      "p95_m": 0.5914,
+      "within_10cm": 0.801
+    },
+    "common_lod2_columns": {
+      "samples": 7156,
+      "matched": 7156,
+      "median_m": 0.0252,
+      "p95_m": 0.2899,
+      "within_10cm": 0.8235
+    },
+    "original_lod2_common_columns": {
+      "samples": 7156,
+      "median_m": 0.278987292453003,
+      "p95_m": 0.5618387733530517
+    }
+  },
+  "prim_counts": {
+    "Xform": 292,
+    "Scope": 2,
+    "": 28,
+    "Cube": 4204,
+    "Material": 42,
+    "Shader": 72,
+    "Mesh": 0
+  },
+  "semantic_labels": {
+    "building": 1,
+    "wall": 14,
+    "cornice": 14,
+    "window": 185,
+    "attic_window": 41,
+    "basement_window": 20,
+    "door": 2,
+    "portal": 2,
+    "balcony": 1,
+    "downpipe": 4,
+    "roof": 1,
+    "skybridge": 2,
+    "curtain_wall": 4
+  },
+  "textures": {
+    "roof_dop20.jpg": {
+      "source": "DOP20 orthophoto, reprojected and exposure corrected"
+    },
+    "return01.jpg": {
+      "scan_plane_points": 3527,
+      "atlas_pixel_coverage": 0.0056,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "courtyard02.jpg": {
+      "scan_plane_points": 17077,
+      "atlas_pixel_coverage": 0.0657,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return03.jpg": {
+      "scan_plane_points": 3659,
+      "atlas_pixel_coverage": 0.0506,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "courtyard04.jpg": {
+      "scan_plane_points": 23190,
+      "atlas_pixel_coverage": 0.0564,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return05.jpg": {
+      "scan_plane_points": 2632,
+      "atlas_pixel_coverage": 0.0378,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "courtyard06.jpg": {
+      "scan_plane_points": 28810,
+      "atlas_pixel_coverage": 0.048,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return07.jpg": {
+      "scan_plane_points": 1985,
+      "atlas_pixel_coverage": 0.0409,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "courtyard08.jpg": {
+      "scan_plane_points": 37818,
+      "atlas_pixel_coverage": 0.0816,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return09.jpg": {
+      "scan_plane_points": 2862,
+      "atlas_pixel_coverage": 0.0413,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "courtyard10.jpg": {
+      "scan_plane_points": 30308,
+      "atlas_pixel_coverage": 0.0721,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return11.jpg": {
+      "scan_plane_points": 3964,
+      "atlas_pixel_coverage": 0.006,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "luisen12.jpg": {
+      "scan_plane_points": 137281,
+      "atlas_pixel_coverage": 0.1416,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "return13.jpg": {
+      "scan_plane_points": 949,
+      "atlas_pixel_coverage": 0.031,
+      "source": "scan_wall_color_and_material_grain"
+    },
+    "luisen14.jpg": {
+      "scan_plane_points": 18242,
+      "atlas_pixel_coverage": 0.0238,
+      "source": "scan_wall_color_and_material_grain"
+    }
+  }
+}

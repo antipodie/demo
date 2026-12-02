@@ -1,0 +1,65 @@
+#usda 1.0
+
+over "World"
+{
+    over "HessMurPCD"
+    {
+        over "Balustrada"
+        {
+            over "Slupek_0_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_4_3" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_1_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_2_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_3_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_4_0" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+
+    over "HessOgrod"
+    {
+        over "Balustrada"
+        {
+            over "Slupek_1_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Slupek_6_0" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+}
+

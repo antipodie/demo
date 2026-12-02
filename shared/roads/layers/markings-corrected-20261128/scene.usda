@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @classes.usda@,
+        @markings.usda@,
+        @../correction-streets-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

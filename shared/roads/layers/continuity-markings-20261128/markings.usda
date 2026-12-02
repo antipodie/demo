@@ -1,0 +1,83 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-004/elements/markings-4f7868609d.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-005/elements/markings-4f7868609d.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-006/elements/markings-4f7868609d.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-007/elements/markings-4f7868609d.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-008/elements/markings-4f7868609d.usdc@,
+        @../../../../streets/arcisstrasse/road/segments/base-e-gt-road-009/elements/markings-4f7868609d.usdc@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "OznakowanieCiaglosc20261128" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        rel material:binding = </World/OznakowanieCiaglosc20261128/Materialy/FarbaBiala>
+
+        def "Materialy"
+        {
+            def Material "FarbaBiala"
+            {
+                token outputs:surface.connect = </World/OznakowanieCiaglosc20261128/Materialy/FarbaBiala/Preview.outputs:surface>
+
+                def Shader "Preview"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.93, 0.93, 0.89)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def NurbsPatch "Mark_000_033"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(176.36304, 47.41079, 0.7243228), (176.8704, 48.387592, 0.7294781)]
+            custom token marking:confidence = "pcd_photomesh_occluded_approximate"
+            custom string marking:evidence = "analiza.json; profil.json; profil-polnoc.json; photo arcis-south; partially obscured by vehicles and trees"
+            custom string marking:source = "2024 PCD RGB and photomesh, OSM way 51476080 as traffic context"
+            point3f[] points = [(176.51228, 47.41079, 0.72722924), (176.46254, 47.430008, 0.7279788), (176.4128, 47.449226, 0.7287285), (176.36304, 47.468445, 0.7294781), (176.63167, 47.717163, 0.7262604), (176.58191, 47.736385, 0.7270337), (176.53217, 47.755608, 0.7277801), (176.48242, 47.774826, 0.72849965), (176.75104, 48.023537, 0.7252916), (176.7013, 48.042763, 0.72606164), (176.65154, 48.061985, 0.72680485), (176.60179, 48.08121, 0.72752124), (176.8704, 48.32991, 0.7243228), (176.82066, 48.349136, 0.7250628), (176.77092, 48.368362, 0.7258028), (176.72116, 48.387592, 0.7265428)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+
+        def NurbsPatch "Mark_000_043"
+        {
+            uniform bool doubleSided = 1
+            float3[] extent = [(179.94432, 56.601982, 0.69451606), (180.4516, 57.579037, 0.6992802)]
+            custom token marking:confidence = "pcd_photomesh_occluded_approximate"
+            custom string marking:evidence = "analiza.json; profil.json; profil-polnoc.json; photo arcis-south; partially obscured by vehicles and trees"
+            custom string marking:source = "2024 PCD RGB and photomesh, OSM way 51476080 as traffic context"
+            point3f[] points = [(180.09348, 56.601982, 0.6973528), (180.04376, 56.621284, 0.6979953), (179.99403, 56.640587, 0.6986377), (179.94432, 56.65989, 0.6992802), (180.21284, 56.908356, 0.69640726), (180.16313, 56.92766, 0.6970397), (180.11342, 56.946968, 0.6976783), (180.0637, 56.966274, 0.6983231), (180.33221, 57.214725, 0.69546163), (180.2825, 57.234035, 0.6960903), (180.23279, 57.253345, 0.6967251), (180.18307, 57.272655, 0.6973659), (180.4516, 57.5211, 0.69451606), (180.40189, 57.540413, 0.6951469), (180.35217, 57.559723, 0.69577783), (180.30244, 57.579037, 0.69640875)]
+            custom int semantic:classId = 23
+            custom token[] semantics:labels:class = ["road_marking"]
+            custom token[] semantics:labels:marking_type = ["parking_boundary"]
+            double[] uKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int uOrder = 4
+            double2 uRange = (0, 1)
+            int uVertexCount = 4
+            double[] vKnots = [0, 0, 0, 0, 1, 1, 1, 1]
+            int vOrder = 4
+            double2 vRange = (0, 1)
+            int vVertexCount = 4
+        }
+    }
+}
+

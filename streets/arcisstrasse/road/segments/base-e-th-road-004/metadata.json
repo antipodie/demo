@@ -1,0 +1,61 @@
+{
+  "segment_id": "base-e-th-road-004",
+  "final_relative_directory": "streets/arcisstrasse/road/segments/base-e-th-road-004",
+  "source_prim": "/World/Siec/Road/E_TH_road_004",
+  "standalone_prim": "/World/Network/Road/E_TH_road_004",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      241.1353302001953,
+      242.9619598388672,
+      0.4217327833175659
+    ],
+    [
+      255.16746520996094,
+      255.63751220703125,
+      0.5194903612136841
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/E_TH_road_004",
+  "main_scene_prim": "/World/Network/Road/E_TH_road_004",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2,
+      "road_marking": 3
+    },
+    "composition_layers": [
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/geometry_labels-8900065e2e.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/assignments-a5e0297fc8.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/geometry-98cfb47894.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/correction-older-v5-91fedaa926.usdc",
+      "streets/arcisstrasse/road/segments/base-e-th-road-004/elements/added-fc934e6e80.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 208,
+      "sidewalk_collision": 88,
+      "curb_collision": 52
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

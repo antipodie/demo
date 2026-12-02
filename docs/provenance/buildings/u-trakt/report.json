@@ -1,0 +1,395 @@
+{
+  "name": "U-Trakt",
+  "tum_id": "0101",
+  "osm_id": "way/58216509",
+  "lod2_id": "DEBY_LOD2_4959460",
+  "crop_padding_m": 5,
+  "crop_points": 31402930,
+  "sampled_points": 3925453,
+  "roof_grid_m": 0.18,
+  "roof_measured_fraction": 0.9929,
+  "roof_fit_cells_by_city_surface": [
+    1010,
+    34484,
+    53917,
+    16537,
+    958
+  ],
+  "roof_holdout_protocol": "0.91 m spatial blocks, test columns use the 88th percentile of photogrammetric point heights in 0.18 m raster cells.",
+  "roof_usd_all": {
+    "samples": 29041,
+    "matched": 29041,
+    "median_m": 0.0361,
+    "p95_m": 0.3591,
+    "within_10cm": 0.8305
+  },
+  "roof_usd_without_large_residuals": {
+    "samples": 28206,
+    "matched": 28206,
+    "median_m": 0.0348,
+    "p95_m": 0.2566,
+    "within_10cm": 0.8506
+  },
+  "original_lod2_on_same_columns": {
+    "samples": 29041,
+    "matched": 29041,
+    "median_m": 0.181,
+    "p95_m": 0.8007,
+    "within_10cm": 0.1103
+  },
+  "openings_by_source": {
+    "annex_front_interpreted_from_scan": 9,
+    "texture2lod3_geometry_checked_against_scan": 300,
+    "survey_window_band_repeated_bays": 18,
+    "scan_and_facade_sections": 1,
+    "survey_sections_and_repeated_bay_profile": 316
+  },
+  "detected_roof_vents": [
+    {
+      "bounds": [
+        84.33,
+        7.89,
+        85.77,
+        9.33
+      ],
+      "height": 15.292999763488769,
+      "center": [
+        85.003,
+        8.671
+      ],
+      "cells": 65,
+      "rise": 0.3244889155104662
+    },
+    {
+      "bounds": [
+        2.7899999999999996,
+        9.69,
+        4.05,
+        10.95
+      ],
+      "height": 15.40887969970703,
+      "center": [
+        3.42,
+        10.32
+      ],
+      "cells": 60,
+      "rise": 0.41731648174387637
+    },
+    {
+      "bounds": [
+        84.33,
+        19.95,
+        85.59,
+        21.209999999999997
+      ],
+      "height": 15.280271835327149,
+      "center": [
+        84.96,
+        20.58
+      ],
+      "cells": 60,
+      "rise": 0.3033777706913412
+    },
+    {
+      "bounds": [
+        2.61,
+        21.57,
+        4.05,
+        23.009999999999998
+      ],
+      "height": 15.399792289733886,
+      "center": [
+        3.346,
+        22.372
+      ],
+      "cells": 68,
+      "rise": 0.4102079113815531
+    },
+    {
+      "bounds": [
+        2.61,
+        34.89,
+        4.2299999999999995,
+        36.15
+      ],
+      "height": 15.425940055847168,
+      "center": [
+        3.372,
+        35.562
+      ],
+      "cells": 64,
+      "rise": 0.4214694617256285
+    },
+    {
+      "bounds": [
+        84.33,
+        34.89,
+        85.77,
+        36.330000000000005
+      ],
+      "height": 15.279444007873535,
+      "center": [
+        85.055,
+        35.62
+      ],
+      "cells": 72,
+      "rise": 0.2865588292104171
+    },
+    {
+      "bounds": [
+        17.55,
+        45.870000000000005,
+        19.529999999999998,
+        47.49
+      ],
+      "height": 14.661859893798828,
+      "center": [
+        18.38,
+        46.709
+      ],
+      "cells": 95,
+      "rise": 0.732313218830889
+    },
+    {
+      "bounds": [
+        24.75,
+        45.870000000000005,
+        26.369999999999997,
+        47.85
+      ],
+      "height": 14.629379844665527,
+      "center": [
+        25.589,
+        46.792
+      ],
+      "cells": 100,
+      "rise": 0.6983909039173852
+    },
+    {
+      "bounds": [
+        32.13,
+        45.870000000000005,
+        33.57,
+        47.31
+      ],
+      "height": 14.662868041992187,
+      "center": [
+        32.794,
+        46.566
+      ],
+      "cells": 67,
+      "rise": 0.7627267621354736
+    },
+    {
+      "bounds": [
+        39.330000000000005,
+        45.870000000000005,
+        41.13,
+        47.49
+      ],
+      "height": 14.614535636901856,
+      "center": [
+        40.179,
+        46.602
+      ],
+      "cells": 92,
+      "rise": 0.685550225304751
+    },
+    {
+      "bounds": [
+        46.71,
+        45.870000000000005,
+        48.33,
+        47.67
+      ],
+      "height": 14.724995803833007,
+      "center": [
+        47.562,
+        46.688
+      ],
+      "cells": 86,
+      "rise": 0.7355557012431673
+    },
+    {
+      "bounds": [
+        54.09,
+        45.870000000000005,
+        55.89,
+        47.49
+      ],
+      "height": 14.65382411956787,
+      "center": [
+        54.896,
+        46.642
+      ],
+      "cells": 90,
+      "rise": 0.7040818265074495
+    },
+    {
+      "bounds": [
+        61.29,
+        45.870000000000005,
+        62.910000000000004,
+        47.67
+      ],
+      "height": 14.577304344177247,
+      "center": [
+        62.113,
+        46.673
+      ],
+      "cells": 91,
+      "rise": 0.6431693711956985
+    },
+    {
+      "bounds": [
+        68.49,
+        45.870000000000005,
+        70.29,
+        47.31
+      ],
+      "height": 14.627983665466308,
+      "center": [
+        69.367,
+        46.551
+      ],
+      "cells": 79,
+      "rise": 0.6453336618685235
+    },
+    {
+      "bounds": [
+        84.51,
+        57.57,
+        85.77,
+        58.83
+      ],
+      "height": 15.31768424987793,
+      "center": [
+        85.127,
+        58.2
+      ],
+      "cells": 56,
+      "rise": 0.3112814529886858
+    },
+    {
+      "bounds": [
+        2.07,
+        62.43,
+        4.05,
+        63.870000000000005
+      ],
+      "height": 15.464388122558594,
+      "center": [
+        2.951,
+        63.122
+      ],
+      "cells": 84,
+      "rise": 0.4291463148027521
+    },
+    {
+      "bounds": [
+        67.05,
+        78.27,
+        68.49,
+        79.89
+      ],
+      "height": 15.360439872741699,
+      "center": [
+        67.715,
+        79.155
+      ],
+      "cells": 72,
+      "rise": 0.32260870299564726
+    },
+    {
+      "bounds": [
+        20.43,
+        78.45,
+        21.689999999999998,
+        79.89
+      ],
+      "height": 15.385459709167481,
+      "center": [
+        21.086,
+        79.124
+      ],
+      "cells": 67,
+      "rise": 0.3124752661952499
+    }
+  ],
+  "semantic_parts": {
+    "curtain_wall": 3,
+    "door": 11,
+    "window": 633,
+    "parapet": 9,
+    "sunshade": 1,
+    "soffit": 2,
+    "wall": 5,
+    "roof": 1,
+    "roof_penthouse": 1,
+    "roof_access": 3,
+    "roof_edge": 1,
+    "railing": 2,
+    "roof_vent": 19,
+    "roof_duct": 3,
+    "skybridge": 2,
+    "structure": 1,
+    "column": 5,
+    "annex": 1,
+    "stairs": 1
+  },
+  "prim_counts": {
+    "Xform": 706,
+    "Scope": 2,
+    "": 10,
+    "Cube": 9107,
+    "Cylinder": 7,
+    "Material": 37,
+    "Shader": 59,
+    "Mesh": 0
+  },
+  "textures": {
+    "roof_dop20.jpg": {
+      "source": "DOP20_orthophoto_reprojected_and_tone_corrected"
+    },
+    "annexface_1.jpg": {
+      "scan_projection_points": 23,
+      "atlas_pixel_coverage": 0.0002
+    },
+    "annexface_2.jpg": {
+      "scan_projection_points": 572,
+      "atlas_pixel_coverage": 0.0037
+    },
+    "courtfront.jpg": {
+      "scan_projection_points": 61403,
+      "atlas_pixel_coverage": 0.097
+    },
+    "innerwest.jpg": {
+      "scan_projection_points": 93559,
+      "atlas_pixel_coverage": 0.1449
+    },
+    "innereast.jpg": {
+      "scan_projection_points": 44879,
+      "atlas_pixel_coverage": 0.0793
+    },
+    "outerwest.jpg": {
+      "scan_projection_points": 124779,
+      "atlas_pixel_coverage": 0.213
+    },
+    "outereast.jpg": {
+      "scan_projection_points": 29807,
+      "atlas_pixel_coverage": 0.0674
+    },
+    "north.jpg": {
+      "scan_projection_points": 23506,
+      "atlas_pixel_coverage": 0.0608
+    },
+    "southwest.jpg": {
+      "scan_projection_points": 6347,
+      "atlas_pixel_coverage": 0.0122
+    },
+    "southeast.jpg": {
+      "scan_projection_points": 3387,
+      "atlas_pixel_coverage": 0.009
+    }
+  }
+}

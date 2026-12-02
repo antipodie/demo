@@ -1,0 +1,64 @@
+{
+  "segment_id": "base-w-th-road-006",
+  "final_relative_directory": "streets/luisenstrasse/road/segments/base-w-th-road-006",
+  "source_prim": "/World/Siec/Road/W_TH_road_006",
+  "standalone_prim": "/World/Network/Road/W_TH_road_006",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      54.814552307128906,
+      334.59344482421875,
+      -0.1788487583398819
+    ],
+    [
+      68.72327423095703,
+      347.3558044433594,
+      -0.11872942745685577
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/W_TH_road_006",
+  "main_scene_prim": "/World/Network/Road/W_TH_road_006",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2,
+      "road_marking": 3
+    },
+    "composition_layers": [
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/geometry_labels-8900065e2e.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/assignments-a5e0297fc8.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/geometry-98cfb47894.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/assignments-side-937742bd79.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/correction-side-d2bc8623ec.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/added-54c7e37f45.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-006/elements/markings-0e8da92763.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 195,
+      "sidewalk_collision": 164,
+      "curb_collision": 52
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-flyover-20261119/collisions-corrections-side.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+#usda 1.0
+(
+    defaultPrim = "Tile"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Tile"
+{
+    double3 xformOp:translate = (0, -100, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate"]
+
+    def Xform "Render" (
+        prepend payload = @./render.usdc@</Payload>
+    )
+    {
+    }
+
+    def Xform "Collision" (
+        prepend payload = @./collision.usdc@</Payload>
+    )
+    {
+        uniform token purpose = "guide"
+        token visibility = "invisible"
+    }
+}
+

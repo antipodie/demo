@@ -1,0 +1,14 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @disable-collisions-side.usda@,
+        @materials/assignments-side.usda@,
+        @collisions-corrections-side.usdc@,
+        @correction-side.usda@,
+        @../whole-network-continuity-20261119/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

@@ -1,0 +1,83 @@
+{
+  "id": "str-0004",
+  "name": "Heßstraße",
+  "osm_ways_in_source_extract": [
+    "way/134929400",
+    "way/16786179",
+    "way/717957944"
+  ],
+  "notes": "OSM ways are source references; they are not asserted to be one-to-one geometry segments in this scene.",
+  "road_segments": [
+    "road/segments/base-h-main-road-000/metadata.json",
+    "road/segments/base-h-main-road-001/metadata.json",
+    "road/segments/base-h-main-road-002/metadata.json",
+    "road/segments/base-h-main-road-003/metadata.json",
+    "road/segments/base-h-main-road-004/metadata.json",
+    "road/segments/base-h-main-road-005/metadata.json",
+    "road/segments/base-h-main-road-006/metadata.json",
+    "road/segments/base-h-main-road-007/metadata.json",
+    "road/segments/base-h-main-road-008/metadata.json",
+    "road/segments/base-h-main-road-009/metadata.json",
+    "road/segments/base-h-main-road-010/metadata.json",
+    "road/segments/base-h-main-road-011/metadata.json",
+    "road/segments/base-h-main-road-012/metadata.json",
+    "road/segments/base-h-main-road-013/metadata.json",
+    "road/segments/base-h-main-road-014/metadata.json",
+    "road/segments/base-h-main-road-018/metadata.json",
+    "road/segments/base-h-west-road-000/metadata.json",
+    "road/segments/base-h-west-road-001/metadata.json",
+    "road/segments/base-h-west-road-002/metadata.json"
+  ],
+  "buildings": [
+    {
+      "id": "building-hessstrasse-22",
+      "house_number": "22",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/22/hessstrasse-22/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-24",
+      "house_number": "24",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/24/hessstrasse-24/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-28",
+      "house_number": "28",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/28/hessstrasse-28/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-30",
+      "house_number": "30",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/30/hessstrasse-30/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-32",
+      "house_number": "32",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/32/hessstrasse-32/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-34",
+      "house_number": "34",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/34/hessstrasse-34/metadata.json"
+    },
+    {
+      "id": "building-hessstrasse-36",
+      "house_number": "36",
+      "address_status": "address_present_in_osm_geometry_match_unverified",
+      "metadata": "buildings/36/hessstrasse-36/metadata.json"
+    }
+  ],
+  "intersections": [
+    "../../intersections/arcisstrasse-hessstrasse",
+    "../../intersections/luisenstrasse-hessstrasse"
+  ],
+  "junction_ids": [
+    "jct-0002",
+    "jct-0005"
+  ]
+}

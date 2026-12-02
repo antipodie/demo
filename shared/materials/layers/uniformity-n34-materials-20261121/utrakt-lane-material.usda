@@ -1,0 +1,41 @@
+#usda 1.0
+
+def Xform "World"
+{
+    over "TerenPrzyPochylni"
+    {
+        over "Pas_00" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            texCoord2f[] primvars:st = [(-98.73001, -65.99998), (-98.130005, -65.99999), (-98.740166, -65.83333), (-98.14016, -65.83334), (-98.760506, -65.49998), (-98.1605, -65.49999), (-98.79101, -64.999985), (-98.191, -64.99999), (-98.82151, -64.499985), (-98.221504, -64.5), (-98.852005, -63.99999), (-98.252, -64), (-98.8825, -63.499992), (-98.28249, -63.500004), (-98.913, -63), (-98.312996, -63.00001), (-98.933334, -62.666676), (-98.33333, -62.66669), (-98.943504, -62.5), (-98.3435, -62.500015)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:material_evidence = "Interpretacja jednolitego materialu pasa terenowego; rodzaj nawierzchni w PCD nie rozstrzygniety. Geometria, klasa ground, kolizje oraz poziomy zachowane."
+        }
+
+        over "Pas_01" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            texCoord2f[] primvars:st = [(-98.943504, -62.5), (-98.3435, -62.500015), (-98.920334, -62.33333), (-98.35366, -62.333336), (-98.874, -61.99999), (-98.374, -61.99999), (-98.82768, -61.666645), (-98.39433, -61.666668), (-98.804504, -61.500004), (-98.4045, -61.499992)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:material_evidence = "Interpretacja jednolitego materialu pasa terenowego; rodzaj nawierzchni w PCD nie rozstrzygniety. Geometria, klasa ground, kolizje oraz poziomy zachowane."
+        }
+
+        over "Pas_02" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding = </World/MaterialyDrog/road>
+            texCoord2f[] primvars:st = [(-98.804504, -61.500004), (-98.4045, -61.499992), (-98.748, -61.333336), (-98.41467, -61.333317), (-98.635, -61), (-98.435005, -60.999996), (-98.521996, -60.666664), (-98.45533, -60.666676), (-98.4655, -60.5), (-98.4655, -60.5)] (
+                interpolation = "vertex"
+            )
+            custom string reconstruction:material_evidence = "Interpretacja jednolitego materialu pasa terenowego; rodzaj nawierzchni w PCD nie rozstrzygniety. Geometria, klasa ground, kolizje oraz poziomy zachowane."
+        }
+    }
+}
+

@@ -1,0 +1,310 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def Xform "World"
+{
+    def "AudimaxWschodNowy"
+    {
+        def Xform "KorektaSchodyPunkt4"
+        {
+            custom string source:evidence = "OSM way 338046821: 4 stopnie, porecz; przekroje PCD 2024 qY177.25–180: podstawa z~0.53, poziomy stopni ok. 0.69/0.86/1.03/1.20, podest z~1.20. Szerokosc i lokalizacja poreczy interpolowane. W istniejacej fasadzie jest przeszklenie z progiem z~0.84, brak potwierdzonych drzwi; model bryly niezmieniony."
+
+            def Cube "Stopien_1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["stairs"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2991450357422991, -0.11363207113629414, 0, 0), (0.9694236068816906, 2.552081086176628, 0, 0), (0, 0, 0.21999999999999997, 0), (132.61559257698102, 184.3899402445517, 0.58, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Stopien_2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["stairs"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.29914503574232754, -0.11363207113635099, 0, 0), (0.9694236068816906, 2.5520810861765995, 0, 0), (0, 0, 0.39, 0), (132.91473761272331, 184.27630817341537, 0.665, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Stopien_3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["stairs"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.29914503574232754, -0.11363207113629414, 0, 0), (0.9694236068816906, 2.5520810861766563, 0, 0), (0, 0, 0.56, 0), (133.21388264846564, 184.16267610227905, 0.75, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "Stopien_4" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["stairs"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.2991450357422991, -0.11363207113629414, 0, 0), (0.9694236068816906, 2.552081086176628, 0, 0), (0, 0, 0.73, 0), (133.51302768420797, 184.04904403114273, 0.835, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def NurbsPatch "Podest" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(133.17789, 182.39255, 1.2), (135.02153, 185.26826, 1.2)]
+                point3f[] points = [(133.17789, 182.71619, 1.2), (134.0299, 182.39255, 1.2), (134.14731, 185.26826, 1.2), (135.02153, 184.93619, 1.2)]
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                texCoord2f[] primvars:st = [(79, 88.625), (79.4557, 88.625), (79, 89.99), (79.46758, 89.99)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["sidewalk"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "PodestLicoPoludnie" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(133.17789, 182.39255, 0.5295), (134.0299, 182.71619, 1.2)]
+                point3f[] points = [(133.17789, 182.71619, 0.5295), (134.0299, 182.39255, 0.5295), (133.17789, 182.71619, 1.2), (134.0299, 182.39255, 1.2)]
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                texCoord2f[] primvars:st = [(79, 88.625), (79.4557, 88.625), (79, 88.625), (79.4557, 88.625)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def NurbsPatch "PodestLicoPolnoc" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(134.14731, 184.93619, 0.48036), (135.02153, 185.26826, 1.2)]
+                point3f[] points = [(134.14731, 185.26826, 0.48036), (135.02153, 184.93619, 0.48036), (134.14731, 185.26826, 1.2), (135.02153, 184.93619, 1.2)]
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                texCoord2f[] primvars:st = [(79, 89.99), (79.46758, 89.99), (79, 89.99), (79.46758, 89.99)] (
+                    interpolation = "vertex"
+                )
+                token[] semantics:labels:class = ["retaining_wall"]
+                double[] uKnots = [0, 0, 1, 1]
+                int uOrder = 2
+                double2 uRange = (0, 1)
+                int uVertexCount = 2
+                double[] vKnots = [0, 0, 1, 1]
+                int vOrder = 2
+                double2 vRange = (0, 1)
+                int vVertexCount = 2
+            }
+
+            def Cube "PodestKolizja" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.49, 0.5, 0.49)] (
+                    interpolation = "constant"
+                )
+                uniform token purpose = "guide"
+                token[] semantics:labels:class = ["sidewalk"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.841345413025266, -0.31959020007090544, 0, 0), (0.9694236068816906, 2.5520810861765995, 0, 0), (0, 0, 0.72, 0), (134.08327290859174, 183.83243289553914, 0.84, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Slupek0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9600000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (132.05160195876275, 183.18680285316125, 1.13, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Slupek1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.892586206896554, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (132.63119546551349, 182.96664071533462, 1.436293103448277, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Slupek2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9599999999999989, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (133.13600271332862, 182.77488659529212, 1.6399999999999992, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Slupek3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9600000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (133.89321358505137, 182.4872554152283, 1.6400000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Bieg" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.084400754565877, -0.4119162578691374, 0.51, 0), (0.015979510003544375, 0.04206727065126314, -0, 0), (-0.016930988240320882, 0.006431339418212911, 0.04119441115605195, 0), (132.59380233604568, 182.9808447242267, 1.8650000000000002, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPoludnie_Podest" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.7572108717227479, -0.28763118006381205, 0, 0), (0.01597951000354481, 0.04206727065126298, -0, 0), (0, 0, 0.045, 0), (133.51460814919, 182.6310710052602, 2.12, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Slupek0" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9600000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (132.99261754786036, 185.6640976804023, 1.13, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Slupek1" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.892586206896554, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (133.5722110546111, 185.44393554257567, 1.436293103448277, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Slupek2" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9599999999999989, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (134.07701830242624, 185.25218142253317, 1.6399999999999992, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Slupek3" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0, 0, 0.9600000000000002, 0), (0.045, 0, 0, 0), (0, 0.045, 0, 0), (134.834229174149, 184.96455024246936, 1.6400000000000001, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Bieg" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (1.084400754565877, -0.4119162578691374, 0.51, 0), (0.015979510003544375, 0.04206727065126314, -0, 0), (-0.016930988240320882, 0.006431339418212911, 0.04119441115605195, 0), (133.5348179251433, 185.45813955146775, 1.8650000000000002, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+
+            def Cube "PoreczPolnoc_Podest" (
+                prepend apiSchemas = ["SemanticsLabelsAPI:class", "PhysicsCollisionAPI"]
+            )
+            {
+                color3f[] primvars:displayColor = [(0.34, 0.37, 0.38)] (
+                    interpolation = "constant"
+                )
+                token[] semantics:labels:class = ["railing"]
+                double size = 1
+                matrix4d xformOp:transform = ( (0.7572108717227479, -0.28763118006381205, 0, 0), (0.01597951000354481, 0.04206727065126298, -0, 0), (0, 0, 0.045, 0), (134.4556237382876, 185.10836583250125, 2.12, 1) )
+                uniform token[] xformOpOrder = ["xformOp:transform"]
+            }
+        }
+    }
+}
+

@@ -1,0 +1,65 @@
+{
+  "segment_id": "base-t-main-road-004",
+  "final_relative_directory": "streets/theresienstrasse/road/segments/base-t-main-road-004",
+  "source_prim": "/World/Siec/Road/T_main_road_004",
+  "standalone_prim": "/World/Network/Road/T_main_road_004",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      71.32168579101562,
+      266.1221618652344,
+      -0.06974354386329651
+    ],
+    [
+      84.47225952148438,
+      280.1568298339844,
+      -0.038900505751371384
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/T_main_road_004",
+  "main_scene_prim": "/World/Network/Road/T_main_road_004",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 4,
+      "road_marking": 26
+    },
+    "composition_layers": [
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/geometry_labels-8900065e2e.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/assignments-a5e0297fc8.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/geometry-98cfb47894.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/assignments-new-cdfeb2e3e7.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/upper-lane-3666af692c.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/markings-11cf82c323.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/correction-height-v3-8df9cd7f31.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/added-fc934e6e80.usdc",
+      "streets/theresienstrasse/road/segments/base-t-main-road-004/elements/terrain-corrected8-6ccb5b778c.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 224,
+      "sidewalk_collision": 128,
+      "curb_collision": 56
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

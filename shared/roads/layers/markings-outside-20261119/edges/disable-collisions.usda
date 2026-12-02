@@ -1,0 +1,200 @@
+#usda 1.0
+
+over "World"
+{
+    over "KolizjeNowejSieci"
+    {
+        over "P_0048651" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048652" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048653" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048654" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048655" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048656" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048657" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048658" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048659" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048660" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048661" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048662" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048663" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048664" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048665" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048666" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048667" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048668" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048669" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048670" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048671" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048672" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048673" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048674" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048675" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048676" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048677" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048678" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048679" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048680" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048681" (
+            active = false
+        )
+        {
+        }
+
+        over "P_0048682" (
+            active = false
+        )
+        {
+        }
+    }
+}
+

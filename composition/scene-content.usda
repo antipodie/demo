@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./static-surface-collision.usdc@,
+        @./building-modules.usda@,
+        @./road-modules.usda@,
+        @../streets/arcisstrasse/road/layers/arcis-island-parking-20261129/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

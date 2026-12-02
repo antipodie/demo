@@ -1,0 +1,156 @@
+{
+  "address": "Heßstraße 22",
+  "building": "Haus 1",
+  "historical_site": "Diakoniewerk München-Maxvorstadt",
+  "citygml_ids": [
+    "DEBY_LOD2_8573849",
+    "DEBY_LOD2_42364659"
+  ],
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "former_hospital": 1,
+    "wall": 8,
+    "door": 1,
+    "main_entrance": 1,
+    "window": 222,
+    "roller_shutter": 139,
+    "bay_window": 2,
+    "railing": 119,
+    "vent": 10,
+    "downpipe": 3,
+    "address_sign": 1,
+    "canopy": 1,
+    "weather_protection": 1,
+    "building_wing": 2,
+    "service_annex": 4,
+    "roof": 1,
+    "roof_pitch": 6,
+    "roof_bulkhead": 1,
+    "gutter": 5,
+    "dormer": 14,
+    "roof_vent": 6,
+    "chimney": 1
+  },
+  "sources": {
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "citygml": "690_5336.gml",
+    "osm_building": "https://www.openstreetmap.org/way/40526199",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "street_panorama": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "municipality": "https://stadt.muenchen.de/service/info/diakoniewerk-munchenmaxvorstadt/1067462/"
+  },
+  "coverage": {
+    "points_inside": 1650340,
+    "street_surface_support_45cm_percent": 73.5
+  },
+  "street_axes_m": [
+    180.17,
+    183.98,
+    187.42,
+    190.79,
+    194.16,
+    197.55,
+    200.93,
+    204.32,
+    207.69,
+    211.07,
+    214.47,
+    217.83
+  ],
+  "street_window_levels_m": [
+    [
+      1.97,
+      3.7
+    ],
+    [
+      5.0,
+      7.24
+    ],
+    [
+      8.13,
+      10.26
+    ],
+    [
+      11.24,
+      13.27
+    ]
+  ],
+  "roof_fit": [
+    {
+      "surface": 0,
+      "plane": [
+        -0.0121625533392858,
+        -0.5831248545069502,
+        256.4870883631597
+      ],
+      "samples": 10739,
+      "median_m": 0.032688363349109295,
+      "p90_m": 0.09637508877055438
+    },
+    {
+      "surface": 2,
+      "plane": [
+        0.00071441847369225,
+        0.573214385136843,
+        -205.42032732274748
+      ],
+      "samples": 345705,
+      "median_m": 0.023242584273788225,
+      "p90_m": 0.08946976299959608
+    },
+    {
+      "surface": 4,
+      "plane": [
+        -0.6078115421820989,
+        0.0018675797192040586,
+        125.8389953532268
+      ],
+      "samples": 96804,
+      "median_m": 0.05147270650925151,
+      "p90_m": 0.11073685531399206
+    },
+    {
+      "surface": 5,
+      "plane": [
+        -0.0019752558118618533,
+        -0.5677479205930319,
+        238.57284905654
+      ],
+      "samples": 278225,
+      "median_m": 0.02537629013085052,
+      "p90_m": 0.07671547114749161
+    },
+    {
+      "surface": 7,
+      "plane": [
+        0.5678678446448256,
+        -0.003020887779258043,
+        -85.68435256685595
+      ],
+      "samples": 150726,
+      "median_m": 0.015165826610136435,
+      "p90_m": 0.04001968337992423
+    }
+  ],
+  "roof_joint_validation": {
+    "maximum_step_between_pitches_m": 0.021118820289956375,
+    "sampled_pitch_joints": 2845,
+    "uncovered_roof_cells": 0,
+    "roof_grid_area_m2": 672.2088769389945
+  },
+  "shutters": {
+    "position": "raised",
+    "retained_housings": 139
+  },
+  "alignment_to_hess24": {
+    "minimum_footprint_gap_m": 4.229398585115916,
+    "street_block_gap_m": 8.13519809141495,
+    "overlap_m2": 0.0
+  },
+  "limitations": [
+    "Some windows on the courtyard and service sides are inferred from partial scan support. The dimensions of the canopy and its signage are approximate.",
+    "The materials use procedural albedo. The panorama and orthophoto were used as references.",
+    "The asset covers the georeferenced Haus 1 and the attached low annex. Other buildings in the former hospital complex are separate."
+  ]
+}

@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @recess/infill.usda@,
+        @trees/trees.usda@,
+        @east/slope-eastern.usda@,
+        @garden/collisions-balustrades.usda@,
+        @garden/garden.usda@,
+        @../../../infrastructure/layers/utrakt-trees-20261120/scene.usda@
+    ]
+)
+

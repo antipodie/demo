@@ -1,0 +1,108 @@
+{
+  "address": "Heßstraße 24",
+  "citygml_id": "DEBY_LOD2_4959327",
+  "mesh_prims": 0,
+  "semantic_counts": {
+    "building": 1,
+    "wall": 15,
+    "window": 111,
+    "grille": 16,
+    "spandrel": 18,
+    "vent": 6,
+    "pilaster": 6,
+    "cornice": 11,
+    "downpipe": 3,
+    "address_sign": 1,
+    "door": 1,
+    "entrance": 1,
+    "canopy": 1,
+    "roof": 2,
+    "roof_pitch": 5,
+    "gutter": 5,
+    "gable_roof": 1,
+    "chimney": 4
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "osm": "https://www.openstreetmap.org/way/40526201",
+    "parcel_map": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_alkis_parzellarkarte",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "panorama": "Historical street-level panorama. See ../../../../ATTRIBUTION.md#street-level-image-provenance.",
+    "municipal_address_register": "https://opendata.muenchen.de/dataset/adressen_opendata"
+  },
+  "address_resolution": "The user confirmed the adjacent light building at current number 24. Its side entrance and position were checked in the street panorama.",
+  "coverage": {
+    "points_in_outline": 989842,
+    "street_surface_support_45cm_percent": 96.4
+  },
+  "front_window_centers_m": [
+    141.45,
+    143.35,
+    147.5,
+    149.5,
+    153.5,
+    155.55,
+    159.95,
+    162.0,
+    166.07
+  ],
+  "front_window_levels_m": [
+    [
+      2.1,
+      4.62
+    ],
+    [
+      6.09,
+      8.11
+    ],
+    [
+      9.77,
+      11.82
+    ],
+    [
+      13.5,
+      14.51
+    ]
+  ],
+  "roof_fit": {
+    "planes": [
+      [
+        0.0016600767961130372,
+        0.6455047654947021,
+        -232.1406414090855
+      ],
+      [
+        -0.0019430672395726433,
+        -0.6405623261880888,
+        270.14326038034613
+      ],
+      [
+        0.7404333589739617,
+        0.005370248274261511,
+        -90.29682077153927
+      ],
+      [
+        -0.7392088516405826,
+        0.01063625782155574,
+        121.60946694205482
+      ],
+      [
+        -0.7355391704970634,
+        -0.003259727456024654,
+        140.01649282673003
+      ]
+    ],
+    "points": 794144,
+    "median_m": 0.024477446558620386,
+    "p90_m": 0.07891371491204496
+  },
+  "alignment_to_hess28": {
+    "minimum_footprint_gap_m": 10.940000000177736,
+    "footprint_overlap_m2": 0.0
+  },
+  "limitations": [
+    "The street windows and the portal were matched to the panorama and cloud. Some rear and service-wing openings are estimates from partially occluded returns.",
+    "Materials use procedural albedo. The panorama was used as visual reference only."
+  ]
+}

@@ -1,0 +1,31 @@
+#usda 1.0
+
+over "World"
+{
+    over "NowyPlacN3Hochvolt"
+    {
+        over "Widok"
+        {
+            over "N9CokolHochvolt0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                custom rel material:binding = </World/Buildings/Building_Hochvolthaus/Looks/Concrete>
+                texCoord2f[] primvars:st = [(-0.0072568106, 0.14830448), (2.151236, 0.15921053), (-0.0072568106, 0.2631579), (2.151236, 0.2631579)] (
+                    interpolation = "vertex"
+                )
+            }
+
+            over "N9CokolHochvolt1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                custom rel material:binding = </World/Buildings/Building_Hochvolthaus/Looks/Concrete>
+                texCoord2f[] primvars:st = [(2.151236, 0.15921053), (4.1770453, 0.17039222), (2.151236, 0.2631579), (4.1770453, 0.2631579)] (
+                    interpolation = "vertex"
+                )
+            }
+        }
+    }
+}
+

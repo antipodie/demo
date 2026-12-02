@@ -1,0 +1,321 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "SzlabanN5N8"
+    {
+        def Scope "Materialy"
+        {
+            def Material "Bialy"
+            {
+                token outputs:surface.connect = </World/SzlabanN5N8/Materialy/Bialy/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.87, 0.88, 0.85)
+                    float inputs:roughness = 0.6
+                    token outputs:surface
+                }
+            }
+
+            def Material "Czerwony"
+            {
+                token outputs:surface.connect = </World/SzlabanN5N8/Materialy/Czerwony/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.72, 0.045, 0.035)
+                    float inputs:roughness = 0.6
+                    token outputs:surface
+                }
+            }
+
+            def Material "Pomarancz"
+            {
+                token outputs:surface.connect = </World/SzlabanN5N8/Materialy/Pomarancz/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.8, 0.31, 0.045)
+                    float inputs:roughness = 0.6
+                    token outputs:surface
+                }
+            }
+
+            def Material "Beton"
+            {
+                token outputs:surface.connect = </World/SzlabanN5N8/Materialy/Beton/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.47, 0.46, 0.43)
+                    float inputs:roughness = 0.6
+                    token outputs:surface
+                }
+            }
+
+            def Material "Metal"
+            {
+                token outputs:surface.connect = </World/SzlabanN5N8/Materialy/Metal/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.16, 0.17, 0.17)
+                    float inputs:roughness = 0.6
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Mesh "Fundament" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Beton>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(238.7059, 339.49042, 0.445), (239.12657, 339.33063, 0.445), (238.86214, 339.90173, 0.445), (239.28282, 339.74194, 0.445), (238.7059, 339.49042, 0.515), (239.12657, 339.33063, 0.515), (238.86214, 339.90173, 0.515), (239.28282, 339.74194, 0.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Obudowa" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Pomarancz>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(238.77507, 339.51764, 0.515), (239.09291, 339.3969, 0.515), (238.8958, 339.83548, 0.515), (239.21365, 339.71475, 0.515), (238.77507, 339.51764, 1.5), (239.09291, 339.3969, 1.5), (238.8958, 339.83548, 1.5), (239.21365, 339.71475, 1.5)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Pokrywa" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Metal>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(238.75105, 339.5107, 1.5), (239.10628, 339.37576, 1.5), (238.88243, 339.8566, 1.5), (239.23767, 339.72165, 1.5), (238.75105, 339.5107, 1.555), (239.10628, 339.37576, 1.555), (238.88243, 339.8566, 1.555), (239.23767, 339.72165, 1.555)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_00" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(232.8003, 341.91022, 1.37), (233.39857, 341.68295, 1.37), (232.83936, 342.01303, 1.37), (233.43764, 341.78577, 1.37), (232.8003, 341.91022, 1.515), (233.39857, 341.68295, 1.515), (232.83936, 342.01303, 1.515), (233.43764, 341.78577, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_01" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(233.39857, 341.68295, 1.37), (233.71642, 341.5622, 1.37), (233.43764, 341.78577, 1.37), (233.75548, 341.66504, 1.37), (233.39857, 341.68295, 1.515), (233.71642, 341.5622, 1.515), (233.43764, 341.78577, 1.515), (233.75548, 341.66504, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_02" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(233.71642, 341.5622, 1.37), (234.31471, 341.33493, 1.37), (233.75548, 341.66504, 1.37), (234.35378, 341.43777, 1.37), (233.71642, 341.5622, 1.515), (234.31471, 341.33493, 1.515), (233.75548, 341.66504, 1.515), (234.35378, 341.43777, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_03" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(234.31471, 341.33493, 1.37), (234.63255, 341.2142, 1.37), (234.35378, 341.43777, 1.37), (234.67162, 341.31705, 1.37), (234.31471, 341.33493, 1.515), (234.63255, 341.2142, 1.515), (234.35378, 341.43777, 1.515), (234.67162, 341.31705, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_04" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(234.63255, 341.2142, 1.37), (235.23083, 340.98694, 1.37), (234.67162, 341.31705, 1.37), (235.2699, 341.08978, 1.37), (234.63255, 341.2142, 1.515), (235.23083, 340.98694, 1.515), (234.67162, 341.31705, 1.515), (235.2699, 341.08978, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_05" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(235.23083, 340.98694, 1.37), (235.54868, 340.8662, 1.37), (235.2699, 341.08978, 1.37), (235.58774, 340.96906, 1.37), (235.23083, 340.98694, 1.515), (235.54868, 340.8662, 1.515), (235.2699, 341.08978, 1.515), (235.58774, 340.96906, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_06" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(235.54868, 340.8662, 1.37), (236.14697, 340.63895, 1.37), (235.58774, 340.96906, 1.37), (236.18604, 340.7418, 1.37), (235.54868, 340.8662, 1.515), (236.14697, 340.63895, 1.515), (235.58774, 340.96906, 1.515), (236.18604, 340.7418, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_07" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(236.14697, 340.63895, 1.37), (236.46481, 340.51822, 1.37), (236.18604, 340.7418, 1.37), (236.50388, 340.62103, 1.37), (236.14697, 340.63895, 1.515), (236.46481, 340.51822, 1.515), (236.18604, 340.7418, 1.515), (236.50388, 340.62103, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_08" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(236.46481, 340.51822, 1.37), (237.06311, 340.29095, 1.37), (236.50388, 340.62103, 1.37), (237.10216, 340.39377, 1.37), (236.46481, 340.51822, 1.515), (237.06311, 340.29095, 1.515), (236.50388, 340.62103, 1.515), (237.10216, 340.39377, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_09" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(237.06311, 340.29095, 1.37), (237.38095, 340.17023, 1.37), (237.10216, 340.39377, 1.37), (237.42001, 340.27304, 1.37), (237.06311, 340.29095, 1.515), (237.38095, 340.17023, 1.515), (237.10216, 340.39377, 1.515), (237.42001, 340.27304, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_10" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(237.38095, 340.17023, 1.37), (237.97923, 339.94296, 1.37), (237.42001, 340.27304, 1.37), (238.0183, 340.04578, 1.37), (237.38095, 340.17023, 1.515), (237.97923, 339.94296, 1.515), (237.42001, 340.27304, 1.515), (238.0183, 340.04578, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_11" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Czerwony>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(237.97923, 339.94296, 1.37), (238.29707, 339.8222, 1.37), (238.0183, 340.04578, 1.37), (238.33614, 339.92505, 1.37), (237.97923, 339.94296, 1.515), (238.29707, 339.8222, 1.515), (238.0183, 340.04578, 1.515), (238.33614, 339.92505, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Mesh "Ramie_12" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class", "MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+        )
+        {
+            uniform bool doubleSided = 1
+            int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+            int[] faceVertexIndices = [0, 2, 1, 1, 2, 3, 4, 5, 6, 5, 7, 6, 0, 1, 4, 1, 5, 4, 2, 6, 3, 3, 6, 7, 0, 4, 2, 2, 4, 6, 1, 3, 5, 3, 7, 5]
+            rel material:binding = </World/SzlabanN5N8/Materialy/Bialy>
+            uniform token physics:approximation = "none"
+            point3f[] points = [(238.29707, 339.8222, 1.37), (238.92342, 339.5843, 1.37), (238.33614, 339.92505, 1.37), (238.96248, 339.68713, 1.37), (238.29707, 339.8222, 1.515), (238.92342, 339.5843, 1.515), (238.33614, 339.92505, 1.515), (238.96248, 339.68713, 1.515)]
+            custom string reconstruction:evidence = "Barrier observed in June 2022 street-level imagery at Hessstrasse entrance; position and dimensions estimated, not resolved in 2024 photogrammetric cloud."
+            token[] semantics:labels:class = ["barrier"]
+            uniform token subdivisionScheme = "none"
+        }
+    }
+}
+

@@ -1,0 +1,53 @@
+{
+  "building": "Diakoniewerk · mały łącznik przy oficynie",
+  "citygml_id": "DEBY_LOD2_8568362",
+  "mesh_prims": 0,
+  "area_m2": 9.77100000244201,
+  "scan_points_inside": 432,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 4.2123271478157935,
+      "near_wall_returns": 0,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 2.431953947734466,
+      "near_wall_returns": 165,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 3.7770888260389683,
+      "near_wall_returns": 37,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 2.4939326378842828,
+      "near_wall_returns": 3,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 0,
+      "median_m": null
+    }
+  ],
+  "roof_cells_using_nearest_plane": 288,
+  "semantic_counts": {
+    "building": 1,
+    "annex": 1,
+    "wall": 4,
+    "roof": 1,
+    "flat_roof": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}

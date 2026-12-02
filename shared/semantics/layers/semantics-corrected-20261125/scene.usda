@@ -1,0 +1,13 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @geometry_labels.usda@,
+        @terrain_labels.usda@,
+        @building_semantics.usdc@,
+        @../../../infrastructure/layers/n345-reconstruction-rebuild-20261121/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

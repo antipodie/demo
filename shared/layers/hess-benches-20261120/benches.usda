@@ -1,0 +1,666 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    over "WnekaWyposazenie"
+    {
+        over "LewaNaZdjeciu" (
+            active = false
+        )
+        {
+        }
+
+        over "PrawaNaZdjeciu" (
+            active = false
+        )
+        {
+        }
+    }
+
+    over "KolizjeWnekaWyposazenie"
+    {
+        over "LewaNaZdjeciu" (
+            active = false
+        )
+        {
+        }
+
+        over "PrawaNaZdjeciu" (
+            active = false
+        )
+        {
+        }
+    }
+
+    def Xform "HessLawki"
+    {
+        def Scope "Materialy"
+        {
+            def Material "CiemnyStelaz"
+            {
+                token outputs:surface.connect = </World/HessLawki/Materialy/CiemnyStelaz/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.09, 0.095, 0.093)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+
+            def Material "CiemneListwy"
+            {
+                token outputs:surface.connect = </World/HessLawki/Materialy/CiemneListwy/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.13, 0.14, 0.135)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+
+            def Material "JasneListwy"
+            {
+                token outputs:surface.connect = </World/HessLawki/Materialy/JasneListwy/Surface.outputs:surface>
+
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.4, 0.41, 0.39)
+                    float inputs:roughness = 0.88
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Xform "Jasna" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:evidence = "Two street-level imagery screenshots and vector wall axes fitted to point cloud; exact placement inferred and not uniquely resolved by occluded point cloud or original photomesh; ground height interpolated"
+            token[] semantics:labels:class = ["bench"]
+
+            def Cube "Siedzisko_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/JasneListwy>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (151.95253708034036, 376.8320811352583, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/JasneListwy>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (152.0522430035376, 376.82441765828065, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/JasneListwy>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (152.15194892673483, 376.81675418130294, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/JasneListwy>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (152.25165484993207, 376.80909070432523, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_4" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/JasneListwy>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (152.3513607731293, 376.8014272273476, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (151.90184814037872, 376.83597712771257, 0.7116124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (151.8868458668782, 376.837130214449, 0.8066124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (151.8718435933777, 376.8382833011854, 0.9016124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (151.8568413198772, 376.8394363879219, 0.9966124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.4497458)
+                double3 xformOp:translate = (152.04453109306752, 377.50701602220846, 0.33673951414840375)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.451593)
+                double3 xformOp:translate = (152.36359004729863, 377.48249289587983, 0.33581590777691184)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Belka_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.055, 0.5, 0.045)
+                double3 xformOp:translate = (152.20406057018306, 377.49475445904415, 0.5566124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "SlupOparcia_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.52)
+                double3 xformOp:translate = (151.93485457755054, 377.5154458468839, 0.7766124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.41240698)
+                double3 xformOp:translate = (151.94030780617103, 376.15101546672605, 0.3554089252167387)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.4142542)
+                double3 xformOp:translate = (152.25936676040217, 376.1264923403974, 0.35448531884524503)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Belka_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.055, 0.5, 0.045)
+                double3 xformOp:translate = (152.0998372832866, 376.13875390356174, 0.5566124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "SlupOparcia_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.52)
+                double3 xformOp:translate = (151.83063129065408, 376.15944529140154, 0.7766124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+        }
+
+        def Xform "Ciemna" (
+            prepend apiSchemas = ["SemanticsLabelsAPI:class"]
+        )
+        {
+            custom string reconstruction:evidence = "Two street-level imagery screenshots and vector wall axes fitted to point cloud; exact placement inferred and not uniquely resolved by occluded point cloud or original photomesh; ground height interpolated"
+            token[] semantics:labels:class = ["bench"]
+
+            def Cube "Siedzisko_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (157.6362501591132, 373.5478539546518, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (157.67176018134327, 373.64133677832126, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (157.7072702035734, 373.73481960199075, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (157.74278022580347, 373.82830242566024, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Siedzisko_4" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.082, 0.042)
+                double3 xformOp:translate = (157.77829024803356, 373.92178524932973, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (157.61819741633582, 373.50032874166067, 0.7509523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (157.61285439308884, 373.4862628281892, 0.8459523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (157.60751136984186, 373.4721969147177, 0.9409523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemneListwy>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.042, 0.075)
+                double3 xformOp:translate = (157.60216834659485, 373.45813100124616, 1.0359523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.42903218)
+                double3 xformOp:translate = (157.01477096705278, 373.82671523528427, 0.38643623012306816)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.4379818)
+                double3 xformOp:translate = (157.1284030381891, 374.1258602710266, 0.38196140822411917)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Belka_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.055, 0.5, 0.045)
+                double3 xformOp:translate = (157.07158700262096, 373.9762877531554, 0.5959523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "SlupOparcia_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.52)
+                double3 xformOp:translate = (156.97570994259968, 373.7238841292479, 0.8159523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.42601818)
+                double3 xformOp:translate = (158.28613736895764, 373.34377893295493, 0.387943227761989)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.43496782)
+                double3 xformOp:translate = (158.39976944009396, 373.6429239686973, 0.38346840586304)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Belka_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.055, 0.5, 0.045)
+                double3 xformOp:translate = (158.34295340452582, 373.4933514508261, 0.5959523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "SlupOparcia_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/HessLawki/Materialy/CiemnyStelaz>
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.52)
+                double3 xformOp:translate = (158.24707634450453, 373.24094782691856, 0.8159523179930537)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Xform "KolizjeHessLawki"
+    {
+        uniform token purpose = "guide"
+
+        def Xform "Jasna"
+        {
+            def Cube "Siedzisko" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.49, 0.05)
+                double3 xformOp:translate = (152.15194892673483, 376.81675418130294, 0.6016124164968248)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (1.8, 0.06, 0.34)
+                double3 xformOp:translate = (151.8827429341023, 376.83744556914274, 0.8616124164968249)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.4497458)
+                double3 xformOp:translate = (152.04453109306752, 377.50701602220846, 0.33673951414840375)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.451593)
+                double3 xformOp:translate = (152.36359004729863, 377.48249289587983, 0.33581590777691184)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.41240698)
+                double3 xformOp:translate = (151.94030780617103, 376.15101546672605, 0.3554089252167387)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -94.39516
+                float3 xformOp:scale = (0.045, 0.045, 0.4142542)
+                double3 xformOp:translate = (152.25936676040217, 376.1264923403974, 0.35448531884524503)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+        }
+
+        def Xform "Ciemna"
+        {
+            def Cube "Siedzisko" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.49, 0.05)
+                double3 xformOp:translate = (157.7072702035734, 373.73481960199075, 0.6409523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Oparcie" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateX = 9
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (1.8, 0.06, 0.34)
+                double3 xformOp:translate = (157.6113931435521, 373.4824159780832, 0.9009523179930536)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:rotateX", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.42903218)
+                double3 xformOp:translate = (157.01477096705278, 373.82671523528427, 0.38643623012306816)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_0_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.4379818)
+                double3 xformOp:translate = (157.1284030381891, 374.1258602710266, 0.38196140822411917)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_0" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.42601818)
+                double3 xformOp:translate = (158.28613736895764, 373.34377893295493, 0.387943227761989)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+
+            def Cube "Noga_1_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                double size = 1
+                float xformOp:rotateZ = -20.799587
+                float3 xformOp:scale = (0.045, 0.045, 0.43496782)
+                double3 xformOp:translate = (158.39976944009396, 373.6429239686973, 0.38346840586304)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+            }
+        }
+    }
+}
+

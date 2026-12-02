@@ -1,0 +1,10 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @../greenery-n8-flat-20261120/greenery.usda@,
+        @../../../infrastructure/layers/recess-n8-front-20261121/recess.usda@,
+        @../../../infrastructure/layers/hess-n5-n8-crossing-20261120/scene.usda@
+    ]
+)
+

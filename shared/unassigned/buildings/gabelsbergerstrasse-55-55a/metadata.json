@@ -1,0 +1,74 @@
+{
+  "id": "building-gabelsbergerstrasse-55-55a",
+  "original_asset_name": "gabelsbergerstrasse-55-55a",
+  "usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+  "address": null,
+  "address_status": "unverified",
+  "osm_candidates": [],
+  "address_group": "unverified-address",
+  "notes": "Address not assigned because the available evidence was insufficient.",
+  "standalone_usd": "building.usdc",
+  "standalone_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+  "standalone_status": "Validated extracted building geometry; the main stage composes the building module. Legacy building definitions were removed from source layers.",
+  "osm_spatial_screening": {
+    "method": "OSM feature geometry versus axis-aligned scene bounding box in UTM 32N. Overlap alone does not prove an address belongs to this building.",
+    "source": "docs/osm-spatial-review.json",
+    "candidate_checks": [],
+    "nearby_address_features": [
+      {
+        "osm_id": "node/2830356229",
+        "street": "Luisenstraße",
+        "number": "26",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.57
+      },
+      {
+        "osm_id": "node/2830356252",
+        "street": "Gabelsbergerstraße",
+        "number": "55a",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.0
+      },
+      {
+        "osm_id": "node/3983672473",
+        "street": "Gabelsbergerstraße",
+        "number": "55a",
+        "name": "Alten- und Service-Zentrum Maxvorstadt",
+        "distance_to_scene_bbox_m": 0.0
+      },
+      {
+        "osm_id": "way/96113974",
+        "street": "Gabelsbergerstraße",
+        "number": "53",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.0
+      },
+      {
+        "osm_id": "way/217617656",
+        "street": "Gabelsbergerstraße",
+        "number": "55",
+        "name": null,
+        "distance_to_scene_bbox_m": 0.0
+      }
+    ]
+  },
+  "legacy_usd_prim_path": "/World/Buildings/Building_Gabelsbergerstrasse_55_55a",
+  "address_review_candidate": {
+    "addresses": [
+      "Gabelsbergerstraße 55",
+      "Gabelsbergerstraße 55a"
+    ],
+    "evidence": [
+      "way/217617656",
+      "node/2830356252",
+      "node/3983672473"
+    ],
+    "confidence": "candidate; axis-aligned box overlaps and known operator address; individual building geometry association not independently surveyed",
+    "secondary_source": "https://www.brk-muenchen.de/asz-maxvorstadt.html"
+  },
+  "osm_live_verification": {
+    "candidate_tag_checks": [],
+    "bounding_box_checks": [],
+    "note": "A matching address tag and bounding-box overlap do not by themselves prove the exact footprint or legal address."
+  }
+}

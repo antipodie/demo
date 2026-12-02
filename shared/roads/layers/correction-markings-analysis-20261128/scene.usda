@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @zebra.usda@,
+        @../../../layers/audit-all-streets-20261128/scene.usda@
+    ]
+    upAxis = "Z"
+)
+

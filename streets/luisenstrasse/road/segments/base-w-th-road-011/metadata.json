@@ -1,0 +1,61 @@
+{
+  "segment_id": "base-w-th-road-011",
+  "final_relative_directory": "streets/luisenstrasse/road/segments/base-w-th-road-011",
+  "source_prim": "/World/Siec/Road/W_TH_road_011",
+  "standalone_prim": "/World/Network/Road/W_TH_road_011",
+  "surface": "surface.usdc",
+  "scope": "surface.usdc contains the base road surface referenced by the main scene. The main scene composes assigned components through their source layers.",
+  "geometry_attributes_checked": [
+    "points",
+    "uVertexCount",
+    "vVertexCount",
+    "uOrder",
+    "vOrder",
+    "uKnots",
+    "vKnots",
+    "extent",
+    "semantics:labels:class",
+    "semantic:classId"
+  ],
+  "world_bounds": [
+    [
+      72.22246551513672,
+      378.6011657714844,
+      -0.1902749389410019
+    ],
+    [
+      86.09313201904297,
+      391.34906005859375,
+      -0.13916514813899994
+    ]
+  ],
+  "texture_dependencies": [
+    "shared/textures/asphalt-bbf5b2a67896.png"
+  ],
+  "legacy_source_prim": "/World/Siec/Road/W_TH_road_011",
+  "main_scene_prim": "/World/Network/Road/W_TH_road_011",
+  "assigned_components": {
+    "counts": {
+      "sidewalk": 2
+    },
+    "composition_layers": [
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/axes-semantic-0d4282bfb2.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/geometry_labels-8900065e2e.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/assignments-a5e0297fc8.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/geometry-98cfb47894.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/assignments-side-937742bd79.usdc",
+      "streets/luisenstrasse/road/segments/base-w-th-road-011/elements/correction-side-d2bc8623ec.usdc"
+    ],
+    "placement": "Geometric assignment based on world-space bounds and the nearest sampled road surface; ambiguous or cross-segment objects remain in shared source layers.",
+    "historical_collision_counts": {
+      "road_collision": 195,
+      "sidewalk_collision": 158,
+      "curb_collision": 52
+    },
+    "shared_collision_layers": [
+      "composition/static-surface-collision.usdc",
+      "shared/roads/layers/whole-network-flyover-20261119/collisions-corrections-side.usdc",
+      "shared/roads/layers/whole-network-lines-arches-20261119/collisions-network-accurate.usdc"
+    ]
+  }
+}

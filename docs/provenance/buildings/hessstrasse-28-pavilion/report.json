@@ -1,0 +1,55 @@
+{
+  "building": "Pawilon dziedzińcowy przy Heßstraße 28",
+  "citygml_id": "DEBY_LOD2_4959753",
+  "mesh_prims": 0,
+  "area_m2": 49.78713800287151,
+  "scan_points_inside": 66999,
+  "facade_coverage": {
+    "Side_00": {
+      "edge_m": 8.142378031048064,
+      "near_wall_returns": 166,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_01": {
+      "edge_m": 6.120550057176433,
+      "near_wall_returns": 494,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_02": {
+      "edge_m": 8.138979051559936,
+      "near_wall_returns": 1166,
+      "source": "citygml_and_partial_scan"
+    },
+    "Side_03": {
+      "edge_m": 6.111144983140832,
+      "near_wall_returns": 1475,
+      "source": "citygml_and_partial_scan"
+    }
+  },
+  "roof": [
+    {
+      "inliers": 25887,
+      "median_m": 0.02606520067338991
+    }
+  ],
+  "roof_cells_using_nearest_plane": 612,
+  "semantic_counts": {
+    "building": 1,
+    "outbuilding": 1,
+    "wall": 4,
+    "door": 1,
+    "service_door": 1,
+    "roof": 1,
+    "flat_roof": 1
+  },
+  "sources": {
+    "citygml": "690_5336.gml",
+    "orthophoto": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+    "point_cloud": "TUM_Downtown_Photogrammetry_20241217.laz",
+    "planning": "https://stadt.muenchen.de/infos/arcisstrasse.html"
+  },
+  "limitations": [
+    "Procedural albedo calibrated to the photographed or scanned appearance.",
+    "Openings in supplementary elevations and service doors are approximate. Low-coverage roof sections use cadastral geometry."
+  ]
+}
