@@ -6,12 +6,6 @@ A semantically labeled OpenUSD scene of the TUM campus and nearby streets in Mun
 
 ## Download
 
-**Git (recommended).** Clone the repository and use `git pull --ff-only` for updates.
-
-```sh
-git clone https://github.com/antipodie/demo.git
-```
-
-Or [download the ZIP from Google Drive](https://drive.google.com/file/d/1cVRZKweKy3y6KrM6zZd11JO0ELyAzbo-/view?usp=sharing) and extract it.
+[Download the demo ZIP from GitHub Releases](https://github.com/antipodie/demo/releases/download/v0.1.0/antipodie-demo-v0.1.0.zip), extract it, and open `scene.usda`.
 
 [Documentation](docs/scene.md)
